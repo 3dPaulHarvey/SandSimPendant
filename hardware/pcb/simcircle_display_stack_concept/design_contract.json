@@ -1,0 +1,59 @@
+{
+  "status": "Concept only. No dimensional fit, one-face placement, routing or manufacturing release.",
+  "source_pcb_sha256": "c697f27501a79390b0c4373d6a9db45127eda500a04fa2bbb0dc07cc3bebe2bc",
+  "display_identity": {
+    "owner_purchase_url": "https://www.amazon.com/dp/B0GFDQ7MWW",
+    "asin": "B0GFDQ7MWW",
+    "access_result": "Web fetch inaccessible; direct page returned shopping challenge; browser pipe unavailable. No exact-ASIN mechanical drawing verified.",
+    "owner_listing_dimensions_mm": [
+      45.5,
+      48,
+      11.5
+    ],
+    "earlier_repository_dimensions_mm": [
+      38,
+      45.5,
+      3.2
+    ],
+    "dimension_conflict_resolved": false,
+    "related_listing": "https://www.neweggbusiness.com/p/9B-3C6-03VM-03G51",
+    "related_listing_qualification": "Identical description and visually similar 7-pin module, but not confirmed to be the Amazon ASIN or exact purchased hardware. Images have no dimensional drawing."
+  },
+  "proposed_architecture": {
+    "copper_layers": 2,
+    "SMT_faces": "One rear face, subject to placement and routing feasibility",
+    "display_attachment": "Aligned seven plated holes; solder existing straight pins after SMT assembly. Mechanically support the screen separately.",
+    "optional_socket": "Use a suitable socket only after verifying pin size, length and stack height; allows prototype replacement.",
+    "USB": "Proposed side-edge exit to separate USB mounting/drills from the lower display row; physical enclosure fit pending.",
+    "outline": "Screen-like round body with a lower tab. No manufacturing coordinates selected.",
+    "button_pairs": [
+      "POWER/GND",
+      "GAME1/GND",
+      "GAME2/GND"
+    ],
+    "LEDs": "No added status/RGB LEDs; display backlight retained.",
+    "firmware": "Existing display driver and GPIO map retained; no additional RAM IC required by this mechanical integration."
+  },
+  "mechanical_inputs_required": [
+    "Actual module maximum width/height and tab width/shape",
+    "Seven-pin center spacing (first to last pin distance divided by six)",
+    "Pin row XY position relative to outline and per-pin electrical identity",
+    "Pin cross-section, protrusion and plastic spacer dimensions",
+    "Mounting hole center coordinates and diameters, or verified enclosure supports",
+    "Display rear components/flex height and insulating clearance",
+    "USB cable-shell access and final battery/enclosure volume"
+  ],
+  "standard_assembly_fixed_fee_example_usd": {
+    "source": "https://jlcpcb.com/help/article/pcb-assembly-price",
+    "verified_date": "2026-12-09",
+    "single_setup": 25.56,
+    "single_stencil": 8.21,
+    "double_setup": 51.12,
+    "double_stencil": 16.42,
+    "difference_per_batch": 33.77,
+    "difference_per_unit_5": 6.754,
+    "difference_per_unit_10": 3.377,
+    "scope": "Only Standard setup and stencil, not a quotation. Excludes PCB, components, feeding, inspection, manual/display assembly, panelization, shipping, tax and process surcharges."
+  },
+  "fabrication_open_issue": "Current board uses28 filled/planarized/copper-capped thermal holes. Two-layer VIPPO availability and price require vendor review; one-face assembly alone does not establish low-cost production eligibility."
+}

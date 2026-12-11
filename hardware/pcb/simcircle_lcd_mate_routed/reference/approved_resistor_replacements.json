@@ -1,0 +1,47 @@
+{
+  "reviewed_date": "2026-12-10",
+  "scope": "Same-value resistor package substitutions for local routing; use only references actually changed in the final native board.",
+  "items": [
+    {
+      "references": ["R2"],
+      "resistance_ohms": 4700,
+      "tolerance_percent": 1,
+      "old_mpn": "RC0603FR-074K7L",
+      "mpn": "RC0402FR-074K7L",
+      "manufacturer_source": "https://yageogroup.com/component-documentation/download/specsheet/RC0402FR-074K7L",
+      "power_at_3_6V_mW": 2.757
+    },
+    {
+      "references": ["R7", "R8", "R9", "R10"],
+      "resistance_ohms": 10000,
+      "tolerance_percent": 1,
+      "old_mpn": "RC0603FR-0710KL",
+      "mpn": "RC0402FR-0710KL",
+      "manufacturer_source": "https://yageogroup.com/component-documentation/download/specsheet/RC0402FR-0710KL",
+      "power_at_3_6V_mW": 1.296
+    },
+    {
+      "references": ["R16", "R17"],
+      "resistance_ohms": 100000,
+      "tolerance_percent": 1,
+      "old_mpn": "RC0603FR-07100KL",
+      "mpn": "RC0402FR-07100KL",
+      "manufacturer_source": "https://www.yageogroup.com/component-documentation/download/specsheet/RC0402FR-07100KL",
+      "power_at_3_6V_mW": 0.1296
+    },
+    {
+      "references": ["R21", "R22"],
+      "resistance_ohms": 22,
+      "tolerance_percent": 1,
+      "old_mpn": "RC0402FR-0722RL",
+      "mpn": "RC0603FR-0722RL",
+      "manufacturer_source": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-0722RL",
+      "purpose": "0603 lands provide a wider rear routing gap for the charger control traces. The two USB series values remain 22 ohms; USB layout and physical operation need separate verification.",
+      "power_rating_W_at_70C": 0.1
+    }
+  ],
+  "calculation": "For R2, R7-R10 and R16-R17 only: P=V^2/R using 3.6 V across the resistor as a conservative static comparison. The USB series resistors R21/R22 do not have a sustained 3.6 V drop in normal operation and are excluded from this calculation. These are not measured temperatures or transient qualification.",
+  "retained_properties": ["Resistance", "1 percent tolerance", "Pad-to-net mapping", "Rear component side", "Schematic identity"],
+  "changed_properties": ["Package", "Land geometry", "Manufacturer part number", "Placement"],
+  "charger_setting": "R13 unchanged, nominal battery charging request remains 100 mA."
+}

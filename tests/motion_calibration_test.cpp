@@ -1,5 +1,6 @@
 #include "../shared/MotionCalibration.h"
 #include "../shared/BoardConfig.h"
+#include "../shared/RestDetector.h"
 
 #include <assert.h>
 #include <float.h>
@@ -21,7 +22,86 @@ static CalibrationResult stationary(Vec3 accel, Vec3 gyro = Vec3()) {
   return collector.finish();
 }
 
+static void faceDownCalibration() {
+  // Regression: COM39 is stationary with about 6 dps of factory gyro bias,
+  // which prevents the rest detector's 3 dps entry threshold from qualifying.
+  const Vec3 factoryBias(-5.9f, -1.35f, 0.38f);
+  const Vec3 upsideDown(0.06f, -0.02f, -0.99f);
+  StationaryCalibrator collector;
+  for (int i = 0; i < 399; ++i) {
+    const float sign = (i & 1) ? 1.0f : -1.0f;
+    assert(collector.add(Vec3(upsideDown.x + sign * .001f, upsideDown.y, upsideDown.z),
+                         Vec3(factoryBias.x + sign * .08f, factoryBias.y, factoryBias.z)));
+  }
+  assert(!collector.ready());
+  assert(collector.finishFlat(true).error == CalibrationError::TooFewSamples);
+  assert(collector.add(Vec3(upsideDown.x + .001f, upsideDown.y, upsideDown.z),
+                       Vec3(factoryBias.x + .08f, factoryBias.y, factoryBias.z)));
+  assert(collector.ready());
+  const CalibrationResult result = collector.finishFlat(true);
+  assert(result.ok() && result.sampleCount == 400);
+  assert(near(result.calibration.accelBias.x, .06f));
+  assert(near(result.calibration.accelBias.y, -.02f));
+  assert(near(result.calibration.accelBias.z, .01f));
+  assert(near(result.calibration.gyroBias.x, factoryBias.x));
+  assert(near(result.calibration.gyroBias.y, factoryBias.y));
+  assert(near(result.calibration.gyroBias.z, factoryBias.z));
+  assert(collector.finish().error == CalibrationError::NotFlat);
+  assert(collector.finishFlat(false).error == CalibrationError::NotFlat);
+  collector.add(Vec3(NAN, 0, 0), Vec3());
+  assert(collector.count() == 400 && collector.finishFlat(true).ok());
+
+  const Vec3 correctedAccel = correctAcceleration(upsideDown, result.calibration);
+  assert(near(correctedAccel.x, 0) && near(correctedAccel.y, 0) && near(correctedAccel.z, -1));
+  assert(near(norm(correctedAccel), 1));
+  const Vec2 centered = mapGravity(correctedAccel, hardware::kImuSwapAxes,
+                                    hardware::kImuFlipX, hardware::kImuFlipY);
+  assert(near(centered.x, 0) && near(centered.y, 0));
+  const Vec3 tiltedAccel = correctAcceleration(Vec3(.66f, -.02f, -.79f), result.calibration);
+  assert(near(tiltedAccel.x, .6f) && near(tiltedAccel.y, 0) && near(tiltedAccel.z, -.8f));
+  assert(near(norm(tiltedAccel), 1));
+
+  RestDetector uncalibrated, calibrated;
+  const Vec3 correctedGyro = correctGyro(factoryBias, result.calibration);
+  for (uint32_t i = 0; i <= 600; ++i) {
+    assert(!uncalibrated.sample(i * 5000, true, upsideDown.x, upsideDown.y, upsideDown.z,
+                               factoryBias.x, factoryBias.y, factoryBias.z).enter);
+    const auto rest = calibrated.sample(i * 5000, true, correctedAccel.x, correctedAccel.y, correctedAccel.z,
+                                        correctedGyro.x, correctedGyro.y, correctedGyro.z);
+    assert(rest.enter == (i == 600));
+  }
+  assert(calibrated.active() && !uncalibrated.active());
+  assert(calibrated.sample(3005000, true, tiltedAccel.x, tiltedAccel.y, tiltedAccel.z, 0, 0, 0).wake);
+
+  // The expected face is fixed for the attempt; the wrong face and a tilted
+  // pose cannot silently produce an accelerometer offset that erases gravity.
+  const Vec3 rejectedPoses[] = {Vec3(0, 0, 1), Vec3(1, 0, 0), Vec3(.3f, 0, -.95f)};
+  for (const Vec3 &pose : rejectedPoses) {
+    collector.reset();
+    for (int i = 0; i < 400; ++i) collector.add(pose, factoryBias);
+    assert(collector.finishFlat(true).error == CalibrationError::NotFlat);
+  }
+
+  collector.reset();
+  assert(collector.count() == 0 && !collector.ready());
+  assert(!collector.add(Vec3(), Vec3(INFINITY, 0, 0)));
+  assert(collector.finishFlat(true).error == CalibrationError::InvalidSample);
+  collector.reset();
+  for (int i = 0; i < 400; ++i) collector.add(Vec3((i & 1) ? .05f : -.05f, 0, -1), factoryBias);
+  assert(collector.finishFlat(true).error == CalibrationError::AccelMoving);
+  collector.reset();
+  for (int i = 0; i < 400; ++i) collector.add(upsideDown, Vec3((i & 1) ? 2 : -2, 0, 0));
+  assert(collector.finishFlat(true).error == CalibrationError::GyroMoving);
+  collector.reset();
+  for (int i = 0; i < 400; ++i) collector.add(upsideDown, Vec3(36, 0, 0));
+  assert(collector.finishFlat(true).error == CalibrationError::GyroTooFast);
+  collector.reset();
+  for (int i = 0; i < 400; ++i) collector.add(Vec3(0, 0, -.5f), factoryBias);
+  assert(collector.finishFlat(true).error == CalibrationError::GravityMagnitude);
+}
+
 int main() {
+  faceDownCalibration();
   CalibrationResult flat = stationary(Vec3(0, 0, 1));
   assert(flat.ok());
   Vec3 corrected = correctAcceleration(Vec3(0, 0, 1), flat.calibration);
@@ -122,5 +202,6 @@ int main() {
   assert(correctAcceleration(raw, Calibration()).x == raw.x);
   puts("Motion calibration: 1g preservation, bias correction, stationary/motion/orientation rejection,");
   puts("Welford variance, finite bounds, mounted tilt directions, and rate-independent smoothing passed.");
+  puts("Face-down calibration: centered tilt, preserved -1g, rejection, and COM39 rest regression passed.");
   return 0;
 }

@@ -1,0 +1,1694 @@
+{
+  "revision": "36MM REMOTE SAMPLE",
+  "status": "PLACEMENT SAMPLE - UNROUTED",
+  "dimensions_mm": [
+    36,
+    36
+  ],
+  "layers": 2,
+  "thickness_mm": 1.6,
+  "radio": "omitted by user",
+  "cell": {
+    "capacity_mAh": 500,
+    "chemistry": "1S LiPo",
+    "nominal_charge_mA": 100,
+    "charge_rating_unconfirmed": true
+  },
+  "parts": [
+    {
+      "ref": "U1",
+      "value": "ESP32-S3FH4R2",
+      "mpn": "ESP32-S3FH4R2",
+      "footprint": "SimCircle_RevB:ESP32-S3FH4R2_QFN56_7x7_EP5.7_VIPPO",
+      "x": 20.3,
+      "y": 18.1,
+      "angle": 90.0,
+      "pins": {
+        "1": null,
+        "2": "RF_3V3",
+        "3": "RF_3V3",
+        "4": "EN",
+        "5": "BOOT",
+        "6": "LCD_CS",
+        "7": "LCD_DC",
+        "8": "STRAP3",
+        "9": null,
+        "10": "SENSE",
+        "11": "HOLD",
+        "12": "LCD_SCK",
+        "13": "LCD_RST",
+        "14": "LCD_MOSI",
+        "15": "GAME1",
+        "16": "GAME2",
+        "17": "IMU_SDA",
+        "18": "IMU_SCL",
+        "19": "USB_EN1",
+        "20": "3V3",
+        "21": "USB_EN2",
+        "22": null,
+        "23": null,
+        "24": null,
+        "25": "USB_DM_MCU",
+        "26": "USB_DP_MCU",
+        "27": null,
+        "28": null,
+        "29": "VDD_SPI",
+        "30": null,
+        "31": null,
+        "32": null,
+        "33": null,
+        "34": null,
+        "35": null,
+        "36": null,
+        "37": null,
+        "38": null,
+        "39": null,
+        "40": null,
+        "41": null,
+        "42": null,
+        "43": null,
+        "44": null,
+        "45": null,
+        "46": "3V3",
+        "47": null,
+        "48": null,
+        "49": "UART_TX",
+        "50": "UART_RX",
+        "51": "STRAP45",
+        "52": "STRAP46",
+        "53": "XTAL_N",
+        "54": "XTAL_P",
+        "55": "3V3",
+        "56": "3V3",
+        "57": "GND"
+      },
+      "block": "MCU",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "L2",
+      "value": "2nH",
+      "mpn": "LQG15HS2N0S02D",
+      "footprint": "Inductor_SMD:L_0402_1005Metric",
+      "x": 18.1,
+      "y": 23.6,
+      "angle": 90.0,
+      "pins": {
+        "1": "3V3",
+        "2": "RF_3V3"
+      },
+      "block": "MCU",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "C1",
+      "value": "10uF",
+      "mpn": "GRM21BR71A106KE51L",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 10.1,
+      "y": 26.7,
+      "angle": 0.0,
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "block": "MCU",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "C2",
+      "value": "1uF",
+      "mpn": "C1608X7R1C105K080AC",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "x": 20.4,
+      "y": 25.0,
+      "angle": 0.0,
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "block": "MCU",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "C3",
+      "value": "100nF",
+      "mpn": "GRM155R71C104KA88D",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "x": 19.899999,
+      "y": 23.6,
+      "angle": 0.0,
+      "pins": {
+        "1": "RF_3V3",
+        "2": "GND"
+      },
+      "block": "MCU",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "C4",
+      "value": "1uF",
+      "mpn": "C1608X7R1C105K080AC",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "x": 14.55,
+      "y": 22.33,
+      "angle": 180.0,
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "block": "MCU",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "C5",
+      "value": "10nF",
+      "mpn": "GRM155R71H103KA88D",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "x": 14.8,
+      "y": 21.0,
+      "angle": 180.0,
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "block": "MCU",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "C6",
+      "value": "100nF",
+      "mpn": "GRM155R71C104KA88D",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "x": 25.2,
+      "y": 18.7,
+      "angle": 90.0,
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "block": "MCU",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "C7",
+      "value": "100nF",
+      "mpn": "GRM155R71C104KA88D",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "x": 14.8,
+      "y": 15.900001,
+      "angle": 180.0,
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "block": "MCU",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "C8",
+      "value": "100nF",
+      "mpn": "GRM155R71C104KA88D",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "x": 22.899999,
+      "y": 12.9,
+      "angle": 90.0,
+      "pins": {
+        "1": "VDD_SPI",
+        "2": "GND"
+      },
+      "block": "MCU",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "C9",
+      "value": "1uF",
+      "mpn": "C1608X7R1C105K080AC",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "x": 22.899999,
+      "y": 10.699999,
+      "angle": 180.0,
+      "pins": {
+        "1": "VDD_SPI",
+        "2": "GND"
+      },
+      "block": "MCU",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "C10",
+      "value": "1uF",
+      "mpn": "C1608X7R1C105K080AC",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "x": 22.9,
+      "y": 23.85,
+      "angle": 90.0,
+      "pins": {
+        "1": "EN",
+        "2": "GND"
+      },
+      "block": "MCU",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "R6",
+      "value": "10k",
+      "mpn": "RC0603FR-0710KL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "x": 20.0,
+      "y": 24.5,
+      "angle": 90.0,
+      "pins": {
+        "1": "3V3",
+        "2": "EN"
+      },
+      "block": "MCU",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Bottom"
+    },
+    {
+      "ref": "R7",
+      "value": "10k",
+      "mpn": "RC0603FR-0710KL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "x": 14.5,
+      "y": 7.0,
+      "angle": 90.0,
+      "pins": {
+        "1": "3V3",
+        "2": "BOOT"
+      },
+      "block": "MCU",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "R8",
+      "value": "10k",
+      "mpn": "RC0603FR-0710KL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "x": 30.0,
+      "y": 19.0,
+      "angle": 90.0,
+      "pins": {
+        "1": "STRAP3",
+        "2": "GND"
+      },
+      "block": "MCU",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "R9",
+      "value": "10k",
+      "mpn": "RC0603FR-0710KL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "x": 29.75,
+      "y": 22.25,
+      "angle": 90.0,
+      "pins": {
+        "1": "STRAP45",
+        "2": "GND"
+      },
+      "block": "MCU",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "R10",
+      "value": "10k",
+      "mpn": "RC0603FR-0710KL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "x": 20.25,
+      "y": 13.75,
+      "angle": 0.0,
+      "pins": {
+        "1": "STRAP46",
+        "2": "GND"
+      },
+      "block": "MCU",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Bottom"
+    },
+    {
+      "ref": "Y1",
+      "value": "40MHz CL10pF",
+      "mpn": "ECS-400-10-37B-CKY-TR",
+      "footprint": "Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm",
+      "x": 12.1,
+      "y": 18.699999,
+      "angle": 90.0,
+      "pins": {
+        "1": "XTAL_LOAD",
+        "2": "GND",
+        "3": "XTAL_N",
+        "4": "GND"
+      },
+      "block": "MCU",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "L3",
+      "value": "24nH",
+      "mpn": "LQG15HS24NJ02D",
+      "footprint": "Inductor_SMD:L_0402_1005Metric",
+      "x": 14.899999,
+      "y": 19.900001,
+      "angle": 180.0,
+      "pins": {
+        "1": "XTAL_P",
+        "2": "XTAL_LOAD"
+      },
+      "block": "MCU",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "C11",
+      "value": "16pF C0G",
+      "mpn": "GRM1555C1H160JA01D",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "x": 12.1,
+      "y": 20.900001,
+      "angle": 180.0,
+      "pins": {
+        "1": "XTAL_LOAD",
+        "2": "GND"
+      },
+      "block": "MCU",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "C12",
+      "value": "16pF C0G",
+      "mpn": "GRM1555C1H160JA01D",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "x": 12.1,
+      "y": 16.0,
+      "angle": 180.0,
+      "pins": {
+        "1": "XTAL_N",
+        "2": "GND"
+      },
+      "block": "MCU",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "U2",
+      "value": "ICM-42670-P",
+      "mpn": "ICM-42670-P",
+      "footprint": "SimCircle_RevB:ICM42670P",
+      "x": 31.0,
+      "y": 14.8,
+      "angle": 0.0,
+      "pins": {
+        "1": "GND",
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": "3V3",
+        "6": "GND",
+        "7": "GND",
+        "8": "3V3",
+        "9": null,
+        "10": null,
+        "11": null,
+        "12": "3V3",
+        "13": "IMU_SCL",
+        "14": "IMU_SDA"
+      },
+      "block": "IMU",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "C13",
+      "value": "10nF",
+      "mpn": "GRM155R71H103KA88D",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "x": 31.0,
+      "y": 16.9,
+      "angle": 0.0,
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "block": "IMU",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "C14",
+      "value": "100nF",
+      "mpn": "GRM155R71C104KA88D",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "x": 33.5,
+      "y": 15.1,
+      "angle": 90.0,
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "block": "IMU",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "C15",
+      "value": "2.2uF",
+      "mpn": "C1608X7R1A225K080AC",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "x": 32.8,
+      "y": 17.95,
+      "angle": 270.0,
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "block": "IMU",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "R11",
+      "value": "4.7k",
+      "mpn": "RC0603FR-074K7L",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "x": 27.5,
+      "y": 16.5,
+      "angle": 90.0,
+      "pins": {
+        "1": "3V3",
+        "2": "IMU_SCL"
+      },
+      "block": "IMU",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "R12",
+      "value": "4.7k",
+      "mpn": "RC0603FR-074K7L",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "x": 27.5,
+      "y": 19.0,
+      "angle": 0.0,
+      "pins": {
+        "1": "3V3",
+        "2": "IMU_SDA"
+      },
+      "block": "IMU",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "U3",
+      "value": "BQ24074RGTR",
+      "mpn": "BQ24074RGTR",
+      "footprint": "SimCircle_RevB:BQ24074_VQFN16_EP1.6_VIPPO",
+      "x": 26.35,
+      "y": 9.4,
+      "angle": 0.0,
+      "pins": {
+        "1": "BAT_TS",
+        "2": "BAT_POS",
+        "3": "BAT_POS",
+        "4": "GND",
+        "5": "USB_EN2",
+        "6": "USB_EN1",
+        "7": null,
+        "8": "GND",
+        "9": null,
+        "10": "SYS_RAW",
+        "11": "SYS_RAW",
+        "12": "ILIM",
+        "13": "VBUS",
+        "14": "TMR",
+        "15": null,
+        "16": "ISET",
+        "17": "GND"
+      },
+      "block": "CHARGER",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Bottom"
+    },
+    {
+      "ref": "C16",
+      "value": "1uF",
+      "mpn": "C1608X7R1C105K080AC",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "x": 29.35,
+      "y": 10.2,
+      "angle": 90.0,
+      "pins": {
+        "1": "VBUS",
+        "2": "GND"
+      },
+      "block": "CHARGER",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Bottom"
+    },
+    {
+      "ref": "C17",
+      "value": "10uF 10V X7R",
+      "mpn": "GRM21BR71A106KE51L",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 23.075,
+      "y": 9.4,
+      "angle": 90.0,
+      "pins": {
+        "1": "BAT_POS",
+        "2": "GND"
+      },
+      "block": "CHARGER",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Bottom"
+    },
+    {
+      "ref": "C18",
+      "value": "10uF 10V X7R",
+      "mpn": "GRM21BR71A106KE51L",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 26.35,
+      "y": 13.0,
+      "angle": 0.0,
+      "pins": {
+        "1": "SYS_RAW",
+        "2": "GND"
+      },
+      "block": "CHARGER",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Bottom"
+    },
+    {
+      "ref": "R13",
+      "value": "8.87k 0.1%",
+      "mpn": "RT0603BRD078K87L",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "x": 26.0,
+      "y": 12.0,
+      "angle": 0.0,
+      "pins": {
+        "1": "ISET",
+        "2": "GND"
+      },
+      "block": "CHARGER",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "R14",
+      "value": "3.24k 1%",
+      "mpn": "RC0603FR-073K24L",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "x": 29.0,
+      "y": 11.4,
+      "angle": 90.0,
+      "pins": {
+        "1": "ILIM",
+        "2": "GND"
+      },
+      "block": "CHARGER",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "R15",
+      "value": "71.5k 0.1%",
+      "mpn": "RT0603BRD0771K5L",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "x": 26.05,
+      "y": 13.9,
+      "angle": 0.0,
+      "pins": {
+        "1": "TMR",
+        "2": "GND"
+      },
+      "block": "CHARGER",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "R16",
+      "value": "100k",
+      "mpn": "RC0603FR-07100KL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "x": 23.25,
+      "y": 13.0,
+      "angle": 90.0,
+      "pins": {
+        "1": "USB_EN1",
+        "2": "GND"
+      },
+      "block": "CHARGER",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Bottom"
+    },
+    {
+      "ref": "R17",
+      "value": "100k",
+      "mpn": "RC0603FR-07100KL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "x": 27.5,
+      "y": 15.75,
+      "angle": 90.0,
+      "pins": {
+        "1": "USB_EN2",
+        "2": "GND"
+      },
+      "block": "CHARGER",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Bottom"
+    },
+    {
+      "ref": "Q1",
+      "value": "DMP2035U-7",
+      "mpn": "DMP2035U-7",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "x": 18.0,
+      "y": 34.0,
+      "angle": 0.0,
+      "pins": {
+        "1": "GATE",
+        "2": "SYS_RAW",
+        "3": "SYS_SW"
+      },
+      "block": "LATCH",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Bottom"
+    },
+    {
+      "ref": "Q2",
+      "value": "MMBT3904,215",
+      "mpn": "MMBT3904,215",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "x": 8.2,
+      "y": 22.0,
+      "angle": 0.0,
+      "pins": {
+        "1": "Q2_BASE",
+        "2": "GND",
+        "3": "Q2_COL"
+      },
+      "block": "LATCH",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Bottom"
+    },
+    {
+      "ref": "Q3",
+      "value": "MMBT3904,215",
+      "mpn": "MMBT3904,215",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "x": 12.4,
+      "y": 24.0,
+      "angle": 0.0,
+      "pins": {
+        "1": "Q3_BASE",
+        "2": "GND",
+        "3": "SENSE"
+      },
+      "block": "LATCH",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Bottom"
+    },
+    {
+      "ref": "D1",
+      "value": "BAT54GW,115",
+      "mpn": "BAT54GW,115",
+      "footprint": "Diode_SMD:D_SOD-123",
+      "x": 9.1,
+      "y": 27.6,
+      "angle": 0.0,
+      "pins": {
+        "1": "GATE",
+        "2": "Q3_BASE"
+      },
+      "block": "LATCH",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Bottom"
+    },
+    {
+      "ref": "R1",
+      "value": "1k",
+      "mpn": "RC0603FR-071KL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "x": 18.25,
+      "y": 13.0,
+      "angle": 0.0,
+      "pins": {
+        "1": "SYS_RAW",
+        "2": "GATE"
+      },
+      "block": "LATCH",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "R2",
+      "value": "4.7k",
+      "mpn": "RC0603FR-074K7L",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "x": 11.25,
+      "y": 22.25,
+      "angle": 0.0,
+      "pins": {
+        "1": "HOLD",
+        "2": "Q2_BASE"
+      },
+      "block": "LATCH",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "R3",
+      "value": "100k",
+      "mpn": "RC0603FR-07100KL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "x": 8.75,
+      "y": 22.0,
+      "angle": 90.0,
+      "pins": {
+        "1": "Q2_BASE",
+        "2": "GND"
+      },
+      "block": "LATCH",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "R4",
+      "value": "470",
+      "mpn": "RC0603FR-07470RL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "x": 9.75,
+      "y": 18.75,
+      "angle": 90.0,
+      "pins": {
+        "1": "GATE",
+        "2": "Q2_COL"
+      },
+      "block": "LATCH",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "R5",
+      "value": "22k",
+      "mpn": "RC0603FR-0722KL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "x": 9.0,
+      "y": 24.75,
+      "angle": 0.0,
+      "pins": {
+        "1": "3V3",
+        "2": "Q3_BASE"
+      },
+      "block": "LATCH",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "U4",
+      "value": "TPS63021DSJR",
+      "mpn": "TPS63021DSJR",
+      "footprint": "SimCircle_RevB:TPS63021DSJ",
+      "x": 27.3,
+      "y": 22.0,
+      "angle": 180.0,
+      "pins": {
+        "1": "VINA",
+        "2": "GND",
+        "3": "3V3",
+        "4": "3V3",
+        "5": "3V3",
+        "6": "SW_L2",
+        "7": "SW_L2",
+        "8": "SW_L1",
+        "9": "SW_L1",
+        "10": "SYS_SW",
+        "11": "SYS_SW",
+        "12": "VINA",
+        "13": "VINA",
+        "14": null,
+        "15": "GND"
+      },
+      "block": "REGULATOR",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Bottom"
+    },
+    {
+      "ref": "L1",
+      "value": "1.5uH",
+      "mpn": "XFL4020-152MEC",
+      "footprint": "SimCircle_RevB:XFL4020",
+      "x": 26.9,
+      "y": 27.7,
+      "angle": 180.0,
+      "pins": {
+        "1": "SW_L2",
+        "2": "SW_L1"
+      },
+      "block": "REGULATOR",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Bottom"
+    },
+    {
+      "ref": "C19",
+      "value": "100nF",
+      "mpn": "GRM155R71C104KA88D",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "x": 27.3,
+      "y": 18.3,
+      "angle": 0.0,
+      "pins": {
+        "1": "VINA",
+        "2": "GND"
+      },
+      "block": "REGULATOR",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Bottom"
+    },
+    {
+      "ref": "C20",
+      "value": "10uF 10V X7R",
+      "mpn": "GRM21BR71A106KE51L",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 23.5,
+      "y": 24.15,
+      "angle": 0.0,
+      "pins": {
+        "1": "SYS_SW",
+        "2": "GND"
+      },
+      "block": "REGULATOR",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Bottom"
+    },
+    {
+      "ref": "C21",
+      "value": "10uF 10V X7R",
+      "mpn": "GRM21BR71A106KE51L",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 30.5,
+      "y": 27.4,
+      "angle": 90.0,
+      "pins": {
+        "1": "SYS_SW",
+        "2": "GND"
+      },
+      "block": "REGULATOR",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Bottom"
+    },
+    {
+      "ref": "C22",
+      "value": "22uF 10V X5R",
+      "mpn": "GRM31CR61A226KE19L",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric",
+      "x": 31.8,
+      "y": 19.45,
+      "angle": 0.0,
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "block": "REGULATOR",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Bottom"
+    },
+    {
+      "ref": "C23",
+      "value": "22uF 10V X5R",
+      "mpn": "GRM31CR61A226KE19L",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric",
+      "x": 31.8,
+      "y": 21.9,
+      "angle": 0.0,
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "block": "REGULATOR",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Bottom"
+    },
+    {
+      "ref": "C24",
+      "value": "22uF 10V X5R",
+      "mpn": "GRM31CR61A226KE19L",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric",
+      "x": 31.8,
+      "y": 24.35,
+      "angle": 0.0,
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "block": "REGULATOR",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Bottom"
+    },
+    {
+      "ref": "U6",
+      "value": "BQ29700DSER",
+      "mpn": "BQ29700DSER",
+      "footprint": "SimCircle_RevB:BQ29700_DSE",
+      "x": 12.8,
+      "y": 13.45,
+      "angle": 0.0,
+      "pins": {
+        "1": null,
+        "2": "FET_COUT",
+        "3": "FET_DOUT",
+        "4": "CELL_N",
+        "5": "PROT_VDD",
+        "6": "PROT_VM"
+      },
+      "block": "PROTECTION",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Bottom"
+    },
+    {
+      "ref": "Q4",
+      "value": "SiSA40DN-T1-GE3",
+      "mpn": "SiSA40DN-T1-GE3",
+      "footprint": "Package_SO:Vishay_PowerPAK_1212-8_Single",
+      "x": 8.3,
+      "y": 11.0,
+      "angle": 90.0,
+      "pins": {
+        "1": "CELL_N",
+        "2": "CELL_N",
+        "3": "CELL_N",
+        "4": "FET_DOUT",
+        "5": "FET_MID"
+      },
+      "block": "PROTECTION",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Bottom"
+    },
+    {
+      "ref": "Q5",
+      "value": "SiSA40DN-T1-GE3",
+      "mpn": "SiSA40DN-T1-GE3",
+      "footprint": "Package_SO:Vishay_PowerPAK_1212-8_Single",
+      "x": 8.3,
+      "y": 16.0,
+      "angle": 90.0,
+      "pins": {
+        "1": "SENSE_IN",
+        "2": "SENSE_IN",
+        "3": "SENSE_IN",
+        "4": "FET_COUT",
+        "5": "FET_MID"
+      },
+      "block": "PROTECTION",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Bottom"
+    },
+    {
+      "ref": "R19",
+      "value": "330",
+      "mpn": "RC0603FR-07330RL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "x": 15.15,
+      "y": 13.8,
+      "angle": 90.0,
+      "pins": {
+        "1": "BAT_POS",
+        "2": "PROT_VDD"
+      },
+      "block": "PROTECTION",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Bottom"
+    },
+    {
+      "ref": "R20",
+      "value": "2.2k",
+      "mpn": "RC0603FR-072K2L",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "x": 15.9,
+      "y": 16.9,
+      "angle": 90.0,
+      "pins": {
+        "1": "GND",
+        "2": "PROT_VM"
+      },
+      "block": "PROTECTION",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Bottom"
+    },
+    {
+      "ref": "C25",
+      "value": "100nF",
+      "mpn": "GRM155R71C104KA88D",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "x": 12.8,
+      "y": 11.7,
+      "angle": 0.0,
+      "pins": {
+        "1": "PROT_VDD",
+        "2": "CELL_N"
+      },
+      "block": "PROTECTION",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Bottom"
+    },
+    {
+      "ref": "R25",
+      "value": "33mohm 2W",
+      "mpn": "WSL2512R0330FEA18",
+      "footprint": "SimCircle_RevB:WSL2512_18_7m_40m",
+      "x": 18.0,
+      "y": 10.0,
+      "angle": 0.0,
+      "pins": {
+        "1": "SENSE_IN",
+        "2": "SENSE_MID"
+      },
+      "block": "PROTECTION",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Bottom"
+    },
+    {
+      "ref": "R26",
+      "value": "33mohm 2W",
+      "mpn": "WSL2512R0330FEA18",
+      "footprint": "SimCircle_RevB:WSL2512_18_7m_40m",
+      "x": 18.0,
+      "y": 5.25,
+      "angle": 0.0,
+      "pins": {
+        "1": "SENSE_MID",
+        "2": "GND"
+      },
+      "block": "PROTECTION",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Bottom"
+    },
+    {
+      "ref": "R27",
+      "value": "5.1M 1%",
+      "mpn": "RC0603FR-075M1L",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "x": 12.0,
+      "y": 9.4,
+      "angle": 0.0,
+      "pins": {
+        "1": "FET_DOUT",
+        "2": "CELL_N"
+      },
+      "block": "PROTECTION",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Bottom"
+    },
+    {
+      "ref": "R28",
+      "value": "5.1M 1%",
+      "mpn": "RC0603FR-075M1L",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "x": 8.0,
+      "y": 19.1,
+      "angle": 0.0,
+      "pins": {
+        "1": "FET_COUT",
+        "2": "SENSE_IN"
+      },
+      "block": "PROTECTION",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Bottom"
+    },
+    {
+      "ref": "J2",
+      "value": "USB4085-GF-A",
+      "mpn": "USB4085-GF-A",
+      "footprint": "Connector_USB:USB_C_Receptacle_GCT_USB4085",
+      "x": 15.025,
+      "y": 29.75,
+      "angle": 0.0,
+      "pins": {
+        "A1": "GND",
+        "A4": "VBUS",
+        "A5": "CC1",
+        "A6": "USB_DP",
+        "A7": "USB_DM",
+        "A8": null,
+        "A9": "VBUS",
+        "A12": "GND",
+        "B1": "GND",
+        "B4": "VBUS",
+        "B5": "CC2",
+        "B6": "USB_DP",
+        "B7": "USB_DM",
+        "B8": null,
+        "B9": "VBUS",
+        "B12": "GND",
+        "SH": "GND"
+      },
+      "block": "USB",
+      "dnp": false,
+      "assembly_kind": "THT component",
+      "side": "Top"
+    },
+    {
+      "ref": "U5",
+      "value": "USBLC6-2P6",
+      "mpn": "USBLC6-2P6",
+      "footprint": "Package_TO_SOT_SMD:SOT-666",
+      "x": 15.6,
+      "y": 24.3,
+      "angle": 180.0,
+      "pins": {
+        "1": "USB_DM",
+        "2": "GND",
+        "3": "USB_DP",
+        "4": "USB_DP",
+        "5": "VBUS",
+        "6": "USB_DM"
+      },
+      "block": "USB",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "R21",
+      "value": "22",
+      "mpn": "RC0402FR-0722RL",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "x": 25.5,
+      "y": 15.9,
+      "angle": 0.0,
+      "pins": {
+        "1": "USB_DM_MCU",
+        "2": "USB_DM"
+      },
+      "block": "USB",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "R22",
+      "value": "22",
+      "mpn": "RC0402FR-0722RL",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "x": 25.5,
+      "y": 17.1,
+      "angle": 0.0,
+      "pins": {
+        "1": "USB_DP_MCU",
+        "2": "USB_DP"
+      },
+      "block": "USB",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "R23",
+      "value": "5.1k 1%",
+      "mpn": "RC0603FR-075K1L",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "x": 18.0,
+      "y": 26.9,
+      "angle": 0.0,
+      "pins": {
+        "1": "CC1",
+        "2": "GND"
+      },
+      "block": "USB",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "R24",
+      "value": "5.1k 1%",
+      "mpn": "RC0603FR-075K1L",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "x": 21.6,
+      "y": 26.9,
+      "angle": 0.0,
+      "pins": {
+        "1": "CC2",
+        "2": "GND"
+      },
+      "block": "USB",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "C26",
+      "value": "100nF",
+      "mpn": "CGA3E2X7R1H104K080AA",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "x": 12.3,
+      "y": 24.3,
+      "angle": 180.0,
+      "pins": {
+        "1": "VBUS",
+        "2": "GND"
+      },
+      "block": "USB",
+      "dnp": false,
+      "assembly_kind": "SMT component",
+      "side": "Top"
+    },
+    {
+      "ref": "J1",
+      "value": "CELL + -",
+      "mpn": "",
+      "footprint": "SimCircle_RevB:WirePads_1x2_P2.54",
+      "x": 7.33,
+      "y": 7.3,
+      "angle": 0.0,
+      "pins": {
+        "1": "BAT_POS",
+        "2": "CELL_N"
+      },
+      "block": "PROTECTION",
+      "dnp": false,
+      "assembly_kind": "PCB feature",
+      "side": "Top"
+    },
+    {
+      "ref": "J3",
+      "value": "LCD RST CS DC SDA SCL GND VCC",
+      "mpn": "",
+      "footprint": "SimCircle_RevB:WirePads_1x7_P2.54",
+      "x": 4.8,
+      "y": 25.62,
+      "angle": 90.0,
+      "pins": {
+        "1": "LCD_RST",
+        "2": "LCD_CS",
+        "3": "LCD_DC",
+        "4": "LCD_MOSI",
+        "5": "LCD_SCK",
+        "6": "GND",
+        "7": "SYS_SW"
+      },
+      "block": "INTERFACE",
+      "dnp": false,
+      "assembly_kind": "PCB feature",
+      "side": "Top"
+    },
+    {
+      "ref": "J4",
+      "value": "NTC 103AT-2",
+      "mpn": "",
+      "footprint": "SimCircle_RevB:WirePads_1x2_P2.54",
+      "x": 31.4,
+      "y": 11.57,
+      "angle": 90.0,
+      "pins": {
+        "1": "BAT_TS",
+        "2": "GND"
+      },
+      "block": "CHARGER",
+      "dnp": false,
+      "assembly_kind": "PCB feature",
+      "side": "Top"
+    },
+    {
+      "ref": "J5",
+      "value": "REMOTE POWER",
+      "mpn": "",
+      "footprint": "SimCircle_RevB:WirePads_1x2_P2.54",
+      "x": 10.03,
+      "y": 4.0,
+      "angle": 0.0,
+      "pins": {
+        "1": "GATE",
+        "2": "GND"
+      },
+      "block": "INTERFACE",
+      "dnp": false,
+      "assembly_kind": "PCB feature",
+      "side": "Top"
+    },
+    {
+      "ref": "J6",
+      "value": "REMOTE GAME1",
+      "mpn": "",
+      "footprint": "SimCircle_RevB:WirePads_1x2_P2.54",
+      "x": 25.73,
+      "y": 5.9,
+      "angle": 0.0,
+      "pins": {
+        "1": "GAME1",
+        "2": "GND"
+      },
+      "block": "INTERFACE",
+      "dnp": false,
+      "assembly_kind": "PCB feature",
+      "side": "Top"
+    },
+    {
+      "ref": "J7",
+      "value": "REMOTE GAME2",
+      "mpn": "",
+      "footprint": "SimCircle_RevB:WirePads_1x2_P2.54",
+      "x": 7.73,
+      "y": 30.2,
+      "angle": 0.0,
+      "pins": {
+        "1": "GAME2",
+        "2": "GND"
+      },
+      "block": "INTERFACE",
+      "dnp": false,
+      "assembly_kind": "PCB feature",
+      "side": "Top"
+    },
+    {
+      "ref": "J8",
+      "value": "UART TX RX GND",
+      "mpn": "",
+      "footprint": "SimCircle_RevB:WirePads_1x3_P2.54",
+      "x": 15.46,
+      "y": 1.8,
+      "angle": 0.0,
+      "pins": {
+        "1": "UART_TX",
+        "2": "UART_RX",
+        "3": "GND"
+      },
+      "block": "INTERFACE",
+      "dnp": false,
+      "assembly_kind": "PCB feature",
+      "side": "Top"
+    },
+    {
+      "ref": "TP1",
+      "value": "EN SERVICE",
+      "mpn": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+      "x": 17.2,
+      "y": 7.0,
+      "angle": 0.0,
+      "pins": {
+        "1": "EN"
+      },
+      "block": "INTERFACE",
+      "dnp": false,
+      "assembly_kind": "PCB service pad",
+      "side": "Top"
+    },
+    {
+      "ref": "TP2",
+      "value": "BOOT SERVICE",
+      "mpn": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+      "x": 19.7,
+      "y": 7.0,
+      "angle": 0.0,
+      "pins": {
+        "1": "BOOT"
+      },
+      "block": "INTERFACE",
+      "dnp": false,
+      "assembly_kind": "PCB service pad",
+      "side": "Top"
+    },
+    {
+      "ref": "TP3",
+      "value": "GND SERVICE",
+      "mpn": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+      "x": 22.2,
+      "y": 7.0,
+      "angle": 0.0,
+      "pins": {
+        "1": "GND"
+      },
+      "block": "INTERFACE",
+      "dnp": false,
+      "assembly_kind": "PCB service pad",
+      "side": "Top"
+    }
+  ],
+  "nets": [
+    "3V3",
+    "BAT_POS",
+    "BAT_TS",
+    "BOOT",
+    "CC1",
+    "CC2",
+    "CELL_N",
+    "EN",
+    "FET_COUT",
+    "FET_DOUT",
+    "FET_MID",
+    "GAME1",
+    "GAME2",
+    "GATE",
+    "GND",
+    "HOLD",
+    "ILIM",
+    "IMU_SCL",
+    "IMU_SDA",
+    "ISET",
+    "LCD_CS",
+    "LCD_DC",
+    "LCD_MOSI",
+    "LCD_RST",
+    "LCD_SCK",
+    "PROT_VDD",
+    "PROT_VM",
+    "Q2_BASE",
+    "Q2_COL",
+    "Q3_BASE",
+    "RF_3V3",
+    "SENSE",
+    "SENSE_IN",
+    "SENSE_MID",
+    "STRAP3",
+    "STRAP45",
+    "STRAP46",
+    "SW_L1",
+    "SW_L2",
+    "SYS_RAW",
+    "SYS_SW",
+    "TMR",
+    "UART_RX",
+    "UART_TX",
+    "USB_DM",
+    "USB_DM_MCU",
+    "USB_DP",
+    "USB_DP_MCU",
+    "USB_EN1",
+    "USB_EN2",
+    "VBUS",
+    "VDD_SPI",
+    "VINA",
+    "XTAL_LOAD",
+    "XTAL_N",
+    "XTAL_P"
+  ],
+  "required_firmware_profile": "SIMCIRCLE_REV_B",
+  "physical_validation_pending": [
+    "clock loading",
+    "USB electrical behavior",
+    "power startup/shutdown",
+    "battery protection fault SOA",
+    "charger thermistor and termination",
+    "IMU orientation/calibration",
+    "enclosure fit"
+  ],
+  "external_items": [
+    {
+      "item": "NTC1",
+      "quantity": 1,
+      "manufacturer": "Semitec",
+      "mpn": "103AT-2",
+      "connect_to": "J4.1 BAT_TS and J4.2 system GND",
+      "rating": "10k at25C +/-1%; B25/85=3435K +/-1%",
+      "assembly": "Thermally attach sensing body to battery pouch with electrical insulation and strain relief. It must measure cell temperature, not PCB/regulator heat. No fixed-resistor bypass.",
+      "source": "https://www.semitec-global.com/products/thermistor_at/"
+    },
+    {
+      "item": "Battery",
+      "quantity": 1,
+      "mpn": "User's exact pack not identified",
+      "rating": "1S LiPo 4.2V termination, 500mAh design basis; charge rating and polarity require pack datasheet",
+      "connect_to": "J1.1 positive; J1.2 CELL_N; do not bridge to system GND"
+    },
+    {
+      "item": "LCD module",
+      "quantity": 1,
+      "mpn": "Owner's existing seven-pin1.28in GC9A01 module; exact manufacturer/SKU not recorded",
+      "rating": "HARDWARE.md:404-435 records owner-supplied3-5V module VCC rating,38x45.5x3.2mm PCB. SYS_SW up to4.4V is inside that rating;3.3V logic. Not a direct bare LCD panel interface. Operation below3V not qualified.",
+      "connect_to": "J3 as README pin map",
+      "source": "../../../HARDWARE.md; ../../../Gravity_Sand/README.md:375 owner measurements3.79V battery/4.17V USB",
+      "identity_note": "The ACEIRMC Amazon B0943SGP34 link elsewhere in HARDWARE.md identifies the former GY-521 IMU, not this LCD."
+    },
+    {
+      "item": "Remote momentary buttons",
+      "quantity": 3,
+      "mpn": "Enclosure-specific normally-open SPST dry contacts",
+      "connect_to": "Exactly three normally-open SPST buttons: POWER J5.1 RED GATE / J5.2 BLACK GND; GAME1 J6.1 RED GAME1 / J6.2 BLACK GND; GAME2 J7.1 RED GAME2 / J7.2 BLACK GND. BLACK is system GND, never raw CELL_N.",
+      "wiring": "One red/black two-wire pair per button; dry contacts have no electrical polarity, colors identify the board nets."
+    },
+    {
+      "item": "Wire/insulation/strain relief",
+      "quantity": "As required",
+      "mpn": "Assembly-specific",
+      "rating": "Wiring must fit finished pad holes and intended current/mechanical load"
+    },
+    {
+      "item": "Clip mount/enclosure",
+      "quantity": "As required",
+      "mpn": "Not selected",
+      "rating": "Provisional mounting assumption; no screw holes. Preserve bottom-part and wire clearances; verify stress/fit."
+    }
+  ],
+  "outline": {
+    "center_absolute_mm": [
+      100.0,
+      100.0
+    ],
+    "radius_mm": 18.0,
+    "diameter_mm": 36.0,
+    "origin_absolute_mm": [
+      82.0,
+      82.0
+    ],
+    "origin_description": "Upper-left corner of circular outline bounding square; X right, Y down"
+  },
+  "assembly_sides": [
+    "Top",
+    "Bottom"
+  ],
+  "confirmed_mechanical_scope": "User confirmed components on both faces and a separate external display; 36 mm applies to the complete controller PCB.",
+  "mechanical_assumptions": "H1-H4 omitted; clip mounting provisional. No screw-hole specification.",
+  "placement_convention": {
+    "origin_absolute_mm": [
+      82.0,
+      82.0
+    ],
+    "x": "right",
+    "y": "down",
+    "angle": "KiCad native CCW, not a machine-vendor rotation transform"
+  },
+  "intentional_changes_from_rev_b": {
+    "removed_references": [
+      "D2",
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "R18",
+      "S1",
+      "S2"
+    ],
+    "added_references": [
+      "TP1",
+      "TP2",
+      "TP3"
+    ],
+    "pin_changes": {
+      "U3.9": "CHG_N output now explicit NC"
+    },
+    "removed_active_nets": [
+      "CHG_LED",
+      "CHG_N"
+    ],
+    "USB": "J2 changed from USB4105 SMT to USB4085-GF-A through-hole with unchanged logical pins; body intentionally overhangs",
+    "remote_buttons": {
+      "J5": [
+        "RED GATE",
+        "BLACK GND"
+      ],
+      "J6": [
+        "RED GAME1",
+        "BLACK GND"
+      ],
+      "J7": [
+        "RED GAME2",
+        "BLACK GND"
+      ]
+    }
+  },
+  "finish": "ENIG intended for exposed flat service contacts; no paste, no installed service connectors."
+}

@@ -1,0 +1,500 @@
+{
+  "status": "User-model analytic geometry; not a supplier-qualified connector or mounting drawing",
+  "source_STEP": {
+    "path": "C:\\Users\\kirkpc\\Desktop\\37648490724969314078.STEP",
+    "sha256": "eecfb59070db38a862341b30c157b2f4674bca2f13137d4d9edb6cf341a4fd9a",
+    "units": "mm",
+    "valid_solid": true,
+    "solid_count": 1,
+    "bbox_mm": {
+      "min": [
+        -18.5,
+        -9.0,
+        -18.5
+      ],
+      "max": [
+        18.5,
+        3.0,
+        27.0
+      ]
+    }
+  },
+  "source_STL": {
+    "path": "C:\\Users\\kirkpc\\Desktop\\Circular TFT Screen 38mm DIMENSIOSN.STL",
+    "sha256": "3ba0d27bb76198dc0f87a6c90e7a2b0cb8792199b2f671a981f7bf8833870139",
+    "relationship": "STL=STEP+[20.5,9.0,20.5]mm, with circular tessellation",
+    "maximum_vertex_to_STEP_surface_error_mm": 3.4222993744177493e-06,
+    "vertex_count_checked": 475,
+    "warning": "STL finite tessellation measures36.969535mm wide; STEP analytic diameter is37mm. Filename38mm is not geometry."
+  },
+  "source_frame": {
+    "screen_center": [
+      0,
+      0,
+      0
+    ],
+    "PCB_plane": "XZ",
+    "thickness_axis": "Y",
+    "front_direction": "+Y",
+    "front_view_right": "+X",
+    "front_view_down": "+Z"
+  },
+  "kicad_2d_mapping": {
+    "x": "origin_x+source_X",
+    "y": "origin_y+source_Z",
+    "example_center_mm": [
+      100,
+      100
+    ],
+    "outline_bounds_mm": [
+      81.5,
+      81.5,
+      118.5,
+      127.0
+    ],
+    "hole_centers_example_mm": [
+      [
+        90.375,
+        121.15
+      ],
+      [
+        109.625,
+        121.15
+      ]
+    ],
+    "header_row_working_y_mm": 124.75
+  },
+  "normalized_3d_mapping": {
+    "matrix": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "determinant": 1,
+    "description": "X=sourceX,Y=-sourceZ,Z=sourceY; front+Z/top+Y. Place LCD underside Z=gap above motherboard front Z=0."
+  },
+  "PCB_outline": {
+    "circle_center_XZ_mm": [
+      0,
+      0
+    ],
+    "radius_mm": 18.5,
+    "diameter_mm": 37.0,
+    "width_mm": 37.0,
+    "overall_front_view_height_mm": 45.5,
+    "top_Z_mm": -18.5,
+    "bottom_Z_mm": 27.0,
+    "neck_half_width_mm": 11.5,
+    "neck_start_Z_mm": 14.491376746189438,
+    "neck_end_Z_mm": 27.0,
+    "definition": "Circular perimeter at sourceZ<=14.491376746 joins intersections(+-11.5,14.491376746), then two parallel sides extend toZ27 and a horizontal23mm edge closes the outline. A circle with a neck extension, not a37mm disk.",
+    "PCB_source_Y_mm": [
+      0,
+      1.4
+    ],
+    "thickness_mm": 1.4,
+    "analytic_section_source_Y_mm": 0.7,
+    "section_wires": [
+      {
+        "closed": true,
+        "length_mm": 139.43616015639427,
+        "edges": [
+          {
+            "type": "Circle",
+            "start": [
+              -11.5,
+              0.7,
+              14.491376746
+            ],
+            "end": [
+              0.0,
+              0.7,
+              -18.5
+            ],
+            "length_mm": 45.70945682438657,
+            "center": [
+              0.0,
+              0.7,
+              0.0
+            ],
+            "radius_mm": 18.499999999999996,
+            "axis": [
+              0.0,
+              -1.0,
+              -0.0
+            ]
+          },
+          {
+            "type": "Line",
+            "start": [
+              -11.5,
+              0.7,
+              14.491376746
+            ],
+            "end": [
+              -11.5,
+              0.7,
+              27.0
+            ],
+            "length_mm": 12.508623253810562
+          },
+          {
+            "type": "Line",
+            "start": [
+              -11.5,
+              0.7,
+              27.0
+            ],
+            "end": [
+              11.5,
+              0.7,
+              27.0
+            ],
+            "length_mm": 23.0
+          },
+          {
+            "type": "Line",
+            "start": [
+              11.5,
+              0.7,
+              27.0
+            ],
+            "end": [
+              11.5,
+              0.7,
+              14.491376746
+            ],
+            "length_mm": 12.508623253810564
+          },
+          {
+            "type": "Circle",
+            "start": [
+              0.0,
+              0.7,
+              -18.5
+            ],
+            "end": [
+              11.5,
+              0.7,
+              14.491376746
+            ],
+            "length_mm": 45.70945682438657,
+            "center": [
+              0.0,
+              0.7,
+              0.0
+            ],
+            "radius_mm": 18.499999999999996,
+            "axis": [
+              0.0,
+              -1.0,
+              -0.0
+            ]
+          }
+        ]
+      },
+      {
+        "closed": true,
+        "length_mm": 6.283185307179592,
+        "edges": [
+          {
+            "type": "Circle",
+            "start": [
+              -9.625,
+              0.7,
+              20.15
+            ],
+            "end": [
+              -9.625,
+              0.7,
+              22.15
+            ],
+            "length_mm": 3.141592653589796,
+            "center": [
+              -9.625,
+              0.7,
+              21.15
+            ],
+            "radius_mm": 1.0000000000000009,
+            "axis": [
+              -0.0,
+              1.0,
+              0.0
+            ]
+          },
+          {
+            "type": "Circle",
+            "start": [
+              -9.625,
+              0.7,
+              22.15
+            ],
+            "end": [
+              -9.625,
+              0.7,
+              20.15
+            ],
+            "length_mm": 3.141592653589796,
+            "center": [
+              -9.625,
+              0.7,
+              21.15
+            ],
+            "radius_mm": 1.0000000000000009,
+            "axis": [
+              -0.0,
+              1.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      {
+        "closed": true,
+        "length_mm": 6.283185307179592,
+        "edges": [
+          {
+            "type": "Circle",
+            "start": [
+              9.625,
+              0.7,
+              20.15
+            ],
+            "end": [
+              9.625,
+              0.7,
+              22.15
+            ],
+            "length_mm": 3.141592653589796,
+            "center": [
+              9.625,
+              0.7,
+              21.15
+            ],
+            "radius_mm": 1.0000000000000009,
+            "axis": [
+              -0.0,
+              1.0,
+              0.0
+            ]
+          },
+          {
+            "type": "Circle",
+            "start": [
+              9.625,
+              0.7,
+              22.15
+            ],
+            "end": [
+              9.625,
+              0.7,
+              20.15
+            ],
+            "length_mm": 3.141592653589796,
+            "center": [
+              9.625,
+              0.7,
+              21.15
+            ],
+            "radius_mm": 1.0000000000000009,
+            "axis": [
+              -0.0,
+              1.0,
+              0.0
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "display_front_body": {
+    "diameter_mm": 35.25,
+    "center_XZ_mm": [
+      0,
+      0
+    ],
+    "source_Y_mm": [
+      1.4,
+      3.0
+    ],
+    "thickness_above_PCB_mm": 1.6,
+    "warning": "Modeled outer front body; not independently established pixel-active-area diameter."
+  },
+  "mounting_holes": {
+    "count": 2,
+    "diameter_mm": 2.0,
+    "centers_XZ_mm": [
+      [
+        -9.625,
+        21.15
+      ],
+      [
+        9.625,
+        21.15
+      ]
+    ],
+    "spacing_mm": 19.25,
+    "through_source_Y_mm": [
+      0,
+      1.4
+    ],
+    "limits": "Modeled holes only. Screw type, clearance, washers, head diameter and assembly tolerances are not established. Both centers lie outside a centered36mm circle."
+  },
+  "underside_features": [
+    {
+      "name": "modeled_component_block_A",
+      "bounds_XYZ_mm": [
+        [
+          -9.375986438,
+          -1,
+          -1.648683641
+        ],
+        [
+          9.375986438,
+          0,
+          1.648683641
+        ]
+      ],
+      "protrusion_mm": 1
+    },
+    {
+      "name": "modeled_component_block_B",
+      "bounds_XYZ_mm": [
+        [
+          -5.865836607,
+          -1,
+          10.928128199
+        ],
+        [
+          5.865836607,
+          0,
+          16.03315659
+        ]
+      ],
+      "protrusion_mm": 1
+    }
+  ],
+  "dummy_header": {
+    "not_validated_pins": true,
+    "modeled_bar_X_span_mm": [
+      -7.810930249,
+      7.810930249
+    ],
+    "rear_source_Y_extent_mm": [
+      -9,
+      0
+    ],
+    "front_source_Y_extent_mm": [
+      1.4,
+      2.4
+    ],
+    "estimated_row_center_XZ_mm": [
+      0,
+      24.75
+    ],
+    "pitch_working_mm": 2.54,
+    "pitch_basis": "User reports breadboard fit; working assumption, not extracted pin spacing.",
+    "working_X_centers_mm": [
+      -7.62,
+      -5.08,
+      -2.54,
+      0,
+      2.54,
+      5.08,
+      7.62
+    ],
+    "unverified": [
+      "Individualpincenters",
+      "rowcenteroffset",
+      "left-rightpinassignment",
+      "pinwidth",
+      "pinlength",
+      "plasticbodyheight",
+      "socketmatingheight",
+      "solderfillet"
+    ],
+    "derived_model_removal": "Removed material only in X[-10,10],Z[23,26.5],Y[-10,0] andY[1.4,4.4]. These boxes remove artificial rear/front header bars; the PCB slab and two underside blocks remain."
+  },
+  "assembly_gap": {
+    "default_concept_mm": 2.5,
+    "measured_reference": "LCD PCB underside(sourceY0) to motherboard frontsurfaceZ0; all controller SMT on rear",
+    "nominal_clearance_below_1mm_components_mm": 1.5,
+    "geometry_only_zero_clearance_limit_mm": 1.0,
+    "qualification": "2.5mm is an engineering placeholder, not validated connector mating height. Actual selected header/socket/pins, solder, insulation, tolerances and flex can require larger spacing. Do not place the full dummy-pin model atthisgap: its artificial9mm rearbar would penetrate motherboard.",
+    "support": "Two lower holes do not establish sufficient resistance to bending at the opposite circular edge; consider a nonconductive enclosure support near the upper arc without drilling the display."
+  },
+  "requested_layout_targets": {
+    "USB_front_mouth_XZ_mm": [
+      0,
+      -22.0
+    ],
+    "USB_target_reason": "Approximately3.5mm beyond topcircle edgeZ=-18.5; exact connector geometry still must be solved.",
+    "buttons_front_view_region": "Lowerleft: sourceX<0,sourceZ>0; keep outside screen body/mechanical supports.",
+    "controller_component_face": "Rear, away from display"
+  },
+  "not_modeled": [
+    "Manufacturingtolerances",
+    "actualLCDmateriallayers or optical activearea",
+    "conductivebackshield/insulation",
+    "flexcablebendradius",
+    "exactheaderorsocket",
+    "fasteners/washerheads",
+    "strainrelief",
+    "enclosureclips",
+    "actualboardwarpage/deflection",
+    "displaytemperature/IMUthermalcoupling"
+  ],
+  "derived_exports": {
+    "lcd_user_full_normalized": {
+      "step": "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\tmp\\simcircle_lcd_mechanical\\lcd_user_full_normalized.step",
+      "sha256": "0dba2eb9d9bcf8fcaf628118daefcfaa8b9a5d2d44c6a38c0f7cd0be0d1c8f0c",
+      "mesh": "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\tmp\\simcircle_lcd_mechanical\\lcd_user_full_normalized.mesh.json",
+      "bbox_mm": {
+        "min": [
+          -18.5,
+          -27.0,
+          -9.0
+        ],
+        "max": [
+          18.5,
+          18.5,
+          3.0
+        ]
+      },
+      "solid_count": 1,
+      "volume_mm3": 3679.8445354190167
+    },
+    "lcd_body_no_dummy_header": {
+      "step": "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\tmp\\simcircle_lcd_mechanical\\lcd_body_no_dummy_header.step",
+      "sha256": "5514fc8396dc8440f4fb5cee697f08b7d4dcf66a6a9ba846ba080df26424e5e1",
+      "mesh": "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\tmp\\simcircle_lcd_mechanical\\lcd_body_no_dummy_header.mesh.json",
+      "bbox_mm": {
+        "min": [
+          -18.5,
+          -27.0,
+          -1.0
+        ],
+        "max": [
+          18.5,
+          18.5,
+          3.0
+        ]
+      },
+      "solid_count": 1,
+      "volume_mm3": 3494.340062018276
+    }
+  },
+  "source_files_unchanged": true
+}

@@ -1,0 +1,57 @@
+SIMCIRCLE REV B - ENGINEERING PROTOTYPE
+
+Release: final routed PCB and checked fabrication exports. Native KiCad DRC,
+unconnected-item and schematic-parity checks report zero findings with no
+ignored checks. Connectivity, fabrication and assembly audits identify the
+same saved-board hash. No Rev B hardware has yet been built or measured;
+this release does not qualify production yield or physical performance.
+
+Fabrication: two copper layers, FR4, 1.60 mm finished thickness, 1 oz copper
+per side, ENIG finish, green solder mask and white legend on both sides.
+Use the Gerber Profile centerline for the finished board edge. All files use
+one absolute origin; do not manually mirror any layer. Use both Excellon
+files, including the plated G85 USB connector slots, and the IPC-D-356
+netlist for bare-board electrical test. Exact counts and extents are appended
+from the verified export audit, not copied from an earlier board revision.
+Retain IPC NNAME parameter records: they map short test-file identifiers to
+the complete PCB net names, including isolated no-connect singleton nets.
+
+Capabilities required by project rules: 0.10 mm copper clearance, 0.15 mm
+track width, 0.35 mm copper-to-edge, 0.20 mm minimum drill, 0.45 mm minimum
+via pad and 0.125 mm annular ring. Preserve the custom QFN land patterns.
+All thermal vias within exposed-pad solder lands, including U1, U3 and U4,
+must be filled, copper capped and planarized (VIPPO). Ordinary open holes
+or solder-mask tenting do not meet this requirement. Do not remove them.
+
+Assembly: 0.10 mm laser-cut stainless steel paste stencil. Use F.Paste and
+B.Paste exactly as supplied; do not generate solid paste over exposed pads
+or ignore reduced/windowed apertures. Inspect QFN solder joints by X-ray.
+Reflow assembly is required for the bare ESP32-S3FH4R2, ICM-42670-P and
+power ICs. Custom bare-component footprints may lack decorative 3D models.
+
+Electrical configuration: 500 mAh 1S LiPo, nominal 100 mA charge. The pack's
+25C marking is its discharge rating and does not verify allowable charge
+current. A Semitec 103AT-2 10k NTC attached thermally to the insulated cell
+is REQUIRED on J4; there is no fixed-resistor temperature bypass. Raw
+CELL_N must never be bridged to system GND. Use SIMCIRCLE_REV_B firmware.
+USB input defaults to100 mA; 500 mA requires permitted USB configuration.
+Connect a suitable battery for startup. Charge behavior, protection cutoff,
+clock loading, USB behavior and peak-load startup require prototype testing.
+
+Remote LCD and momentary buttons connect through plated solder-wire pads;
+no plug headers are fitted. Power/game buttons remain off-board. RF matching
+and antenna are intentionally omitted; Wi-Fi/Bluetooth must remain disabled.
+This package is a prototype design, not a production qualification report.
+
+Provenance: routing/routing_manifest.json records the archived native input
+and router session; normalization_audit.json records metadata-only changes
+with unchanged physical geometry; finalization_audit.json records the final
+silkscreen-only edits. Final DRC/export/package reports and SHA256SUMS.txt
+identify the deliverable revision. Reproduction commands are in README.md.
+
+VERIFIED EXPORT SUMMARY
+Board SHA256: 0b51455e61cf20b844c95769e68569cb6ed84d064eb294f1e7841f56c2ebbba6
+Outline: 65.000 x 50.000 mm.
+Plated drill/slot features: 178; nonplated holes: 6; plated/NPTH slots total: 4.
+IPC physical records: 473.
+IPC full-name NNAME aliases: 37; retain these parameter records for electrical testing.

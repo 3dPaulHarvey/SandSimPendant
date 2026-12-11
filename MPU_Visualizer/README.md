@@ -4,6 +4,15 @@ A standalone screen and motion test for the Aideepen ESP32-S3 Super Mini,
 GC9A01 240 x 240 round display, and GY-521 MPU6050 module. It runs immediately
 without a Serial Monitor, physical buttons, or saved calibration.
 
+The `SIMCIRCLE_REV_B=1` build instead uses the onboard ICM-42670-P and no RGB
+LED. On Rev B, the shared early startup hook asserts GPIO6 HOLD before global
+constructors, and setup preserves it before initializing peripherals. Release
+the remote POWER button after startup; that initial release does not shut down.
+A subsequent press and release requests OFF. An awake USB data host defers OFF
+until two seconds after it disconnects; a power-only USB charger does not provide
+that guard. There is no diagnostic auto-off timer. Rendering and sensor work stop
+when HOLD is released. The original wired-prototype build is unchanged.
+
 The onboard RGB LED on GPIO48 also shows the shared tilt color wheel: up blue,
 right green, down yellow, left red, with blends between directions. It fades
 off near level, is capped at 32/255 per channel, and updates at most 25 times

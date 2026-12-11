@@ -1,0 +1,214 @@
+LP0701 + TWO 2N2222s — FIVE-RESISTOR MOMENTARY LATCH
+Date: 2026-11-28
+Status: bench prototype; desk calculations and diagram/netlist check only.
+Not hardware-validated or SPICE-validated. Initial 2026-11-28 audit made no firmware changes.
+2026-12-04: separate Soft_Latch_Test firmware added; see ../../Soft_Latch_Test/README.md
+for GPIO6 hold, GPIO5 button shutdown, one-minute timeout, and limited USB-host detection.
+Battery cutoff and charging behavior still need physical verification.
+Image: momentary-power-latch-lp0701-two-2n2222.png
+Generated and corrected with the built-in image_gen tool.
+
+PARTS TO FIT
+Q1 LP0701N3-G, P-channel MOSFET, TO-92 (received from DigiKey, confirmed 2026-12-04).
+Q2 2N2222 NPN, power-hold driver (user owns; confirm actual manufacturer/pinout).
+Q3 2N2222 NPN, button-sense transistor.
+R1 1k, R2 4.7k, R3 100k, R4 470 ohms, R5 22k.
+All external resistors: 1/8 W, 1% tolerance.
+S1 SPST normally-open momentary button.
+Total: 3 transistor devices + 5 resistors + 1 switch; excludes ESP board and battery.
+No external BAT54C, other diode, C1, or GPIO5 pull-up.
+Retain normal onboard supply decoupling; this does not remove capacitors from the ESP board.
+
+TEMPORARY IRF4905 REVIEW (2026-11-30)
+The owner keeps LP0701 as planned Q1 and asked about an IRF4905 for interim testing.
+IRF4905 VGS(th) magnitude spans 2-4 V, specified at only 250 uA; RDS(on) is
+specified at VGS=-10 V. The latch's approximately -2.0 to -2.8 V run drive is not
+enough to qualify the IRF4905 across parts/loads/battery voltage. Pressing S1 gives
+more drive (-VBAT), so a sample might start while pressed and fail after release.
+A successful low-load experiment with one sample does not validate the complete latch.
+Keep R1=1k, R2=4.7k, R3=100k, R4=470 ohms, R5=22k. No recommended resistor change
+can make this device a guaranteed 1S substitute: lowering R4 reduces Q3 sensing
+margin and the maximum gate-drive magnitude is still the battery voltage.
+Source: https://www.infineon.com/assets/row/public/documents/24/49/infineon-irf4905-datasheet-en.pdf
+
+EXACT NETLIST
+BAT_POS: 1S LiPo positive, Q1 source, R1 first end.
+BOARD_BPLUS: Q1 drain, ESP rear B+.
+GATE: Q1 gate, R1 second end, R4 first end, R5 first end, S1 upper contact.
+HOLD_COLLECTOR: R4 second end, Q2 collector.
+HOLD_BASE: Q2 base, R2 transistor end, R3 top.
+HOLD_GPIO: GPIO6, R2 other end.
+SENSE_BASE: R5 second end, Q3 base.
+SENSE_GPIO: Q3 collector, GPIO5.
+GND: battery negative, ESP B-/GND, Q2 emitter, R3 bottom, Q3 emitter, S1 lower contact.
+R3 is on Q2 BASE SIDE of R2. R3 may be soldered directly across Q2 B/E legs.
+Q3 has no separate base-emitter resistor: when S1 closes, R5 pulls its base to ground.
+NEVER short the base and emitter with a wire. Both emitters connect directly to GND.
+GPIO5 wire jumps over Q2 emitter and R3 ground wires: NO electrical connection at those crossings.
+The terminal blocks show terminal functions, not physical package lead order.
+Do not infer a 2N2222 pinout from another supplier's PN2222/P2N2222 or TO-18/TO-92 package.
+
+WHY THE VALUES CHANGED
+A BJT Q3 draws base current from GATE, including while the ESP is off.
+Leaving the old 47k source-gate resistor with a BJT sensing branch can pull Q1 gate far
+enough below its source to prevent cutoff. R1 is reduced to 1k to limit that voltage drop.
+R4 is reduced to 470 ohms to leave a detectable, roughly 1 V gate voltage while Q2 holds
+power on. S1 then forces this node all the way to 0 V, switching Q3 off.
+R2 is reduced to 4.7k to supply enough Q2 base current for the stronger gate pull-up.
+R3 stays 100k to define Q2 off when GPIO6 is high-impedance/unpowered.
+R5 22k limits Q3 base current and separates its base-emitter junction from Q1 gate.
+This is a redesign for the user's parts; do NOT mix resistor values from earlier pictures.
+The omitted Q3 base-emitter resistor is unnecessary here because R5 already provides the
+button-controlled discharge path. Neither transistor needs an emitter series resistor.
+This is a minimum-parts proposal within this topology, not proof of a universal minimum.
+
+OPERATING SEQUENCE
+1. S1 press grounds GATE and turns Q1 on, powering the ESP from the battery.
+2. Hold through boot until firmware asserts GPIO6 OUTPUT HIGH. Q2 then holds power on via R4.
+3. Configure GPIO5 INPUT_PULLUP. Ignore the startup-held press until stable release.
+4. In normal RUN, Q3 conducts and GPIO5 reads LOW. A button press grounds GATE, turns Q3 off,
+   and GPIO5 rises through its internal pull-up: pressed=HIGH.
+5. A new debounced press/release or X-minute timeout drives GPIO6 LOW.
+6. With S1 released, Q2 turns off and R1 returns GATE close to battery positive.
+   Q1 is intended to turn off. A held S1 overrides cutoff until released.
+Timing is entirely in firmware; no timing capacitor is fitted.
+
+EXPECTED DC VALUES (illustrative only)
+Nominal resistors; assume Q2 collector voltage 0.10 V and Q3 base voltage 0.65 V.
+Gate voltage while latched:
+VGATE = (VBAT/R1 + VC2/R4 + VB3/R5)/(1/R1 + 1/R4 + 1/R5).
+Off control-branch current:
+IOFF_BRANCH = (VBAT - VB3)/(R1+R5).
+Q1 off VGS = -IOFF_BRANCH * R1.
+VBAT 3.0 V: RUN gate 1.022 V, Q1 VGS -1.978 V, Q3 base 16.9 uA, Q2 collector 1.961 mA; OFF branch 102.2 uA, Q1 VGS -0.102 V.
+VBAT 3.3 V: RUN gate 1.116 V, Q1 VGS -2.184 V, Q3 base 21.2 uA, Q2 collector 2.162 mA; OFF branch 115.2 uA, Q1 VGS -0.115 V.
+VBAT 3.7 V: RUN gate 1.242 V, Q1 VGS -2.458 V, Q3 base 26.9 uA, Q2 collector 2.431 mA; OFF branch 132.6 uA, Q1 VGS -0.133 V.
+VBAT 4.2 V: RUN gate 1.400 V, Q1 VGS -2.800 V, Q3 base 34.1 uA, Q2 collector 2.766 mA; OFF branch 154.3 uA, Q1 VGS -0.154 V.
+Running control overhead at full battery is around 3.4 mA including GPIO6 base drive and
+the nominal GPIO5 pull-up current. This is additional to the ESP/display and regulator losses.
+Off branch estimate is approximately 0.10-0.16 mA over 3.0-4.2 V, PLUS transistor/board leakage.
+That is about 2.4-3.8 mAh per day for this branch; it is not zero-current off.
+
+CONDITIONAL RESISTOR/BIAS SWEEP
+Assume battery 3.0-4.2 V, external R1/R4/R5 +/-1%, Q2 VCE 0-0.2 V,
+and Q3 VBE 0.50-0.85 V. These assumed junction-voltage bounds are NOT a complete
+temperature/part-variation model and are not guarantees from the datasheet.
+Minimum Q3 base current: 4.27 uA.
+Maximum Q2 collector current: 2.871 mA.
+Off branch current range: 92.6-162.5 uA.
+Largest estimated off |Q1 VGS|: 0.164 V.
+Run gate-voltage range: 0.940-1.487 V.
+At nominal internal pull-up 45k, 3.3 V produces at most about 73 uA into Q3 collector.
+At the smallest swept base current this corresponds to a forced gain near 17.
+The onsemi P2N2222A specifies hFE >=35 at IC=0.1 mA, VCE=10 V, 25 C. That is not a
+saturation or full-temperature guarantee at the GPIO's LOW voltage. Verify GPIO5 LOW
+with the actual transistor, pull-up, temperature, and battery conditions.
+GPIO6 current at 3.3 V with assumed Q2 VBE=0.65 V is about 0.564 mA; after the 100k
+base-emitter current, about 0.557 mA drives Q2 base. This provides strong drive for
+the roughly 3 mA collector load. Verify actual GPIO6/Q2 switching levels.
+
+POWER RATINGS
+Worst deliberately conservative full 4.2 V across each resistor at -1% resistance:
+R1 1k: 17.82 mW; R2 4.7k: 3.79 mW; R3 100k: 0.178 mW;
+R4 470 ohms: 37.91 mW; R5 22k: 0.810 mW.
+Normal powers, especially R4, are lower. Every value is below the 125 mW rating.
+
+LP0701 LIMITATION
+The LP0701 datasheet specifies RDS(on) up to 4 ohms at VGS=-2 V, ID=-50 mA,
+and up to 2 ohms at VGS=-3 V, ID=-150 mA. The 500 mA headline current rating
+does not guarantee low voltage drop in this latch.
+Its gate is only around 2-2.8 V below its source while running; battery/temperature
+variation and real load affect operation. At the lowest battery voltage it may
+fall outside the -2 V on-resistance test condition.
+A calculation down to a 3.0 V cell does not establish the board regulator can supply
+a valid ESP rail there. Measure board B+ and 3V3 at peak display/ESP load before
+final assembly; a lower-resistance P-MOSFET may still be necessary.
+Q1 off VGS is close to, but not exactly, zero. Measure true off leakage and verify
+the board does not remain partly powered or repeatedly restart.
+
+USB / BUILT-IN CHARGER
+Q1 source goes to the cell positive; Q1 drain goes to the board rear B+.
+Keep GPIO6 HIGH during USB presence so Q1 conducts for the onboard charge path;
+defer timer/button battery cutoff while USB is present.
+USB can power the board independently, so this latch cannot shut down USB power.
+Do not rely on Q1 body-diode conduction as the intended off-state charging path.
+Confirm charger topology/current on this exact board.
+The Nologo reference includes a 100k/100k VBUS divider to GPIO3 and a battery-to-VBUS
+diode. Confirm the actual Aideepen board before using factory GPIO3 read-only ADC
+USB detection. A digital HIGH at the 5V header is insufficient. Do not drive GPIO3
+or alter its strapping pulls for this proposal.
+
+BENCH CHECKS BEFORE FINAL ASSEMBLY
+- Verify actual transistor terminal pinouts, common ground and transistor orientation.
+- Measure RUN and pressed GPIO5 levels; test low battery and actual expected temperature.
+- Measure GATE relative to Q1 SOURCE in RUN and OFF.
+- Check LP0701 voltage drop and ESP/display stability at peak load and low battery.
+- Test startup hold time, ignore-startup-press behavior, debouncing, timer/button cutoff,
+  held-button behavior, reset behavior and actual off current.
+- C1 is omitted: battery insertion may cause unintended startup. A requirement to remain
+  off reliably at insertion may require restoring a source-gate capacitor and retesting.
+- Confirm USB detection, active USB powering and charging behavior.
+
+PRIMARY SOURCES
+https://www.onsemi.com/pdf/datasheet/p2n2222a-d.pdf
+https://www.st.com/resource/en/datasheet/2n2222a.pdf
+https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/LP0701-P-Channel-Enhancement-Mode-Lateral-MOSFET-Data-Sheet-20005447A.pdf
+https://docs.espressif.com/projects/arduino-esp32/en/latest/api/gpio.html
+https://www.nologo.tech/assets/img/esp32/esp32s3supermini/1.png
+
+INITIAL IMAGE PROMPT
+Use case: precise-object-edit / scientific wiring diagram.
+Redraw the supplied latch diagram for the user's ACTUAL parts: Q1 LP0701N3-G P-channel MOSFET and Q2/Q3 ordinary 2N2222 NPN transistors. Keep the overall battery-left, Q1-top, ESP-board-right layout, but spread the lower circuitry out enough to insert the new R5 clearly. This is a new bench-prototype wiring revision. Electrical accuracy matters more than decoration.
+
+Title: "LP0701 + TWO 2N2222s"
+Subtitle: "1S LiPo • One SPST momentary button • GPIO6 HOLD • GPIO5 SENSE"
+Small status line: "Bench prototype — not hardware-validated"
+
+Use clean functional terminal BLOCKS for the transistors, each labeled with its part name and its actual terminal letters. These blocks are NOT physical package lead-order drawings. Do not draw imagined internal body diodes or assign physical pin numbers to the user's unknown 2N2222 packages.
+
+EXACT NETLIST — FOLLOW EVERY CONNECTION:
+BAT_POS: battery positive, Q1 SOURCE S, top of R1.
+Q1 is LP0701N3-G P-MOS. Q1 DRAIN D goes to ESP rear B+ pad. Q1 GATE G goes to node GATE.
+R1 = 1 kΩ between BAT_POS and GATE. IMPORTANT: new value is ONE KILOOHM, not old 47k.
+S1 is one SPST normally-open momentary button between GATE and GND. It grounds GATE directly when pressed.
+
+Q2 is 2N2222 NPN, the HOLD driver:
+GATE -> R4 470 Ω -> Q2 COLLECTOR C. IMPORTANT: R4 is 470 OHMS, NOT 470k.
+GPIO6 -> R2 4.7 kΩ -> Q2 BASE B.
+R3 100 kΩ between Q2 BASE B (the transistor side of R2) and Q2 EMITTER E/GND.
+Q2 EMITTER E -> GND directly, with no emitter series resistor.
+GPIO6 label: "OUTPUT — HIGH = hold ON / LOW = release".
+R3 may be physically soldered directly across Q2 base and emitter; show a short clear note, "R3 may mount across Q2 B–E". It is a resistor, NEVER a wire short.
+
+Q3 is ALSO 2N2222 NPN, the button-sense transistor:
+GATE -> R5 22 kΩ -> Q3 BASE B.
+Q3 COLLECTOR C -> GPIO5 ONLY.
+Q3 EMITTER E -> GND directly.
+IMPORTANT: Q3 base MUST have R5 in series; it must NOT connect directly to GATE.
+Do not add a base-emitter resistor on Q3. Do not short base and emitter.
+GPIO5 label: "INPUT_PULLUP — released LOW / pressed HIGH".
+The pull-up is internal to the ESP, so NO external 3V3 wire/resistor.
+
+COMMON GND:
+Battery negative, ESP rear B-/GND, Q2 E, R3 bottom, Q3 E, S1 bottom all connected.
+Only use junction dots where wires really connect. Use clearly separate routes/crossings for GPIO5 and the emitter wires.
+Draw actual continuous connections, no floating stubs, especially at R5 -> Q3 base and Q1 gate -> S1.
+Exactly THREE transistor blocks and FIVE EXTERNAL resistors:
+R1 1k, R2 4.7k, R3 100k, R4 470 ohm, R5 22k.
+No BAT54C, no other external diode, no C1, no extra resistor, no PDTC transistor.
+Label "All resistors: 1/8 W, 1%".
+
+Compact notes below circuit, clear of all wires:
+"Hold button through boot until GPIO6 goes HIGH; ignore that first press."
+"Next press/release or X-minute timeout: firmware drives GPIO6 LOW."
+"USB charging: keep GPIO6 HIGH. USB can power the board independently."
+"OFF bias current: approximately 0.10–0.16 mA, plus leakage."
+"No C1: battery connection may cause unintended startup."
+"Verify LP0701 voltage drop under ESP + display peak load, and test low-battery sensing."
+"Match actual transistor pinouts; these blocks show functions, not lead order."
+
+Do not copy the previous resistor values or Q3 MOSFET terminal letters. Return one complete readable accurate wiring diagram with generous whitespace.
+
+CORRECTION PROMPT
+Make ONLY two electrical-clarity edits to this wiring diagram. 1) Add a small black junction dot at the T connection where the vertical wire feeding R5 joins the green GATE horizontal wire (approximately x414 y359 in the 1536x1024 image). 2) The magenta Q3 collector-to-GPIO5 wire crosses the blue Q2 emitter wire and the blue R3-to-ground wire. These are NOT connections. At BOTH crossings (approximately x797 y615 and x954 y615), draw a conspicuous small semicircular wire-jump arc in the MAGENTA wire, with no junction dots, so it is unmistakable that GPIO5 is NOT grounded there. Keep the blue ground wires continuous underneath. Do not move or change other wires, component values, transistor letters, text, layout, or operating notes. Preserve the complete original image except these clarity fixes.
+

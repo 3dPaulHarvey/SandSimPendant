@@ -1,0 +1,69 @@
+{
+  "status": "Nominal assembly model only; no physical mating qualification",
+  "units": "mm",
+  "controller_front_plane_Z": 0,
+  "LCD_underside_plane_Z": 2.5,
+  "PCB_to_PCB_gap_mm": 2.5,
+  "controller_top_offset_from_KiCad_export_mm": -1.5550000000000002,
+  "KiCad_exported_dielectric_thickness_mm": 1.51,
+  "nominal_finished_board_thickness_mm": 1.6,
+  "symmetric_outer_envelope_added_per_face_mm": 0.04500000000000004,
+  "controller_bounds": {
+    "min": [
+      -18.499999999999563,
+      -27.0,
+      -5.090000000000002
+    ],
+    "max": [
+      18.499999999999567,
+      20.95,
+      0.4899999999999998
+    ]
+  },
+  "LCD_bounds": {
+    "min": [
+      -18.5,
+      -27.0,
+      1.5
+    ],
+    "max": [
+      18.5,
+      18.5,
+      5.5
+    ]
+  },
+  "assembly_bounds": {
+    "min": [
+      -18.5,
+      -27.0,
+      -5.090000000000002
+    ],
+    "max": [
+      18.5,
+      20.95,
+      5.5
+    ]
+  },
+  "source_LCD_model_sha256": "5514fc8396dc8440f4fb5cee697f08b7d4dcf66a6a9ba846ba080df26424e5e1",
+  "controller_LCD_intersection_volume_mm3": 0.0,
+  "minimum_modeled_controller_to_LCD_distance_mm": 1.5,
+  "illustrative_pin_controller_substrate_intersection_mm3": 0.0,
+  "LCD_underside_blocks_clearance_to_main_front_mm": 1.5,
+  "illustrative_pin_section_mm": [
+    0.64,
+    0.64
+  ],
+  "header_pitch_mm": 2.54,
+  "nominal_header_row_center_front_XY_mm": [
+    0,
+    24.75
+  ],
+  "limitations": [
+    "LCD header absolute position, actual pin shape/length, plastic spacer, solder and tolerances unverified.",
+    "LCD source has no drilled seven-pin holes; illustrative pins touch its underside only.",
+    "Some controller packages use approximate body-only STEP substitutes; no pin-level 3D collision qualification.",
+    "CAD adds a symmetric copper/mask envelope to the native dielectric to represent nominal1.6mm finished thickness; final factory stackup/tolerances are not qualified.",
+    "Battery, wires, connector cable-shell mating envelope, enclosure, spacers and fasteners not modeled.",
+    "Two2mm mounting holes mirror the user model; select fastener and clearance dimensions before manufacture."
+  ]
+}

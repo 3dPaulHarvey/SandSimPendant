@@ -1,0 +1,85 @@
+ref,value,mpn,footprint,dnp,assembly_kind,side,x,y,angle
+U1,ESP32-S3FH4R2,ESP32-S3FH4R2,SimCircle_RevB:ESP32-S3FH4R2_QFN56_7x7_EP5.7_VIPPO,False,SMT component,Bottom,23.43,17.35,90.0
+L2,2nH,LQG15HS2N0S02D,Inductor_SMD:L_0402_1005Metric,False,SMT component,Bottom,25.63,22.85,90.0
+C1,10uF,GRM21BR71A106KE51L,Capacitor_SMD:C_0805_2012Metric,False,SMT component,Bottom,15.1,10.9,0.0
+C2,1uF,C1608X7R1C105K080AC,Capacitor_SMD:C_0603_1608Metric,False,SMT component,Bottom,19.3,23.05,90.0
+C3,100nF,GRM155R71C104KA88D,Capacitor_SMD:C_0402_1005Metric,False,SMT component,Bottom,23.830001,22.85,180.0
+C4,1uF,C1608X7R1C105K080AC,Capacitor_SMD:C_0603_1608Metric,False,SMT component,Bottom,29.18,21.58,0.0
+C5,10nF,GRM155R71H103KA88D,Capacitor_SMD:C_0402_1005Metric,False,SMT component,Bottom,28.93,20.25,0.0
+C6,100nF,GRM155R71C104KA88D,Capacitor_SMD:C_0402_1005Metric,False,SMT component,Bottom,18.529999,17.95,90.0
+C7,100nF,GRM155R71C104KA88D,Capacitor_SMD:C_0402_1005Metric,False,SMT component,Bottom,28.93,15.150001,0.0
+C8,100nF,GRM155R71C104KA88D,Capacitor_SMD:C_0402_1005Metric,False,SMT component,Bottom,20.830001,12.15,90.0
+C9,1uF,C1608X7R1C105K080AC,Capacitor_SMD:C_0603_1608Metric,False,SMT component,Bottom,20.680001,9.949999,0.0
+C10,1uF,C1608X7R1C105K080AC,Capacitor_SMD:C_0603_1608Metric,False,SMT component,Bottom,33.0,23.3,0.0
+R6,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,False,SMT component,Bottom,32.3,26.3,270.0
+R7,10k,RC0402FR-0710KL,Resistor_SMD:R_0402_1005Metric,False,SMT component,Bottom,23.6,24.25,0.0
+R8,10k,RC0402FR-0710KL,Resistor_SMD:R_0402_1005Metric,False,SMT component,Bottom,21.0,24.25,180.0
+R9,10k,RC0402FR-0710KL,Resistor_SMD:R_0402_1005Metric,False,SMT component,Bottom,28.35,17.1,90.0
+R10,10k,RC0402FR-0710KL,Resistor_SMD:R_0402_1005Metric,False,SMT component,Bottom,29.35,17.1,90.0
+Y1,40MHz CL10pF,ECS-400-10-37B-CKY-TR,Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm,False,SMT component,Bottom,31.63,17.949999,90.0
+L3,24nH,LQG15HS24NJ02D,Inductor_SMD:L_0402_1005Metric,False,SMT component,Bottom,28.830001,19.150001,0.0
+C11,16pF C0G,GRM1555C1H160JA01D,Capacitor_SMD:C_0402_1005Metric,False,SMT component,Bottom,31.63,20.150001,0.0
+C12,16pF C0G,GRM1555C1H160JA01D,Capacitor_SMD:C_0402_1005Metric,False,SMT component,Bottom,31.63,15.25,0.0
+U2,ICM-42670-P,ICM-42670-P,SimCircle_RevB:ICM42670P,False,SMT component,Bottom,9.91,11.615,0.0
+C13,10nF,GRM155R71H103KA88D,Capacitor_SMD:C_0402_1005Metric,False,SMT component,Bottom,9.91,9.514999,0.0
+C14,100nF,GRM155R71C104KA88D,Capacitor_SMD:C_0402_1005Metric,False,SMT component,Bottom,12.41,11.315,270.0
+C15,2.2uF,C1608X7R1A225K080AC,Capacitor_SMD:C_0603_1608Metric,False,SMT component,Bottom,11.71,8.464999,90.0
+R11,4.7k,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,False,SMT component,Bottom,6.41,9.914999,270.0
+R12,4.7k,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,False,SMT component,Bottom,6.41,7.414999,0.0
+U3,BQ24074RGTR,BQ24074RGTR,SimCircle_RevB:BQ24074_VQFN16_EP1.6_VIPPO,False,SMT component,Bottom,25.8,9.05,90.0
+C16,1uF,C1608X7R1C105K080AC,Capacitor_SMD:C_0603_1608Metric,False,SMT component,Bottom,29.6,7.1,180.0
+C17,10uF 10V X7R,GRM21BR71A106KE51L,Capacitor_SMD:C_0805_2012Metric,False,SMT component,Bottom,30.7,9.65,90.0
+C18,10uF 10V X7R,GRM21BR71A106KE51L,Capacitor_SMD:C_0805_2012Metric,False,SMT component,Bottom,25.8,5.3,180.0
+R13,8.87k 0.1%,RT0603BRD078K87L,Resistor_SMD:R_0603_1608Metric,False,SMT component,Bottom,28.8,9.75,90.0
+R14,3.24k 1%,RC0603FR-073K24L,Resistor_SMD:R_0603_1608Metric,False,SMT component,Bottom,29.1,5.5,0.0
+R15,71.5k 0.1%,RT0603BRD0771K5L,Resistor_SMD:R_0603_1608Metric,False,SMT component,Bottom,28.7,12.9,90.0
+R16,100k,RC0402FR-07100KL,Resistor_SMD:R_0402_1005Metric,False,SMT component,Bottom,22.75,10.25,270.0
+R17,100k,RC0402FR-07100KL,Resistor_SMD:R_0402_1005Metric,False,SMT component,Bottom,25.8,3.4,0.0
+Q1,DMP2035U-7,DMP2035U-7,Package_TO_SOT_SMD:SOT-23,False,SMT component,Bottom,19.7,31.5,0.0
+Q2,"MMBT3904,215","MMBT3904,215",Package_TO_SOT_SMD:SOT-23,False,SMT component,Bottom,16.3,23.9,0.0
+Q3,"MMBT3904,215","MMBT3904,215",Package_TO_SOT_SMD:SOT-23,False,SMT component,Bottom,19.5,27.5,0.0
+D1,"BAT54GW,115","BAT54GW,115",Diode_SMD:D_SOD-123,False,SMT component,Bottom,24.1,39.3,90.0
+R1,1k,RC0603FR-071KL,Resistor_SMD:R_0603_1608Metric,False,SMT component,Bottom,9.3,36.7,0.0
+R2,4.7k,RC0402FR-074K7L,Resistor_SMD:R_0402_1005Metric,False,SMT component,Bottom,13.7,22.3,270.0
+R3,100k,RC0402FR-07100KL,Resistor_SMD:R_0402_1005Metric,False,SMT component,Top,16.775,24.0,0.0
+R4,470,RC0603FR-07470RL,Resistor_SMD:R_0603_1608Metric,False,SMT component,Top,13.4,24.8,90.0
+R5,22k,RC0603FR-0722KL,Resistor_SMD:R_0603_1608Metric,False,SMT component,Bottom,23.7,35.1,90.0
+U4,TPS63021DSJR,TPS63021DSJR,SimCircle_RevB:TPS63021DSJ,False,SMT component,Bottom,9.85,17.53,180.0
+L1,1.5uH,XFL4020-152MEC,SimCircle_RevB:XFL4020,False,SMT component,Bottom,9.45,23.23,180.0
+C19,100nF,GRM155R71C104KA88D,Capacitor_SMD:C_0402_1005Metric,False,SMT component,Bottom,9.85,14.58,0.0
+C20,10uF 10V X7R,GRM21BR71A106KE51L,Capacitor_SMD:C_0805_2012Metric,False,SMT component,Bottom,6.05,19.68,180.0
+C21,10uF 10V X7R,GRM21BR71A106KE51L,Capacitor_SMD:C_0805_2012Metric,False,SMT component,Bottom,6.025,17.3,180.0
+C22,22uF 10V X5R,GRM31CR61A226KE19L,Capacitor_SMD:C_1206_3216Metric,False,SMT component,Bottom,14.1,14.98,0.0
+C23,22uF 10V X5R,GRM31CR61A226KE19L,Capacitor_SMD:C_1206_3216Metric,False,SMT component,Bottom,14.35,17.43,0.0
+C24,22uF 10V X5R,GRM31CR61A226KE19L,Capacitor_SMD:C_1206_3216Metric,False,SMT component,Bottom,14.35,19.88,0.0
+U6,BQ29700DSER,BQ29700DSER,SimCircle_RevB:BQ29700_DSE,False,SMT component,Bottom,13.61,28.14,0.0
+Q4,SiSA40DN-T1-GE3,SiSA40DN-T1-GE3,Package_SO:Vishay_PowerPAK_1212-8_Single,False,SMT component,Bottom,24.6,27.4,180.0
+Q5,SiSA40DN-T1-GE3,SiSA40DN-T1-GE3,Package_SO:Vishay_PowerPAK_1212-8_Single,False,SMT component,Bottom,26.3,31.6,180.0
+R19,330,RC0603FR-07330RL,Resistor_SMD:R_0603_1608Metric,False,SMT component,Bottom,15.96,28.49,90.0
+R20,2.2k,RC0603FR-072K2L,Resistor_SMD:R_0603_1608Metric,False,SMT component,Bottom,16.71,31.59,90.0
+C25,100nF,GRM155R71C104KA88D,Capacitor_SMD:C_0402_1005Metric,False,SMT component,Bottom,13.61,26.39,0.0
+R25,33mohm 2W,WSL2512R0330FEA18,SimCircle_RevB:WSL2512_18_7m_40m,False,SMT component,Bottom,20.675,37.3,270.0
+R26,33mohm 2W,WSL2512R0330FEA18,SimCircle_RevB:WSL2512_18_7m_40m,False,SMT component,Bottom,15.925,37.3,90.0
+R27,5.1M 1%,RC0603FR-075M1L,Resistor_SMD:R_0603_1608Metric,False,SMT component,Bottom,28.45,26.7,0.0
+R28,5.1M 1%,RC0603FR-075M1L,Resistor_SMD:R_0603_1608Metric,False,SMT component,Bottom,26.9,34.5,0.0
+J2,USB4085-GF-A,USB4085-GF-A,Connector_USB:USB_C_Receptacle_GCT_USB4085,False,THT component,Bottom,15.525,6.16,0.0
+U5,USBLC6-2P6,USBLC6-2P6,Package_TO_SOT_SMD:SOT-666,False,SMT component,Bottom,18.1,9.1,270.0
+R21,22,RC0603FR-0722RL,Resistor_SMD:R_0603_1608Metric,False,SMT component,Bottom,17.13,14.2,90.0
+R22,22,RC0603FR-0722RL,Resistor_SMD:R_0603_1608Metric,False,SMT component,Bottom,18.6,14.2,90.0
+R23,5.1k 1%,RC0603FR-075K1L,Resistor_SMD:R_0603_1608Metric,False,SMT component,Bottom,9.9,7.3,90.0
+R24,5.1k 1%,RC0603FR-075K1L,Resistor_SMD:R_0603_1608Metric,False,SMT component,Bottom,20.9,8.3,0.0
+C26,100nF,CGA3E2X7R1H104K080AA,Capacitor_SMD:C_0603_1608Metric,False,SMT component,Bottom,15.3,8.6,180.0
+J1,CELL + -,,SimCircle_RevB:WirePads_1x2_P2.54,False,PCB feature,Bottom,27.56,23.9,0.0
+J3,LCD RST CS DC SDA SCL GND VCC,,SimCircle_RevB:WirePads_1x7_P2.54,False,PCB feature,Bottom,10.88,43.25,0.0
+J4,NTC 103AT-2,,SimCircle_RevB:NTC_WirePads_1x2_P1.50_SMD,False,PCB feature,Bottom,24.6,12.2,180.0
+J5,REMOTE POWER,,SimCircle_RevB:WirePads_1x2_P2.54,False,PCB feature,Bottom,8.23,28.2,0.0
+J6,REMOTE GAME1,,SimCircle_RevB:WirePads_1x2_P2.54,False,PCB feature,Bottom,8.23,31.4,0.0
+J7,REMOTE GAME2,,SimCircle_RevB:WirePads_1x2_P2.54,False,PCB feature,Bottom,8.73,34.6,0.0
+J8,UART TX RX GND,,SimCircle_RevB:UART_ProbePads_1x3_P1.27_SMD,False,PCB feature,Bottom,30.1,13.9,0.0
+TP1,EN SERVICE,,TestPoint:TestPoint_Pad_D1.0mm,False,PCB service pad,Bottom,31.9,28.9,0.0
+TP2,BOOT SERVICE,,SimCircle_RevB:BOOT_ProbePad_D0.8mm,False,PCB service pad,Bottom,26.95,21.85,0.0
+TP3,GND SERVICE,,TestPoint:TestPoint_Pad_D1.0mm,False,PCB service pad,Bottom,28.5,36.3,0.0
+H1,LCD ALIGNMENT HOLE 2mm,,MountingHole:MountingHole_2mm,False,PCB feature,Top,8.875,39.65,0.0
+H2,LCD ALIGNMENT HOLE 2mm,,MountingHole:MountingHole_2mm,False,PCB feature,Top,28.125,39.65,0.0
+R29,0,RC0603JR-070RL,Resistor_SMD:R_0603_1608Metric,False,SMT component,Top,15.05,22.95,270.0
+R30,0,RC0603JR-070RL,Resistor_SMD:R_0603_1608Metric,False,SMT component,Top,18.5,22.95,270.0

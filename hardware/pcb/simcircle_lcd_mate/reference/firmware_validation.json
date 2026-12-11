@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-09",
+  "profile_flags": [
+    "SIMCIRCLE_REV_B=1",
+    "SIMCIRCLE_LCD_MATE=1"
+  ],
+  "u2_mount": "B.Cu native0deg",
+  "mapping": {
+    "swap": true,
+    "flipX": false,
+    "flipY": true
+  },
+  "mount_namespace": "gravity-mate",
+  "sensor_calibration_namespace": "motion-mate",
+  "hardware_or_device_flashing_performed": false,
+  "native_tests": [
+    "prototype profile unchanged",
+    "RevB profile unchanged",
+    "LCD_MATE tilt4directions",
+    "raw chip axes preserved",
+    "gyro/accel frame rotation preserves shake",
+    "negative-Z flat calibration",
+    "isolated calibration namespace",
+    "same GPIOs100mAcharger/noRGB",
+    "invalid profile rejected",
+    "existing MPU6050 driver",
+    "existing ICM42670 driver",
+    "motion calibration",
+    "shake input",
+    "RevB power adapter",
+    "RevB RGB disabled"
+  ],
+  "builds": {
+    "Gravity_Sand": {
+      "status": "PASS",
+      "flash_bytes": 1066292,
+      "application_partition_limit_bytes": 1310720,
+      "low_memory_compiler_warning": true,
+      "fqbn": "esp32:esp32:esp32s3:USBMode=hwcdc,CDCOnBoot=cdc,UploadMode=default,FlashSize=4M,PartitionScheme=default,PSRAM=enabled,FlashMode=dio,CPUFreq=240,LoopCore=1,UploadSpeed=115200",
+      "binary_sha256": "a0cc0c3383e0c7eee7fdeb2de7a553b08ec5fba3aa900e06112b2dfc9a5c6bf1",
+      "compile_log": "build/LCDMate/Gravity_Sand/compile.log",
+      "compiler_ram_summary": {
+        "static_data_bss_noinit_bytes": 285304,
+        "summary_budget_bytes": 327680,
+        "summary_remaining_bytes": 42376,
+        "interpretation": "Arduino summary arithmetic only; neither measured runtime free heap nor remaining static linker-region capacity."
+      },
+      "actual_static_linker_margin": {
+        "region": "dram0_0_seg",
+        "origin": "0x3fc88000",
+        "length_bytes": 341760,
+        "end_exclusive": "0x3fcdb700",
+        "heap_low_start_and_bss_end": "0x3fcdb078",
+        "reserved_and_used_bytes": 340088,
+        "remaining_bytes": 1672,
+        "dram0_dummy_bytes": 54784,
+        "sections_from_elf": {
+          ".dram0.dummy": {
+            "bytes": 54784,
+            "address": "0x3fc88000"
+          },
+          ".dram0.data": {
+            "bytes": 29845,
+            "address": "0x3fc95600"
+          },
+          ".noinit": {
+            "bytes": 3,
+            "address": "0x3fc9ca95"
+          },
+          ".dram0.bss": {
+            "bytes": 255456,
+            "address": "0x3fc9ca98"
+          },
+          ".dram0.heap_start": {
+            "bytes": 0,
+            "address": "0x3fcdb078"
+          }
+        },
+        "calculation": "0x3fcdb700 - 0x3fcdb078 = 1672 bytes",
+        "interpretation": "Static DRAM linker margin only, including IRAM-overlap reservation in .dram0.dummy. Runtime heap spans other regions; no runtime free-heap claim is made. Enabled PSRAM does not automatically relocate static/global arrays.",
+        "evidence": {
+          "map_path": "C:\\Users\\kirkpc\\AppData\\Local\\SimCircle\\build\\LCDMate\\Gravity_Sand\\Gravity_Sand.ino.map",
+          "map_sha256": "abd1fff622491127523f4b9762104538baa648deb4fc5effc72e6650a7efe469",
+          "elf_path": "C:\\Users\\kirkpc\\AppData\\Local\\SimCircle\\build\\LCDMate\\Gravity_Sand\\Gravity_Sand.ino.elf",
+          "elf_sha256": "9df49d846da71c900b6b9f4206051d79ea4ef97b6066a4d50b546b83b4d8d15c",
+          "elf_sections_path": "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\tmp\\simcircle_mating_board\\independent_review\\Gravity_Sand.elf_sections.txt",
+          "elf_sections_sha256": "39157d99779ad8ef8f9b49b36a29cfffbf5311edafa39625bbeff1f0a532e1ac",
+          "read_only_artifact_hashes_unchanged": true
+        }
+      }
+    },
+    "MPU_Visualizer": {
+      "status": "PASS",
+      "flash_bytes": 366624,
+      "application_partition_limit_bytes": 1310720,
+      "low_memory_compiler_warning": false,
+      "fqbn": "esp32:esp32:esp32s3:USBMode=hwcdc,CDCOnBoot=cdc,UploadMode=default,FlashSize=4M,PartitionScheme=default,PSRAM=enabled,FlashMode=dio,CPUFreq=240,LoopCore=1,UploadSpeed=115200",
+      "binary_sha256": "9eb0c6ec1091eeac9ea1baba6bbdb341e0d6d22b26e9a9110f7d6b80e9e8f464",
+      "compile_log": "build/LCDMate/MPU_Visualizer/compile.log",
+      "compiler_ram_summary": {
+        "static_data_bss_noinit_bytes": 29792,
+        "summary_budget_bytes": 327680,
+        "summary_remaining_bytes": 297888,
+        "interpretation": "Arduino summary arithmetic only; neither measured runtime free heap nor remaining static linker-region capacity."
+      }
+    }
+  },
+  "source_sha256": {
+    "shared/BoardConfig.h": "c68dc249ecec01d53d466b73da19a69b50127b84df592beb121d635a37f8960d",
+    "shared/ICM42670Motion.h": "9330c6307ebc99e1630ed3869edebbd74ad10da8674d9f38a2a027cdfa887cf9",
+    "Gravity_Sand/Gravity_Sand.ino": "80825dfabf380c41d40bff4ec1fdd0e948dfb4f56b6ba73ab08d26467fde438d",
+    "MPU_Visualizer/MPU_Visualizer.ino": "f08a40db8b0b5dfde30d4421d62f9e7fe3482ebb1c7137bd95ba9c113acfc794",
+    "build-lcd-mate-firmware.ps1": "83f01ba9a5afe5efc3ebbdb3972b0e54096e61bb66d4c944b3f0eb95338af176",
+    "tests/lcd_mate_profile_test.cpp": "86e048d0b1830f4b10e028d9f031c81548364cc6946f9b6b8bae20165954cc71",
+    "tests/run-lcd-mate-native.ps1": "7c236ad5e7fd839eb1de1c91c5fd29d12d877514c4d7f11a98bf302be7134da5"
+  },
+  "limitations": [
+    "Physical LCD axis alignment and mounted four-direction tilt remain untested.",
+    "Gravity_Sand compiler warned about low internal RAM. Its actual dram0_0_seg static linker margin is 1672 bytes; Arduino summary remaining42376 bytes is neither that margin nor measured runtime free heap. Measure minimum free heap/largest DMA block and PSRAM initialization on hardware.",
+    "QSPI PSRAM is enabled in the build but actual PSRAM detection and power/clock/USB behavior have not been measured on this new board."
+  ],
+  "task_only_diff_review": {
+    "baseline": "tmp/simcircle_mating_board/independent_review/firmware_before",
+    "result": "PASS: existing prototype and RevB behavior preserved by review of task-only diff and three-profile tests.",
+    "checks": [
+      "BoardConfig original name, pin map, charger100mA settings, LED presence and true/true/true mount defaults preserved outside LCD_MATE.",
+      "Prototype/RevB mount namespace remains gravity-sand; RevB raw calibration namespace remains motion-icm.",
+      "Gravity_Sand changes only the mount namespace expression; calibration/dynamics/control logic untouched.",
+      "Visualizer finishFlat(false) equals prior finish() on old profiles; expected positiveZ, instructions and rendered help remain textually equivalent there.",
+      "No raw accel/gyro or shake pipeline transforms added; LCD-mate changes only screen projection and expected diagnostic calibration face.",
+      "Invalid LCD_MATE without RevB fails the explicit compile guard."
+    ]
+  }
+}

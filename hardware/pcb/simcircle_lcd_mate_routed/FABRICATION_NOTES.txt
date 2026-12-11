@@ -1,0 +1,10 @@
+ROUTED PROTOTYPE - HARDWARE QUALIFICATION PENDING
+
+Gerbers and drills: fabrication/simcircle_lcd_mate_prototype_fabrication.zip
+Complete process requirements: fabrication/FABRICATION_README.txt
+Selective thermal-hole fill/cap locations: fabrication/thermal_hole_schedule.csv
+
+Two copper layers, nominal 1.6 mm, intended 35 um copper per side and ENIG; minimum 20 um plated-hole barrel copper is the DC calculation basis.
+67 SMT parts and USB on the rear; 4 small SMT parts on the LCD-facing side.
+Retain 28 filled, planarized, copper-capped thermal holes. Tenting alone is insufficient.
+Physical LCD/header/USB fit, assembly process, battery protection, startup, charging and thermal behavior require prototype verification.

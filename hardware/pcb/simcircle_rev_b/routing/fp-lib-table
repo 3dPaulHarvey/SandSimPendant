@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "SimCircle_RevB")(type "KiCad")(uri "${KIPRJMOD}/../SimCircle_RevB.pretty")(options "")(descr "Verified SimCircle Rev B custom footprints"))
+)

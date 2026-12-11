@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="0.955555556in" height="2.000000000in" viewBox="0 0 86 180">
+  <g id="breadboard">
+    <g id="source_breadboard">
+      <rect x="0" y="3" width="86" height="99" rx="3" fill="#252e36" stroke="#111827" stroke-width="0.8" />
+      <rect x="28" y="0" width="30" height="21" rx="2" fill="#b7c0c8" stroke="#707e89" stroke-width="0.8" />
+      <text x="43" y="13" font-size="4" fill="#27334a" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold">USB-C</text>
+      <rect x="27" y="37" width="33" height="36" rx="1" fill="#444d58" stroke="#929ba6" stroke-width="0.6" />
+      <text x="43" y="52" font-size="4" fill="#e2e8ee" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold">ESP32</text>
+      <text x="43" y="59" font-size="4" fill="#e2e8ee" text-anchor="middle" font-family="Arial, sans-serif" font-weight="normal">S3</text>
+      <text x="43" y="93" font-size="4" fill="#ffffff" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold">SUPER MINI</text>
+      <text x="6" y="16.3" font-size="3.8" fill="#c4d1db" text-anchor="start" font-family="Arial, sans-serif" font-weight="normal">TX</text>
+      <text x="6" y="25.3" font-size="3.8" fill="#c4d1db" text-anchor="start" font-family="Arial, sans-serif" font-weight="normal">RX</text>
+      <text x="6" y="34.3" font-size="3.8" fill="#c4d1db" text-anchor="start" font-family="Arial, sans-serif" font-weight="normal">1</text>
+      <text x="6" y="43.3" font-size="3.8" fill="#c4d1db" text-anchor="start" font-family="Arial, sans-serif" font-weight="normal">2</text>
+      <text x="6" y="52.3" font-size="3.8" fill="#c4d1db" text-anchor="start" font-family="Arial, sans-serif" font-weight="normal">3</text>
+      <text x="6" y="61.3" font-size="3.8" fill="#c4d1db" text-anchor="start" font-family="Arial, sans-serif" font-weight="normal">4</text>
+      <text x="6" y="70.3" font-size="3.8" fill="#fff5a8" text-anchor="start" font-family="Arial, sans-serif" font-weight="bold">5</text>
+      <text x="6" y="79.3" font-size="3.8" fill="#fff5a8" text-anchor="start" font-family="Arial, sans-serif" font-weight="bold">6</text>
+      <text x="6" y="88.3" font-size="3.8" fill="#c4d1db" text-anchor="start" font-family="Arial, sans-serif" font-weight="normal">7</text>
+      <text x="80" y="16.3" font-size="3.8" fill="#c4d1db" text-anchor="end" font-family="Arial, sans-serif" font-weight="normal">5V</text>
+      <text x="80" y="25.3" font-size="3.8" fill="#fff5a8" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold">GND</text>
+      <text x="80" y="34.3" font-size="3.8" fill="#c4d1db" text-anchor="end" font-family="Arial, sans-serif" font-weight="normal">3V3</text>
+      <text x="80" y="43.3" font-size="3.8" fill="#c4d1db" text-anchor="end" font-family="Arial, sans-serif" font-weight="normal">13</text>
+      <text x="80" y="52.3" font-size="3.8" fill="#c4d1db" text-anchor="end" font-family="Arial, sans-serif" font-weight="normal">12</text>
+      <text x="80" y="61.3" font-size="3.8" fill="#c4d1db" text-anchor="end" font-family="Arial, sans-serif" font-weight="normal">11</text>
+      <text x="80" y="70.3" font-size="3.8" fill="#c4d1db" text-anchor="end" font-family="Arial, sans-serif" font-weight="normal">10</text>
+      <text x="80" y="79.3" font-size="3.8" fill="#c4d1db" text-anchor="end" font-family="Arial, sans-serif" font-weight="normal">9</text>
+      <text x="80" y="88.3" font-size="3.8" fill="#c4d1db" text-anchor="end" font-family="Arial, sans-serif" font-weight="normal">8</text>
+      <rect x="4" y="132" width="78" height="43" rx="3" fill="#eef1f3" stroke="#778997" stroke-width="0.6" />
+      <text x="43" y="140" font-size="4" fill="#27334a" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold">REAR PADS — inset</text>
+      <text x="24" y="152" font-size="4.5" fill="#27334a" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold">B+</text>
+      <text x="62" y="152" font-size="4.5" fill="#27334a" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold">B−</text>
+      <text x="43" y="171" font-size="3.5" fill="#27334a" text-anchor="middle" font-family="Arial, sans-serif" font-weight="normal">B− shares GND</text>
+      <circle id="connector_TX" cx="0" cy="15" r="1.6" fill="#d6a84b" stroke="#7c8a93" stroke-width="0.35" />
+      <circle cx="0" cy="15" r="0.65" fill="#46515b" />
+      <rect id="terminal_TX" x="-0.1" y="14.9" width="0.2" height="0.2" fill="none" />
+      <circle id="connector_RX" cx="0" cy="24" r="1.6" fill="#d6a84b" stroke="#7c8a93" stroke-width="0.35" />
+      <circle cx="0" cy="24" r="0.65" fill="#46515b" />
+      <rect id="terminal_RX" x="-0.1" y="23.9" width="0.2" height="0.2" fill="none" />
+      <circle id="connector_GPIO1" cx="0" cy="33" r="1.6" fill="#d6a84b" stroke="#7c8a93" stroke-width="0.35" />
+      <circle cx="0" cy="33" r="0.65" fill="#46515b" />
+      <rect id="terminal_GPIO1" x="-0.1" y="32.9" width="0.2" height="0.2" fill="none" />
+      <circle id="connector_GPIO2" cx="0" cy="42" r="1.6" fill="#d6a84b" stroke="#7c8a93" stroke-width="0.35" />
+      <circle cx="0" cy="42" r="0.65" fill="#46515b" />
+      <rect id="terminal_GPIO2" x="-0.1" y="41.9" width="0.2" height="0.2" fill="none" />
+      <circle id="connector_GPIO3" cx="0" cy="51" r="1.6" fill="#d6a84b" stroke="#7c8a93" stroke-width="0.35" />
+      <circle cx="0" cy="51" r="0.65" fill="#46515b" />
+      <rect id="terminal_GPIO3" x="-0.1" y="50.9" width="0.2" height="0.2" fill="none" />
+      <circle id="connector_GPIO4" cx="0" cy="60" r="1.6" fill="#d6a84b" stroke="#7c8a93" stroke-width="0.35" />
+      <circle cx="0" cy="60" r="0.65" fill="#46515b" />
+      <rect id="terminal_GPIO4" x="-0.1" y="59.9" width="0.2" height="0.2" fill="none" />
+      <circle id="connector_GPIO5" cx="0" cy="69" r="1.6" fill="#d6a84b" stroke="#7c8a93" stroke-width="0.35" />
+      <circle cx="0" cy="69" r="0.65" fill="#46515b" />
+      <rect id="terminal_GPIO5" x="-0.1" y="68.9" width="0.2" height="0.2" fill="none" />
+      <circle id="connector_GPIO6" cx="0" cy="78" r="1.6" fill="#d6a84b" stroke="#7c8a93" stroke-width="0.35" />
+      <circle cx="0" cy="78" r="0.65" fill="#46515b" />
+      <rect id="terminal_GPIO6" x="-0.1" y="77.9" width="0.2" height="0.2" fill="none" />
+      <circle id="connector_GPIO7" cx="0" cy="87" r="1.6" fill="#d6a84b" stroke="#7c8a93" stroke-width="0.35" />
+      <circle cx="0" cy="87" r="0.65" fill="#46515b" />
+      <rect id="terminal_GPIO7" x="-0.1" y="86.9" width="0.2" height="0.2" fill="none" />
+      <circle id="connector_5V" cx="86" cy="15" r="1.6" fill="#d6a84b" stroke="#7c8a93" stroke-width="0.35" />
+      <circle cx="86" cy="15" r="0.65" fill="#46515b" />
+      <rect id="terminal_5V" x="85.9" y="14.9" width="0.2" height="0.2" fill="none" />
+      <circle id="connector_GND" cx="86" cy="24" r="1.6" fill="#d6a84b" stroke="#7c8a93" stroke-width="0.35" />
+      <circle cx="86" cy="24" r="0.65" fill="#46515b" />
+      <rect id="terminal_GND" x="85.9" y="23.9" width="0.2" height="0.2" fill="none" />
+      <circle id="connector_3V3" cx="86" cy="33" r="1.6" fill="#d6a84b" stroke="#7c8a93" stroke-width="0.35" />
+      <circle cx="86" cy="33" r="0.65" fill="#46515b" />
+      <rect id="terminal_3V3" x="85.9" y="32.9" width="0.2" height="0.2" fill="none" />
+      <circle id="connector_GPIO13" cx="86" cy="42" r="1.6" fill="#d6a84b" stroke="#7c8a93" stroke-width="0.35" />
+      <circle cx="86" cy="42" r="0.65" fill="#46515b" />
+      <rect id="terminal_GPIO13" x="85.9" y="41.9" width="0.2" height="0.2" fill="none" />
+      <circle id="connector_GPIO12" cx="86" cy="51" r="1.6" fill="#d6a84b" stroke="#7c8a93" stroke-width="0.35" />
+      <circle cx="86" cy="51" r="0.65" fill="#46515b" />
+      <rect id="terminal_GPIO12" x="85.9" y="50.9" width="0.2" height="0.2" fill="none" />
+      <circle id="connector_GPIO11" cx="86" cy="60" r="1.6" fill="#d6a84b" stroke="#7c8a93" stroke-width="0.35" />
+      <circle cx="86" cy="60" r="0.65" fill="#46515b" />
+      <rect id="terminal_GPIO11" x="85.9" y="59.9" width="0.2" height="0.2" fill="none" />
+      <circle id="connector_GPIO10" cx="86" cy="69" r="1.6" fill="#d6a84b" stroke="#7c8a93" stroke-width="0.35" />
+      <circle cx="86" cy="69" r="0.65" fill="#46515b" />
+      <rect id="terminal_GPIO10" x="85.9" y="68.9" width="0.2" height="0.2" fill="none" />
+      <circle id="connector_GPIO9" cx="86" cy="78" r="1.6" fill="#d6a84b" stroke="#7c8a93" stroke-width="0.35" />
+      <circle cx="86" cy="78" r="0.65" fill="#46515b" />
+      <rect id="terminal_GPIO9" x="85.9" y="77.9" width="0.2" height="0.2" fill="none" />
+      <circle id="connector_GPIO8" cx="86" cy="87" r="1.6" fill="#d6a84b" stroke="#7c8a93" stroke-width="0.35" />
+      <circle cx="86" cy="87" r="0.65" fill="#46515b" />
+      <rect id="terminal_GPIO8" x="85.9" y="86.9" width="0.2" height="0.2" fill="none" />
+      <circle id="connector_BPLUS" cx="24" cy="161" r="1.6" fill="#d6a84b" stroke="#7c8a93" stroke-width="0.35" />
+      <circle cx="24" cy="161" r="0.65" fill="#46515b" />
+      <rect id="terminal_BPLUS" x="23.9" y="160.9" width="0.2" height="0.2" fill="none" />
+      <circle id="connector_BMINUS" cx="62" cy="161" r="1.6" fill="#d6a84b" stroke="#7c8a93" stroke-width="0.35" />
+      <circle cx="62" cy="161" r="0.65" fill="#46515b" />
+      <rect id="terminal_BMINUS" x="61.9" y="160.9" width="0.2" height="0.2" fill="none" />
+    </g>
+  </g>
+</svg>

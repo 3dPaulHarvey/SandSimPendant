@@ -1,0 +1,14 @@
+{
+  "source_board_sha256": "4421d687e41116fdd43971fb7f5d8cf55c563bce94a360f695bf3af871f8d024",
+  "source_LCD_model_sha256": "5514fc8396dc8440f4fb5cee697f08b7d4dcf66a6a9ba846ba080df26424e5e1",
+  "scope": "Nominal assembly CAD; the gap and header remain provisional; some component bodies are illustrative.",
+  "files_sha256": {
+    "assembly_fit_report.json": "3111d38337f1cb7620389e6793224f695133d92a16e9fb14225fd378d17d4b73",
+    "controller_outline.step": "ac8ef84e0a40f84b904e7a6cc919d76d817cfed524cef806ee0920c18bce9787",
+    "controller_outline_export.log": "4437837731319d4dbad1b87e7acefe954cbe3bf7610c5a3e47a1e1cc3dcca3dc",
+    "controller_with_components.step": "68d4962ffe40b3096453e717443fbb81172d699b8363b9b0cd43ba73ae2f56fb",
+    "controller_with_components_export.log": "51cba76929e0531f380bb0c6eef00f55c42fc2ecd61db460c4b2d606ed44792a",
+    "simcircle_sandwich.FCStd": "b45a35e51ed39541a4b8fbaf42b1be5fcaf92e1f2670f89b71ab200429eed11d",
+    "simcircle_sandwich.step": "9cbb0c2b231c62dfa5f8a57921d1c43b958c61f4d99917f03b7383ec024a5ae2"
+  }
+}

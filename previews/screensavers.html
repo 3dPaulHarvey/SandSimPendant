@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23d9ec9c' stroke-width='3' stroke-dasharray='1 4'/%3E%3C/svg%3E">
+  <title>SimCircle — Fluid & Motion Lab</title>
+  <link rel="stylesheet" href="screensavers/style.css">
+</head>
+<body>
+  <main class="studio">
+    <header class="topbar">
+      <a class="wordmark" href="#" aria-label="SimCircle preview"><span class="brand-mark">◌</span> SimCircle <span class="slash">/</span><span class="lab-label">Motion studies</span></a>
+      <span class="local-badge"><i></i> Local preview · 29 device scenes</span>
+    </header>
+    <section class="intro">
+      <div><p class="eyebrow" id="intro-eyebrow">SMALL DOTS. LARGE DOTS. ONE FLUID.</p><h1 id="intro-title">Room to flow<span>.</span></h1></div>
+      <p class="intro-copy" id="intro-copy">Explore how different sizes move together.<br>Tilt, stir, and look beneath the surface.</p>
+    </section>
+    <nav class="mode-tabs" aria-label="Preview mode"><button type="button" id="mode-fluid" aria-pressed="true">Fluid lab <span>mixed sizes</span></button><button type="button" id="mode-screensavers" aria-pressed="false">Screensavers <span>29 motion studies</span></button><button type="button" id="mode-illusions" aria-pressed="false">Optical illusions <span>5 optical studies</span></button><button type="button" id="mode-geometry" aria-pressed="false">Geometry <span>2 on device</span></button><button type="button" id="mode-visualizers" aria-pressed="false">Visualizers <span>4 on device</span></button><button type="button" id="mode-fish" aria-pressed="false">Fish <span>4 on device</span></button></nav>
+    <p class="game-preview-link"><a href="asteroids.html">New play study: Tilt Asteroids <span aria-hidden="true">↗</span></a></p>
+    <section class="workspace" aria-label="Screensaver preview laboratory">
+      <div class="stage-panel">
+        <div class="stage-top"><span class="state-label" id="state-label"><i></i> Settling</span><span class="dimension">240 × 240 design space</span></div>
+        <div class="pendant-area">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="pendant" id="pendant">
+            <canvas id="screen" width="720" height="720" tabindex="0" aria-label="Interactive round pendant. Drag to tilt and wake the fluid. Arrow keys tilt; space picks it up."></canvas>
+          </div>
+          <div class="down-marker" id="down-marker" title="Down captured from the resting pile"><span>↓</span><small>captured down</small></div>
+        </div>
+        <div class="stage-bottom"><span id="stage-caption">Drag to tilt. Fluid play stays awake.</span><button id="actual-size" class="text-button" type="button" aria-pressed="false">Actual 240px size ↗</button></div>
+        <div id="inspection" class="inspection" hidden><div><strong id="inspection-title">Look beneath the dots</strong><p id="inspection-text">Move over a dot to inspect it. Drag to tilt.</p></div><button type="button" id="next-dot" class="small-button">Next dot</button></div>
+        <div class="rest-track" role="progressbar" aria-label="Three-second rest check" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0"><div id="rest-fill"></div></div>
+      </div>
+      <aside class="control-panel">
+        <div class="control-heading"><p class="eyebrow">NOW EXPLORING</p><span id="effect-number">FLUID STUDY</span></div>
+        <h2 id="effect-name">Spiral garden</h2><p id="effect-description" class="effect-description">The current dots unwind into orbiting spiral arms.</p>
+        <div id="preview-status" class="preview-status" hidden><span>Local preview</span><p>One of five optical studies in the 29-scene firmware design. This local preview matches the scene geometry and dot sizes.</p></div>
+        <div id="illusion-controls" class="illusion-controls" hidden><button type="button" id="reveal-trick" class="small-button" aria-pressed="false">Reveal the trick</button><p id="trick-explanation" hidden></p></div>
+        <div class="fluid-controls" id="fluid-controls">
+          <div class="field"><label for="fluid-preset">Start a scene</label><select id="fluid-preset"><option value="mixed">Mixed pour · small to large</option><option value="gaps">Small dots through large dots</option><option value="uniform">Same-area uniform control</option><option value="current">Current dots · no reset</option></select></div>
+          <div class="gravity-controls" aria-label="Tilt direction"><button type="button" data-gravity="-1,0" title="Tilt left">←</button><button type="button" data-gravity="0,1" title="Tilt down">↓</button><button type="button" data-gravity="1,0" title="Tilt right">→</button><button type="button" data-gravity="0,0">Zero tilt</button><button type="button" id="stir">Stir ↻</button></div>
+          <div class="field"><label for="physics-model">Motion model</label><select id="physics-model"><option value="fluid">Fluid pressure + mixed-size contacts</option><option value="contacts">Earlier contact-only preview</option></select></div>
+          <div class="field pressure-field"><label for="pressure">Fluid pressure <output id="pressure-value" for="pressure">1.0×</output></label><input id="pressure" type="range" min="0" max="2" step="0.1" value="1"><p class="field-help">Pressure spreads crowded dots. Contacts still enforce size-dependent spacing at zero.</p></div>
+          <div class="field"><label for="overlay">Look beneath the surface</label><select id="overlay"><option value="off">Clean visuals</option><option value="sizes">Physical sizes & wall clearance</option><option value="neighbors">Neighbors & interaction reach</option><option value="pressure">Pressure colors</option></select><p id="overlay-help" class="field-help">Every size has its own spacing, wall limit, and interaction range.</p></div>
+        </div>
+        <div class="primary-controls saver-controls">
+          <button id="set-down" class="primary-button" type="button"><span>↓</span> Set down <small>random after 3s</small></button>
+          <button id="pick-up" class="secondary-button" type="button"><span>↗</span> Pick up / wake</button>
+        </div>
+        <p class="gesture-hint" id="gesture-hint">Drag the pendant to tilt. Fluid lab keeps playing until you switch modes.</p>
+        <div class="control-divider"></div>
+        <div class="field"><label for="palette">Color story</label><select id="palette" aria-label="Color palette"></select><div id="swatches" class="swatches" aria-hidden="true"></div></div>
+        <div class="field"><label for="size-policy" id="size-label">Size behavior</label><select id="size-policy"><option value="mixed">Keep mixed sizes</option><option value="average">Blend to a common size</option></select><p class="field-help" id="size-help">Keep each dot’s radius throughout fluid play and on wake.</p></div>
+        <div class="secondary-controls"><button id="pause" type="button" class="small-button">Pause</button><button id="new-dots" type="button" class="small-button">Reload scene</button><button id="use-current" type="button" class="small-button">Use current dots in fluid</button><button id="skip-rest" type="button" class="small-button saver-controls">Start selected effect</button></div>
+        <div class="metrics"><div><span id="dot-count">36</span><small>dots on hand</small></div><div><span id="rest-value">4–20px</span><small id="middle-metric-label">visual radius</small></div><div><span id="frame-cost">—</span><small>browser ms/frame</small></div></div>
+        <p class="solver-note" id="solver-note">Browser fluid prototype based on the firmware’s pressure model. Device performance is not measured here.</p>
+      </aside>
+    </section>
+    <section class="collection" aria-label="Choose a screensaver">
+      <div class="collection-heading"><h3>29 motion studies</h3><p>Click to preview. Rest chooses randomly.</p></div>
+      <div class="gallery-toolbar"><div class="gallery-filters" role="group" aria-label="Filter motion studies"><button type="button" id="filter-all" aria-pressed="true">All scenes <span>29</span></button><button type="button" id="filter-illusions" aria-pressed="false">Optical illusions <span>5</span></button><button type="button" id="filter-geometry" aria-pressed="false">Geometry <span>2</span></button><button type="button" id="filter-visualizers" aria-pressed="false">Visualizers <span>4</span></button><button type="button" id="filter-fish" aria-pressed="false">Fish <span>4</span></button></div><p id="gallery-note">29 device scenes in the screensaver rotation</p></div>
+      <div id="effect-grid" class="effect-grid"></div>
+    </section>
+    <footer>
+      <p><strong>No reset on wake.</strong> The dots currently on screen become the next fluid scene—including newly added ones.</p>
+      <details><summary>About this motion prototype</summary><div class="technical-notes"><p>Fluid lab keeps the simulation awake so you can observe settling. Each automatic three-second rest activation chooses a random screensaver, which keeps looping until movement wakes the fluid. Cards and Start selected effect are manual preview overrides. Gyroscope, Torus knot, the four selected visualizers and four selected fish scenes are included in the twenty-nine device screensavers. Koi triplet adds a third fish at the same size; Silver shoal was dismissed. Automatic rest chooses from all twenty-nine scenes. Drag or use the pickup button to simulate movement; no physical IMU is connected to this page.</p><p>The fluid prototype extends the firmware’s density and near-density pressure model with size-dependent neighbors, contacts, mass, and wall limits. It is a browser experiment, not the uploaded firmware or an ESP32 performance measurement. The earlier contact-only preview is available for comparison.</p><p>Drawn shapes intentionally overlap, matching the pendant’s visual convention: physical radius is half the drawn radius. The size overlay reveals these smaller collision bodies. Circular contacts carry visible polygon orientation; they do not simulate rigid polygon collisions.</p><p>The common-size handoff preserves summed circular area: radius = √mean(radius²). Physics resumes immediately while size settles over 0.45 seconds.</p></div></details>
+    </footer>
+  </main>
+  <script src="screensavers/palettes.js"></script>
+  <script src="screensavers/fluid-solver.js"></script>
+  <script src="screensavers/illusion-scenes.js"></script>
+  <script src="screensavers/geometric-scenes.js"></script>
+  <script src="screensavers/visualizer-scenes.js"></script>
+  <script src="screensavers/fish-scenes.js"></script>
+  <script src="screensavers/engine.js"></script>
+  <script src="screensavers/app.js"></script>
+</body>
+</html>

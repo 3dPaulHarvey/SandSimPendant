@@ -1,0 +1,11 @@
+{
+  "source_pcb_sha256": "c697f27501a79390b0c4373d6a9db45127eda500a04fa2bbb0dc07cc3bebe2bc",
+  "outputs": {
+    "area_feasibility.json": "39669f2069a5f5b65aa20bdb4b74cc5d362683382a058e28cb48ce39dd8f2128",
+    "design_contract.json": "91e05f545efbb326eeb2ac512b4ba25ca25712031e34eba4e121e02117df944a",
+    "display_stack_concept.png": "315164543b9342b1348f883f53d4e1581890948d67b377f116c1e8124c164dce",
+    "display_stack_concept.svg": "47acaa73c278fa593e9586f22cd7588a956b6f07e7da0cf033cfb569e05edd5e",
+    "panel_architecture_research.json": "376cef587cd85ce27a6584fa2156779aba53d393c75228527dcecd20171c0728",
+    "README.md": "be910b5cfe09fb0b9fbecb301c351782b035f835854a252855279c88836e3ffc"
+  }
+}

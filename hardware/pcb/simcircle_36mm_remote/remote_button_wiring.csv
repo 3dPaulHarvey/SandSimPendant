@@ -1,0 +1,4 @@
+button,connector,red_wire_pad1_net,black_wire_pad2_net,switch_type
+POWER,J5,GATE,GND,Normally-open SPST dry contact
+GAME1,J6,GAME1,GND,Normally-open SPST dry contact
+GAME2,J7,GAME2,GND,Normally-open SPST dry contact

@@ -1,0 +1,87 @@
+{
+  "source": "../../simcircle_lcd_mate.kicad_pcb",
+  "source_sha256": "4421d687e41116fdd43971fb7f5d8cf55c563bce94a360f695bf3af871f8d024",
+  "charger_ep_front_ground": {
+    "area_without_nominal_thermal_drills_mm2": 2.4343867537217934,
+    "covered_mm2": 2.4343867537217934,
+    "coverage_percent": 100.0,
+    "method": "Actual rear EP projection intersected with filled front GND; nominal thermal-drill apertures excluded."
+  },
+  "switch_nodes": {
+    "SW_L1": {
+      "length_mm": 4.7766,
+      "widths_mm": [
+        0.24,
+        0.6
+      ],
+      "vias": 0,
+      "tracks": 4
+    },
+    "SW_L2": {
+      "length_mm": 4.9547,
+      "widths_mm": [
+        0.24,
+        0.6
+      ],
+      "vias": 0,
+      "tracks": 4
+    }
+  },
+  "feedback_takeoff": {
+    "from": "U4.3 FB",
+    "to": "Point inside C22.1 output-capacitor land",
+    "end_mm": [
+      94.375,
+      96.48
+    ],
+    "length_mm": 3.674999999999997,
+    "width_mm": 0.18,
+    "layer": "B.Cu",
+    "tracks": [
+      {
+        "kind": "track",
+        "net": "3V3",
+        "layer": "B.Cu",
+        "start": [
+          92.75,
+          98.53
+        ],
+        "end": [
+          93.4,
+          98.53
+        ],
+        "width": 0.18
+      },
+      {
+        "kind": "track",
+        "net": "3V3",
+        "layer": "B.Cu",
+        "start": [
+          93.4,
+          98.53
+        ],
+        "end": [
+          93.4,
+          96.48
+        ],
+        "width": 0.18
+      },
+      {
+        "kind": "track",
+        "net": "3V3",
+        "layer": "B.Cu",
+        "start": [
+          93.4,
+          96.48
+        ],
+        "end": [
+          94.375,
+          96.48
+        ],
+        "width": 0.18
+      }
+    ],
+    "interpretation": "A separate rear sense path joins the output-capacitor land and its positive bus. This topology check does not establish regulation/stability performance."
+  },
+  "geometry_sha256": "d8dfc5ab71f6b4f8b247aec887a6c36278fe836b97ea8cb0a691fede1f2a8d00"
+}

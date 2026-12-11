@@ -1,0 +1,43 @@
+{
+  "status": "Procurement supplement for root design integration; candidates match nominal value/package and listed electrical ratings. Not an authorization to substitute packages or an assembly release.",
+  "identified_bom_gaps": [
+    "bom.csv currently repeats values as MPNs for generic resistors/capacitors and service switches.",
+    "J1/J3/J4/J5/J6/J7/J8 are bare plated wire pads, and H1-H4 are holes. They are PCB features, not purchased parts.",
+    "The remote Semitec thermistor requires a separate external line item and thermal attachment instructions; J4 is only its wire-pad interface.",
+    "Final assembler-ready output also needs consistent reference designators, exact MPNs, quantities, DNP status and placement coordinates from the final routed board."
+  ],
+  "passive_and_switch_candidates": [
+    {"refs": ["C1"], "manufacturer": "Murata", "mpn": "GRM21BR71A106KE51L", "rating": "10uF 10V X7R +/-10% 0805", "source": "Existing reviewed C17/C18/C20/C21 selection in this design; same part at lower 3V3 bias"},
+    {"refs": ["C2", "C4", "C9", "C10", "C16"], "manufacturer": "TDK", "mpn": "C1608X7R1C105K080AC", "rating": "1uF 16V X7R +/-10% 0603", "source": "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1C105K080AC"},
+    {"refs": ["C3", "C6", "C7", "C8", "C14", "C19", "C25"], "manufacturer": "Murata", "mpn": "GRM155R71C104KA88D", "rating": "100nF 16V X7R +/-10% 0402", "source": "https://www.murata.com/en-global/api/pdfdownloadapi?cate=luCeramicCapacitorsSMD&partno=GRM155R71C104KA88%23"},
+    {"refs": ["C5", "C13"], "manufacturer": "Murata", "mpn": "GRM155R71H103KA88D", "rating": "10nF 50V X7R +/-10% 0402", "source": "https://www.newark.com/murata/grm155r71h103ka88d/cap-0-01-f-50v-10-x7r-0402/dp/03AC2592"},
+    {"refs": ["C11", "C12"], "manufacturer": "Murata", "mpn": "GRM1555C1H160JA01D", "rating": "16pF 50V C0G +/-5% 0402; initial crystal loading only, tune on prototype", "source": "https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-s-mlcc-2506.ashx?cvid=20250805040438000000&la=ja-jp"},
+    {"refs": ["C15"], "manufacturer": "TDK", "mpn": "C1608X7R1A225K080AC", "rating": "2.2uF 10V X7R +/-10% 0603", "source": "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1A225K080AC"},
+    {"refs": ["C26"], "manufacturer": "TDK", "mpn": "CGA3E2X7R1H104K080AA", "rating": "100nF 50V X7R +/-10% 0603", "source": "https://product.tdk.com/de/search/capacitor/ceramic/mlcc/info?part_no=CGA3E2X7R1H104K080AA"},
+    {"refs": ["R1"], "manufacturer": "YAGEO", "mpn": "RC0603FR-071KL", "rating": "1k 1% 0.1W 0603", "source": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-071KL"},
+    {"refs": ["R2", "R11", "R12"], "manufacturer": "YAGEO", "mpn": "RC0603FR-074K7L", "rating": "4.7k 1% 0.1W 0603", "source": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-074K7L"},
+    {"refs": ["R3", "R16", "R17"], "manufacturer": "YAGEO", "mpn": "RC0603FR-07100KL", "rating": "100k 1% 0.1W 0603", "source": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-07100KL"},
+    {"refs": ["R4"], "manufacturer": "YAGEO", "mpn": "RC0603FR-07470RL", "rating": "470ohm 1% 0.1W 0603", "source": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-07470RL"},
+    {"refs": ["R5"], "manufacturer": "YAGEO", "mpn": "RC0603FR-0722KL", "rating": "22k 1% 0.1W 0603", "source": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-0722KL"},
+    {"refs": ["R6", "R7", "R8", "R9", "R10"], "manufacturer": "YAGEO", "mpn": "RC0603FR-0710KL", "rating": "10k 1% 0.1W 0603", "source": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-0710KL"},
+    {"refs": ["R13"], "manufacturer": "YAGEO", "mpn": "RT0603BRD078K87L", "rating": "8.87k 0.1% 0.1W 25ppm/C 0603", "source": "https://ch.farnell.com/en-CH/yageo/rt0603brd078k87l/res-8k87-0-1-0-1w-0603-thin-film/dp/4148532"},
+    {"refs": ["R14"], "manufacturer": "YAGEO", "mpn": "RC0603FR-073K24L", "rating": "3.24k 1% 0.1W 0603", "source": "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-073K24L"},
+    {"refs": ["R15"], "manufacturer": "YAGEO", "mpn": "RT0603BRD0771K5L", "rating": "71.5k 0.1% 0.1W 25ppm/C 0603", "source": "https://yageogroup.com/component-documentation/download/specsheet/RT0603BRD0771K5L"},
+    {"refs": ["R18", "R20"], "manufacturer": "YAGEO", "mpn": "RC0603FR-072K2L", "rating": "2.2k 1% 0.1W 0603", "source": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-072K2L"},
+    {"refs": ["R19"], "manufacturer": "YAGEO", "mpn": "RC0603FR-07330RL", "rating": "330ohm 1% 0.1W 0603", "source": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-07330RL"},
+    {"refs": ["R21", "R22"], "manufacturer": "YAGEO", "mpn": "RC0402FR-0722RL", "rating": "22ohm 1% 0.063W 0402", "source": "https://yageogroup.com/component-documentation/download/specsheet/RC0402FR-0722RL"},
+    {"refs": ["R23", "R24"], "manufacturer": "YAGEO", "mpn": "RC0603FR-075K1L", "rating": "5.1k 1% 0.1W 0603", "source": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-075K1L"},
+    {"refs": ["R27", "R28"], "manufacturer": "YAGEO", "mpn": "RC0603FR-075M1L", "rating": "5.1M 1% 0.1W 0603", "source": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-075M1L"},
+    {"refs": ["S1", "S2"], "manufacturer": "E-Switch", "mpn": "TL3342F160QG", "rating": "SPST normally-open service tact switch, 160gf nominal, 12V/50mA, 1.5mm height", "source": "https://configured-product-images.s3.amazonaws.com/2D/specs/TL3342F160QG.pdf", "footprint_verification": "Manufacturer drawing P010632 Rev J visually checked against installed KiCad SW_SPST_TL3342. Both use 1.7x1.0mm pads at x+/-3.15 y+/-1.9mm. Opposite top pair shares a contact, opposite bottom pair the other."}
+  ],
+  "external_items": [
+    {"item": "NTC1", "quantity": 1, "manufacturer": "Semitec", "mpn": "103AT-2", "connect_to": "J4.1 BAT_TS and J4.2 system GND", "rating": "10k at25C +/-1%; B25/85=3435K +/-1%", "assembly": "Thermally attach sensing body to battery pouch with electrical insulation and strain relief. It must measure cell temperature, not PCB/regulator heat. No fixed-resistor bypass.", "source": "https://www.semitec-global.com/products/thermistor_at/"},
+    {"item": "Battery", "quantity": 1, "mpn": "User's exact pack not identified", "rating": "1S LiPo 4.2V termination, 500mAh design basis; charge rating and polarity require pack datasheet", "connect_to": "J1.1 positive; J1.2 CELL_N; do not bridge to system GND"},
+    {"item": "LCD module", "quantity": 1, "mpn": "Owner's existing seven-pin1.28in GC9A01 module; exact manufacturer/SKU not recorded", "rating": "HARDWARE.md:404-435 records owner-supplied3-5V module VCC rating,38x45.5x3.2mm PCB. SYS_SW up to4.4V is inside that rating;3.3V logic. Not a direct bare LCD panel interface. Operation below3V not qualified.", "connect_to": "J3 as README pin map", "source": "../../../HARDWARE.md; ../../../Gravity_Sand/README.md:375 owner measurements3.79V battery/4.17V USB", "identity_note": "The ACEIRMC Amazon B0943SGP34 link elsewhere in HARDWARE.md identifies the former GY-521 IMU, not this LCD."},
+    {"item": "Remote momentary buttons", "quantity": 3, "mpn": "Enclosure-specific normally-open SPST dry contacts", "connect_to": "One each across J5,J6,J7; button pads are plated solder-wire interfaces, not jumper selections"},
+    {"item": "Wire/insulation/strain relief", "quantity": "As required", "mpn": "Assembly-specific", "rating": "Wiring must fit finished pad holes and intended current/mechanical load"},
+    {"item": "M2 hardware", "quantity": "As required", "mpn": "Enclosure-specific", "rating": "Four2.2mm NPTH holes; verify screw heads, standoffs and insulation clearance"}
+  ],
+  "do_not_substitute_by_value_alone": ["ESP32-S3FH4R2 package/memory variant", "ICM-42670-P", "TPS63021 fixed3.3V variant", "BQ29700 protection threshold variant", "DMP2035U/NPN/diode pinouts", "XFL4020-152MEC saturation/current characteristics", "R25/R26 pulse-rated shunts", "Crystal CL/ESR/drive/load capacitance", "USB connector hole/slot geometry"],
+  "release_followup": "Merge selected MPNs into authoritative design/BOM/assembly data, preserving generator consistency; confirm stock and component revision at order time. DC-bias/temperature effective capacitance and power/fault margins still require design-specific qualification."
+}

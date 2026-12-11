@@ -7,7 +7,7 @@
 // assets/color-swatches.json; RGB565 conversion is the only display adaptation.
 namespace sand {
 namespace palette {
-constexpr int kCount = 21;
+constexpr int kCount = 24;
 constexpr int kForegroundCount = 5;
 constexpr int kBackgroundCount = 3;
 
@@ -60,9 +60,9 @@ static const Swatch kSwatches[kCount] = {
   {"minecraft", "Minecraft",
    {rgb565(0x719B49), rgb565(0x835637), rgb565(0x858585), rgb565(0x3F76E4), rgb565(0x56D8CB)},
    {rgb565(0x232C1A), rgb565(0x2B2B2B), rgb565(0x152036)}},
-  {"grand-theft-auto", "Grand Theft Auto",
-   {rgb565(0x464650), rgb565(0xE9C333), rgb565(0xB53A37), rgb565(0xB8B4A6), rgb565(0x5E773D)},
-   {rgb565(0x141417), rgb565(0x321514), rgb565(0x1A1F14)}},
+  {"acid-bloom", "Acid Bloom",
+   {rgb565(0xE9FF00), rgb565(0x7CFF00), rgb565(0xFF27B8), rgb565(0xA970FF), rgb565(0xFFF4B8)},
+   {rgb565(0x180625), rgb565(0x301046), rgb565(0x102618)}},
   {"the-legend-of-zelda", "The Legend of Zelda",
    {rgb565(0x328738), rgb565(0xF3CF99), rgb565(0x477BCB), rgb565(0xD94330), rgb565(0xA65D2D)},
    {rgb565(0x132514), rgb565(0x1B273A), rgb565(0x291A10)}},
@@ -87,6 +87,15 @@ static const Swatch kSwatches[kCount] = {
   {"crimson", "Crimson",
    {rgb565(0xF62323), rgb565(0xF84F4F), rgb565(0xF97B7B), rgb565(0xFBA7A7), rgb565(0xFDD8D8)},
    {rgb565(0x100404), rgb565(0x250909), rgb565(0x390E0E)}},
+  {"neon-mirage", "Neon Mirage",
+   {rgb565(0x00F5FF), rgb565(0x4F80FF), rgb565(0xC545FF), rgb565(0xFF3BBE), rgb565(0xE9FCFF)},
+   {rgb565(0x041D29), rgb565(0x120824), rgb565(0x32102E)}},
+  {"molten-candy", "Molten Candy",
+   {rgb565(0xFF4B12), rgb565(0xFF9426), rgb565(0xFFD43B), rgb565(0xF8369F), rgb565(0xA765FF)},
+   {rgb565(0x280A0B), rgb565(0x35132E), rgb565(0x180B33)}},
+  {"alien-lagoon", "Alien Lagoon",
+   {rgb565(0x00F58C), rgb565(0x5BFFD1), rgb565(0x00D5F0), rgb565(0xB09CFF), rgb565(0xFF704F)},
+   {rgb565(0x052219), rgb565(0x0A1830), rgb565(0x251130)}},
 };
 
 inline const Swatch &get(uint8_t index) {

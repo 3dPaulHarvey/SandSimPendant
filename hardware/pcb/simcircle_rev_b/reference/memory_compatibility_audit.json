@@ -1,0 +1,874 @@
+{
+  "schema": 1,
+  "audit": "Read-only Rev B Gravity_Sand firmware memory compatibility review",
+  "created_utc": "2026-12-09T12:13:22.311763+00:00",
+  "hardware_actions": "None: no serial port opened, no device connected or flashed.",
+  "scope": "Memory capacity, compiled placement and allocation policy only; hardware electrical/functional validation is separate.",
+  "conclusion": {
+    "separate_ram_component_required": false,
+    "separate_flash_component_required": false,
+    "memory_source_change_required_for_current_build": false,
+    "reason": "ESP32-S3FH4R2 already contains 4 MiB flash and 2 MiB QSPI PSRAM in its package; the selected profile enables the matching quad-PSRAM allocator and this firmware links successfully.",
+    "runtime_qualification_required": true,
+    "runtime_qualification_reason": "No assembled Rev B execution is claimed. Confirm PSRAM initialization and renderer task creation, then record internal free/minimum/largest-block heap and PSRAM-free telemetry across games, video and long-running display operation.",
+    "static_growth_constraint": "Only the recorded actual static linker margin remains. In-package PSRAM does not automatically move static/global arrays into PSRAM."
+  },
+  "part_memory": {
+    "mpn": "ESP32-S3FH4R2",
+    "internal_sram_bytes": 524288,
+    "rtc_sram_bytes": 16384,
+    "in_package_flash_bytes": 4194304,
+    "in_package_psram_bytes": 2097152,
+    "flash_interface": "Quad SPI (current firmware flash mode DIO)",
+    "psram_interface": "Quad SPI",
+    "memory_supply_volts": 3.3,
+    "note": "Flash is nonvolatile program/storage memory; PSRAM and internal SRAM are working memory. The 512 KiB SRAM capacity is not all available to application data."
+  },
+  "build": {
+    "profile": "esp32:esp32:esp32s3:USBMode=hwcdc,CDCOnBoot=cdc,UploadMode=default,FlashSize=4M,PartitionScheme=default,PSRAM=enabled,FlashMode=dio,CPUFreq=240,LoopCore=1,UploadSpeed=115200",
+    "flags": "compiler.cpp.extra_flags=-DSIMCIRCLE_REV_B=1",
+    "arduino_esp32_version": "3.3.12",
+    "esp_idf_version": "5.5.5",
+    "artifacts": {
+      "Gravity_Sand.ino.elf": {
+        "path": "C:\\Users\\kirkpc\\AppData\\Local\\SimCircle\\build\\RevB\\Gravity_Sand\\Gravity_Sand.ino.elf",
+        "sha256": "a9d4f131755c766089f439895c543cb3ac56b7fd2c038f7e5d33211611f8f7ea",
+        "bytes": 10059284,
+        "snapshot": "tmp/revb_ram_review/final_build_snapshot/Gravity_Sand.ino.elf"
+      },
+      "Gravity_Sand.ino.map": {
+        "path": "C:\\Users\\kirkpc\\AppData\\Local\\SimCircle\\build\\RevB\\Gravity_Sand\\Gravity_Sand.ino.map",
+        "sha256": "ee5a115dadbe172c154d0644ecdee453018d7c03de76a50ceee685f011e5285d",
+        "bytes": 9181821,
+        "snapshot": "tmp/revb_ram_review/final_build_snapshot/Gravity_Sand.ino.map"
+      },
+      "build.options.json": {
+        "path": "C:\\Users\\kirkpc\\AppData\\Local\\SimCircle\\build\\RevB\\Gravity_Sand\\build.options.json",
+        "sha256": "ef27161fd9314a24d84fa1f3517309149ed14f77e9f1b7b41689061583cf8712",
+        "bytes": 1011,
+        "snapshot": "tmp/revb_ram_review/final_build_snapshot/build.options.json"
+      },
+      "sdkconfig": {
+        "path": "C:\\Users\\kirkpc\\AppData\\Local\\SimCircle\\build\\RevB\\Gravity_Sand\\sdkconfig",
+        "sha256": "79f52b47be15e15cab9d54509c8e8411d28f60b8d056753f4b8503bccd7f03c5",
+        "bytes": 144445,
+        "snapshot": "tmp/revb_ram_review/final_build_snapshot/sdkconfig"
+      },
+      "sketch/Gravity_Sand.ino.cpp": {
+        "path": "C:\\Users\\kirkpc\\AppData\\Local\\SimCircle\\build\\RevB\\Gravity_Sand\\sketch\\Gravity_Sand.ino.cpp",
+        "sha256": "c78794a19f90054243992aa4c579d241a115a514dcac60384161b504d8a14da3",
+        "bytes": 118377,
+        "snapshot": "tmp/revb_ram_review/final_build_snapshot/sketch/Gravity_Sand.ino.cpp"
+      },
+      "sketch/PowerHoldStartup.cpp.o": {
+        "path": "C:\\Users\\kirkpc\\AppData\\Local\\SimCircle\\build\\RevB\\Gravity_Sand\\sketch\\PowerHoldStartup.cpp.o",
+        "sha256": "eca8266ae0e5ccc6c60c9a518997259e05abce5e99a70bd42145f9caa3172974",
+        "bytes": 20560,
+        "snapshot": "tmp/revb_ram_review/final_build_snapshot/sketch/PowerHoldStartup.cpp.o"
+      }
+    },
+    "compile_log": {
+      "path": "build\\RevB\\Gravity_Sand\\compile.log",
+      "sha256": "1045dc350ac26e4ec245348615fe635d507d3beb949e2bef5fd04a71d6786620",
+      "bytes": 424
+    },
+    "application_bytes": 1066292,
+    "application_partition_bytes": 1310720,
+    "application_partition_free_bytes": 244428,
+    "note": "The 1,310,720-byte application slot is one partition of the 4 MiB flash, not the full chip capacity. Build artifacts are copied only after a stable before/after hash check."
+  },
+  "compiler_ram_summary": {
+    "static_data_bss_noinit_bytes": 285304,
+    "summary_budget_bytes": 327680,
+    "summary_remaining_bytes": 42376,
+    "interpretation": "Compiler summary arithmetic only. This is neither measured runtime free heap nor the remaining static DRAM linker region."
+  },
+  "actual_static_linker_margin": {
+    "region": "dram0_0_seg",
+    "origin": "0x3fc88000",
+    "length_bytes": 341760,
+    "end_exclusive": "0x3fcdb700",
+    "heap_low_start_and_bss_end": "0x3fcdb078",
+    "remaining_bytes": 1672,
+    "calculation": "0x3fcdb700 - 0x3fcdb078 = 1672 bytes",
+    "dram0_dummy_bytes": 54784,
+    "interpretation": "Remaining space before the static DRAM region limit. IRAM and DRAM share address budget; dram0.dummy reserves the overlapping use. Runtime heap has multiple regions and cannot be inferred by adding this margin to the Arduino summary."
+  },
+  "sections": {
+    ".rtc.text": {
+      "bytes": 0,
+      "address": "0x600fe000"
+    },
+    ".rtc.force_fast": {
+      "bytes": 0,
+      "address": "0x600fe000"
+    },
+    ".rtc_noinit": {
+      "bytes": 0,
+      "address": "0x50000200"
+    },
+    ".rtc.force_slow": {
+      "bytes": 32,
+      "address": "0x50000200"
+    },
+    ".rtc_reserved": {
+      "bytes": 40,
+      "address": "0x600fffd8"
+    },
+    ".iram0.vectors": {
+      "bytes": 1028,
+      "address": "0x40374000"
+    },
+    ".iram0.text": {
+      "bytes": 70111,
+      "address": "0x40374404"
+    },
+    ".dram0.dummy": {
+      "bytes": 54784,
+      "address": "0x3fc88000"
+    },
+    ".dram0.data": {
+      "bytes": 29845,
+      "address": "0x3fc95600"
+    },
+    ".noinit": {
+      "bytes": 3,
+      "address": "0x3fc9ca95"
+    },
+    ".dram0.bss": {
+      "bytes": 255456,
+      "address": "0x3fc9ca98"
+    },
+    ".flash.text": {
+      "bytes": 335944,
+      "address": "0x42000020"
+    },
+    ".flash_rodata_dummy": {
+      "bytes": 393216,
+      "address": "0x3c000020"
+    },
+    ".flash.appdesc": {
+      "bytes": 256,
+      "address": "0x3c060020"
+    },
+    ".flash.rodata": {
+      "bytes": 619104,
+      "address": "0x3c060120"
+    },
+    ".eh_frame": {
+      "bytes": 10004,
+      "address": "0x3c0f7380"
+    },
+    ".ext_ram.dummy": {
+      "bytes": 1048544,
+      "address": "0x3c000020"
+    },
+    ".iram0.text_end": {
+      "bytes": 29,
+      "address": "0x403855e3"
+    },
+    ".iram0.data": {
+      "bytes": 0,
+      "address": "0x40385600"
+    },
+    ".iram0.bss": {
+      "bytes": 0,
+      "address": "0x40385600"
+    },
+    ".dram0.heap_start": {
+      "bytes": 0,
+      "address": "0x3fcdb078"
+    },
+    ".debug_aranges": {
+      "bytes": 47656,
+      "address": "0x00000000"
+    },
+    ".debug_info": {
+      "bytes": 4265471,
+      "address": "0x00000000"
+    },
+    ".debug_abbrev": {
+      "bytes": 381738,
+      "address": "0x00000000"
+    },
+    ".debug_line": {
+      "bytes": 2132878,
+      "address": "0x00000000"
+    },
+    ".debug_frame": {
+      "bytes": 120408,
+      "address": "0x00000000"
+    },
+    ".debug_str": {
+      "bytes": 547504,
+      "address": "0x00000000"
+    },
+    ".debug_loc": {
+      "bytes": 863227,
+      "address": "0x00000000"
+    },
+    ".debug_ranges": {
+      "bytes": 145984,
+      "address": "0x00000000"
+    },
+    ".debug_line_str": {
+      "bytes": 14176,
+      "address": "0x00000000"
+    },
+    ".debug_loclists": {
+      "bytes": 121755,
+      "address": "0x00000000"
+    },
+    ".debug_rnglists": {
+      "bytes": 12320,
+      "address": "0x00000000"
+    },
+    ".comment": {
+      "bytes": 122,
+      "address": "0x00000000"
+    },
+    ".xtensa.info": {
+      "bytes": 56,
+      "address": "0x00000000"
+    },
+    ".xt.prop": {
+      "bytes": 28428,
+      "address": "0x00000000"
+    },
+    ".xt.lit": {
+      "bytes": 704,
+      "address": "0x00000000"
+    }
+  },
+  "largest_internal_objects": [
+    {
+      "name": "fluidRaster",
+      "bytes": 136148,
+      "address": "0x3fc9f808",
+      "nm_type": "B"
+    },
+    {
+      "name": "simulation",
+      "bytes": 52852,
+      "address": "0x3fccbe80",
+      "nm_type": "B"
+    },
+    {
+      "name": "screensaver",
+      "bytes": 14920,
+      "address": "0x3fcc8438",
+      "nm_type": "B"
+    },
+    {
+      "name": "fluidBackground",
+      "bytes": 14764,
+      "address": "0x3fc95614",
+      "nm_type": "D"
+    },
+    {
+      "name": "outgoingFrame",
+      "bytes": 10444,
+      "address": "0x3fcc0be0",
+      "nm_type": "B"
+    },
+    {
+      "name": "spawnCoverage",
+      "bytes": 8164,
+      "address": "0x3fcc35dc",
+      "nm_type": "B"
+    },
+    {
+      "name": "pixelStrip",
+      "bytes": 7680,
+      "address": "0x3fc9da08",
+      "nm_type": "B"
+    },
+    {
+      "name": "arcadeGames",
+      "bytes": 6688,
+      "address": "0x3fcc6a10",
+      "nm_type": "B"
+    },
+    {
+      "name": "port_IntStack",
+      "bytes": 4192,
+      "address": "0x3fc9a0f0",
+      "nm_type": "D"
+    },
+    {
+      "name": "logQueue",
+      "bytes": 3200,
+      "address": "0x3fc9cd1e",
+      "nm_type": "B"
+    },
+    {
+      "name": "sceneSeeds",
+      "bytes": 2880,
+      "address": "0x3fcc5e7c",
+      "nm_type": "B"
+    },
+    {
+      "name": "sceneMorphFrom",
+      "bytes": 1920,
+      "address": "0x3fcc56fc",
+      "nm_type": "B"
+    },
+    {
+      "name": "s_coredump_stack",
+      "bytes": 1892,
+      "address": "0x3fcda264",
+      "nm_type": "b"
+    },
+    {
+      "name": "bus",
+      "bytes": 1064,
+      "address": "0x3fcd8f48",
+      "nm_type": "b"
+    },
+    {
+      "name": "pins",
+      "bytes": 784,
+      "address": "0x3fcd9378",
+      "nm_type": "b"
+    },
+    {
+      "name": "s_reg_dump$0",
+      "bytes": 588,
+      "address": "0x3fcdaa00",
+      "nm_type": "b"
+    },
+    {
+      "name": "pxReadyTasksLists",
+      "bytes": 500,
+      "address": "0x3fcd9d00",
+      "nm_type": "b"
+    },
+    {
+      "name": "__sf",
+      "bytes": 312,
+      "address": "0x3fcdada0",
+      "nm_type": "B"
+    },
+    {
+      "name": "deinit_functions",
+      "bytes": 276,
+      "address": "0x3fcd9688",
+      "nm_type": "b"
+    },
+    {
+      "name": "_on_exit_args_instance",
+      "bytes": 264,
+      "address": "0x3fcdaf6c",
+      "nm_type": "b"
+    }
+  ],
+  "large_flash_mapped_assets_not_ram": [
+    {
+      "name": "sand::rickroll::asset::kPixels",
+      "bytes": 515200,
+      "address": "0x3c06dfb4",
+      "nm_type": "d"
+    }
+  ],
+  "array_details": {
+    "FluidRaster.images_": {
+      "shape": [
+        2,
+        240,
+        240
+      ],
+      "element_bytes": 1,
+      "bytes": 115200,
+      "location": "internal .bss; part of the 136148-byte fluidRaster object"
+    },
+    "pixelStrip": {
+      "shape": [
+        240,
+        4,
+        4
+      ],
+      "element_bytes": 2,
+      "bytes": 7680,
+      "location": "internal .bss"
+    },
+    "ArcadeGames_storage": "The 6688-byte arcadeGames object reuses a union arena for mutually exclusive games. Its placement-new expressions do not allocate additional heap.",
+    "RickrollAsset": "The 515200-byte video pixel table resides in flash.rodata despite a lowercase d from nm; its mapped address, not nm letter alone, establishes its memory location."
+  },
+  "psram_allocator": {
+    "enabled": true,
+    "mode": "quad",
+    "clock_mhz": 80,
+    "CONFIG_SPIRAM_USE_MALLOC": true,
+    "CONFIG_SPIRAM_MALLOC_ALWAYSINTERNAL": 4096,
+    "CONFIG_SPIRAM_MALLOC_RESERVE_INTERNAL": 0,
+    "CONFIG_ARDUINO_ISR_IRAM": false,
+    "CONFIG_SPIRAM_ALLOW_BSS_SEG_EXTERNAL_MEMORY": false,
+    "initialization_path": "The Arduino core calls psramInit in its system initialization hook and psramAddToHeap in initArduino; the latter enables ordinary malloc/new external-memory preference after successful detection.",
+    "allocation_policy": "After successful PSRAM activation, normal malloc/new requests greater than 4096 bytes prefer PSRAM, smaller requests prefer internal RAM; if the preferred class fails, the allocator retries any suitable default memory.",
+    "not_runtime_proof": "This is confirmed compiled configuration and core policy, not a measurement that the physical Rev B PSRAM initialized successfully.",
+    "ext_ram_dummy": "The ELF .ext_ram.dummy section reserves mapped address space. It is not a 1 MiB application PSRAM allocation and does not show that large global arrays moved to PSRAM."
+  },
+  "renderer_allocations": {
+    "RenderFrame_size_bytes": 10444,
+    "outgoingFrame": {
+      "count": 1,
+      "bytes": 10444,
+      "placement": "static internal .bss"
+    },
+    "drawingFrame": {
+      "count": 1,
+      "bytes": 10444,
+      "placement": "ordinary nothrow new in beginRenderer after Arduino initialization; PSRAM-preferred on a successfully initialized FH4R2, with internal fallback"
+    },
+    "renderQueue": {
+      "capacity_frames": 1,
+      "payload_bytes": 10444,
+      "queue_control_bytes": 92,
+      "allocation_request_bytes": 10536,
+      "placement": "internal 8-bit heap via xQueueCreate -> pvPortMalloc; heap bookkeeping/alignment additional"
+    },
+    "fluidLCD_task": {
+      "stack_request_bytes": 8192,
+      "TCB_request_bytes": 352,
+      "placement": "internal 8-bit heap via ordinary xTaskCreatePinnedToCore; heap bookkeeping/alignment additional"
+    },
+    "arduino_loop_stack_bytes": 8192,
+    "CONFIG_FREERTOS_TASK_CREATE_ALLOW_EXT_MEM": "Allows explicit external stack mechanisms but does not redirect ordinary xTaskCreatePinnedToCore or xQueueCreate allocations.",
+    "rimMask": {
+      "bitmap_bytes": 7200,
+      "placement": "GFXcanvas1 global constructor allocates the 240x240 one-bit bitmap before initArduino adds PSRAM to the generic heap; internal heap allocation"
+    },
+    "allocation_failure_behavior": "If drawingFrame, queue or LCD task allocation fails, beginRenderer logs the failure and uses single-task rendering; failed queue/task setup releases its queue and drawingFrame.",
+    "steady_state": "The normal simulation/render loop uses existing snapshots, buffers and the one-element queue rather than allocating a RenderFrame each frame.",
+    "comment_note": "The source comment describing drawingFrame as internal-heap storage is not accurate for the Rev B generic allocator policy; no functional change is required.",
+    "compiled_policy_evidence": {
+      "pvPortMalloc": {
+        "path": "tmp\\revb_ram_review\\final_build_snapshot\\pvPortMalloc.txt",
+        "sha256": "60e51d5d16b9893239610edf37d4cd72e7eb05b37070d3e21b07898bbcfe46f5",
+        "bytes": 583
+      },
+      "xQueueGenericCreate": {
+        "path": "tmp\\revb_ram_review\\final_build_snapshot\\xQueueGenericCreate.txt",
+        "sha256": "760f07048c7129dbed25cf375d51d95a3cfe5f4c9f32613c76cde3af6658d733",
+        "bytes": 1971
+      },
+      "xTaskCreatePinnedToCore": {
+        "path": "tmp\\revb_ram_review\\final_build_snapshot\\xTaskCreatePinnedToCore.txt",
+        "sha256": "9fd4c6670b171b0205f39c9bc313eca8c18b7b1435888333e17770f2da1cbbb5",
+        "bytes": 3114
+      }
+    }
+  },
+  "runtime_telemetry": {
+    "existing_format": "MEMORY free=%lu min=%lu largest=%lu psram=%lu",
+    "source": "Gravity_Sand/Gravity_Sand.ino:2191",
+    "free": "ESP.getFreeHeap(): MALLOC_CAP_INTERNAL free size",
+    "min": "ESP.getMinFreeHeap(): minimum MALLOC_CAP_INTERNAL free size since boot",
+    "largest": "ESP.getMaxAllocHeap(): largest MALLOC_CAP_INTERNAL free block",
+    "psram": "ESP.getFreePsram(): free MALLOC_CAP_SPIRAM if psramFound, otherwise zero",
+    "renderer_success_log": "Cores: input/physics=%d LCD=%d; latest-frame mailbox, no WiFi/Bluetooth.",
+    "limits": "Existing telemetry measures free PSRAM, not total detected size or individual allocation residency. Actual Rev B headroom and long-run minimum have not been measured."
+  },
+  "historical_original_device_evidence": {
+    "applicability": "Earlier original-board firmware, documented 2026-11-30, PSRAM disabled. This is not a Rev B run or a guarantee of current firmware headroom.",
+    "files": [
+      {
+        "path": "Gravity_Sand/README.md",
+        "sha256": "07e9d04feb17331a8a9e581851437fc9dc01ae9ee77bf2b5b5dc427904d576ec",
+        "bytes": 159367
+      },
+      {
+        "path": "build/one-hit-device/startup.log",
+        "sha256": "509eb9a7a39a3f2436fc29f9175236de6775dabf8a9316a977cb4a40911a7df7",
+        "bytes": 5082
+      },
+      {
+        "path": "build/one-hit-device/device-check.log",
+        "sha256": "c0e5b40f6b45f541781b4efdc5c02808ef78f1c70278bef320be25b978105330",
+        "bytes": 17632
+      },
+      {
+        "path": "build/one-hit-device/device-check-summary.json",
+        "sha256": "6bcdd38744ebbc1b378977d6aff96091cd86588ac6b09ae98c0b0a5e2e5273ab",
+        "bytes": 38581
+      }
+    ],
+    "recorded_static_bytes": 284152,
+    "recorded_static_linker_margin_bytes": 4104,
+    "free_internal_heap_bytes": {
+      "samples": 11,
+      "minimum": 44220.0,
+      "maximum": 44220.0,
+      "average": 44220.0
+    },
+    "minimum_internal_heap_bytes": {
+      "samples": 11,
+      "minimum": 44220.0,
+      "maximum": 44220.0,
+      "average": 44220.0
+    },
+    "largest_internal_free_block_bytes": {
+      "samples": 11,
+      "minimum": 22516.0,
+      "maximum": 22516.0,
+      "average": 22516.0
+    },
+    "enabled_psram_free_bytes": 0
+  },
+  "source_snapshot": {
+    "manifest_sha256": "e8a5973abcd0f787ce400ed978f217212cbcedecc2a233757fae47029c6444ba",
+    "manifest_encoding": "SHA256 of UTF-8 json.dumps(entries,sort_keys=True,separators=(comma,colon))",
+    "files": [
+      {
+        "path": "Gravity_Sand/ArcadeGames.h",
+        "sha256": "64518ac9cdb11506fa6cfc13007f5581455814ad5ddd3710d373e0497afb58d0",
+        "bytes": 8883
+      },
+      {
+        "path": "Gravity_Sand/ArcadeMotionInput.h",
+        "sha256": "d91f8df8dd90cb7fd148346b7543db709c6a5d3cad87eccc46b18e766bb93213",
+        "bytes": 2439
+      },
+      {
+        "path": "Gravity_Sand/AsteroidsFrame.h",
+        "sha256": "9da1051b169aee3362e8184a32ac4cbbda47bfda27130893cebcfe97ef04137e",
+        "bytes": 2143
+      },
+      {
+        "path": "Gravity_Sand/AsteroidsGame.h",
+        "sha256": "e74da471b27b9cebdf1683ca7e1c6c5563de30deb73aeb28974a7837cadddfda",
+        "bytes": 30430
+      },
+      {
+        "path": "Gravity_Sand/AsteroidsModePolicy.h",
+        "sha256": "4788179f15f24a3aee0d5dc322852d315b41cee05213705834757c00f1f5c632",
+        "bytes": 1123
+      },
+      {
+        "path": "Gravity_Sand/AsteroidsRenderer.h",
+        "sha256": "5329051512ba4559dbe2fd2ce63ddaa7db6816e7c1e56fb9babc135cc78f3fa3",
+        "bytes": 15444
+      },
+      {
+        "path": "Gravity_Sand/AsteroidsStructures.h",
+        "sha256": "2acaf29213206224b38ad32eaea633c0cc81b9b46f25c25eeff73b146c9a6799",
+        "bytes": 5461
+      },
+      {
+        "path": "Gravity_Sand/BulletHellFrame.h",
+        "sha256": "da0d66c8248e119017a4e23b66fca014343e481abb14ef8e092bbd6d927ae473",
+        "bytes": 3080
+      },
+      {
+        "path": "Gravity_Sand/BulletHellGame.h",
+        "sha256": "0207ed1450a461f969236c128e4f4e7622c232f5b860c1a434a2b6e7ab6e3164",
+        "bytes": 25477
+      },
+      {
+        "path": "Gravity_Sand/BulletHellRenderer.h",
+        "sha256": "58ac655895b81a4283fcb27bf88675488f6d0fda1de7a6bb1e617dbed7e1b725",
+        "bytes": 9177
+      },
+      {
+        "path": "Gravity_Sand/DirtyRenderer.h",
+        "sha256": "d3ccccf11605147c08a49fed2a06d40c924b7e24c4a30c9e034f782f0898f261",
+        "bytes": 3921
+      },
+      {
+        "path": "Gravity_Sand/FluidBackground.h",
+        "sha256": "4f75deb8621ce4972bc1e791c7abe64f5cb79314aa645173b9de713ffa6b4031",
+        "bytes": 12838
+      },
+      {
+        "path": "Gravity_Sand/FluidCluster.h",
+        "sha256": "73fd011dc3033ba5fbebc7e786f3c920f3f795462fdcfb187ef98048700522bf",
+        "bytes": 3254
+      },
+      {
+        "path": "Gravity_Sand/FluidCoverage.h",
+        "sha256": "0aababfe116e472fa40b40d4c24d1dc3fe9b9628405c7ffa9e6d52a0b6edf34d",
+        "bytes": 6209
+      },
+      {
+        "path": "Gravity_Sand/FluidImpact.h",
+        "sha256": "dbdaab4d617edcd03043c3b25e091b4845944d5e11bdf143ff3201d1c520dba9",
+        "bytes": 2898
+      },
+      {
+        "path": "Gravity_Sand/FluidMorph.h",
+        "sha256": "375b39b2ea3072e808d7d84f5e81d82a7c451a26b9d92e9159aa231d965d06e1",
+        "bytes": 8017
+      },
+      {
+        "path": "Gravity_Sand/FluidMorphControl.h",
+        "sha256": "4d3410518b0d44bc2601e296fb0f389a1cc9d15936c2bef7ecfda3397a65c2ee",
+        "bytes": 2760
+      },
+      {
+        "path": "Gravity_Sand/FluidPalettes.h",
+        "sha256": "3e9ba119401b16398df53f33d59eb9bbf57eedf2cafb2222261372c531068318",
+        "bytes": 5661
+      },
+      {
+        "path": "Gravity_Sand/FluidPopulation.h",
+        "sha256": "be5e655a607b174b73277e2f33c23cc3692e780c7a942c62486f375c62540d34",
+        "bytes": 5935
+      },
+      {
+        "path": "Gravity_Sand/FluidRenderer.h",
+        "sha256": "7c379ba7473829a18683b7f313d6f0a4a759cd5b6781b8f24da8b3c58a941812",
+        "bytes": 42727
+      },
+      {
+        "path": "Gravity_Sand/FluidShapes.h",
+        "sha256": "dd586e851fad5922a285cb9575929e8389d85f98623fed1fb77684f5291a092b",
+        "bytes": 1703
+      },
+      {
+        "path": "Gravity_Sand/FluidVariation.h",
+        "sha256": "aadc65d99435c784e29534b21e3bff4b803574dfb5b0ba1616ceb14dbb7cad86",
+        "bytes": 7699
+      },
+      {
+        "path": "Gravity_Sand/GameButtonActions.h",
+        "sha256": "c8e9feb569d9e0860ffc0499956728324c1840ca6b4be20aa30f26ad06a0821b",
+        "bytes": 2017
+      },
+      {
+        "path": "Gravity_Sand/Gravity_Sand.ino",
+        "sha256": "18021218e942fad3ce8cb82c5b971bcbf1f36fe48784144fd28a24f8e9958eee",
+        "bytes": 113999
+      },
+      {
+        "path": "Gravity_Sand/LcdWindowWriter.h",
+        "sha256": "895013fa697ba88f541863442858146679da40235989e423123f4ba7aab6fe8c",
+        "bytes": 2562
+      },
+      {
+        "path": "Gravity_Sand/PowerHoldStartup.cpp",
+        "sha256": "078b371c82d394cd44ac4b5e8b796f67729efdcb1b085020c2c04ea12643d255",
+        "bytes": 45
+      },
+      {
+        "path": "Gravity_Sand/PowerHoldStartup.h",
+        "sha256": "fc17493cd02f6b5f93855f7634bbb05a3abdf819c04ac5886d6bbda34d4e728e",
+        "bytes": 55
+      },
+      {
+        "path": "Gravity_Sand/RickrollAsset.h",
+        "sha256": "73cb64b71883e450c59d9a4d8cf0104ffd6b0cc4e5a2facca734bc8425cedc82",
+        "bytes": 3135695
+      },
+      {
+        "path": "Gravity_Sand/RickrollControl.h",
+        "sha256": "cfe6d4509672f8cb60c97e18157f18f7355d006928ba3f9c6327e83dbc83ddd0",
+        "bytes": 1656
+      },
+      {
+        "path": "Gravity_Sand/RickrollOrientation.h",
+        "sha256": "c8687084af4a5f99f04d145c04eff160993b7ec0b4294b502522c816f20380e3",
+        "bytes": 2508
+      },
+      {
+        "path": "Gravity_Sand/RickrollVideo.h",
+        "sha256": "0021e52cdfdd6984329dad7e44a15b27b1f4a325f1a6860d3115327e73e56bd6",
+        "bytes": 6657
+      },
+      {
+        "path": "Gravity_Sand/SandConfig.h",
+        "sha256": "186ef2474861ddb7ab50c6cbfb13384ebfcb754c76a16456ff85c4495cab2e30",
+        "bytes": 8448
+      },
+      {
+        "path": "Gravity_Sand/SandSimulation.h",
+        "sha256": "460108fc8c36f325cf1e305dcf7ad3d0c3a470772885746ab087ac2d64bba01a",
+        "bytes": 34166
+      },
+      {
+        "path": "Gravity_Sand/Screensaver.h",
+        "sha256": "0dbdcd4d36bd4b10a9a039102929b21cdc316f3653643eda51bded6904c2dbd0",
+        "bytes": 27983
+      },
+      {
+        "path": "Gravity_Sand/ScreensaverFish.h",
+        "sha256": "a72b1ded6331a283ccc6bce343e3118ecc8782e4b7b6dd66b0c229fb7a97b1d2",
+        "bytes": 36959
+      },
+      {
+        "path": "Gravity_Sand/ScreensaverGeometry.h",
+        "sha256": "25bd8973db6e3ec5bcead68a502c1c2650af99c8287988ecf65c02f0983ad244",
+        "bytes": 7077
+      },
+      {
+        "path": "Gravity_Sand/ScreensaverOptics.h",
+        "sha256": "c6e36b7d903d665a74ca30da1fc0e899565803fbe616a9dc64c5a5e608c61ff3",
+        "bytes": 21142
+      },
+      {
+        "path": "Gravity_Sand/ScreensaverPowerTimer.h",
+        "sha256": "165eb2e38f6cdec945c8b091911443f0c35522eeb7858573a9520b4bed4419b9",
+        "bytes": 1694
+      },
+      {
+        "path": "Gravity_Sand/ScreensaverVisualizers.h",
+        "sha256": "327b2697f007eb8a3016b310ad7360d51e54a109b182b518f83675b5b768838f",
+        "bytes": 25380
+      },
+      {
+        "path": "Gravity_Sand/TetrisFrame.h",
+        "sha256": "26b543ffafc985dd7162dbd45e6021b077e3e123cdcd28d6e98ed6a1374af795",
+        "bytes": 1086
+      },
+      {
+        "path": "Gravity_Sand/TetrisGame.h",
+        "sha256": "d9e63719548d37216b484939cb187f696a31899c83acc0f790bcbb56fb0c0ad9",
+        "bytes": 9723
+      },
+      {
+        "path": "Gravity_Sand/TetrisRenderer.h",
+        "sha256": "8ab3a6270e7e654411b8989df1ca0355be541dc7f559422d9ad936f05fbf61b7",
+        "bytes": 2363
+      },
+      {
+        "path": "shared/BoardConfig.h",
+        "sha256": "cafd90ad8b77a5b860d9f964c3f9c9adc2fefa5e149a555acf69d9092b785c72",
+        "bytes": 3984
+      },
+      {
+        "path": "shared/BoardMotion.h",
+        "sha256": "fa59fcff2aa7869c41e8b3c19cb584487be83cf0e9f123699b2ec4e14c60f037",
+        "bytes": 1146
+      },
+      {
+        "path": "shared/ButtonInput.h",
+        "sha256": "ed94b1a936160fcbd41c4a257f8d333132017027f86b19a04ee8f3a011dfdd47",
+        "bytes": 1617
+      },
+      {
+        "path": "shared/ICM42670Motion.h",
+        "sha256": "e9f10e1e20bd6362cde23e0cba0134ec07c27f74be65c0071dfd399d877bc645",
+        "bytes": 4824
+      },
+      {
+        "path": "shared/LatchController.h",
+        "sha256": "fd4a3148d287c0e38ea7be2ecb309850880eda48bd84255a2bc7b2895e2577e2",
+        "bytes": 2660
+      },
+      {
+        "path": "shared/MotionCalibration.h",
+        "sha256": "852304b633ae063ea14347bc0cbf51d51eef5b68acdf020c2353ea689ffe92f8",
+        "bytes": 8390
+      },
+      {
+        "path": "shared/MotionHealth.h",
+        "sha256": "3844d344c35462fb485908dbba245a1f9d1de3aa22654603a6884c0494a43b52",
+        "bytes": 1432
+      },
+      {
+        "path": "shared/MotionPipeline.h",
+        "sha256": "d28180a16e243243d87387bcc9177ccc18b4bb537dcc848d0cc9a3c849e522d3",
+        "bytes": 14094
+      },
+      {
+        "path": "shared/MPU6050Motion.h",
+        "sha256": "8dc8bdcfda779478b863c53b10bc02392b5609be35505eaba0824737a1918585",
+        "bytes": 2626
+      },
+      {
+        "path": "shared/PendantButtons.h",
+        "sha256": "bb83bc6e66c0c2d45f1541569f06ca2ab247b115a13a34cec21aa978a391c2da",
+        "bytes": 1333
+      },
+      {
+        "path": "shared/PowerHoldStartup.h",
+        "sha256": "ee0e20630fafa30c73bd9ff5bb3f728bb6e96a327f12a57d55058ef1f276a252",
+        "bytes": 316
+      },
+      {
+        "path": "shared/PowerHoldStartupImpl.h",
+        "sha256": "ab3c75443a09320ef2759f5947dd6dca7100a54fc1405208e569391290c88f4a",
+        "bytes": 3633
+      },
+      {
+        "path": "shared/RestDetector.h",
+        "sha256": "cebb4828d05a75433971b07845e5a615c426225f6a2d3ff7ff7020fd96b241ff",
+        "bytes": 3485
+      },
+      {
+        "path": "shared/RevBPower.h",
+        "sha256": "9e0626b49337e7aeca552931a28b2c2b38ff8b93b5c7e7cd247fd150c7f919f9",
+        "bytes": 1399
+      },
+      {
+        "path": "shared/ShakeInput.h",
+        "sha256": "fe27f858179ceb1ba44c1c0e0944fe7a998593f5a9c9b799ce49e912b93004df",
+        "bytes": 6524
+      },
+      {
+        "path": "shared/TiltColorWheel.h",
+        "sha256": "827e4937a34e09d3de65f4ba2b0dfb267149d4f4579765001e8a828cc6ded245",
+        "bytes": 4652
+      },
+      {
+        "path": "shared/TiltRgbLed.h",
+        "sha256": "050435b4b0324999bd6f2e2cea5bee498526df89c8932713e7e10770963e0ae9",
+        "bytes": 2316
+      },
+      {
+        "path": "build-revb-firmware.ps1",
+        "sha256": "e62e66ca0d44cff2300439e857d774c0152680ef91f222d0d860aec5848c9479",
+        "bytes": 1472
+      }
+    ]
+  },
+  "installed_dependency_source_evidence": [
+    {
+      "path": "C:\\Users\\kirkpc\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.12\\cores\\esp32\\esp32-hal-psram.c",
+      "sha256": "2f47f8b635de8ffb64d160576a2705b063235fb9f54e01b98e8d2bf3f48352bd",
+      "bytes": 4131
+    },
+    {
+      "path": "C:\\Users\\kirkpc\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.12\\cores\\esp32\\esp32-hal-misc.c",
+      "sha256": "04ce322c477123980e396c12a981f412dbf402190136aad0c9a6acc1b25ce4d6",
+      "bytes": 14823
+    },
+    {
+      "path": "C:\\Users\\kirkpc\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.12\\cores\\esp32\\Esp.cpp",
+      "sha256": "6f311780b59e88e384831c925fd6302d4dfd9f46bf56d415b1715dbae904d947",
+      "bytes": 17114
+    },
+    {
+      "path": "C:\\Users\\kirkpc\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32s3-libs\\3.3.12\\include\\esp_common\\include\\esp_idf_version.h",
+      "sha256": "374e0785047d9f656362eb4c750d936439dd871dbb38261570400dc9b3ad57c9",
+      "bytes": 1520
+    },
+    {
+      "path": "C:\\Users\\kirkpc\\Documents\\Arduino\\libraries\\Adafruit_GFX_Library\\src\\Adafruit_GFX.cpp",
+      "sha256": "1b86824a598a1cd4e19b9d4deddaa5f623b6141af3003c59e5472656020a74ee",
+      "bytes": 115214
+    }
+  ],
+  "primary_sources": [
+    {
+      "url": "https://documentation.espressif.com/esp32-s3_datasheet_en.pdf",
+      "version": "2.2",
+      "relevance": "Table 1-1 FH4R2 in-package memory; CPU/memory SRAM capacities"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/espressif/esp-idf/v5.5.5/components/heap/heap_caps.c",
+      "relevance": "heap_caps_malloc_default preferred region and fallback"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/espressif/esp-idf/v5.5.5/components/freertos/heap_idf.c",
+      "relevance": "pvPortMalloc always INTERNAL|8BIT; external stack validation is separate"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/espressif/esp-idf/v5.5.5/components/freertos/FreeRTOS-Kernel/queue.c",
+      "relevance": "queue payload and control structure allocate together through pvPortMalloc"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/espressif/esp-idf/v5.5.5/components/freertos/esp_additions/idf_additions.c",
+      "relevance": "ordinary and explicit-capability FreeRTOS task allocation paths"
+    }
+  ]
+}

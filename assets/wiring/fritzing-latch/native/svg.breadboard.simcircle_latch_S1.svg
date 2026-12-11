@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="0.577777778in" height="0.488888889in" viewBox="0 0 52 44">
+  <g id="breadboard">
+    <g id="source_breadboard">
+      <rect x="0" y="0" width="52" height="34" rx="4" fill="#c7ced4" stroke="#72808b" stroke-width="0.7" />
+      <circle cx="26" cy="17" r="11" fill="#303945" stroke="#111827" stroke-width="1" />
+      <line x1="10" y1="34" x2="10" y2="44" stroke="#89959e" stroke-width="1.2" />
+      <line x1="46" y1="34" x2="46" y2="44" stroke="#89959e" stroke-width="1.2" />
+      <circle id="connector_A" cx="10" cy="44" r="1.6" fill="#c2c8ca" stroke="#7c8a93" stroke-width="0.35" />
+      <circle cx="10" cy="44" r="0.65" fill="#46515b" />
+      <rect id="terminal_A" x="9.9" y="43.9" width="0.2" height="0.2" fill="none" />
+      <circle id="connector_B" cx="46" cy="44" r="1.6" fill="#c2c8ca" stroke="#7c8a93" stroke-width="0.35" />
+      <circle cx="46" cy="44" r="0.65" fill="#46515b" />
+      <rect id="terminal_B" x="45.9" y="43.9" width="0.2" height="0.2" fill="none" />
+    </g>
+  </g>
+</svg>

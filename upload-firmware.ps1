@@ -1,5 +1,5 @@
 param(
-    [ValidateSet('MPU_Visualizer', 'Gravity_Sand', 'ESP32S3_Diagnostics')]
+    [ValidateSet('MPU_Visualizer', 'Gravity_Sand', 'ESP32S3_Diagnostics', 'Battery_Blink', 'Soft_Latch_Test', 'Latch_Bringup')]
     [string]$Sketch = 'MPU_Visualizer',
     [string]$Port = '',
     [switch]$BuildOnly
@@ -79,11 +79,54 @@ foreach ($binary in @($bootloader, $partitions, $bootApp, $application)) {
     if (-not (Test-Path -LiteralPath $binary)) { throw "Missing compiled binary: $binary" }
 }
 
-# Watchdog reset re-samples boot straps after a manual BOOT+RESET upload.
-# These offsets match the selected ESP32-S3 default 4MB partition configuration.
-& $esptool --chip esp32s3 --port $Port --baud 115200 --after watchdog-reset write-flash `
-    --flash-mode dio --flash-freq 80m --flash-size 4MB `
-    0x0 $bootloader 0x8000 $partitions 0xe000 $bootApp 0x10000 $application |
+# The core's v5 tool supplies the supported S3 watchdog reset. Check this before
+# writing, so an older installation cannot leave us without the reset operation.
+$versionText = (& $esptool version | Out-String)
+if ($LASTEXITCODE -ne 0 -or $versionText -notmatch '(?m)^\s*(\d+\.\d+\.\d+)\s*$') {
+    throw 'Could not determine the installed ESP32 uploader version; no flash was written.'
+}
+$resetToolVersion = [version]$Matches[1]
+if ($resetToolVersion.Major -lt 5) {
+    throw "This ESP32-S3 reset sequence requires the board core's esptool v5 or later; no flash was written."
+}
+
+# On this board, the v5.3.1 compressed transfer left the old application intact.
+# Installed v4.5.1 with uncompressed transfer passed both hashes and an independent
+# readback. Prefer that compatibility path; keep v5 uncompressed as the fallback.
+$toolVersionsDirectory = Split-Path -Parent (Split-Path -Parent $esptool)
+$compatibilityTool = Join-Path $toolVersionsDirectory '4.5.1\esptool.exe'
+$writeTool = $esptool
+$flashArguments = @('--chip', 'esp32s3', '--port', $Port, '--baud', '115200')
+if (Test-Path -LiteralPath $compatibilityTool) {
+    $writeTool = $compatibilityTool
+    $flashArguments += @('--after', 'no_reset', 'write_flash', '--no-compress',
+        '--flash_mode', 'dio', '--flash_freq', '80m', '--flash_size', '4MB')
+    Write-Host 'Writing with installed esptool v4.5.1, uncompressed transfer.'
+} else {
+    $flashArguments += @('--after', 'no-reset', 'write-flash', '--no-compress',
+        '--flash-mode', 'dio', '--flash-freq', '80m', '--flash-size', '4MB')
+    Write-Host "Writing with installed esptool $resetToolVersion, uncompressed transfer."
+}
+# These offsets match the ESP32-S3 default 4MB partition configuration.
+$flashArguments += @('0x0', $bootloader, '0x8000', $partitions,
+    '0xe000', $bootApp, '0x10000', $application)
+& $writeTool @flashArguments |
     Tee-Object -FilePath (Join-Path $logDirectory 'upload.log')
-if ($LASTEXITCODE -ne 0) { throw "Upload failed (exit $LASTEXITCODE). Close Serial Monitor; check USB and BOOT/RESET." }
-Write-Host "$Sketch uploaded to $Port. Serial telemetry: 115200 baud."
+if ($LASTEXITCODE -ne 0) {
+    throw "Flash write/verification failed (exit $LASTEXITCODE); startup reset was not attempted. See build/$Sketch/upload.log."
+}
+Write-Host 'Flash write verified. Clearing forced download mode and requesting a system reset.'
+
+# ESP32-S3 rtc_cntl_reg.h defines OPTION1 at RTCCNTL_BASE (0x60008000) +
+# 0x12C, with FORCE_DOWNLOAD_BOOT at bit 0. This masked clear is the same one
+# used by esptool v5.3.1 ESP32S3ROM.hard_reset(); watchdog_reset() alone omits it.
+# Keep the clear and watchdog reset in one ROM-only connection, so reconnecting
+# cannot force download mode again between the two. No flash or eFuses change.
+# Source: https://github.com/espressif/esptool/blob/v5.3.1/esptool/targets/esp32s3.py
+& $esptool --chip esp32s3 --port $Port --baud 115200 --no-stub `
+    --after watchdog-reset write-mem 0x6000812C 0 0x1 |
+    Tee-Object -FilePath (Join-Path $logDirectory 'reset.log')
+if ($LASTEXITCODE -ne 0) {
+    throw "Flash write verified, but startup reset failed (exit $LASTEXITCODE). See build/$Sketch/reset.log; firmware startup is not confirmed."
+}
+Write-Host "$Sketch flash verified on $Port; reset command completed. Confirm startup using serial telemetry at 115200 baud."

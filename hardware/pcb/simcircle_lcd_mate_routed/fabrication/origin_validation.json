@@ -1,0 +1,451 @@
+{
+  "status": "PASS",
+  "coordinate_precision_mm": 1e-06,
+  "layers": [
+    {
+      "layer": "F_Cu",
+      "matched_plated_land_centers": [
+        {
+          "pad": "J6.1",
+          "position_mm": [
+            8.23,
+            -31.4
+          ]
+        },
+        {
+          "pad": "J6.2",
+          "position_mm": [
+            10.77,
+            -31.4
+          ]
+        },
+        {
+          "pad": "J2.A1",
+          "position_mm": [
+            15.525,
+            -6.16
+          ]
+        },
+        {
+          "pad": "J2.A4",
+          "position_mm": [
+            16.375,
+            -6.16
+          ]
+        },
+        {
+          "pad": "J2.A5",
+          "position_mm": [
+            17.225,
+            -6.16
+          ]
+        },
+        {
+          "pad": "J2.A6",
+          "position_mm": [
+            18.075,
+            -6.16
+          ]
+        },
+        {
+          "pad": "J2.A7",
+          "position_mm": [
+            18.925,
+            -6.16
+          ]
+        },
+        {
+          "pad": "J2.A8",
+          "position_mm": [
+            19.775,
+            -6.16
+          ]
+        },
+        {
+          "pad": "J2.A9",
+          "position_mm": [
+            20.625,
+            -6.16
+          ]
+        },
+        {
+          "pad": "J2.A12",
+          "position_mm": [
+            21.475,
+            -6.16
+          ]
+        },
+        {
+          "pad": "J2.B1",
+          "position_mm": [
+            21.475,
+            -4.81
+          ]
+        },
+        {
+          "pad": "J2.B4",
+          "position_mm": [
+            20.625,
+            -4.81
+          ]
+        },
+        {
+          "pad": "J2.B5",
+          "position_mm": [
+            19.775,
+            -4.81
+          ]
+        },
+        {
+          "pad": "J2.B6",
+          "position_mm": [
+            18.925,
+            -4.81
+          ]
+        },
+        {
+          "pad": "J2.B7",
+          "position_mm": [
+            18.075,
+            -4.81
+          ]
+        },
+        {
+          "pad": "J2.B8",
+          "position_mm": [
+            17.225,
+            -4.81
+          ]
+        },
+        {
+          "pad": "J2.B9",
+          "position_mm": [
+            16.375,
+            -4.81
+          ]
+        },
+        {
+          "pad": "J2.B12",
+          "position_mm": [
+            15.525,
+            -4.81
+          ]
+        },
+        {
+          "pad": "J1.1",
+          "position_mm": [
+            27.56,
+            -23.9
+          ]
+        },
+        {
+          "pad": "J1.2",
+          "position_mm": [
+            30.1,
+            -23.9
+          ]
+        },
+        {
+          "pad": "J7.1",
+          "position_mm": [
+            8.73,
+            -34.6
+          ]
+        },
+        {
+          "pad": "J7.2",
+          "position_mm": [
+            11.27,
+            -34.6
+          ]
+        },
+        {
+          "pad": "J3.1",
+          "position_mm": [
+            10.88,
+            -43.25
+          ]
+        },
+        {
+          "pad": "J3.2",
+          "position_mm": [
+            13.42,
+            -43.25
+          ]
+        },
+        {
+          "pad": "J3.3",
+          "position_mm": [
+            15.96,
+            -43.25
+          ]
+        },
+        {
+          "pad": "J3.4",
+          "position_mm": [
+            18.5,
+            -43.25
+          ]
+        },
+        {
+          "pad": "J3.5",
+          "position_mm": [
+            21.04,
+            -43.25
+          ]
+        },
+        {
+          "pad": "J3.6",
+          "position_mm": [
+            23.58,
+            -43.25
+          ]
+        },
+        {
+          "pad": "J3.7",
+          "position_mm": [
+            26.12,
+            -43.25
+          ]
+        },
+        {
+          "pad": "J5.1",
+          "position_mm": [
+            8.23,
+            -28.2
+          ]
+        },
+        {
+          "pad": "J5.2",
+          "position_mm": [
+            10.77,
+            -28.2
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "B_Cu",
+      "matched_plated_land_centers": [
+        {
+          "pad": "J6.1",
+          "position_mm": [
+            8.23,
+            -31.4
+          ]
+        },
+        {
+          "pad": "J6.2",
+          "position_mm": [
+            10.77,
+            -31.4
+          ]
+        },
+        {
+          "pad": "J2.A1",
+          "position_mm": [
+            15.525,
+            -6.16
+          ]
+        },
+        {
+          "pad": "J2.A4",
+          "position_mm": [
+            16.375,
+            -6.16
+          ]
+        },
+        {
+          "pad": "J2.A5",
+          "position_mm": [
+            17.225,
+            -6.16
+          ]
+        },
+        {
+          "pad": "J2.A6",
+          "position_mm": [
+            18.075,
+            -6.16
+          ]
+        },
+        {
+          "pad": "J2.A7",
+          "position_mm": [
+            18.925,
+            -6.16
+          ]
+        },
+        {
+          "pad": "J2.A8",
+          "position_mm": [
+            19.775,
+            -6.16
+          ]
+        },
+        {
+          "pad": "J2.A9",
+          "position_mm": [
+            20.625,
+            -6.16
+          ]
+        },
+        {
+          "pad": "J2.A12",
+          "position_mm": [
+            21.475,
+            -6.16
+          ]
+        },
+        {
+          "pad": "J2.B1",
+          "position_mm": [
+            21.475,
+            -4.81
+          ]
+        },
+        {
+          "pad": "J2.B4",
+          "position_mm": [
+            20.625,
+            -4.81
+          ]
+        },
+        {
+          "pad": "J2.B5",
+          "position_mm": [
+            19.775,
+            -4.81
+          ]
+        },
+        {
+          "pad": "J2.B6",
+          "position_mm": [
+            18.925,
+            -4.81
+          ]
+        },
+        {
+          "pad": "J2.B7",
+          "position_mm": [
+            18.075,
+            -4.81
+          ]
+        },
+        {
+          "pad": "J2.B8",
+          "position_mm": [
+            17.225,
+            -4.81
+          ]
+        },
+        {
+          "pad": "J2.B9",
+          "position_mm": [
+            16.375,
+            -4.81
+          ]
+        },
+        {
+          "pad": "J2.B12",
+          "position_mm": [
+            15.525,
+            -4.81
+          ]
+        },
+        {
+          "pad": "J1.1",
+          "position_mm": [
+            27.56,
+            -23.9
+          ]
+        },
+        {
+          "pad": "J1.2",
+          "position_mm": [
+            30.1,
+            -23.9
+          ]
+        },
+        {
+          "pad": "J7.1",
+          "position_mm": [
+            8.73,
+            -34.6
+          ]
+        },
+        {
+          "pad": "J7.2",
+          "position_mm": [
+            11.27,
+            -34.6
+          ]
+        },
+        {
+          "pad": "J3.1",
+          "position_mm": [
+            10.88,
+            -43.25
+          ]
+        },
+        {
+          "pad": "J3.2",
+          "position_mm": [
+            13.42,
+            -43.25
+          ]
+        },
+        {
+          "pad": "J3.3",
+          "position_mm": [
+            15.96,
+            -43.25
+          ]
+        },
+        {
+          "pad": "J3.4",
+          "position_mm": [
+            18.5,
+            -43.25
+          ]
+        },
+        {
+          "pad": "J3.5",
+          "position_mm": [
+            21.04,
+            -43.25
+          ]
+        },
+        {
+          "pad": "J3.6",
+          "position_mm": [
+            23.58,
+            -43.25
+          ]
+        },
+        {
+          "pad": "J3.7",
+          "position_mm": [
+            26.12,
+            -43.25
+          ]
+        },
+        {
+          "pad": "J5.1",
+          "position_mm": [
+            8.23,
+            -28.2
+          ]
+        },
+        {
+          "pad": "J5.2",
+          "position_mm": [
+            10.77,
+            -28.2
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "Export origin/mirror/units check from plated land centers, not a complete Gerber-to-PCB copper comparison"
+}

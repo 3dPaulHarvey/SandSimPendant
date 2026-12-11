@@ -1,0 +1,132 @@
+{
+  "freerouting_version": "2.6.0",
+  "release_date": "2026-11-25",
+  "official_download": "https://github.com/freerouting/freerouting/releases/download/v2.6.0/freerouting-cli-2.6.0-windows-x64.zip",
+  "download_sha256": "2a93b1521468a2c8f27dadd2ac891b831448968e1ab8d5d3cf390d73b7fec263",
+  "native_kicad_version": "10.0.6",
+  "file_sha256": {
+    "freerouting_input.kicad_pcb": "244736b510a1fb658488b250bce7b0bcf6bea950ebbbf906d645ae4e9dddb9f9",
+    "freerouting_input.kicad_pro": "541d3980fa591be94ca51d4fde6d52ed8a1e694d452ff2fee089979974086819",
+    "freerouting_input.dsn": "3ea93128c9799261f7c2429dd886b13eec3d385fea7335b25ec3f0859831a740",
+    "freerouting_output.ses": "eae0aab34b22293b07d6ad3aef9ea80c84f2763378254af7b256e6a02749ee99",
+    "protected_geometry.json": "b052b0bf00520b8d59a18dab2b3d661cc8dabd77ffbbdf31c8612228c888b9d4"
+  },
+  "canonical_copper_sha256": "c218ae92e66f9d8fb4fd8c9fb7f27088d95b380bedaa02667d916120c2dd24b0",
+  "cleanup_removed_geometry": [
+    [
+      "via",
+      "STRAP3",
+      126190900,
+      133196900,
+      450000,
+      200000
+    ],
+    [
+      "via",
+      "STRAP3",
+      126950000,
+      129750000,
+      450000,
+      200000
+    ]
+  ],
+  "quiet_areas": [
+    [
+      "MCU",
+      [
+        28.5,
+        25.5,
+        35.5,
+        32.5
+      ]
+    ],
+    [
+      "XTAL",
+      [
+        28.2,
+        19.2,
+        35.2,
+        22.4
+      ]
+    ],
+    [
+      "XTAL_LEADS",
+      [
+        29.6,
+        22.4,
+        31.2,
+        25.5
+      ]
+    ],
+    [
+      "IMU",
+      [
+        13.9,
+        22.9,
+        18.1,
+        27.1
+      ]
+    ],
+    [
+      "DCDC",
+      [
+        47.5,
+        22.5,
+        52.5,
+        28
+      ]
+    ],
+    [
+      "USB_upper",
+      [
+        32.5,
+        32.5,
+        37.2,
+        37.45
+      ]
+    ],
+    [
+      "USB_lower",
+      [
+        32.5,
+        38.15,
+        37.2,
+        43.1
+      ]
+    ],
+    [
+      "USB_left",
+      [
+        32.5,
+        37.45,
+        35.3,
+        38.15
+      ]
+    ]
+  ],
+  "quiet_policy": "Bottom signal wire keepouts plus exported via keepouts. Existing GND vias are allowed; explicit U5 VBUS bridge uses the recorded local window.",
+  "router_model_note": "Freerouting reports conservative fixed-via/obstacle and same-net-pad warnings and a GND plane-model incomplete. Native KiCad filled-zone DRC verifies zero violations and zero unconnected items.",
+  "final_router_options": {
+    "autorouter.max_passes": 60,
+    "autorouter.stagnation_pass_limit": 12,
+    "max_threads": 3,
+    "optimizer.enabled": false,
+    "job_timeout": "00:05:00",
+    "neck_width_um": 150,
+    "autorouter.via_in_pad": false,
+    "autorouter.via_touching_pad": false,
+    "fanout.enabled": false,
+    "autorouter.priority_net_classes": [
+      "lcd_route"
+    ]
+  },
+  "DSN_routing_classes": "lcd_route contains LCD_CS/LCD_DC at 0.15mm width and 0.127mm clearance, routed first; all new routing uses the existing 0.45/0.20mm via padstack.",
+  "reproduction": "Import archived SES onto archived input using tools/import_simcircle_rev_b_routing.py; remove only the two recorded redundant STRAP3 via tails; fill zones; require canonical copper match and native DRC zero.",
+  "source_transformations": [
+    "Root critical routing seed retained for power, USB and crystal.",
+    "U4 pad15 thermal copper uses solid zone connection; R26 has its four-via wide ground array.",
+    "U3 custom VIPPO footprint replaces the standard footprint without moving its lands; its former long GND return loop is removed.",
+    "Low-frequency MCU control fanouts are staggered; surrounding ordinary signals are rerouted together to finish LCD_CS/LCD_DC.",
+    "Two redundant STRAP3 vias are removed after native connectivity verification."
+  ]
+}

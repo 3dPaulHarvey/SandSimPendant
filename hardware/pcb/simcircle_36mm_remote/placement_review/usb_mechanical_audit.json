@@ -1,0 +1,665 @@
+{
+  "candidate_sha256": "a2263160fe32ad6d5cf13942d1528e2c5641e05b89e793b4920062bcac56ae09",
+  "part": {
+    "ref": "J2",
+    "value": "USB4085-GF-A",
+    "mpn": "USB4085-GF-A",
+    "footprint": "Connector_USB:USB_C_Receptacle_GCT_USB4085",
+    "pins": {
+      "A1": "GND",
+      "A4": "VBUS",
+      "A5": "CC1",
+      "A6": "USB_DP",
+      "A7": "USB_DM",
+      "A8": null,
+      "A9": "VBUS",
+      "A12": "GND",
+      "B1": "GND",
+      "B4": "VBUS",
+      "B5": "CC2",
+      "B6": "USB_DP",
+      "B7": "USB_DM",
+      "B8": null,
+      "B9": "VBUS",
+      "B12": "GND",
+      "SH": "GND"
+    },
+    "source_url": "https://gct.co/connector/usb4085",
+    "drawing_url": "https://www.fujitsuelectronics.com/files/e9/usb4085-gf-a.pdf",
+    "drawing_revision": "B, 2023-02-28",
+    "native_origin_mm": [
+      97.025,
+      111.75
+    ],
+    "local_origin_mm": [
+      15.025,
+      29.75
+    ],
+    "angle": 0,
+    "side": "Top",
+    "nominal_axial_body_overhang_mm": 2.36,
+    "pcb_edge_guideline_local_y_mm": 35.85,
+    "body_front_local_y_mm": 38.36,
+    "technology": "Top-mounted right-angle through-hole USB2.0 Type-C receptacle, sixteen signal contacts and four shield slots; no PCB cutout",
+    "circle_center_extension_ahead_of_nominal_guideline_mm": 0.15
+  },
+  "manufacturer_geometry_checked_visually": true,
+  "primary_product_url": "https://gct.co/connector/usb4085",
+  "manufacturer_drawing": {
+    "file": "USB4085_manufacturer_drawing.pdf",
+    "sha256": "39afb82c5104579e8c2db4f4e758825c48cab1c4b06d4c61c62056470ff09e9e",
+    "url": "https://www.fujitsuelectronics.com/files/e9/usb4085-gf-a.pdf",
+    "revision": "B, 2023-02-28",
+    "pages_used": [
+      1,
+      2
+    ]
+  },
+  "board": {
+    "shape": "complete native circle, no notch/flat/cutout",
+    "diameter_mm": 36,
+    "thickness_mm": 1.6,
+    "center_native_mm": [
+      100,
+      100
+    ]
+  },
+  "mouth_and_edge": {
+    "nominal_mouth_local_y_mm": 38.36,
+    "nominal_axial_overhang_mm": 2.3599999999999994,
+    "native_Fab_stroke_envelope_overhang_mm": 2.4099999999999966,
+    "nominal_PCB_edge_guideline_y_mm": 35.85,
+    "circle_extension_ahead_of_guideline_at_center_mm": 0.14999999999999858,
+    "circle_recession_behind_guideline_at_shell_stake_x_mm": 0.37732490429699794,
+    "mouth_to_circle_gap_at_native_body_corner_mm": 2.92513908859609,
+    "nominal_body_length_mm": 9.17,
+    "body_length_tolerance_mm": 0.3
+  },
+  "mounting_geometry": {
+    "electrical_contact_count": 16,
+    "shield_slot_count": 4,
+    "NPTH_count": 0,
+    "minimum_copper_to_circle_mm": 0.4829051974274208,
+    "minimum_drill_to_circle_mm": 0.6329051974274194,
+    "gate_copper_mm": 0.35,
+    "gate_drill_mm": 0.25,
+    "all_copper_and_drills_inside_circle": true,
+    "forward_shield_slot_centers_local_mm": [
+      [
+        13.675,
+        34.11
+      ],
+      [
+        22.325,
+        34.11
+      ]
+    ],
+    "forward_shield_land_mm": [
+      0.9,
+      1.7
+    ],
+    "forward_shield_finished_drill_mm": [
+      0.6,
+      1.4
+    ],
+    "exact_circle_capsule_method": "Maximum over the two capsule centerline endpoints of distance to circle center, plus capsule radius. Bounding rectangle corners are intentionally not substituted for curved oval lands."
+  },
+  "footprint_to_drawing": {
+    "signal_centers": "A row x=0,.85,1.70,2.55,3.40,4.25,5.10,5.95; B row same centers in reverse logical order, y1.35. All16 padnumbers match sourceUSB2 netlist.",
+    "signal_finished_hole_mm": 0.4,
+    "drawing_signal_copper_diameter_mm": 0.65,
+    "KiCad_signal_copper_diameter_mm": 0.7,
+    "copper_difference_note": "StockKiCad increases signal land diameter by0.05mm; finishedholes/centers agree. This increases annular ring to0.15mm and leaves0.15mm nominal adjacent-pad spacing.",
+    "shield_holes_and_lands": "Drawing agrees with stock: centers x\u22121.35/7.30 at y.98/4.36; rear copper.9\u00d72.4/drill.6\u00d72.1; front copper.9\u00d71.7/drill.6\u00d71.4."
+  },
+  "alternatives": {
+    "original_USB4105": {
+      "qualified_fallback_origin_local_mm": [
+        18,
+        32.85
+      ],
+      "nominal_axial_overhang_mm": 0.525,
+      "exact_minimum_shield_copper_margin_mm": 0.6130812461242705,
+      "maximum_origin_y_at_point35_copper_gate_mm": 33.12199099999999,
+      "maximum_nominal_axial_overhang_at_point35_copper_gate_mm": 0.7969909999999842,
+      "why_not_selected": "It permits a small overhang, but4085 provides the visible2.36mm extended nose requested."
+    },
+    "USB4106": "Manufacturer lists the same7.35mm body length as4105; not selected as a longer-nose option."
+  },
+  "unshifted_4085_edge_aligned_option": {
+    "origin_y_mm": 29.9,
+    "marked_edge_y_mm": 36,
+    "nominal_overhang_mm": 2.51,
+    "exact_minimum_copper_margin_mm": 0.3377594427686468,
+    "not_selected_reason": "Below project0.35mm placement gate, despite passing0.30mm native minimum; shifted inward0.15mm."
+  },
+  "support_and_qualification": [
+    "The fullcircle is retained and every specified contact/anchor hole is physically supported byPCB. No cutout or floating solderpads are used.",
+    "The top-mounted connector permitsPCB under its rear shell. The circle extends0.15mm beyond the drawing straight-edge guideline only nearcenter, while the plug mouth remains2.36mm beyondthe maximumPCBedge. This small deviation is explicitlydocumented; manufacturer-specificmechanical qualification is not claimed.",
+    "The curved perimeter leaves lessPCB material infront ofthe side stakes than a straight-edge board. Enclosure support nearUSB and cable insertion/pull load testing remain appropriate beforemanufacturing.",
+    "This is an unrouted sample. Nativeplacement/contract checks do not certify completed routing,USB signal integrity,assemblyyield ormechanical lifetime."
+  ],
+  "usb_pads": [
+    {
+      "number": "A1",
+      "box": [
+        14.674999999999997,
+        29.400000000000006,
+        15.375,
+        30.099999999999994
+      ],
+      "drill": 0.4,
+      "net": "GND",
+      "type": 0,
+      "position_mm": [
+        15.025000000000006,
+        29.75
+      ],
+      "copper_size_mm": [
+        0.7,
+        0.7
+      ],
+      "drill_size_mm": [
+        0.4,
+        0.4
+      ],
+      "copper_edge_margin_mm": 5.529227541117688,
+      "drill_edge_margin_mm": 5.6792275411176885
+    },
+    {
+      "number": "A4",
+      "box": [
+        15.525000000000006,
+        29.400000000000006,
+        16.224999999999994,
+        30.099999999999994
+      ],
+      "drill": 0.4,
+      "net": "VBUS",
+      "type": 0,
+      "position_mm": [
+        15.875,
+        29.75
+      ],
+      "copper_size_mm": [
+        0.7,
+        0.7
+      ],
+      "drill_size_mm": [
+        0.4,
+        0.4
+      ],
+      "copper_edge_margin_mm": 5.70939176591075,
+      "drill_edge_margin_mm": 5.85939176591075
+    },
+    {
+      "number": "A5",
+      "box": [
+        16.375,
+        29.400000000000006,
+        17.075000000000003,
+        30.099999999999994
+      ],
+      "drill": 0.4,
+      "net": "CC1",
+      "type": 0,
+      "position_mm": [
+        16.724999999999994,
+        29.75
+      ],
+      "copper_size_mm": [
+        0.7,
+        0.7
+      ],
+      "drill_size_mm": [
+        0.4,
+        0.4
+      ],
+      "copper_edge_margin_mm": 5.831026905860222,
+      "drill_edge_margin_mm": 5.981026905860222
+    },
+    {
+      "number": "A6",
+      "box": [
+        17.224999999999994,
+        29.400000000000006,
+        17.924999999999997,
+        30.099999999999994
+      ],
+      "drill": 0.4,
+      "net": "USB_DP",
+      "type": 0,
+      "position_mm": [
+        17.575000000000003,
+        29.75
+      ],
+      "copper_size_mm": [
+        0.7,
+        0.7
+      ],
+      "drill_size_mm": [
+        0.4,
+        0.4
+      ],
+      "copper_edge_margin_mm": 5.892316342068051,
+      "drill_edge_margin_mm": 6.042316342068052
+    },
+    {
+      "number": "A7",
+      "box": [
+        18.075000000000003,
+        29.400000000000006,
+        18.775000000000006,
+        30.099999999999994
+      ],
+      "drill": 0.4,
+      "net": "USB_DM",
+      "type": 0,
+      "position_mm": [
+        18.424999999999997,
+        29.75
+      ],
+      "copper_size_mm": [
+        0.7,
+        0.7
+      ],
+      "drill_size_mm": [
+        0.4,
+        0.4
+      ],
+      "copper_edge_margin_mm": 5.892316342068051,
+      "drill_edge_margin_mm": 6.042316342068052
+    },
+    {
+      "number": "A8",
+      "box": [
+        18.924999999999997,
+        29.400000000000006,
+        19.625,
+        30.099999999999994
+      ],
+      "drill": 0.4,
+      "net": "unconnected-(J2-SBU1-PadA8)",
+      "type": 0,
+      "position_mm": [
+        19.275000000000006,
+        29.75
+      ],
+      "copper_size_mm": [
+        0.7,
+        0.7
+      ],
+      "drill_size_mm": [
+        0.4,
+        0.4
+      ],
+      "copper_edge_margin_mm": 5.831026905860222,
+      "drill_edge_margin_mm": 5.981026905860222
+    },
+    {
+      "number": "A9",
+      "box": [
+        19.775000000000006,
+        29.400000000000006,
+        20.474999999999994,
+        30.099999999999994
+      ],
+      "drill": 0.4,
+      "net": "VBUS",
+      "type": 0,
+      "position_mm": [
+        20.125,
+        29.75
+      ],
+      "copper_size_mm": [
+        0.7,
+        0.7
+      ],
+      "drill_size_mm": [
+        0.4,
+        0.4
+      ],
+      "copper_edge_margin_mm": 5.70939176591075,
+      "drill_edge_margin_mm": 5.85939176591075
+    },
+    {
+      "number": "A12",
+      "box": [
+        20.625,
+        29.400000000000006,
+        21.325000000000003,
+        30.099999999999994
+      ],
+      "drill": 0.4,
+      "net": "GND",
+      "type": 0,
+      "position_mm": [
+        20.974999999999994,
+        29.75
+      ],
+      "copper_size_mm": [
+        0.7,
+        0.7
+      ],
+      "drill_size_mm": [
+        0.4,
+        0.4
+      ],
+      "copper_edge_margin_mm": 5.529227541117688,
+      "drill_edge_margin_mm": 5.6792275411176885
+    },
+    {
+      "number": "B1",
+      "box": [
+        20.625,
+        30.75,
+        21.325000000000003,
+        31.450000000000003
+      ],
+      "drill": 0.4,
+      "net": "GND",
+      "type": 0,
+      "position_mm": [
+        20.974999999999994,
+        31.099999999999994
+      ],
+      "copper_size_mm": [
+        0.7,
+        0.7
+      ],
+      "drill_size_mm": [
+        0.4,
+        0.4
+      ],
+      "copper_edge_margin_mm": 4.21643662314426,
+      "drill_edge_margin_mm": 4.36643662314426
+    },
+    {
+      "number": "B4",
+      "box": [
+        19.775000000000006,
+        30.75,
+        20.474999999999994,
+        31.450000000000003
+      ],
+      "drill": 0.4,
+      "net": "VBUS",
+      "type": 0,
+      "position_mm": [
+        20.125,
+        31.099999999999994
+      ],
+      "copper_size_mm": [
+        0.7,
+        0.7
+      ],
+      "drill_size_mm": [
+        0.4,
+        0.4
+      ],
+      "copper_edge_margin_mm": 4.378767012820555,
+      "drill_edge_margin_mm": 4.5287670128205555
+    },
+    {
+      "number": "B5",
+      "box": [
+        18.924999999999997,
+        30.75,
+        19.625,
+        31.450000000000003
+      ],
+      "drill": 0.4,
+      "net": "CC2",
+      "type": 0,
+      "position_mm": [
+        19.275000000000006,
+        31.099999999999994
+      ],
+      "copper_size_mm": [
+        0.7,
+        0.7
+      ],
+      "drill_size_mm": [
+        0.4,
+        0.4
+      ],
+      "copper_edge_margin_mm": 4.488099491334854,
+      "drill_edge_margin_mm": 4.638099491334854
+    },
+    {
+      "number": "B6",
+      "box": [
+        18.075000000000003,
+        30.75,
+        18.775000000000006,
+        31.450000000000003
+      ],
+      "drill": 0.4,
+      "net": "USB_DP",
+      "type": 0,
+      "position_mm": [
+        18.424999999999997,
+        31.099999999999994
+      ],
+      "copper_size_mm": [
+        0.7,
+        0.7
+      ],
+      "drill_size_mm": [
+        0.4,
+        0.4
+      ],
+      "copper_edge_margin_mm": 4.54310772913732,
+      "drill_edge_margin_mm": 4.693107729137321
+    },
+    {
+      "number": "B7",
+      "box": [
+        17.224999999999994,
+        30.75,
+        17.924999999999997,
+        31.450000000000003
+      ],
+      "drill": 0.4,
+      "net": "USB_DM",
+      "type": 0,
+      "position_mm": [
+        17.575000000000003,
+        31.099999999999994
+      ],
+      "copper_size_mm": [
+        0.7,
+        0.7
+      ],
+      "drill_size_mm": [
+        0.4,
+        0.4
+      ],
+      "copper_edge_margin_mm": 4.54310772913732,
+      "drill_edge_margin_mm": 4.693107729137321
+    },
+    {
+      "number": "B8",
+      "box": [
+        16.375,
+        30.75,
+        17.075000000000003,
+        31.450000000000003
+      ],
+      "drill": 0.4,
+      "net": "unconnected-(J2-SBU2-PadB8)",
+      "type": 0,
+      "position_mm": [
+        16.724999999999994,
+        31.099999999999994
+      ],
+      "copper_size_mm": [
+        0.7,
+        0.7
+      ],
+      "drill_size_mm": [
+        0.4,
+        0.4
+      ],
+      "copper_edge_margin_mm": 4.488099491334854,
+      "drill_edge_margin_mm": 4.638099491334854
+    },
+    {
+      "number": "B9",
+      "box": [
+        15.525000000000006,
+        30.75,
+        16.224999999999994,
+        31.450000000000003
+      ],
+      "drill": 0.4,
+      "net": "VBUS",
+      "type": 0,
+      "position_mm": [
+        15.875,
+        31.099999999999994
+      ],
+      "copper_size_mm": [
+        0.7,
+        0.7
+      ],
+      "drill_size_mm": [
+        0.4,
+        0.4
+      ],
+      "copper_edge_margin_mm": 4.378767012820555,
+      "drill_edge_margin_mm": 4.5287670128205555
+    },
+    {
+      "number": "B12",
+      "box": [
+        14.674999999999997,
+        30.75,
+        15.375,
+        31.450000000000003
+      ],
+      "drill": 0.4,
+      "net": "GND",
+      "type": 0,
+      "position_mm": [
+        15.025000000000006,
+        31.099999999999994
+      ],
+      "copper_size_mm": [
+        0.7,
+        0.7
+      ],
+      "drill_size_mm": [
+        0.4,
+        0.4
+      ],
+      "copper_edge_margin_mm": 4.21643662314426,
+      "drill_edge_margin_mm": 4.36643662314426
+    },
+    {
+      "number": "SH",
+      "box": [
+        13.224999999999994,
+        29.53,
+        14.125,
+        31.930000000000007
+      ],
+      "drill": 2.1,
+      "net": "GND",
+      "type": 0,
+      "position_mm": [
+        13.674999999999997,
+        30.730000000000004
+      ],
+      "copper_size_mm": [
+        0.9,
+        2.4
+      ],
+      "drill_size_mm": [
+        0.6,
+        2.1
+      ],
+      "copper_edge_margin_mm": 3.393163312378004,
+      "drill_edge_margin_mm": 3.5431633123780024
+    },
+    {
+      "number": "SH",
+      "box": [
+        13.224999999999994,
+        33.260000000000005,
+        14.125,
+        34.959999999999994
+      ],
+      "drill": 1.4,
+      "net": "GND",
+      "type": 0,
+      "position_mm": [
+        13.674999999999997,
+        34.11
+      ],
+      "copper_size_mm": [
+        0.9,
+        1.7
+      ],
+      "drill_size_mm": [
+        0.6,
+        1.4
+      ],
+      "copper_edge_margin_mm": 0.4829051974274208,
+      "drill_edge_margin_mm": 0.6329051974274194
+    },
+    {
+      "number": "SH",
+      "box": [
+        21.875,
+        29.53,
+        22.775000000000006,
+        31.930000000000007
+      ],
+      "drill": 2.1,
+      "net": "GND",
+      "type": 0,
+      "position_mm": [
+        22.325000000000003,
+        30.730000000000004
+      ],
+      "copper_size_mm": [
+        0.9,
+        2.4
+      ],
+      "drill_size_mm": [
+        0.6,
+        2.1
+      ],
+      "copper_edge_margin_mm": 3.393163312378004,
+      "drill_edge_margin_mm": 3.5431633123780024
+    },
+    {
+      "number": "SH",
+      "box": [
+        21.875,
+        33.260000000000005,
+        22.775000000000006,
+        34.959999999999994
+      ],
+      "drill": 1.4,
+      "net": "GND",
+      "type": 0,
+      "position_mm": [
+        22.325000000000003,
+        34.11
+      ],
+      "copper_size_mm": [
+        0.9,
+        1.7
+      ],
+      "drill_size_mm": [
+        0.6,
+        1.4
+      ],
+      "copper_edge_margin_mm": 0.4829051974274208,
+      "drill_edge_margin_mm": 0.6329051974274194
+    }
+  ],
+  "source_36mm_project_unchanged": true
+}

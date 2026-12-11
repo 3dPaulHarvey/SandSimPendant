@@ -18,6 +18,7 @@ class ButtonInput {
       changedAtMs_ = nowMs;
       // Ignore a switch held during boot until it has been released stably.
       armed_ = !pressed;
+      acceptedHold_ = false;
       return false;
     }
 
@@ -31,12 +32,18 @@ class ButtonInput {
     stable_ = candidate_;
     if (!stable_) {
       armed_ = true;
+      acceptedHold_ = false;
       return false;
     }
     const bool event = armed_;
     armed_ = false;
+    acceptedHold_ = event;
     return event;
   }
+
+  // True from an accepted press until its debounced release. A held-at-boot
+  // switch is not a modifier, even though its physical level is pressed.
+  bool held() const { return initialized_ && stable_ && acceptedHold_; }
 
   void reset() { initialized_ = false; }
 
@@ -47,6 +54,7 @@ class ButtonInput {
   bool candidate_ = false;
   bool stable_ = false;
   bool armed_ = false;
+  bool acceptedHold_ = false;
 };
 
 }  // namespace input

@@ -1,0 +1,9 @@
+PLACEMENT SAMPLE - UNROUTED
+
+No Gerbers are supplied. Do not order this placement sample as a working PCB.
+The circular board is two copper layers, 36 mm centerline diameter, 1.6 mm FR4.
+Components occupy both faces. Four prior mounting holes are omitted; clip mounting is provisional.
+All 81 electrical references retain Rev B values, MPNs, footprints and pin nets.
+A routed revision still needs complete connectivity, electrical/layout review, fresh fabrication
+and assembly exports, and native DRC/parity checks. Retained U1/U3/U4 thermal vias require VIPPO;
+do not replace filled/capped vias with open holes or simple tenting.

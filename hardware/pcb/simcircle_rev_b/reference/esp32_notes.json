@@ -1,0 +1,98 @@
+{
+  "status": "Engineering reference only; RF, clock loading, power sequencing and assembly require prototype validation",
+  "chip": "ESP32-S3FH4R2",
+  "memory": {"flash_MB": 4, "psram_MB": 2, "interface": "Quad SPI", "memory_supply_V": 3.3, "external_memory_required": false},
+  "sources": {
+    "chip": "https://documentation.espressif.com/esp32-s3_datasheet_en.pdf",
+    "schematic_guidelines": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/schematic-checklist.html",
+    "layout_guidelines": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/pcb-layout-design.html",
+    "reference_internal_schematic": "https://documentation.espressif.com/esp32-s3-mini-1_mini-1u_datasheet_en.pdf",
+    "crystal_product": "https://ecsxtal.com/products/crystals/surface-mount-crystals/ecs-400-10-37b-cky-tr/",
+    "crystal_drawing": "https://ecsxtal.com/store/pdf/ECX-1637B.pdf",
+    "ufl_catalogue": "https://www.hirose.com/product/download/?distributor=all&lang=jp&series=U.FL&type=catalogue",
+    "rf_inductors": "https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-ind-s-2602.ashx?cvid=20260515010000000000&la=en-gb"
+  },
+  "package": {
+    "source": "chip, version2.2 p78 Fig7-2, visually inspected",
+    "type": "QFN56 plus exposed GND pad57",
+    "body_mm": [7.0, 7.0],
+    "lead_pitch_mm": 0.4,
+    "lead_width_mm_min_nom_max": [0.15, 0.20, 0.25],
+    "lead_length_mm_min_nom_max": [0.30, 0.40, 0.50],
+    "exposed_pad_mm_min_nom_max": [5.60, 5.70, 5.80],
+    "package_thickness_mm_min_nom_max": [0.80, 0.85, 0.90],
+    "numbering": "Top view: pin1 upper-left; counterclockwise",
+    "warning": "FH4R2 EPAD is larger than generic ESP32-S3. Package dimensions are not an automatically qualified PCB land/paste pattern."
+  },
+  "preserved_functions_qfn_pins": {
+    "LCD_CS_GPIO1": 6, "LCD_DC_GPIO2": 7, "LCD_RST_GPIO8": 13,
+    "LCD_SCK_GPIO7": 12, "LCD_MOSI_GPIO9": 14,
+    "IMU_SDA_GPIO12": 17, "IMU_SCL_GPIO13": 18,
+    "GAME1_GPIO10": 15, "GAME2_GPIO11": 16,
+    "LATCH_SENSE_GPIO5": 10, "LATCH_HOLD_GPIO6": 11,
+    "USB_DM_GPIO19": 25, "USB_DP_GPIO20": 26, "RGB_GPIO48": 36
+  },
+  "support_qfn_pins": {
+    "LNA_IN": 1, "VDD3P3": [2,3], "CHIP_PU_EN": 4,
+    "BOOT_GPIO0": 5, "STRAP_GPIO3": 8, "VDD3P3_RTC": 20,
+    "VDD_SPI": 29, "VDD3P3_CPU": 46, "UART0_TX_GPIO43": 49,
+    "UART0_RX_GPIO44": 50, "STRAP_GPIO45": 51, "STRAP_GPIO46": 52,
+    "XTAL_N": 53, "XTAL_P": 54, "VDDA": [55,56], "GND_EPAD": 57
+  },
+  "memory_pins_external_no_connect": [28,30,31,32,33,34,35],
+  "reference_adaptation": "MINI-1U p40 schematic shows FN8. For FH4R2, reserve pin28/SPICS1/GPIO26 for internal PSRAM and use the larger FH4R2 EPAD.",
+  "support_circuit": {
+    "regulated_input": {"nominal_V": 3.3, "allowed_V": [3.0,3.6], "supply_capacity_min_mA": 500},
+    "VDD3P3_2_3": {"feed": "main3V3 through2.0nH, rated>=500mA", "upstream_caps": ["10uF","1uF","100nF"], "downstream_caps": ["100nF"], "source": "MINI-1U p40"},
+    "VDDA_55_56": {"feed": "main3V3", "local_caps": ["1uF","10nF"], "source": "MINI-1U p40"},
+    "VDD3P3_RTC_20": {"feed": "main3V3", "local_caps": ["100nF"]},
+    "VDD3P3_CPU_46": {"feed": "main3V3", "local_caps": ["100nF"]},
+    "VDD_SPI_29": {"feed": "internal3.3V output/default; do not directly tie to main3V3 in this design", "local_caps": ["100nF","1uF"]},
+    "EN_4": {"pullup": "10k to3V3", "capacitor": "1uF toGND", "reset": "service normally-open contact toGND", "limits": "50us rail-stable-before-enable,50us reset-low minimum; RC timing must be checked with chosen regulator"},
+    "BOOT_5": {"pullup": "10k to3V3", "contact": "normally-open toGND for ROM download; no large cap"},
+    "STRAP_51_52": "10k pulldowns proposed to preserve3.3V memory/USB download defaults",
+    "STRAP_8": "10k pulldown proposed for deterministic unused GPIO3; default eFuse ignores GPIO3, changed eFuse can select JTAG",
+    "USB": {"series_resistors": "22ohm each near chip pins25/26", "shunt_caps": "reserve DNP pads", "ESD": "low-capacitance protection near connector", "route": "90ohm differential +/-10%, equal length, continuous GND reference"},
+    "UART_SERVICE": "Optional TX through499ohm, RX direct, plusGND; not needed for nativeUSB programming"
+  },
+  "crystal": {
+    "selected_candidate": "ECS-400-10-37B-CKY-TR",
+    "frequency_MHz": 40, "load_capacitance_pF": 10,
+    "initial_tolerance_ppm": 10, "temperature_stability_ppm": 10,
+    "temperature_C": [-30,85], "ESR_max_ohm": 40,
+    "package_mm": [2.0,1.6,0.45],
+    "pins": {"1":"oscillator", "2":"GND", "3":"oscillator", "4":"GND"},
+    "connections": ["chip54 XTAL_P ->24nH series ->crystal1", "crystal3 ->chip53 XTAL_N", "crystal1 ->loadcap ->GND", "crystal3 ->loadcap ->GND", "crystal2,4 ->GND"],
+    "initial_loadcaps": "16pF C0G each, solely an estimate assuming effective Cstray=2pF; measure and tune",
+    "equation": "CL=C1*C2/(C1+C2)+Cstray",
+    "layout": ">=2mm gap from chip clock pin; series part near chip; caps at crystal ends; no clock-trace vias or signal routes beneath crystal",
+    "not_validated": ["actual stray capacitance", "startup margin", "frequency error over temperature", "drive level"]
+  },
+  "rf": {
+    "rev_b_decision": "OMITTED by explicit user instruction. LNA_IN pin1 is NC, with no antenna or RF matching components. The candidate values below are retained research only and are not a RevB BOM.",
+    "preferred_connector": "Hirose U.FL-R-SMT-1(01), 50ohm; exact footprint per catalogue",
+    "chain": "chip1 LNA_IN ->shunt C ->series L ->shunt C ->50ohm PCB line ->U.FL center; connector shell toGND",
+    "initial_prototype_values_only": {"chip_shunt_C_pF": 1.5, "series_L_nH": 2.4, "antenna_shunt_C_pF": 1.5},
+    "guideline_ranges": {"C_pF": [1.2,1.8], "L_nH": [2.0,3.0]},
+    "package": "0201 matching components; small stub at chip-side shunt capacitor per Espressif layout",
+    "candidate_series_inductor": "Murata LQP03TN2N4B02D",
+    "candidate_RF_supply_inductor": "Murata LQP03TN2N0B02D",
+    "required_validation": "50ohm trace depends on actual stackup; chip matching requires VNA/radio test. U.FL avoids drawing an unqualified PCB antenna, but does not establish RF matching.",
+    "current_firmware": "Gravity_Sand has no initialized WiFi/Bluetooth. Espressif permits LNA_IN floating if RF is never initialized; antenna required before enabling RF."
+  },
+  "two_layer_constraints": {
+    "components": "top only",
+    "bottom": "minimal routing; uninterrupted GND beneath chip,RF and crystal",
+    "ground_vias_EPAD_minimum": 9,
+    "main_power_width_mm_min": 0.635,
+    "RF_supply_width_mm_min": 0.508,
+    "other_power_width_mm_recommended": 0.254,
+    "limitation": "No official2layer module. A smaller EPAD copper land is mentioned for2layer escape, but paste coverage/thermal/assembly must be reviewed."
+  },
+  "release_limits": [
+    "No board fabricated or electrically tested",
+    "Clock loadcaps and RF match values are provisional",
+    "DRC cannot validate impedance, ground-return continuity quality, decoupling effectiveness or oscillator margin",
+    "Power architecture and bare IMU supply must be checked separately; bare chip cannot inherit module raw-battery input"
+  ]
+}

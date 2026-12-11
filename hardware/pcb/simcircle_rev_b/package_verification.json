@@ -1,0 +1,28 @@
+{
+  "package_verification": "PASS",
+  "board_sha256": "0b51455e61cf20b844c95769e68569cb6ed84d064eb294f1e7841f56c2ebbba6",
+  "archives": [
+    {
+      "file": "simcircle_rev_b-gerbers.zip",
+      "entries": 13,
+      "bytes": 82237,
+      "sha256": "e793dbac546e24fb964cc12024bc5095d6b171c788a2be6cbe58cdf106198aa1",
+      "all_payload_hashes_match": true
+    },
+    {
+      "file": "simcircle_rev_b-project.zip",
+      "entries": 182,
+      "bytes": 3311409,
+      "sha256": "106576c7b443296b634041f75cb95e634b3d9ddfa52d8a0bc857bae10f9666d9",
+      "all_payload_hashes_match": true
+    }
+  ],
+  "research_PDFs_excluded": true,
+  "routing_placement_intermediates_excluded": true,
+  "assembly_export_verified": true,
+  "assembly_output_entries": 4,
+  "ipc_full_net_names_verified": true,
+  "ipc_nname_alias_count": 37,
+  "firmware_source_entries": 81,
+  "manufacturing_payload_entries": 13
+}

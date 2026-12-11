@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101719">
+  <title>SimCircle — Tilt Asteroids</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="asteroids/style.css">
+</head>
+<body>
+  <main class="lab">
+    <header class="topbar">
+      <a class="wordmark" href="screensavers.html"><span class="brand-mark" aria-hidden="true">◌</span> SimCircle <span class="crumb">/ Play studies</span></a>
+      <a class="back-link" href="screensavers.html">Motion lab <span aria-hidden="true">↗</span></a>
+    </header>
+    <section class="intro">
+      <div><p class="eyebrow">GAME STUDY 01 <span>—</span> TILT TO EXPLORE</p><h1>Asteroids<span class="title-dot">.</span></h1></div>
+      <p>Lost stations. Silent corridors.<br>Lean into deep space.</p>
+    </section>
+    <section class="workspace" aria-label="Tilt Asteroids game preview">
+      <div class="stage-panel">
+        <div class="stage-top"><span class="status" id="status"><i></i><span id="status-text">Ready for launch</span></span><span class="dimension">ROUND WORLD · 240 × 240</span></div>
+        <div class="flight-stage" id="flight-stage">
+          <span class="axis-label north" aria-hidden="true">N</span><span class="axis-label east" aria-hidden="true">E</span><span class="axis-label south" aria-hidden="true">S</span><span class="axis-label west" aria-hidden="true">W</span>
+          <div class="device" id="device"><canvas id="game-screen" width="720" height="720" tabindex="0" aria-label="Asteroids flight screen. Drag toward a direction to simulate tilt. Arrow keys or W A S D steer. Space fires. P pauses."></canvas></div>
+          <div class="screen-message" id="screen-message" aria-live="polite" hidden></div>
+        </div>
+        <div class="stage-caption"><span id="flight-caption">Drag the screen or use the tilt pad to begin.</span><button id="actual-size" type="button" aria-pressed="false">240px view ↗</button></div>
+        <div class="sector-picker"><label for="sector">EXPLORE A DERELICT</label><select id="sector"><option value="field">Open space</option><option value="0">Outpost</option><option value="1">Labyrinth station</option><option value="2">Space barrier</option><option value="3">Broken satellite</option></select><p id="sector-note">Solid hulls stay. Diamond gates open when shot. Fly through the gaps.</p></div>
+        <div class="flight-strip">
+          <div><span>HEADING</span><strong id="heading-value">000°</strong></div>
+          <div><span>SPEED</span><strong id="speed-value">00 <small>px/s</small></strong></div>
+          <div><span>DISTANCE</span><strong id="distance-value">0000 <small>px</small></strong></div>
+          <div class="speed-meter" aria-hidden="true"><span id="speed-fill"></span></div>
+        </div>
+      </div>
+      <aside class="controls">
+        <div class="control-top"><p class="eyebrow">FLIGHT DECK</p><span class="preview-tag">Browser preview</span></div>
+        <div class="scoreboard"><div><span>SCORE</span><strong id="score-value">000000</strong></div><div class="lives-block"><span>SHIPS</span><strong id="lives-value" aria-label="3 ships remaining">△ △ △</strong></div></div>
+        <div class="primary-actions"><button type="button" class="launch-button" id="launch"><span id="launch-label">Launch flight</span><span aria-hidden="true">↗</span></button><button type="button" class="icon-button" id="pause" aria-label="Pause game" disabled>Ⅱ</button></div>
+        <button type="button" class="demo-button" id="demo" aria-pressed="false"><span aria-hidden="true">▷</span> Watch a flight</button>
+        <div class="tilt-section">
+          <div class="section-label"><h2>Your tilt, your trajectory.</h2><span id="tilt-value">LEVEL</span></div>
+          <div class="tilt-row">
+            <div class="tilt-pad" id="tilt-pad" tabindex="0" role="group" aria-label="Tilt control pad. Drag in any direction or use the arrow keys.">
+              <span class="pad-ring" aria-hidden="true"></span><span class="pad-cross" aria-hidden="true"></span>
+              <span class="pad-arrow up" aria-hidden="true">↑</span><span class="pad-arrow right" aria-hidden="true">→</span><span class="pad-arrow down" aria-hidden="true">↓</span><span class="pad-arrow left" aria-hidden="true">←</span>
+              <span class="pad-knob" id="pad-knob" aria-hidden="true"><i></i></span>
+            </div>
+            <div class="tilt-copy"><p><strong>Direction aims.</strong><br>Lean farther to fly faster.<br>Release to ease to a stop.</p><button id="level" type="button" class="text-button">Return to level ↙</button></div>
+          </div>
+        </div>
+        <div class="switch-row"><label for="autofire"><strong>Auto-fire preview</strong><small>Optional fire while tilting</small></label><input type="checkbox" id="autofire" role="switch"></div>
+        <div class="switch-row"><label for="practice"><strong>Practice shield</strong><small>Explore without losing ships</small></label><input type="checkbox" id="practice" role="switch"></div>
+        <div class="utility-actions"><button id="fire" type="button">Fire <kbd>Space</kbd></button><button id="boost" type="button">Boost <kbd>B</kbd></button><button id="restart" type="button">New flight <span aria-hidden="true">↻</span></button></div>
+        <div class="keyboard-note"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> or arrows to tilt</span><span><kbd>P</kbd> pause</span></div>
+        <p class="input-note">Drag and keys simulate the pendant’s tilt. This preview doesn’t connect to its IMU.</p>
+      </aside>
+    </section>
+    <section class="derelict-gallery" aria-labelledby="derelict-gallery-title">
+      <div class="gallery-heading"><div><p class="eyebrow">DESIGNS IN DEEP SPACE</p><h2 id="derelict-gallery-title">The lost fleet.</h2></div><p>Heavy hulls, scattered lights, silent dishes.<br>Select a structure to explore it.</p></div>
+      <div class="derelict-cards">
+        <button type="button" class="derelict-card" data-structure-kind="0"><canvas width="240" height="240" aria-hidden="true"></canvas><strong>Outpost</strong><span>A compact relay with a dish above its sealed entrance.</span></button>
+        <button type="button" class="derelict-card" data-structure-kind="1"><canvas width="240" height="240" aria-hidden="true"></canvas><strong>Labyrinth station</strong><span>Industrial corridors, dim light strips and two gated exits.</span></button>
+        <button type="button" class="derelict-card" data-structure-kind="2"><canvas width="240" height="240" aria-hidden="true"></canvas><strong>Space barrier</strong><span>Follow a giant armored wall to the illuminated gateway.</span></button>
+        <button type="button" class="derelict-card" data-structure-kind="3"><canvas width="240" height="240" aria-hidden="true"></canvas><strong>Broken satellite</strong><span>A damaged dish, dark panels and fragile cargo adrift.</span></button>
+      </div>
+    </section>
+    <section class="flight-rules" aria-label="How this version works">
+      <article><span class="rule-number">01 / AIM</span><h3>You are the center.</h3><p>The ship turns toward your tilt. The field moves around you as you fly.</p></article>
+      <article><span class="rule-number">02 / EXPLORE</span><h3>Something was here.</h3><p>Follow bold hulls into roomy corridors. Shoot diamond gates to enter. Most structures cannot be destroyed.</p></article>
+      <article><span class="rule-number">03 / SURVIVE</span><h3>Make a quick escape.</h3><p>Boost doubles top speed for two seconds. Fire breaks rocks and fragile debris; shoot the gates to open them.</p></article>
+    </section>
+    <footer><span>SIMCIRCLE / EXPERIMENTS IN MOTION</span><p>Playable preview · Original vector artwork · Simulated tilt</p><span id="render-stat">— fps</span></footer>
+  </main>
+  <noscript><p class="no-script">Enable JavaScript to play this local preview.</p></noscript>
+  <script src="asteroids/structures.js"></script>
+  <script src="asteroids/engine.js"></script>
+  <script src="asteroids/app.js"></script>
+</body>
+</html>

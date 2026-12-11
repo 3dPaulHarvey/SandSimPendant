@@ -1,0 +1,36 @@
+{
+  "new_via_solder_land_overlap_count": 0,
+  "new_via_solder_land_overlaps": [],
+  "existing_via_land_overlaps": [
+    {
+      "via": [
+        "via",
+        "VBUS",
+        135600000,
+        137800000,
+        450000,
+        200000
+      ],
+      "pad": "U5.5",
+      "same_net": true,
+      "drill_overlaps_land": false
+    },
+    {
+      "via": [
+        "via",
+        "GND",
+        135600000,
+        138600000,
+        450000,
+        200000
+      ],
+      "pad": "U5.2",
+      "same_net": true,
+      "drill_overlaps_land": false
+    }
+  ],
+  "new_non_GND_quiet_copper_count": 0,
+  "new_non_GND_quiet_copper": [],
+  "existing_non_GND_quiet_vias": [],
+  "method": "KiCad effective pad polygons; circles include entire via annulus; bottom tracks include half width. 1 nm boundary tolerance."
+}

@@ -1,0 +1,217 @@
+{
+  "status": "COMPILE_AND_NATIVE_PROFILE_TESTS_PASSED",
+  "profile": "SIMCIRCLE_REV_B=1 and SIMCIRCLE_LCD_MATE=1",
+  "GPIO": {
+    "LCD_RST": 9,
+    "LCD_CS": 8,
+    "LCD_DC": 7,
+    "LCD_MOSI": 4,
+    "LCD_SCK": 2,
+    "USB_EN1": 36,
+    "USB_EN2": 37,
+    "IMU_SDA": 33,
+    "IMU_SCL": 34
+  },
+  "legacy_RevB_and_prototype_maps_unchanged": true,
+  "USB_input_limit_mA": 100,
+  "source_hashes": {
+    "Gravity_Sand\\ArcadeGames.h": "64518ac9cdb11506fa6cfc13007f5581455814ad5ddd3710d373e0497afb58d0",
+    "Gravity_Sand\\ArcadeMotionInput.h": "d91f8df8dd90cb7fd148346b7543db709c6a5d3cad87eccc46b18e766bb93213",
+    "Gravity_Sand\\AsteroidsFrame.h": "0dc00d430fa370a17ebf546cc1daa530308b0a5a8827b9c7c585b12bfc5f3cce",
+    "Gravity_Sand\\AsteroidsGame.h": "221d4927c30c497ecda30a1f10dc55706a8fe2d8a7f68f9a73f394f6a0465009",
+    "Gravity_Sand\\AsteroidsModePolicy.h": "4788179f15f24a3aee0d5dc322852d315b41cee05213705834757c00f1f5c632",
+    "Gravity_Sand\\AsteroidsRenderer.h": "5329051512ba4559dbe2fd2ce63ddaa7db6816e7c1e56fb9babc135cc78f3fa3",
+    "Gravity_Sand\\AsteroidsStructures.h": "2acaf29213206224b38ad32eaea633c0cc81b9b46f25c25eeff73b146c9a6799",
+    "Gravity_Sand\\BulletHellFrame.h": "4b2b51e47a958bf779e829606fb76eb144774066f9fef072fd69fc4ff648039c",
+    "Gravity_Sand\\BulletHellGame.h": "e772d9d09a597ca625dcb1b1f0b096edbeae76d79eee1619eff932c23228aa7e",
+    "Gravity_Sand\\BulletHellRenderer.h": "58ac655895b81a4283fcb27bf88675488f6d0fda1de7a6bb1e617dbed7e1b725",
+    "Gravity_Sand\\DirtyRenderer.h": "d3ccccf11605147c08a49fed2a06d40c924b7e24c4a30c9e034f782f0898f261",
+    "Gravity_Sand\\FluidBackground.h": "4f75deb8621ce4972bc1e791c7abe64f5cb79314aa645173b9de713ffa6b4031",
+    "Gravity_Sand\\FluidCluster.h": "73fd011dc3033ba5fbebc7e786f3c920f3f795462fdcfb187ef98048700522bf",
+    "Gravity_Sand\\FluidCoverage.h": "0aababfe116e472fa40b40d4c24d1dc3fe9b9628405c7ffa9e6d52a0b6edf34d",
+    "Gravity_Sand\\FluidImpact.h": "dbdaab4d617edcd03043c3b25e091b4845944d5e11bdf143ff3201d1c520dba9",
+    "Gravity_Sand\\FluidMorph.h": "375b39b2ea3072e808d7d84f5e81d82a7c451a26b9d92e9159aa231d965d06e1",
+    "Gravity_Sand\\FluidMorphControl.h": "4d3410518b0d44bc2601e296fb0f389a1cc9d15936c2bef7ecfda3397a65c2ee",
+    "Gravity_Sand\\FluidPalettes.h": "3e9ba119401b16398df53f33d59eb9bbf57eedf2cafb2222261372c531068318",
+    "Gravity_Sand\\FluidPopulation.h": "be5e655a607b174b73277e2f33c23cc3692e780c7a942c62486f375c62540d34",
+    "Gravity_Sand\\FluidRenderer.h": "7c379ba7473829a18683b7f313d6f0a4a759cd5b6781b8f24da8b3c58a941812",
+    "Gravity_Sand\\FluidShapes.h": "dd586e851fad5922a285cb9575929e8389d85f98623fed1fb77684f5291a092b",
+    "Gravity_Sand\\FluidVariation.h": "aadc65d99435c784e29534b21e3bff4b803574dfb5b0ba1616ceb14dbb7cad86",
+    "Gravity_Sand\\GameButtonActions.h": "6c3ad0d491bd2eeffd75b370c96b31a24bad25ceb8a9b256f11456a6ec5c2a9e",
+    "Gravity_Sand\\Gravity_Sand.ino": "506234aa5d079888d9c86facc44139215ecd8c16ddd6efec0f95ddc5e369ece0",
+    "Gravity_Sand\\LcdWindowWriter.h": "895013fa697ba88f541863442858146679da40235989e423123f4ba7aab6fe8c",
+    "Gravity_Sand\\PowerHoldStartup.cpp": "078b371c82d394cd44ac4b5e8b796f67729efdcb1b085020c2c04ea12643d255",
+    "Gravity_Sand\\PowerHoldStartup.h": "fc17493cd02f6b5f93855f7634bbb05a3abdf819c04ac5886d6bbda34d4e728e",
+    "Gravity_Sand\\RickrollAsset.h": "73cb64b71883e450c59d9a4d8cf0104ffd6b0cc4e5a2facca734bc8425cedc82",
+    "Gravity_Sand\\RickrollControl.h": "cfe6d4509672f8cb60c97e18157f18f7355d006928ba3f9c6327e83dbc83ddd0",
+    "Gravity_Sand\\RickrollOrientation.h": "c8687084af4a5f99f04d145c04eff160993b7ec0b4294b502522c816f20380e3",
+    "Gravity_Sand\\RickrollVideo.h": "0021e52cdfdd6984329dad7e44a15b27b1f4a325f1a6860d3115327e73e56bd6",
+    "Gravity_Sand\\SandConfig.h": "186ef2474861ddb7ab50c6cbfb13384ebfcb754c76a16456ff85c4495cab2e30",
+    "Gravity_Sand\\SandSimulation.h": "460108fc8c36f325cf1e305dcf7ad3d0c3a470772885746ab087ac2d64bba01a",
+    "Gravity_Sand\\Screensaver.h": "0dbdcd4d36bd4b10a9a039102929b21cdc316f3653643eda51bded6904c2dbd0",
+    "Gravity_Sand\\ScreensaverFish.h": "a72b1ded6331a283ccc6bce343e3118ecc8782e4b7b6dd66b0c229fb7a97b1d2",
+    "Gravity_Sand\\ScreensaverGeometry.h": "25bd8973db6e3ec5bcead68a502c1c2650af99c8287988ecf65c02f0983ad244",
+    "Gravity_Sand\\ScreensaverOptics.h": "c6e36b7d903d665a74ca30da1fc0e899565803fbe616a9dc64c5a5e608c61ff3",
+    "Gravity_Sand\\ScreensaverPowerTimer.h": "165eb2e38f6cdec945c8b091911443f0c35522eeb7858573a9520b4bed4419b9",
+    "Gravity_Sand\\ScreensaverVisualizers.h": "327b2697f007eb8a3016b310ad7360d51e54a109b182b518f83675b5b768838f",
+    "Gravity_Sand\\TetrisFrame.h": "26b543ffafc985dd7162dbd45e6021b077e3e123cdcd28d6e98ed6a1374af795",
+    "Gravity_Sand\\TetrisGame.h": "3bfcd56002c1e27c600b93fca8ba29eeb29808c3e7dc2660d91952b6710f739e",
+    "Gravity_Sand\\TetrisRenderer.h": "8ab3a6270e7e654411b8989df1ca0355be541dc7f559422d9ad936f05fbf61b7",
+    "MPU_Visualizer\\MPU_Visualizer.ino": "f08a40db8b0b5dfde30d4421d62f9e7fe3482ebb1c7137bd95ba9c113acfc794",
+    "MPU_Visualizer\\PowerHoldStartup.cpp": "d1be4ae667481cd25b14a6f6b82339ba63746c238b4068b2e90dddb0492f566b",
+    "shared\\BoardConfig.h": "c8631792ec45a446d59ef1524e2af67e0d6b5a368c3aad9c956158bf6cd6153e",
+    "shared\\BoardMotion.h": "fa59fcff2aa7869c41e8b3c19cb584487be83cf0e9f123699b2ec4e14c60f037",
+    "shared\\ButtonInput.h": "ed94b1a936160fcbd41c4a257f8d333132017027f86b19a04ee8f3a011dfdd47",
+    "shared\\ICM42670Motion.h": "9330c6307ebc99e1630ed3869edebbd74ad10da8674d9f38a2a027cdfa887cf9",
+    "shared\\LatchController.h": "fd4a3148d287c0e38ea7be2ecb309850880eda48bd84255a2bc7b2895e2577e2",
+    "shared\\MotionCalibration.h": "852304b633ae063ea14347bc0cbf51d51eef5b68acdf020c2353ea689ffe92f8",
+    "shared\\MotionHealth.h": "3844d344c35462fb485908dbba245a1f9d1de3aa22654603a6884c0494a43b52",
+    "shared\\MotionPipeline.h": "d28180a16e243243d87387bcc9177ccc18b4bb537dcc848d0cc9a3c849e522d3",
+    "shared\\MPU6050Motion.h": "8dc8bdcfda779478b863c53b10bc02392b5609be35505eaba0824737a1918585",
+    "shared\\PendantButtons.h": "bb83bc6e66c0c2d45f1541569f06ca2ab247b115a13a34cec21aa978a391c2da",
+    "shared\\PowerHoldStartup.h": "ee0e20630fafa30c73bd9ff5bb3f728bb6e96a327f12a57d55058ef1f276a252",
+    "shared\\PowerHoldStartupImpl.h": "ab3c75443a09320ef2759f5947dd6dca7100a54fc1405208e569391290c88f4a",
+    "shared\\RestDetector.h": "cebb4828d05a75433971b07845e5a615c426225f6a2d3ff7ff7020fd96b241ff",
+    "shared\\RevBPower.h": "9e0626b49337e7aeca552931a28b2c2b38ff8b93b5c7e7cd247fd150c7f919f9",
+    "shared\\ShakeInput.h": "fe27f858179ceb1ba44c1c0e0944fe7a998593f5a9c9b799ce49e912b93004df",
+    "shared\\TiltColorWheel.h": "827e4937a34e09d3de65f4ba2b0dfb267149d4f4579765001e8a828cc6ded245",
+    "shared\\TiltRgbLed.h": "050435b4b0324999bd6f2e2cea5bee498526df89c8932713e7e10770963e0ae9"
+  },
+  "build_scripts_sha256": {
+    "build-lcd-mate-firmware.ps1": "83f01ba9a5afe5efc3ebbdb3972b0e54096e61bb66d4c944b3f0eb95338af176",
+    "tests/run-lcd-mate-native.ps1": "7c236ad5e7fd839eb1de1c91c5fd29d12d877514c4d7f11a98bf302be7134da5",
+    "tools/validate_simcircle_routed_firmware.py": "953fb9f2b9324d43cbbfc9ca564df15a8389503fdf9dd80652506d0c99e628e5"
+  },
+  "native_tests": {
+    "prototype.log": {
+      "sha256": "6ff9710aa440d945925be5ac4a10a93dcc4214351b091bf082c22e90fbcd4bc8",
+      "result": "PASS"
+    },
+    "revb.log": {
+      "sha256": "5d6d6ee187134bc2d957f1f1f0912968f41e9c68e9bf647e560ec53b199b7bf2",
+      "result": "PASS"
+    },
+    "lcd_mate.log": {
+      "sha256": "bec433ae96fcec7159d573cbc877b42078e2d3fadeddd582e825ed3fe301de2d",
+      "result": "PASS"
+    },
+    "profile_guard.log": {
+      "sha256": "aa70254e9775d8b80a82862e9333bd1b4a1e4d80092c0f68b625cb1ecf24788d",
+      "result": "PASS"
+    },
+    "revb_power_test": {
+      "sha256": "1d420ae466627302e4ea293273e50d7ba615ca13e3d972b54db3673ed247f334",
+      "result": "PASS"
+    }
+  },
+  "applications": {
+    "Gravity_Sand": {
+      "compile_exit_code": 0,
+      "flash_bytes": 1066064,
+      "app_partition_bytes": 1310720,
+      "Arduino_reported_static_RAM_bytes": 285312,
+      "Arduino_summary_remaining_bytes": 42368,
+      "dram0_region_origin": "0x3fc88000",
+      "dram0_region_bytes": 341760,
+      "dram0_bss_end": "0x3fcdb080",
+      "dram0_used_and_reserved_bytes": 340096,
+      "dram0_linker_margin_bytes": 1664,
+      "artifacts": {
+        "Gravity_Sand.ino.elf": {
+          "path": "C:\\Users\\kirkpc\\AppData\\Local\\SimCircle\\build\\LCDMate\\Gravity_Sand\\Gravity_Sand.ino.elf",
+          "sha256": "86ebd376a6c41ce96dc1cc53f45c9e65dcfdd01ff18cf709511e4ecbd8d7161c",
+          "bytes": 10057764
+        },
+        "Gravity_Sand.ino.bin": {
+          "path": "C:\\Users\\kirkpc\\AppData\\Local\\SimCircle\\build\\LCDMate\\Gravity_Sand\\Gravity_Sand.ino.bin",
+          "sha256": "996cd0ddb2770f50ae7957ba73ce9c35beee87c34c5fe43ca373615068aaa05a",
+          "bytes": 1066208
+        },
+        "Gravity_Sand.ino.map": {
+          "path": "C:\\Users\\kirkpc\\AppData\\Local\\SimCircle\\build\\LCDMate\\Gravity_Sand\\Gravity_Sand.ino.map",
+          "sha256": "5f08c3b66aa2d516b1be33d81ce87a6596aed9b761aacd242afd312a52f8c851",
+          "bytes": 9202174
+        },
+        "build.options.json": {
+          "path": "C:\\Users\\kirkpc\\AppData\\Local\\SimCircle\\build\\LCDMate\\Gravity_Sand\\build.options.json",
+          "sha256": "aef0b03d752632d8635e2766a289c4d5ee9784fef2415c4ab1fa3d129154f4c3",
+          "bytes": 1034
+        },
+        "sdkconfig": {
+          "path": "C:\\Users\\kirkpc\\AppData\\Local\\SimCircle\\build\\LCDMate\\Gravity_Sand\\sdkconfig",
+          "sha256": "79f52b47be15e15cab9d54509c8e8411d28f60b8d056753f4b8503bccd7f03c5",
+          "bytes": 144445
+        }
+      },
+      "compile_log_sha256": "ecbd093db26c1be34b4bbabbac12259c5605aa2197749767bd5f8bdafdfbe456",
+      "fqbn": "esp32:esp32:esp32s3:USBMode=hwcdc,CDCOnBoot=cdc,UploadMode=default,FlashSize=4M,PartitionScheme=default,PSRAM=enabled,FlashMode=dio,CPUFreq=240,LoopCore=1,UploadSpeed=115200"
+    },
+    "MPU_Visualizer": {
+      "compile_exit_code": 0,
+      "flash_bytes": 366624,
+      "app_partition_bytes": 1310720,
+      "Arduino_reported_static_RAM_bytes": 29792,
+      "Arduino_summary_remaining_bytes": 297888,
+      "dram0_region_origin": "0x3fc88000",
+      "dram0_region_bytes": 341760,
+      "dram0_bss_end": "0x3fc9ca60",
+      "dram0_used_and_reserved_bytes": 84576,
+      "dram0_linker_margin_bytes": 257184,
+      "artifacts": {
+        "MPU_Visualizer.ino.elf": {
+          "path": "C:\\Users\\kirkpc\\AppData\\Local\\SimCircle\\build\\LCDMate\\MPU_Visualizer\\MPU_Visualizer.ino.elf",
+          "sha256": "86aa257536212178f77e37c3f63486bed42d1535880b4817311bf11d86d3b65c",
+          "bytes": 7848956
+        },
+        "MPU_Visualizer.ino.bin": {
+          "path": "C:\\Users\\kirkpc\\AppData\\Local\\SimCircle\\build\\LCDMate\\MPU_Visualizer\\MPU_Visualizer.ino.bin",
+          "sha256": "50089cf2fe11c37f8c55bcf3bf99c96770069158f91430b19ced6e529daaf059",
+          "bytes": 366768
+        },
+        "MPU_Visualizer.ino.map": {
+          "path": "C:\\Users\\kirkpc\\AppData\\Local\\SimCircle\\build\\LCDMate\\MPU_Visualizer\\MPU_Visualizer.ino.map",
+          "sha256": "58c65b0f1e3d0f7a066404cf069732cdb753fbd6a0b33609124f0f0d3f81ec35",
+          "bytes": 8822890
+        },
+        "build.options.json": {
+          "path": "C:\\Users\\kirkpc\\AppData\\Local\\SimCircle\\build\\LCDMate\\MPU_Visualizer\\build.options.json",
+          "sha256": "0c53ddeb3d6e47f7f81ea35da6583f888883de57e1623e81a8f5b5db5e1d76dc",
+          "bytes": 723
+        },
+        "sdkconfig": {
+          "path": "C:\\Users\\kirkpc\\AppData\\Local\\SimCircle\\build\\LCDMate\\MPU_Visualizer\\sdkconfig",
+          "sha256": "79f52b47be15e15cab9d54509c8e8411d28f60b8d056753f4b8503bccd7f03c5",
+          "bytes": 144445
+        }
+      },
+      "compile_log_sha256": "9ca1fd7398319cd07fbc0377d5dc4644a39cfc4f33f30289816ac7a5cdaf5f11",
+      "fqbn": "esp32:esp32:esp32s3:USBMode=hwcdc,CDCOnBoot=cdc,UploadMode=default,FlashSize=4M,PartitionScheme=default,PSRAM=enabled,FlashMode=dio,CPUFreq=240,LoopCore=1,UploadSpeed=115200"
+    }
+  },
+  "no_hardware_flashed": true,
+  "memory_compatibility_review": {
+    "part": "ESP32-S3FH4R2, 4 MB Quad flash and 2 MB Quad PSRAM",
+    "current_linker_results": {
+      "Gravity_Sand": {
+        "dram0_linker_margin_bytes": 1664,
+        "Arduino_summary_remaining_bytes": 42368
+      },
+      "MPU_Visualizer": {
+        "dram0_linker_margin_bytes": 257184,
+        "Arduino_summary_remaining_bytes": 297888
+      }
+    },
+    "margin_meaning": "The DRAM linker tail is not total runtime free heap. Neither it nor the Arduino summary is a measured heap figure.",
+    "profile_verified": "4 MB flash, enabled Quad PSRAM; no Octal memory configuration",
+    "not_measured": [
+      "Physical PSRAM initialization and capacity",
+      "Runtime internal heap and largest contiguous block",
+      "Task/queue creation and stack high-water marks",
+      "USB, display, motion and charging operation"
+    ]
+  },
+  "limits": [
+    "Compile success is not physical/runtime validation.",
+    "The charger still defaults to 100 mA total USB input."
+  ]
+}

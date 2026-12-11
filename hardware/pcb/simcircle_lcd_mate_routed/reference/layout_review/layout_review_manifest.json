@@ -1,0 +1,53 @@
+{
+  "schema": "simcircle.layout-review.v1",
+  "board": "../../simcircle_lcd_mate.kicad_pcb",
+  "board_sha256": "4421d687e41116fdd43971fb7f5d8cf55c563bce94a360f695bf3af871f8d024",
+  "results": {
+    "independent_mechanical": "PASS_WITH_REVIEW_ITEMS; zero issues, C16/C17 placement-locality observations and separate-routing-review scope note",
+    "full_quiet_copper": "PASS; all11 source-bound quiet regions checked, zero ordinary via annuli touch any SMT land",
+    "ground_connectivity": "One connected component containing all64 GND pads; no floating ground group",
+    "front_component_gap": "PASS_GEOMETRY_ONLY; R3 1.95mm, R4/R29/R30 1.80mm clearance at provisional2.5mm PCB-face gap"
+  },
+  "assembly": {
+    "fitted_SMT": 71,
+    "rear_SMT": 67,
+    "front_SMT": 4,
+    "front_references": [
+      "R3",
+      "R4",
+      "R29",
+      "R30"
+    ]
+  },
+  "exception_provenance": {
+    "original_manifest_sha256": "8d30f104d29b5658077ae1fde247e77e55f2a8b214d23220bcb4d328f9dadc77",
+    "original_geometry_sha256": "f30c6cdd464b25b954883b7a67de4a4848c54b3a1addda3d92a62a6181ccc01e",
+    "portable_manifest": "usb_exceptions_bound.json",
+    "portable_geometry": "usb_exception_source.geometry.json"
+  },
+  "source_tools_sha256": {
+    "tools\\review_simcircle_lcd_routing.py": "5cbdd7beb3e7cbb5dd59fffd004d7192321263e1e51a52bfb108a5cdd6c44821",
+    "tools\\audit_simcircle_lcd_copper.py": "a4d26a04ecf7a584b807f3500759638b6cd7770de9fe605d99a12c7bf14d748c",
+    "tmp\\simcircle_lcd_mechanical\\check_integrated_candidate.py": "8fd91a9a5fcbd03a71c33fc59da4807bff56eebd09155aae75bb61502386e552",
+    "tmp\\lcd_mate_routing\\router\\check_front_link_model_gap.py": "31f2ea41603a0c971f9e2679fa98d31b4ad5aca3b3b51f481cf0c359ec9ee528",
+    "tmp\\lcd_mate_routing\\power\\ground_islands.py": "a324b5101237f8c2144e236c8c8e48022191c0db4f788214e18466f3f582d3db"
+  },
+  "limits": [
+    "A native-clean and geometrically reviewed PCB is an engineering prototype, not demonstrated hardware.",
+    "Display pin geometry is approximate; real LCD/header/USB mating and insulating/strain-relief details require a physical check.",
+    "Board gap is provisional. Part maximum heights plus0.15mm solder allowance were used; assembled tolerances/warpage are untested.",
+    "Filled ground connectivity and area coverage do not prove signal integrity, heat flow, protection trips or power-loop stability."
+  ],
+  "files_sha256": {
+    "board.geometry.json": "02b02bc5c0f60d5a80aeecb9bd5c31b88b9084f790adcf9c9ad239ed6df1d0ad",
+    "copper_audit.json": "aad689a05cee6e60ada43a2309a8e78e35ea29c9fcf8db34be943ae6febf74ae",
+    "front_component_gap.json": "0c66fbb5b709133892a3869087f9c087656f80188a12b4a80d478c2f059b0ba3",
+    "ground_islands.json": "810ebbca5f6da9340437b4bee2fcdde22fa3ccb2dfecfe744eb6e59d7afcaf9b",
+    "mechanical_native_geometry.json": "3769f52aa12c3a452255c6995857f30150e53ec6dd279a9bb7f18a6a45830bb0",
+    "mechanical_review.json": "b562e8049a79ecb6c1484753f0b32f47308e7d2c8bd8ec6b824200d433106fd3",
+    "power_readback.json": "4dd39dda441a01581745c0b7d11266e7532ed6872fd2470867361fa2a9a574e1",
+    "quiet.json": "fd20a014b9a2465277739e689f65155cae960c27d057bf3af12aa0fa739b12b9",
+    "usb_exception_source.geometry.json": "f30c6cdd464b25b954883b7a67de4a4848c54b3a1addda3d92a62a6181ccc01e",
+    "usb_exceptions_bound.json": "23e8bc8270fef9b73a3a1f63b1e244e6ff2ac059a8556b2952f1cd01504592c9"
+  }
+}

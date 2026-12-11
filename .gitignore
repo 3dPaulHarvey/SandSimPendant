@@ -3,3 +3,6 @@ tests/*.exe
 tests/artifacts/*
 !tests/artifacts/SandSimulation.reference.h
 __pycache__/
+tmp/
+*.kicad_prl
+*.lck

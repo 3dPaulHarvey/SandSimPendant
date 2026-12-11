@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="0.500000000in" height="0.177777778in" viewBox="0 0 45 16">
+  <g id="icon">
+    <g id="breadboard">
+      <line x1="0" y1="8" x2="45" y2="8" stroke="#8f9da6" stroke-width="1" />
+      <rect x="12.5" y="4.8" width="20" height="6.4" rx="2.5" fill="#e7d4ac" stroke="#9b8a69" stroke-width="0.45" />
+      <rect x="15.5" y="5" width="1.2" height="6" fill="#7b461e" />
+      <rect x="18.5" y="5" width="1.2" height="6" fill="#17202a" />
+      <rect x="21.5" y="5" width="1.2" height="6" fill="#17202a" />
+      <rect x="24.5" y="5" width="1.2" height="6" fill="#7b461e" />
+      <rect x="28.5" y="5" width="1.2" height="6" fill="#7b461e" />
+      <text x="22.5" y="2.6" font-size="3.9" fill="#27334a" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold">R1  1 kΩ</text>
+      <circle id="connector_1" cx="0" cy="8" r="1.6" fill="#c2c8ca" stroke="#7c8a93" stroke-width="0.35" />
+      <circle cx="0" cy="8" r="0.65" fill="#46515b" />
+      <rect id="terminal_1" x="-0.1" y="7.9" width="0.2" height="0.2" fill="none" />
+      <circle id="connector_2" cx="45" cy="8" r="1.6" fill="#c2c8ca" stroke="#7c8a93" stroke-width="0.35" />
+      <circle cx="45" cy="8" r="0.65" fill="#46515b" />
+      <rect id="terminal_2" x="44.9" y="7.9" width="0.2" height="0.2" fill="none" />
+    </g>
+  </g>
+</svg>

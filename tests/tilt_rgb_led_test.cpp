@@ -1,6 +1,5 @@
 #include <stdint.h>
 
-void rgbLedWrite(uint8_t pin, uint8_t red, uint8_t green, uint8_t blue);
 #include "../shared/TiltRgbLed.h"
 
 #include <assert.h>
@@ -8,6 +7,7 @@ void rgbLedWrite(uint8_t pin, uint8_t red, uint8_t green, uint8_t blue);
 
 struct LedWrite {
   uint8_t pin;
+  rgb_led_color_order_t order;
   motion::TiltRgb color;
 };
 
@@ -18,9 +18,10 @@ static unsigned packetCount = 0;
 uint32_t micros() { return clockUs; }
 uint32_t millis() { return clockUs / 1000; }
 void delay(uint32_t milliseconds) { clockUs += milliseconds * 1000U; }
-void rgbLedWrite(uint8_t pin, uint8_t red, uint8_t green, uint8_t blue) {
+void rgbLedWriteOrdered(uint8_t pin, rgb_led_color_order_t order,
+                        uint8_t red, uint8_t green, uint8_t blue) {
   assert(packetCount < sizeof(packets) / sizeof(packets[0]));
-  packets[packetCount++] = {pin, motion::TiltRgb(red, green, blue)};
+  packets[packetCount++] = {pin, order, motion::TiltRgb(red, green, blue)};
   clockUs += writeCostUs;
 }
 
@@ -42,6 +43,7 @@ static void readinessAndFreshness(uint32_t start) {
   led.begin();
   assert(packetCount == 1);
   assert(packets[0].pin == hardware::kRgbLed);
+  assert(packets[0].order == RGB_BUILTIN_LED_COLOR_ORDER);
   assert(packets[0].color == motion::TiltRgb());
   assert(led.writes == 0); // Startup allocation/write is outside runtime stats.
 
@@ -104,9 +106,60 @@ static void timingStatistics() {
   assert(led.writes == 1 && led.totalWriteUs == 10 && led.maxWriteUs == 10);
 }
 
+static void overridePriorityAndRestoration() {
+  packetCount = 0;
+  clockUs = 0;
+  writeCostUs = 10;
+  motion::TiltRgbLed led(LED_COLOR_ORDER_RGB);
+  led.begin();
+  update(led, 100, 0, -1, true, 100);
+  assert(led.color() == motion::TiltRgb(0, 0, 32));
+
+  const motion::TiltRgb pressedGreen(0, 16, 0);
+  clockUs = 101;
+  led.setOverride(true, pressedGreen);
+  assert(packetCount == 3 && led.color() == pressedGreen);
+  led.setOverride(true, pressedGreen);
+  update(led, 40100, -1, 0, true, 40100); // Wheel now red; indicator stays green.
+  update(led, 80100, -1, 0, true, 80100); // Unchanged wheel must not hide restoration.
+  assert(packetCount == 3 && led.color() == pressedGreen);
+
+  led.setOverride(false);
+  assert(packetCount == 4 && led.color() == motion::TiltRgb(32, 0, 0));
+  led.setOverride(false);
+  update(led, 80101, -1, 0, true, 80101);
+  assert(packetCount == 4); // Restored exactly once, without a new wheel slot.
+
+  // An override matching the actual output also needs no packet on set/clear.
+  led.setOverride(true, motion::TiltRgb(32, 0, 0));
+  led.setOverride(false);
+  assert(packetCount == 4);
+
+  led.setOverride(true, motion::TiltRgb(16, 0, 16));
+  assert(packetCount == 5);
+  update(led, 80102, 0, 0, false, 80102); // Stale input updates the hidden wheel to off.
+  assert(packetCount == 5 && led.color() == motion::TiltRgb(16, 0, 16));
+  led.setOverride(false);
+  assert(packetCount == 6 && led.color() == motion::TiltRgb());
+
+  // Shutdown's off override stays dark even as valid tilt samples resume.
+  led.setOverride(true);
+  update(led, 120100, 0, 1, true, 120100);
+  assert(packetCount == 6 && led.color() == motion::TiltRgb());
+  led.setOverride(false);
+  assert(packetCount == 7 && led.color() == motion::TiltRgb(32, 32, 0));
+  assert(led.writes == packetCount - 1);
+  assert(led.totalWriteUs == led.writes * writeCostUs);
+  for (unsigned i = 0; i < packetCount; ++i) {
+    assert(packets[i].pin == hardware::kRgbLed);
+    assert(packets[i].order == LED_COLOR_ORDER_RGB);
+  }
+}
+
 int main() {
   readinessAndFreshness(1000000);
   readinessAndFreshness(UINT32_MAX - 50000U);
   timingStatistics();
-  puts("Tilt RGB hardware adapter: startup off, readiness/freshness gates, immediate stale-off, deduplicated writes and wrap-safe write timings passed.");
+  overridePriorityAndRestoration();
+  puts("Tilt RGB adapter: freshness, deduplication, timing, RGB order, override priority and cached-color restoration passed.");
 }

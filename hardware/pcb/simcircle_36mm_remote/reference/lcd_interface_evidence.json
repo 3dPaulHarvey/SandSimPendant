@@ -1,0 +1,21 @@
+{
+  "identity": "Owner's standalone1.28-inch GC9A01 round IPS module; exact manufacturer and purchasing SKU absent from repository",
+  "owner_supplied_specification": {
+    "source": "HARDWARE.md lines404-435, Display: standalone GC9A01 SPI module",
+    "supply_v": [3, 5],
+    "pcb_dimensions_mm": [38, 45.5, 3.2],
+    "resolution": [240, 240],
+    "interface": "Seven-pin four-wire SPI, no touch, no separate backlight pin",
+    "pin_order": ["RST", "CS", "DC", "SDA/MOSI", "SCL/SCK", "GND", "VCC"],
+    "qualification": "Repository states specs and photos were supplied by owner; supplier ratings, not independently measured module limits."
+  },
+  "reported_measurements": {
+    "source": "Gravity_Sand/README.md around lines365-391",
+    "battery_lcd_supply_v": 3.79,
+    "usb_lcd_supply_v": 4.17,
+    "context": "Blank-display troubleshooting. Reset pin was subsequently diagnosed; these voltage reports are not a Rev B4.4V functionality test."
+  },
+  "rev_b_conclusion": "J3.7 SYS_SW up to nominal4.4V is inside the owner's recorded3-5V module input range; no assumption of generic bare-panel5V tolerance is needed. Maintain3.3V logic. Validate transients and low-battery operation on assembled hardware; operation below3V is not promised.",
+  "do_not_misidentify": "HARDWARE.md's ACEIRMC Amazon ASIN B0943SGP34 refers to the former GY-521 motion module. It is not evidence of the LCD's brand or SKU.",
+  "replacement_rule": "Replace only with a seven-pin GC9A01 module of compatible pin order and explicit3-5V VCC rating,3.3V signal compatibility and adequate mechanical fit."
+}

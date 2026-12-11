@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1780" viewBox="0 0 1200 1780">
-<title>Twenty-one locked color swatches</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1930" viewBox="0 0 1200 1930">
+<title>Twenty-four locked color swatches</title>
 <desc>Each swatch contains five foreground colors and three dark background colors from the supplied sRGB catalog.</desc>
-<rect width="1200" height="1780" fill="#11151d"/>
+<rect width="1200" height="1930" fill="#11151d"/>
 <g font-family="Arial, sans-serif">
-<text x="40" y="46" font-size="27" font-weight="bold" fill="#f4f5f7">Twenty-one locked color swatches</text>
+<text x="40" y="46" font-size="27" font-weight="bold" fill="#f4f5f7">Twenty-four locked color swatches</text>
 <text x="40" y="73" font-size="15" fill="#aeb8c8">Five foreground colors above; three dark background colors below. Original sRGB values.</text>
 <g transform="translate(40 100)">
 <title>Paracas mantle</title>
@@ -258,25 +258,25 @@
 <text x="442.5" y="111" text-anchor="middle" font-size="11" fill="#d4d9e2">#152036</text>
 </g>
 <g transform="translate(40 1000)">
-<title>Grand Theft Auto</title>
+<title>Acid Bloom</title>
 <rect width="540" height="134" rx="10" fill="#1d2430"/>
-<text x="16" y="24" font-size="16" font-weight="bold" fill="#f4f5f7">13  Grand Theft Auto</text>
-<rect x="16" y="37" width="96" height="33" rx="3" fill="#464650"/>
-<text x="64" y="84" text-anchor="middle" font-size="11" fill="#c5cbd4">#464650</text>
-<rect x="119" y="37" width="96" height="33" rx="3" fill="#E9C333"/>
-<text x="167" y="84" text-anchor="middle" font-size="11" fill="#c5cbd4">#E9C333</text>
-<rect x="222" y="37" width="96" height="33" rx="3" fill="#B53A37"/>
-<text x="270" y="84" text-anchor="middle" font-size="11" fill="#c5cbd4">#B53A37</text>
-<rect x="325" y="37" width="96" height="33" rx="3" fill="#B8B4A6"/>
-<text x="373" y="84" text-anchor="middle" font-size="11" fill="#c5cbd4">#B8B4A6</text>
-<rect x="428" y="37" width="96" height="33" rx="3" fill="#5E773D"/>
-<text x="476" y="84" text-anchor="middle" font-size="11" fill="#c5cbd4">#5E773D</text>
-<rect x="16" y="94" width="165" height="26" rx="3" fill="#141417"/>
-<text x="98.5" y="111" text-anchor="middle" font-size="11" fill="#d4d9e2">#141417</text>
-<rect x="188" y="94" width="165" height="26" rx="3" fill="#321514"/>
-<text x="270.5" y="111" text-anchor="middle" font-size="11" fill="#d4d9e2">#321514</text>
-<rect x="360" y="94" width="165" height="26" rx="3" fill="#1A1F14"/>
-<text x="442.5" y="111" text-anchor="middle" font-size="11" fill="#d4d9e2">#1A1F14</text>
+<text x="16" y="24" font-size="16" font-weight="bold" fill="#f4f5f7">13  Acid Bloom</text>
+<rect x="16" y="37" width="96" height="33" rx="3" fill="#E9FF00"/>
+<text x="64" y="84" text-anchor="middle" font-size="11" fill="#c5cbd4">#E9FF00</text>
+<rect x="119" y="37" width="96" height="33" rx="3" fill="#7CFF00"/>
+<text x="167" y="84" text-anchor="middle" font-size="11" fill="#c5cbd4">#7CFF00</text>
+<rect x="222" y="37" width="96" height="33" rx="3" fill="#FF27B8"/>
+<text x="270" y="84" text-anchor="middle" font-size="11" fill="#c5cbd4">#FF27B8</text>
+<rect x="325" y="37" width="96" height="33" rx="3" fill="#A970FF"/>
+<text x="373" y="84" text-anchor="middle" font-size="11" fill="#c5cbd4">#A970FF</text>
+<rect x="428" y="37" width="96" height="33" rx="3" fill="#FFF4B8"/>
+<text x="476" y="84" text-anchor="middle" font-size="11" fill="#c5cbd4">#FFF4B8</text>
+<rect x="16" y="94" width="165" height="26" rx="3" fill="#180625"/>
+<text x="98.5" y="111" text-anchor="middle" font-size="11" fill="#d4d9e2">#180625</text>
+<rect x="188" y="94" width="165" height="26" rx="3" fill="#301046"/>
+<text x="270.5" y="111" text-anchor="middle" font-size="11" fill="#d4d9e2">#301046</text>
+<rect x="360" y="94" width="165" height="26" rx="3" fill="#102618"/>
+<text x="442.5" y="111" text-anchor="middle" font-size="11" fill="#d4d9e2">#102618</text>
 </g>
 <g transform="translate(620 1000)">
 <title>The Legend of Zelda</title>
@@ -445,6 +445,69 @@
 <text x="270.5" y="111" text-anchor="middle" font-size="11" fill="#d4d9e2">#250909</text>
 <rect x="360" y="94" width="165" height="26" rx="3" fill="#390E0E"/>
 <text x="442.5" y="111" text-anchor="middle" font-size="11" fill="#d4d9e2">#390E0E</text>
+</g>
+<g transform="translate(620 1600)">
+<title>Neon Mirage</title>
+<rect width="540" height="134" rx="10" fill="#1d2430"/>
+<text x="16" y="24" font-size="16" font-weight="bold" fill="#f4f5f7">22  Neon Mirage</text>
+<rect x="16" y="37" width="96" height="33" rx="3" fill="#00F5FF"/>
+<text x="64" y="84" text-anchor="middle" font-size="11" fill="#c5cbd4">#00F5FF</text>
+<rect x="119" y="37" width="96" height="33" rx="3" fill="#4F80FF"/>
+<text x="167" y="84" text-anchor="middle" font-size="11" fill="#c5cbd4">#4F80FF</text>
+<rect x="222" y="37" width="96" height="33" rx="3" fill="#C545FF"/>
+<text x="270" y="84" text-anchor="middle" font-size="11" fill="#c5cbd4">#C545FF</text>
+<rect x="325" y="37" width="96" height="33" rx="3" fill="#FF3BBE"/>
+<text x="373" y="84" text-anchor="middle" font-size="11" fill="#c5cbd4">#FF3BBE</text>
+<rect x="428" y="37" width="96" height="33" rx="3" fill="#E9FCFF"/>
+<text x="476" y="84" text-anchor="middle" font-size="11" fill="#c5cbd4">#E9FCFF</text>
+<rect x="16" y="94" width="165" height="26" rx="3" fill="#041D29"/>
+<text x="98.5" y="111" text-anchor="middle" font-size="11" fill="#d4d9e2">#041D29</text>
+<rect x="188" y="94" width="165" height="26" rx="3" fill="#120824"/>
+<text x="270.5" y="111" text-anchor="middle" font-size="11" fill="#d4d9e2">#120824</text>
+<rect x="360" y="94" width="165" height="26" rx="3" fill="#32102E"/>
+<text x="442.5" y="111" text-anchor="middle" font-size="11" fill="#d4d9e2">#32102E</text>
+</g>
+<g transform="translate(40 1750)">
+<title>Molten Candy</title>
+<rect width="540" height="134" rx="10" fill="#1d2430"/>
+<text x="16" y="24" font-size="16" font-weight="bold" fill="#f4f5f7">23  Molten Candy</text>
+<rect x="16" y="37" width="96" height="33" rx="3" fill="#FF4B12"/>
+<text x="64" y="84" text-anchor="middle" font-size="11" fill="#c5cbd4">#FF4B12</text>
+<rect x="119" y="37" width="96" height="33" rx="3" fill="#FF9426"/>
+<text x="167" y="84" text-anchor="middle" font-size="11" fill="#c5cbd4">#FF9426</text>
+<rect x="222" y="37" width="96" height="33" rx="3" fill="#FFD43B"/>
+<text x="270" y="84" text-anchor="middle" font-size="11" fill="#c5cbd4">#FFD43B</text>
+<rect x="325" y="37" width="96" height="33" rx="3" fill="#F8369F"/>
+<text x="373" y="84" text-anchor="middle" font-size="11" fill="#c5cbd4">#F8369F</text>
+<rect x="428" y="37" width="96" height="33" rx="3" fill="#A765FF"/>
+<text x="476" y="84" text-anchor="middle" font-size="11" fill="#c5cbd4">#A765FF</text>
+<rect x="16" y="94" width="165" height="26" rx="3" fill="#280A0B"/>
+<text x="98.5" y="111" text-anchor="middle" font-size="11" fill="#d4d9e2">#280A0B</text>
+<rect x="188" y="94" width="165" height="26" rx="3" fill="#35132E"/>
+<text x="270.5" y="111" text-anchor="middle" font-size="11" fill="#d4d9e2">#35132E</text>
+<rect x="360" y="94" width="165" height="26" rx="3" fill="#180B33"/>
+<text x="442.5" y="111" text-anchor="middle" font-size="11" fill="#d4d9e2">#180B33</text>
+</g>
+<g transform="translate(620 1750)">
+<title>Alien Lagoon</title>
+<rect width="540" height="134" rx="10" fill="#1d2430"/>
+<text x="16" y="24" font-size="16" font-weight="bold" fill="#f4f5f7">24  Alien Lagoon</text>
+<rect x="16" y="37" width="96" height="33" rx="3" fill="#00F58C"/>
+<text x="64" y="84" text-anchor="middle" font-size="11" fill="#c5cbd4">#00F58C</text>
+<rect x="119" y="37" width="96" height="33" rx="3" fill="#5BFFD1"/>
+<text x="167" y="84" text-anchor="middle" font-size="11" fill="#c5cbd4">#5BFFD1</text>
+<rect x="222" y="37" width="96" height="33" rx="3" fill="#00D5F0"/>
+<text x="270" y="84" text-anchor="middle" font-size="11" fill="#c5cbd4">#00D5F0</text>
+<rect x="325" y="37" width="96" height="33" rx="3" fill="#B09CFF"/>
+<text x="373" y="84" text-anchor="middle" font-size="11" fill="#c5cbd4">#B09CFF</text>
+<rect x="428" y="37" width="96" height="33" rx="3" fill="#FF704F"/>
+<text x="476" y="84" text-anchor="middle" font-size="11" fill="#c5cbd4">#FF704F</text>
+<rect x="16" y="94" width="165" height="26" rx="3" fill="#052219"/>
+<text x="98.5" y="111" text-anchor="middle" font-size="11" fill="#d4d9e2">#052219</text>
+<rect x="188" y="94" width="165" height="26" rx="3" fill="#0A1830"/>
+<text x="270.5" y="111" text-anchor="middle" font-size="11" fill="#d4d9e2">#0A1830</text>
+<rect x="360" y="94" width="165" height="26" rx="3" fill="#251130"/>
+<text x="442.5" y="111" text-anchor="middle" font-size="11" fill="#d4d9e2">#251130</text>
 </g>
 </g>
 </svg>

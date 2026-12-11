@@ -1,0 +1,1821 @@
+{
+  "status": "READ-ONLY AREA FEASIBILITY; NO SINGLE-FACE ROUTING OR SCREEN FIT CLAIM",
+  "source": "hardware\\pcb\\simcircle_36mm_remote\\simcircle_36mm_remote.kicad_pcb",
+  "source_sha256": "c697f27501a79390b0c4373d6a9db45127eda500a04fa2bbb0dc07cc3bebe2bc",
+  "ref_count": 80,
+  "SMT_count": 69,
+  "SMT_courtyard_bbox_sum_mm2": 543.3392999999993,
+  "USB_courtyard_bbox_area_mm2": 108.33199999999994,
+  "all_courtyard_bbox_sum_mm2": 787.1952999999991,
+  "groups": {
+    "LATCH": {
+      "refs": [
+        "R4",
+        "R5",
+        "R1",
+        "R3",
+        "R2",
+        "Q3",
+        "Q2",
+        "D1",
+        "Q1"
+      ],
+      "courtyard_bbox_sum_mm2": 74.35649999999973
+    },
+    "USB": {
+      "refs": [
+        "C26",
+        "R21",
+        "R22",
+        "J2",
+        "R23",
+        "R24",
+        "U5"
+      ],
+      "courtyard_bbox_sum_mm2": 132.61159999999995
+    },
+    "IMU": {
+      "refs": [
+        "C13",
+        "R12",
+        "C15",
+        "U2",
+        "C14",
+        "R11"
+      ],
+      "courtyard_bbox_sum_mm2": 28.090599999999956
+    },
+    "MCU": {
+      "refs": [
+        "C4",
+        "C8",
+        "C2",
+        "U1",
+        "C5",
+        "C7",
+        "C9",
+        "C10",
+        "Y1",
+        "L3",
+        "R8",
+        "C12",
+        "C3",
+        "R9",
+        "C6",
+        "C1",
+        "L2",
+        "R7",
+        "C11",
+        "R6",
+        "R10"
+      ],
+      "courtyard_bbox_sum_mm2": 140.46449999999976
+    },
+    "INTERFACE": {
+      "refs": [
+        "J6",
+        "TP2",
+        "J7",
+        "J3",
+        "TP3",
+        "TP1",
+        "J5",
+        "J8"
+      ],
+      "courtyard_bbox_sum_mm2": 111.0730000000001
+    },
+    "PROTECTION": {
+      "refs": [
+        "J1",
+        "R26",
+        "Q5",
+        "R19",
+        "R20",
+        "R27",
+        "Q4",
+        "R25",
+        "U6",
+        "R28",
+        "C25"
+      ],
+      "courtyard_bbox_sum_mm2": 137.11749999999992
+    },
+    "CHARGER": {
+      "refs": [
+        "R13",
+        "R14",
+        "J4",
+        "R15",
+        "U3",
+        "C16",
+        "C18",
+        "R17",
+        "C17",
+        "R16"
+      ],
+      "courtyard_bbox_sum_mm2": 71.94119999999992
+    },
+    "REGULATOR": {
+      "refs": [
+        "L1",
+        "C24",
+        "C20",
+        "C23",
+        "U4",
+        "C19",
+        "C21",
+        "C22"
+      ],
+      "courtyard_bbox_sum_mm2": 91.54040000000003
+    }
+  },
+  "existing_critical_clusters": {
+    "MCU_clock_core": {
+      "refs": [
+        "U1",
+        "Y1",
+        "L3",
+        "C11",
+        "C12",
+        "L2",
+        "C3",
+        "C4",
+        "C5",
+        "C7",
+        "C8",
+        "C9"
+      ],
+      "existing_bbox_mm": [
+        13.649999999999991,
+        14.610001000000011
+      ],
+      "existing_bbox_area_mm2": 199.42651365000003,
+      "sum_courtyard_bbox_area_mm2": 99.90039999999993
+    },
+    "IMU_bypass": {
+      "refs": [
+        "U2",
+        "C13",
+        "C14",
+        "C15"
+      ],
+      "existing_bbox_mm": [
+        4.760000000000005,
+        6.179999999999993
+      ],
+      "existing_bbox_area_mm2": 29.416799999999995,
+      "sum_courtyard_bbox_area_mm2": 19.000400000000038
+    },
+    "converter": {
+      "refs": [
+        "U4",
+        "L1",
+        "C19",
+        "C20",
+        "C21",
+        "C22",
+        "C23",
+        "C24"
+      ],
+      "existing_bbox_mm": [
+        12.349999999999994,
+        12.310000000000002
+      ],
+      "existing_bbox_area_mm2": 152.02849999999995,
+      "sum_courtyard_bbox_area_mm2": 91.54040000000005
+    },
+    "charger_power_loop": {
+      "refs": [
+        "U3",
+        "C16",
+        "C17",
+        "C18"
+      ],
+      "existing_bbox_mm": [
+        8.03500000000001,
+        6.759999999999991
+      ],
+      "existing_bbox_area_mm2": 54.3166,
+      "sum_courtyard_bbox_area_mm2": 36.99020000000004
+    },
+    "protection_sense_RC": {
+      "refs": [
+        "U6",
+        "C25",
+        "R19",
+        "R20"
+      ],
+      "existing_bbox_mm": [
+        5.1299999999999955,
+        7.189999999999998
+      ],
+      "existing_bbox_area_mm2": 36.88469999999995,
+      "sum_courtyard_bbox_area_mm2": 16.38660000000006
+    },
+    "protection_FET_pair": {
+      "refs": [
+        "Q4",
+        "Q5"
+      ],
+      "existing_bbox_mm": [
+        3.6099999999999994,
+        9.409999999999997
+      ],
+      "existing_bbox_area_mm2": 33.97009999999998,
+      "sum_courtyard_bbox_area_mm2": 31.84019999999997
+    },
+    "protection_shunt_pair": {
+      "refs": [
+        "R25",
+        "R26"
+      ],
+      "existing_bbox_mm": [
+        7.949999999999989,
+        9.0
+      ],
+      "existing_bbox_area_mm2": 71.5499999999999,
+      "sum_courtyard_bbox_area_mm2": 67.5749999999999
+    }
+  },
+  "provisional_outlines": [
+    {
+      "status": "ASSUMED OUTLINE, NOT A MATCH TO AN IDENTIFIED LCD",
+      "circle_diameter_mm": 38,
+      "total_height_mm": 45.5,
+      "assumed_centered_tab_width_mm": 22,
+      "area_mm2": 1323.8088863076453,
+      "all_footprint_bbox_occupancy": 0.5946442180152125,
+      "SMT_bbox_occupancy": 0.41043635952276764
+    },
+    {
+      "status": "ASSUMED OUTLINE, NOT A MATCH TO AN IDENTIFIED LCD",
+      "circle_diameter_mm": 38,
+      "total_height_mm": 45.5,
+      "assumed_centered_tab_width_mm": 24,
+      "area_mm2": 1346.5686202327884,
+      "all_footprint_bbox_occupancy": 0.5845935277059349,
+      "SMT_bbox_occupancy": 0.40349915469296277
+    }
+  ],
+  "known_old_LCD_record": {
+    "module_dimensions_mm": [
+      38,
+      45.5,
+      3.2
+    ],
+    "display_area_mm": [
+      32.4,
+      32.4
+    ],
+    "source": "HARDWARE.md:404-435",
+    "quality": "supplier listing reported by owner, not physical measurement"
+  },
+  "new_user_listing_record": {
+    "listed_dimensions_mm": [
+      45.5,
+      48,
+      11.5
+    ],
+    "quality": "unidentified module, dimensional axes/body-versus-header interpretation unverified; not adopted"
+  },
+  "missing_screen_contract": [
+    "exact product identity",
+    "dimensioned outline and tolerances",
+    "LCD seven-pin pitch and origin",
+    "pin numbering/view direction",
+    "header solder-tail dimensions",
+    "board-to-board spacing",
+    "mounting/support coordinates",
+    "USB cable/enclosure clearance"
+  ],
+  "concept": "Display/front, all69 SMT/rear; retain front reference/thermal GND. Use supports for display/cable loads; pins provide electrical connection.",
+  "limitations": [
+    "Area sums use courtyard bounding boxes; percentages are not routability proofs.",
+    "Header landing and USB plated contacts compete near the tab; actual dimensions are required.",
+    "Through-hole projections, solder fillets, VIPPO thermal construction, front GND continuity and local power/clock loops still require checking.",
+    "Current J3 footprint is retained only as existing circuit area; it is not proof that it matches the display header.",
+    "No manufacturing cost inferred; no production PCB altered."
+  ],
+  "parts": {
+    "R4": {
+      "category": "SMT",
+      "block": "LATCH",
+      "court": [
+        90.995,
+        99.245,
+        92.505,
+        102.255
+      ],
+      "courtyard_bbox_area_mm2": 4.545099999999959,
+      "value": "470",
+      "mpn": "RC0603FR-07470RL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "origin_mm": [
+        91.75,
+        100.75
+      ],
+      "side": "F"
+    },
+    "C26": {
+      "category": "SMT",
+      "block": "USB",
+      "court": [
+        92.795,
+        105.545,
+        95.805,
+        107.055
+      ],
+      "courtyard_bbox_area_mm2": 4.545100000000023,
+      "value": "100nF",
+      "mpn": "CGA3E2X7R1H104K080AA",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "origin_mm": [
+        94.3,
+        106.3
+      ],
+      "side": "F"
+    },
+    "C13": {
+      "category": "SMT",
+      "block": "IMU",
+      "court": [
+        112.065,
+        98.415,
+        113.935,
+        99.385
+      ],
+      "courtyard_bbox_area_mm2": 1.8139000000000023,
+      "value": "10nF",
+      "mpn": "GRM155R71H103KA88D",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "origin_mm": [
+        113.0,
+        98.9
+      ],
+      "side": "F"
+    },
+    "R5": {
+      "category": "SMT",
+      "block": "LATCH",
+      "court": [
+        89.495,
+        105.995,
+        92.505,
+        107.505
+      ],
+      "courtyard_bbox_area_mm2": 4.545099999999959,
+      "value": "22k",
+      "mpn": "RC0603FR-0722KL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "origin_mm": [
+        91.0,
+        106.75
+      ],
+      "side": "F"
+    },
+    "R21": {
+      "category": "SMT",
+      "block": "USB",
+      "court": [
+        106.545,
+        97.405,
+        108.455,
+        98.395
+      ],
+      "courtyard_bbox_area_mm2": 1.890899999999987,
+      "value": "22",
+      "mpn": "RC0402FR-0722RL",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "origin_mm": [
+        107.5,
+        97.9
+      ],
+      "side": "F"
+    },
+    "R1": {
+      "category": "SMT",
+      "block": "LATCH",
+      "court": [
+        98.745,
+        94.245,
+        101.755,
+        95.755
+      ],
+      "courtyard_bbox_area_mm2": 4.545099999999959,
+      "value": "1k",
+      "mpn": "RC0603FR-071KL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "origin_mm": [
+        100.25,
+        95.0
+      ],
+      "side": "F"
+    },
+    "C4": {
+      "category": "SMT",
+      "block": "MCU",
+      "court": [
+        95.045,
+        103.575,
+        98.055,
+        105.085
+      ],
+      "courtyard_bbox_area_mm2": 4.54509999999998,
+      "value": "1uF",
+      "mpn": "C1608X7R1C105K080AC",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "origin_mm": [
+        96.55,
+        104.33
+      ],
+      "side": "F"
+    },
+    "R22": {
+      "category": "SMT",
+      "block": "USB",
+      "court": [
+        106.545,
+        98.605,
+        108.455,
+        99.595
+      ],
+      "courtyard_bbox_area_mm2": 1.890899999999987,
+      "value": "22",
+      "mpn": "RC0402FR-0722RL",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "origin_mm": [
+        107.5,
+        99.1
+      ],
+      "side": "F"
+    },
+    "R12": {
+      "category": "SMT",
+      "block": "IMU",
+      "court": [
+        107.995,
+        100.245,
+        111.005,
+        101.755
+      ],
+      "courtyard_bbox_area_mm2": 4.545099999999959,
+      "value": "4.7k",
+      "mpn": "RC0603FR-074K7L",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "origin_mm": [
+        109.5,
+        101.0
+      ],
+      "side": "F"
+    },
+    "J6": {
+      "category": "wire_PTH",
+      "block": "INTERFACE",
+      "court": [
+        106.505,
+        86.675,
+        111.495,
+        89.125
+      ],
+      "courtyard_bbox_area_mm2": 12.225500000000036,
+      "value": "REMOTE GAME1",
+      "mpn": "",
+      "footprint": "SimCircle_RevB:WirePads_1x2_P2.54",
+      "origin_mm": [
+        107.73,
+        87.9
+      ],
+      "side": "F"
+    },
+    "C8": {
+      "category": "SMT",
+      "block": "MCU",
+      "court": [
+        104.414999,
+        93.965,
+        105.384999,
+        95.835
+      ],
+      "courtyard_bbox_area_mm2": 1.8138999999999885,
+      "value": "100nF",
+      "mpn": "GRM155R71C104KA88D",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "origin_mm": [
+        104.899999,
+        94.9
+      ],
+      "side": "F"
+    },
+    "C15": {
+      "category": "SMT",
+      "block": "IMU",
+      "court": [
+        114.045,
+        98.445,
+        115.555,
+        101.455
+      ],
+      "courtyard_bbox_area_mm2": 4.545100000000023,
+      "value": "2.2uF",
+      "mpn": "C1608X7R1A225K080AC",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "origin_mm": [
+        114.8,
+        99.95
+      ],
+      "side": "F"
+    },
+    "C2": {
+      "category": "SMT",
+      "block": "MCU",
+      "court": [
+        100.895,
+        106.245,
+        103.905,
+        107.755
+      ],
+      "courtyard_bbox_area_mm2": 4.54509999999998,
+      "value": "1uF",
+      "mpn": "C1608X7R1C105K080AC",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "origin_mm": [
+        102.4,
+        107.0
+      ],
+      "side": "F"
+    },
+    "U1": {
+      "category": "SMT",
+      "block": "MCU",
+      "court": [
+        98.175,
+        95.975,
+        106.425,
+        104.225
+      ],
+      "courtyard_bbox_area_mm2": 68.0625,
+      "value": "ESP32-S3FH4R2",
+      "mpn": "ESP32-S3FH4R2",
+      "footprint": "SimCircle_RevB:ESP32-S3FH4R2_QFN56_7x7_EP5.7_VIPPO",
+      "origin_mm": [
+        102.3,
+        100.1
+      ],
+      "side": "F"
+    },
+    "TP2": {
+      "category": "service_pad",
+      "block": "INTERFACE",
+      "court": [
+        100.675,
+        87.975,
+        102.725,
+        90.025
+      ],
+      "courtyard_bbox_area_mm2": 4.202500000000017,
+      "value": "BOOT SERVICE",
+      "mpn": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+      "origin_mm": [
+        101.7,
+        89.0
+      ],
+      "side": "F"
+    },
+    "C5": {
+      "category": "SMT",
+      "block": "MCU",
+      "court": [
+        95.865,
+        102.515,
+        97.735,
+        103.485
+      ],
+      "courtyard_bbox_area_mm2": 1.8139000000000023,
+      "value": "10nF",
+      "mpn": "GRM155R71H103KA88D",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "origin_mm": [
+        96.8,
+        103.0
+      ],
+      "side": "F"
+    },
+    "J2": {
+      "category": "USB_THT",
+      "block": "USB",
+      "court": [
+        94.7,
+        110.665,
+        105.3,
+        120.885
+      ],
+      "courtyard_bbox_area_mm2": 108.33199999999994,
+      "value": "USB4085-GF-A",
+      "mpn": "USB4085-GF-A",
+      "footprint": "Connector_USB:USB_C_Receptacle_GCT_USB4085",
+      "origin_mm": [
+        97.025,
+        111.75
+      ],
+      "side": "F"
+    },
+    "C7": {
+      "category": "SMT",
+      "block": "MCU",
+      "court": [
+        95.865,
+        97.415001,
+        97.735,
+        98.385001
+      ],
+      "courtyard_bbox_area_mm2": 1.8139000000000023,
+      "value": "100nF",
+      "mpn": "GRM155R71C104KA88D",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "origin_mm": [
+        96.8,
+        97.900001
+      ],
+      "side": "F"
+    },
+    "J1": {
+      "category": "wire_PTH",
+      "block": "PROTECTION",
+      "court": [
+        88.105,
+        88.075,
+        93.095,
+        90.525
+      ],
+      "courtyard_bbox_area_mm2": 12.225500000000002,
+      "value": "CELL + -",
+      "mpn": "",
+      "footprint": "SimCircle_RevB:WirePads_1x2_P2.54",
+      "origin_mm": [
+        89.33,
+        89.3
+      ],
+      "side": "F"
+    },
+    "U2": {
+      "category": "SMT",
+      "block": "IMU",
+      "court": [
+        111.225,
+        95.275,
+        114.775,
+        98.325
+      ],
+      "courtyard_bbox_area_mm2": 10.827500000000025,
+      "value": "ICM-42670-P",
+      "mpn": "ICM-42670-P",
+      "footprint": "SimCircle_RevB:ICM42670P",
+      "origin_mm": [
+        113.0,
+        96.8
+      ],
+      "side": "F"
+    },
+    "C9": {
+      "category": "SMT",
+      "block": "MCU",
+      "court": [
+        103.394999,
+        91.944999,
+        106.404999,
+        93.454999
+      ],
+      "courtyard_bbox_area_mm2": 4.545100000000023,
+      "value": "1uF",
+      "mpn": "C1608X7R1C105K080AC",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "origin_mm": [
+        104.899999,
+        92.699999
+      ],
+      "side": "F"
+    },
+    "R13": {
+      "category": "SMT",
+      "block": "CHARGER",
+      "court": [
+        106.495,
+        93.245,
+        109.505,
+        94.755
+      ],
+      "courtyard_bbox_area_mm2": 4.545099999999959,
+      "value": "8.87k 0.1%",
+      "mpn": "RT0603BRD078K87L",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "origin_mm": [
+        108.0,
+        94.0
+      ],
+      "side": "F"
+    },
+    "C10": {
+      "category": "SMT",
+      "block": "MCU",
+      "court": [
+        104.145,
+        104.345,
+        105.655,
+        107.355
+      ],
+      "courtyard_bbox_area_mm2": 4.545100000000023,
+      "value": "1uF",
+      "mpn": "C1608X7R1C105K080AC",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "origin_mm": [
+        104.9,
+        105.85
+      ],
+      "side": "F"
+    },
+    "J7": {
+      "category": "wire_PTH",
+      "block": "INTERFACE",
+      "court": [
+        88.505,
+        110.975,
+        93.495,
+        113.425
+      ],
+      "courtyard_bbox_area_mm2": 12.225500000000036,
+      "value": "REMOTE GAME2",
+      "mpn": "",
+      "footprint": "SimCircle_RevB:WirePads_1x2_P2.54",
+      "origin_mm": [
+        89.73,
+        112.2
+      ],
+      "side": "F"
+    },
+    "Y1": {
+      "category": "SMT",
+      "block": "MCU",
+      "court": [
+        92.775,
+        99.174999,
+        95.425,
+        102.224999
+      ],
+      "courtyard_bbox_area_mm2": 8.082499999999966,
+      "value": "40MHz CL10pF",
+      "mpn": "ECS-400-10-37B-CKY-TR",
+      "footprint": "Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm",
+      "origin_mm": [
+        94.1,
+        100.699999
+      ],
+      "side": "F"
+    },
+    "L3": {
+      "category": "SMT",
+      "block": "MCU",
+      "court": [
+        95.944999,
+        101.405001,
+        97.854999,
+        102.395001
+      ],
+      "courtyard_bbox_area_mm2": 1.890900000000001,
+      "value": "24nH",
+      "mpn": "LQG15HS24NJ02D",
+      "footprint": "Inductor_SMD:L_0402_1005Metric",
+      "origin_mm": [
+        96.899999,
+        101.900001
+      ],
+      "side": "F"
+    },
+    "R8": {
+      "category": "SMT",
+      "block": "MCU",
+      "court": [
+        111.245,
+        99.495,
+        112.755,
+        102.505
+      ],
+      "courtyard_bbox_area_mm2": 4.545099999999959,
+      "value": "10k",
+      "mpn": "RC0603FR-0710KL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "origin_mm": [
+        112.0,
+        101.0
+      ],
+      "side": "F"
+    },
+    "J3": {
+      "category": "wire_PTH",
+      "block": "INTERFACE",
+      "court": [
+        85.575,
+        91.155,
+        88.025,
+        108.845
+      ],
+      "courtyard_bbox_area_mm2": 43.34050000000004,
+      "value": "LCD RST CS DC SDA SCL GND VCC",
+      "mpn": "",
+      "footprint": "SimCircle_RevB:WirePads_1x7_P2.54",
+      "origin_mm": [
+        86.8,
+        107.62
+      ],
+      "side": "F"
+    },
+    "C14": {
+      "category": "SMT",
+      "block": "IMU",
+      "court": [
+        115.015,
+        96.165,
+        115.985,
+        98.035
+      ],
+      "courtyard_bbox_area_mm2": 1.8138999999999885,
+      "value": "100nF",
+      "mpn": "GRM155R71C104KA88D",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "origin_mm": [
+        115.5,
+        97.1
+      ],
+      "side": "F"
+    },
+    "R3": {
+      "category": "SMT",
+      "block": "LATCH",
+      "court": [
+        89.995,
+        102.495,
+        91.505,
+        105.505
+      ],
+      "courtyard_bbox_area_mm2": 4.545099999999959,
+      "value": "100k",
+      "mpn": "RC0603FR-07100KL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "origin_mm": [
+        90.75,
+        104.0
+      ],
+      "side": "F"
+    },
+    "TP3": {
+      "category": "service_pad",
+      "block": "INTERFACE",
+      "court": [
+        103.175,
+        87.975,
+        105.225,
+        90.025
+      ],
+      "courtyard_bbox_area_mm2": 4.202500000000017,
+      "value": "GND SERVICE",
+      "mpn": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+      "origin_mm": [
+        104.2,
+        89.0
+      ],
+      "side": "F"
+    },
+    "C12": {
+      "category": "SMT",
+      "block": "MCU",
+      "court": [
+        93.165,
+        97.515,
+        95.035,
+        98.485
+      ],
+      "courtyard_bbox_area_mm2": 1.8138999999999885,
+      "value": "16pF C0G",
+      "mpn": "GRM1555C1H160JA01D",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "origin_mm": [
+        94.1,
+        98.0
+      ],
+      "side": "F"
+    },
+    "C3": {
+      "category": "SMT",
+      "block": "MCU",
+      "court": [
+        100.964999,
+        105.115,
+        102.834999,
+        106.085
+      ],
+      "courtyard_bbox_area_mm2": 1.8138999999999885,
+      "value": "100nF",
+      "mpn": "GRM155R71C104KA88D",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "origin_mm": [
+        101.899999,
+        105.6
+      ],
+      "side": "F"
+    },
+    "TP1": {
+      "category": "service_pad",
+      "block": "INTERFACE",
+      "court": [
+        98.175,
+        87.975,
+        100.225,
+        90.025
+      ],
+      "courtyard_bbox_area_mm2": 4.202500000000017,
+      "value": "EN SERVICE",
+      "mpn": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+      "origin_mm": [
+        99.2,
+        89.0
+      ],
+      "side": "F"
+    },
+    "R9": {
+      "category": "SMT",
+      "block": "MCU",
+      "court": [
+        110.995,
+        102.745,
+        112.505,
+        105.755
+      ],
+      "courtyard_bbox_area_mm2": 4.545099999999959,
+      "value": "10k",
+      "mpn": "RC0603FR-0710KL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "origin_mm": [
+        111.75,
+        104.25
+      ],
+      "side": "F"
+    },
+    "C6": {
+      "category": "SMT",
+      "block": "MCU",
+      "court": [
+        106.715,
+        99.765,
+        107.685,
+        101.635
+      ],
+      "courtyard_bbox_area_mm2": 1.8139000000000023,
+      "value": "100nF",
+      "mpn": "GRM155R71C104KA88D",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "origin_mm": [
+        107.2,
+        100.7
+      ],
+      "side": "F"
+    },
+    "R11": {
+      "category": "SMT",
+      "block": "IMU",
+      "court": [
+        108.745,
+        96.995,
+        110.255,
+        100.005
+      ],
+      "courtyard_bbox_area_mm2": 4.545099999999959,
+      "value": "4.7k",
+      "mpn": "RC0603FR-074K7L",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "origin_mm": [
+        109.5,
+        98.5
+      ],
+      "side": "F"
+    },
+    "R23": {
+      "category": "SMT",
+      "block": "USB",
+      "court": [
+        98.495,
+        108.145,
+        101.505,
+        109.655
+      ],
+      "courtyard_bbox_area_mm2": 4.5451000000000015,
+      "value": "5.1k 1%",
+      "mpn": "RC0603FR-075K1L",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "origin_mm": [
+        100.0,
+        108.9
+      ],
+      "side": "F"
+    },
+    "R2": {
+      "category": "SMT",
+      "block": "LATCH",
+      "court": [
+        91.745,
+        103.495,
+        94.755,
+        105.005
+      ],
+      "courtyard_bbox_area_mm2": 4.545099999999959,
+      "value": "4.7k",
+      "mpn": "RC0603FR-074K7L",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "origin_mm": [
+        93.25,
+        104.25
+      ],
+      "side": "F"
+    },
+    "C1": {
+      "category": "SMT",
+      "block": "MCU",
+      "court": [
+        90.375,
+        107.695,
+        93.825,
+        109.705
+      ],
+      "courtyard_bbox_area_mm2": 6.934500000000023,
+      "value": "10uF",
+      "mpn": "GRM21BR71A106KE51L",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "origin_mm": [
+        92.1,
+        108.7
+      ],
+      "side": "F"
+    },
+    "J5": {
+      "category": "wire_PTH",
+      "block": "INTERFACE",
+      "court": [
+        90.805,
+        84.775,
+        95.795,
+        87.225
+      ],
+      "courtyard_bbox_area_mm2": 12.225499999999931,
+      "value": "REMOTE POWER",
+      "mpn": "",
+      "footprint": "SimCircle_RevB:WirePads_1x2_P2.54",
+      "origin_mm": [
+        92.03,
+        86.0
+      ],
+      "side": "F"
+    },
+    "L2": {
+      "category": "SMT",
+      "block": "MCU",
+      "court": [
+        99.605,
+        104.645,
+        100.595,
+        106.555
+      ],
+      "courtyard_bbox_area_mm2": 1.890900000000001,
+      "value": "2nH",
+      "mpn": "LQG15HS2N0S02D",
+      "footprint": "Inductor_SMD:L_0402_1005Metric",
+      "origin_mm": [
+        100.1,
+        105.6
+      ],
+      "side": "F"
+    },
+    "R14": {
+      "category": "SMT",
+      "block": "CHARGER",
+      "court": [
+        110.245,
+        91.895,
+        111.755,
+        94.905
+      ],
+      "courtyard_bbox_area_mm2": 4.54509999999998,
+      "value": "3.24k 1%",
+      "mpn": "RC0603FR-073K24L",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "origin_mm": [
+        111.0,
+        93.4
+      ],
+      "side": "F"
+    },
+    "J4": {
+      "category": "wire_PTH",
+      "block": "CHARGER",
+      "court": [
+        112.175,
+        89.805,
+        114.625,
+        94.795
+      ],
+      "courtyard_bbox_area_mm2": 12.225500000000002,
+      "value": "NTC 103AT-2",
+      "mpn": "",
+      "footprint": "SimCircle_RevB:WirePads_1x2_P2.54",
+      "origin_mm": [
+        113.4,
+        93.57
+      ],
+      "side": "F"
+    },
+    "J8": {
+      "category": "wire_PTH",
+      "block": "INTERFACE",
+      "court": [
+        96.235,
+        82.575,
+        103.765,
+        85.025
+      ],
+      "courtyard_bbox_area_mm2": 18.448500000000024,
+      "value": "UART TX RX GND",
+      "mpn": "",
+      "footprint": "SimCircle_RevB:WirePads_1x3_P2.54",
+      "origin_mm": [
+        97.46,
+        83.8
+      ],
+      "side": "F"
+    },
+    "R7": {
+      "category": "SMT",
+      "block": "MCU",
+      "court": [
+        95.745,
+        87.495,
+        97.255,
+        90.505
+      ],
+      "courtyard_bbox_area_mm2": 4.545099999999959,
+      "value": "10k",
+      "mpn": "RC0603FR-0710KL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "origin_mm": [
+        96.5,
+        89.0
+      ],
+      "side": "F"
+    },
+    "R24": {
+      "category": "SMT",
+      "block": "USB",
+      "court": [
+        102.095,
+        108.145,
+        105.105,
+        109.655
+      ],
+      "courtyard_bbox_area_mm2": 4.545100000000023,
+      "value": "5.1k 1%",
+      "mpn": "RC0603FR-075K1L",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "origin_mm": [
+        103.6,
+        108.9
+      ],
+      "side": "F"
+    },
+    "U5": {
+      "category": "SMT",
+      "block": "USB",
+      "court": [
+        96.075,
+        105.175,
+        99.125,
+        107.425
+      ],
+      "courtyard_bbox_area_mm2": 6.862499999999994,
+      "value": "USBLC6-2P6",
+      "mpn": "USBLC6-2P6",
+      "footprint": "Package_TO_SOT_SMD:SOT-666",
+      "origin_mm": [
+        97.6,
+        106.3
+      ],
+      "side": "F"
+    },
+    "R15": {
+      "category": "SMT",
+      "block": "CHARGER",
+      "court": [
+        106.545,
+        95.145,
+        109.555,
+        96.655
+      ],
+      "courtyard_bbox_area_mm2": 4.545100000000023,
+      "value": "71.5k 0.1%",
+      "mpn": "RT0603BRD0771K5L",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "origin_mm": [
+        108.05,
+        95.9
+      ],
+      "side": "F"
+    },
+    "C11": {
+      "category": "SMT",
+      "block": "MCU",
+      "court": [
+        93.165,
+        102.415001,
+        95.035,
+        103.385001
+      ],
+      "courtyard_bbox_area_mm2": 1.8138999999999885,
+      "value": "16pF C0G",
+      "mpn": "GRM1555C1H160JA01D",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "origin_mm": [
+        94.1,
+        102.900001
+      ],
+      "side": "F"
+    },
+    "U3": {
+      "category": "SMT",
+      "block": "CHARGER",
+      "court": [
+        106.195,
+        89.245,
+        110.505,
+        93.555
+      ],
+      "courtyard_bbox_area_mm2": 18.576100000000018,
+      "value": "BQ24074RGTR",
+      "mpn": "BQ24074RGTR",
+      "footprint": "SimCircle_RevB:BQ24074_VQFN16_EP1.6_VIPPO",
+      "origin_mm": [
+        108.35,
+        91.4
+      ],
+      "side": "B"
+    },
+    "L1": {
+      "category": "SMT",
+      "block": "REGULATOR",
+      "court": [
+        106.475,
+        107.275,
+        111.325,
+        112.125
+      ],
+      "courtyard_bbox_area_mm2": 23.522500000000015,
+      "value": "1.5uH",
+      "mpn": "XFL4020-152MEC",
+      "footprint": "SimCircle_RevB:XFL4020",
+      "origin_mm": [
+        108.9,
+        109.7
+      ],
+      "side": "B"
+    },
+    "R26": {
+      "category": "SMT",
+      "block": "PROTECTION",
+      "court": [
+        96.025,
+        85.125,
+        103.975,
+        89.375
+      ],
+      "courtyard_bbox_area_mm2": 33.78749999999995,
+      "value": "33mohm 2W",
+      "mpn": "WSL2512R0330FEA18",
+      "footprint": "SimCircle_RevB:WSL2512_18_7m_40m",
+      "origin_mm": [
+        100.0,
+        87.25
+      ],
+      "side": "B"
+    },
+    "Q5": {
+      "category": "SMT",
+      "block": "PROTECTION",
+      "court": [
+        88.495,
+        95.795,
+        92.105,
+        100.205
+      ],
+      "courtyard_bbox_area_mm2": 15.920099999999985,
+      "value": "SiSA40DN-T1-GE3",
+      "mpn": "SiSA40DN-T1-GE3",
+      "footprint": "Package_SO:Vishay_PowerPAK_1212-8_Single",
+      "origin_mm": [
+        90.3,
+        98.0
+      ],
+      "side": "B"
+    },
+    "C24": {
+      "category": "SMT",
+      "block": "REGULATOR",
+      "court": [
+        111.475,
+        105.175,
+        116.125,
+        107.525
+      ],
+      "courtyard_bbox_area_mm2": 10.927500000000054,
+      "value": "22uF 10V X5R",
+      "mpn": "GRM31CR61A226KE19L",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric",
+      "origin_mm": [
+        113.8,
+        106.35
+      ],
+      "side": "B"
+    },
+    "Q3": {
+      "category": "SMT",
+      "block": "LATCH",
+      "court": [
+        92.445,
+        104.275,
+        96.355,
+        107.725
+      ],
+      "courtyard_bbox_area_mm2": 13.489499999999992,
+      "value": "MMBT3904,215",
+      "mpn": "MMBT3904,215",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "origin_mm": [
+        94.4,
+        106.0
+      ],
+      "side": "B"
+    },
+    "C20": {
+      "category": "SMT",
+      "block": "REGULATOR",
+      "court": [
+        103.775,
+        105.145,
+        107.225,
+        107.155
+      ],
+      "courtyard_bbox_area_mm2": 6.934499999999995,
+      "value": "10uF 10V X7R",
+      "mpn": "GRM21BR71A106KE51L",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "origin_mm": [
+        105.5,
+        106.15
+      ],
+      "side": "B"
+    },
+    "R19": {
+      "category": "SMT",
+      "block": "PROTECTION",
+      "court": [
+        96.395,
+        94.295,
+        97.905,
+        97.305
+      ],
+      "courtyard_bbox_area_mm2": 4.545100000000023,
+      "value": "330",
+      "mpn": "RC0603FR-07330RL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "origin_mm": [
+        97.15,
+        95.8
+      ],
+      "side": "B"
+    },
+    "C16": {
+      "category": "SMT",
+      "block": "CHARGER",
+      "court": [
+        110.595,
+        90.695,
+        112.105,
+        93.705
+      ],
+      "courtyard_bbox_area_mm2": 4.545100000000023,
+      "value": "1uF",
+      "mpn": "C1608X7R1C105K080AC",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "origin_mm": [
+        111.35,
+        92.2
+      ],
+      "side": "B"
+    },
+    "C18": {
+      "category": "SMT",
+      "block": "CHARGER",
+      "court": [
+        106.625,
+        93.995,
+        110.075,
+        96.005
+      ],
+      "courtyard_bbox_area_mm2": 6.934499999999974,
+      "value": "10uF 10V X7R",
+      "mpn": "GRM21BR71A106KE51L",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "origin_mm": [
+        108.35,
+        95.0
+      ],
+      "side": "B"
+    },
+    "C23": {
+      "category": "SMT",
+      "block": "REGULATOR",
+      "court": [
+        111.475,
+        102.725,
+        116.125,
+        105.075
+      ],
+      "courtyard_bbox_area_mm2": 10.927500000000054,
+      "value": "22uF 10V X5R",
+      "mpn": "GRM31CR61A226KE19L",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric",
+      "origin_mm": [
+        113.8,
+        103.9
+      ],
+      "side": "B"
+    },
+    "R17": {
+      "category": "SMT",
+      "block": "CHARGER",
+      "court": [
+        108.745,
+        96.245,
+        110.255,
+        99.255
+      ],
+      "courtyard_bbox_area_mm2": 4.545099999999959,
+      "value": "100k",
+      "mpn": "RC0603FR-07100KL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "origin_mm": [
+        109.5,
+        97.75
+      ],
+      "side": "B"
+    },
+    "R6": {
+      "category": "SMT",
+      "block": "MCU",
+      "court": [
+        101.245,
+        104.995,
+        102.755,
+        108.005
+      ],
+      "courtyard_bbox_area_mm2": 4.545099999999959,
+      "value": "10k",
+      "mpn": "RC0603FR-0710KL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "origin_mm": [
+        102.0,
+        106.5
+      ],
+      "side": "B"
+    },
+    "R20": {
+      "category": "SMT",
+      "block": "PROTECTION",
+      "court": [
+        97.145,
+        97.395,
+        98.655,
+        100.405
+      ],
+      "courtyard_bbox_area_mm2": 4.545100000000023,
+      "value": "2.2k",
+      "mpn": "RC0603FR-072K2L",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "origin_mm": [
+        97.9,
+        98.9
+      ],
+      "side": "B"
+    },
+    "U4": {
+      "category": "SMT",
+      "block": "REGULATOR",
+      "court": [
+        107.325,
+        101.525,
+        111.275,
+        106.475
+      ],
+      "courtyard_bbox_area_mm2": 19.55249999999997,
+      "value": "TPS63021DSJR",
+      "mpn": "TPS63021DSJR",
+      "footprint": "SimCircle_RevB:TPS63021DSJ",
+      "origin_mm": [
+        109.3,
+        104.0
+      ],
+      "side": "B"
+    },
+    "R10": {
+      "category": "SMT",
+      "block": "MCU",
+      "court": [
+        100.745,
+        94.995,
+        103.755,
+        96.505
+      ],
+      "courtyard_bbox_area_mm2": 4.545099999999959,
+      "value": "10k",
+      "mpn": "RC0603FR-0710KL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "origin_mm": [
+        102.25,
+        95.75
+      ],
+      "side": "B"
+    },
+    "R27": {
+      "category": "SMT",
+      "block": "PROTECTION",
+      "court": [
+        92.495,
+        90.645,
+        95.505,
+        92.155
+      ],
+      "courtyard_bbox_area_mm2": 4.5451000000000015,
+      "value": "5.1M 1%",
+      "mpn": "RC0603FR-075M1L",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "origin_mm": [
+        94.0,
+        91.4
+      ],
+      "side": "B"
+    },
+    "Q2": {
+      "category": "SMT",
+      "block": "LATCH",
+      "court": [
+        88.245,
+        102.275,
+        92.155,
+        105.725
+      ],
+      "courtyard_bbox_area_mm2": 13.489499999999945,
+      "value": "MMBT3904,215",
+      "mpn": "MMBT3904,215",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "origin_mm": [
+        90.2,
+        104.0
+      ],
+      "side": "B"
+    },
+    "C17": {
+      "category": "SMT",
+      "block": "CHARGER",
+      "court": [
+        104.07,
+        89.675,
+        106.08,
+        93.125
+      ],
+      "courtyard_bbox_area_mm2": 6.934500000000023,
+      "value": "10uF 10V X7R",
+      "mpn": "GRM21BR71A106KE51L",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "origin_mm": [
+        105.075,
+        91.4
+      ],
+      "side": "B"
+    },
+    "Q4": {
+      "category": "SMT",
+      "block": "PROTECTION",
+      "court": [
+        88.495,
+        90.795,
+        92.105,
+        95.205
+      ],
+      "courtyard_bbox_area_mm2": 15.920099999999985,
+      "value": "SiSA40DN-T1-GE3",
+      "mpn": "SiSA40DN-T1-GE3",
+      "footprint": "Package_SO:Vishay_PowerPAK_1212-8_Single",
+      "origin_mm": [
+        90.3,
+        93.0
+      ],
+      "side": "B"
+    },
+    "R25": {
+      "category": "SMT",
+      "block": "PROTECTION",
+      "court": [
+        96.025,
+        89.875,
+        103.975,
+        94.125
+      ],
+      "courtyard_bbox_area_mm2": 33.78749999999995,
+      "value": "33mohm 2W",
+      "mpn": "WSL2512R0330FEA18",
+      "footprint": "SimCircle_RevB:WSL2512_18_7m_40m",
+      "origin_mm": [
+        100.0,
+        92.0
+      ],
+      "side": "B"
+    },
+    "U6": {
+      "category": "SMT",
+      "block": "PROTECTION",
+      "court": [
+        93.525,
+        94.375,
+        96.075,
+        96.525
+      ],
+      "courtyard_bbox_area_mm2": 5.482500000000009,
+      "value": "BQ29700DSER",
+      "mpn": "BQ29700DSER",
+      "footprint": "SimCircle_RevB:BQ29700_DSE",
+      "origin_mm": [
+        94.8,
+        95.45
+      ],
+      "side": "B"
+    },
+    "C19": {
+      "category": "SMT",
+      "block": "REGULATOR",
+      "court": [
+        108.365,
+        99.815,
+        110.235,
+        100.785
+      ],
+      "courtyard_bbox_area_mm2": 1.8139000000000023,
+      "value": "100nF",
+      "mpn": "GRM155R71C104KA88D",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "origin_mm": [
+        109.3,
+        100.3
+      ],
+      "side": "B"
+    },
+    "R28": {
+      "category": "SMT",
+      "block": "PROTECTION",
+      "court": [
+        88.495,
+        100.345,
+        91.505,
+        101.855
+      ],
+      "courtyard_bbox_area_mm2": 4.5451000000000015,
+      "value": "5.1M 1%",
+      "mpn": "RC0603FR-075M1L",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "origin_mm": [
+        90.0,
+        101.1
+      ],
+      "side": "B"
+    },
+    "C25": {
+      "category": "SMT",
+      "block": "PROTECTION",
+      "court": [
+        93.865,
+        93.215,
+        95.735,
+        94.185
+      ],
+      "courtyard_bbox_area_mm2": 1.8139000000000023,
+      "value": "100nF",
+      "mpn": "GRM155R71C104KA88D",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "origin_mm": [
+        94.8,
+        93.7
+      ],
+      "side": "B"
+    },
+    "R16": {
+      "category": "SMT",
+      "block": "CHARGER",
+      "court": [
+        104.495,
+        93.495,
+        106.005,
+        96.505
+      ],
+      "courtyard_bbox_area_mm2": 4.545099999999959,
+      "value": "100k",
+      "mpn": "RC0603FR-07100KL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "origin_mm": [
+        105.25,
+        95.0
+      ],
+      "side": "B"
+    },
+    "D1": {
+      "category": "SMT",
+      "block": "LATCH",
+      "court": [
+        88.725,
+        108.425,
+        93.475,
+        110.775
+      ],
+      "courtyard_bbox_area_mm2": 11.16250000000004,
+      "value": "BAT54GW,115",
+      "mpn": "BAT54GW,115",
+      "footprint": "Diode_SMD:D_SOD-123",
+      "origin_mm": [
+        91.1,
+        109.6
+      ],
+      "side": "B"
+    },
+    "C21": {
+      "category": "SMT",
+      "block": "REGULATOR",
+      "court": [
+        111.495,
+        107.675,
+        113.505,
+        111.125
+      ],
+      "courtyard_bbox_area_mm2": 6.934499999999974,
+      "value": "10uF 10V X7R",
+      "mpn": "GRM21BR71A106KE51L",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "origin_mm": [
+        112.5,
+        109.4
+      ],
+      "side": "B"
+    },
+    "Q1": {
+      "category": "SMT",
+      "block": "LATCH",
+      "court": [
+        98.045,
+        114.275,
+        101.955,
+        117.725
+      ],
+      "courtyard_bbox_area_mm2": 13.489499999999945,
+      "value": "DMP2035U-7",
+      "mpn": "DMP2035U-7",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "origin_mm": [
+        100.0,
+        116.0
+      ],
+      "side": "B"
+    },
+    "C22": {
+      "category": "SMT",
+      "block": "REGULATOR",
+      "court": [
+        111.475,
+        100.275,
+        116.125,
+        102.625
+      ],
+      "courtyard_bbox_area_mm2": 10.927499999999988,
+      "value": "22uF 10V X5R",
+      "mpn": "GRM31CR61A226KE19L",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric",
+      "origin_mm": [
+        113.8,
+        101.45
+      ],
+      "side": "B"
+    }
+  }
+}

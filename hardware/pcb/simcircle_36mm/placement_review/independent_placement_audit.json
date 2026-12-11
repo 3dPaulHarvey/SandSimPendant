@@ -1,0 +1,685 @@
+{
+  "status": "PASS",
+  "scope": "Independent placement geometry/electrical preservation only; unrouted connections allowed; no routing/manufacturing qualification",
+  "circle": {
+    "center_mm": [
+      100.0,
+      100.0
+    ],
+    "diameter_mm": 36.0
+  },
+  "retained_references": 81,
+  "smt_references_checked": 74,
+  "nc_net_count": 37,
+  "same_side_smt_pairs_checked": 1357,
+  "hole_projection_pairs_checked": 3962,
+  "native_polygon_error_mm": 0.001,
+  "edge_clearance_policy_mm": {
+    "copper": 0.35,
+    "drill": 0.25
+  },
+  "body_method": "Convex envelope of native fabrication graphics, excluding text. This can conservatively include small package leads/index features; reported separately from courtyard.",
+  "vippo_policy": "U1 pad57: nine 0.3 mm GND; U3 pad17: four 0.2 mm GND; U4 pad15: fifteen 0.2 mm GND thermal pads required. Filled/capped identification does not grant an undocumented opposite-side quiet-zone exception.",
+  "declared_placement_spec": {
+    "path": "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\tmp\\revc36_feasibility\\placements.json",
+    "sha256": "5ef3f9e9efcc283bdd4602f4be100e64d9178f80636e9502e3c2c7ed39b2a1f3",
+    "reserve_count": 12,
+    "native_coordinate_comparison_performed": true
+  },
+  "opposite_quiet_reserve_checks": [
+    {
+      "reserve": "MCU_BODY_7x7",
+      "owner": "U1",
+      "opposite_side": "B",
+      "polygon_mm": [
+        [
+          98.8,
+          103.60000000000001
+        ],
+        [
+          98.8,
+          96.59999999999998
+        ],
+        [
+          105.8,
+          96.59999999999998
+        ],
+        [
+          105.8,
+          103.60000000000001
+        ],
+        [
+          98.8,
+          103.60000000000001
+        ]
+      ],
+      "affine_from_rev_b": [
+        [
+          -0.0,
+          1.0
+        ],
+        [
+          -1.0000000000000042,
+          -0.0
+        ]
+      ]
+    },
+    {
+      "reserve": "XTAL",
+      "owner": "U1",
+      "opposite_side": "B",
+      "polygon_mm": [
+        [
+          92.5,
+          103.9
+        ],
+        [
+          92.5,
+          96.89999999999998
+        ],
+        [
+          95.7,
+          96.89999999999998
+        ],
+        [
+          95.7,
+          103.9
+        ],
+        [
+          92.5,
+          103.9
+        ]
+      ],
+      "affine_from_rev_b": [
+        [
+          -0.0,
+          1.0
+        ],
+        [
+          -1.0000000000000042,
+          -0.0
+        ]
+      ]
+    },
+    {
+      "reserve": "XTAL_LEADS",
+      "owner": "U1",
+      "opposite_side": "B",
+      "polygon_mm": [
+        [
+          95.7,
+          102.5
+        ],
+        [
+          95.7,
+          100.89999999999999
+        ],
+        [
+          98.8,
+          100.89999999999999
+        ],
+        [
+          98.8,
+          102.5
+        ],
+        [
+          95.7,
+          102.5
+        ]
+      ],
+      "affine_from_rev_b": [
+        [
+          -0.0,
+          1.0
+        ],
+        [
+          -1.0000000000000042,
+          -0.0
+        ]
+      ]
+    },
+    {
+      "reserve": "IMU_4.2x4.2",
+      "owner": "U2",
+      "opposite_side": "B",
+      "polygon_mm": [
+        [
+          110.9,
+          94.7
+        ],
+        [
+          115.1,
+          94.7
+        ],
+        [
+          115.1,
+          98.89999999999999
+        ],
+        [
+          110.9,
+          98.89999999999999
+        ],
+        [
+          110.9,
+          94.7
+        ]
+      ],
+      "affine_from_rev_b": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "reserve": "DECLARED: MCU opposite ground",
+      "owner": "U1",
+      "opposite_side": "B",
+      "polygon_mm": [
+        [
+          98.8,
+          96.6
+        ],
+        [
+          105.8,
+          96.6
+        ],
+        [
+          105.8,
+          103.6
+        ],
+        [
+          98.8,
+          103.6
+        ],
+        [
+          98.8,
+          96.6
+        ]
+      ],
+      "affine_from_rev_b": null
+    },
+    {
+      "reserve": "DECLARED: clock crystal opposite ground",
+      "owner": "Y1",
+      "opposite_side": "B",
+      "polygon_mm": [
+        [
+          92.5,
+          96.9
+        ],
+        [
+          95.7,
+          96.9
+        ],
+        [
+          95.7,
+          103.9
+        ],
+        [
+          92.5,
+          103.9
+        ],
+        [
+          92.5,
+          96.9
+        ]
+      ],
+      "affine_from_rev_b": null
+    },
+    {
+      "reserve": "DECLARED: clock leads opposite ground",
+      "owner": "L3",
+      "opposite_side": "B",
+      "polygon_mm": [
+        [
+          95.7,
+          100.9
+        ],
+        [
+          98.8,
+          100.9
+        ],
+        [
+          98.8,
+          102.5
+        ],
+        [
+          95.7,
+          102.5
+        ],
+        [
+          95.7,
+          100.9
+        ]
+      ],
+      "affine_from_rev_b": null
+    },
+    {
+      "reserve": "DECLARED: IMU opposite ground",
+      "owner": "U2",
+      "opposite_side": "B",
+      "polygon_mm": [
+        [
+          110.9,
+          94.7
+        ],
+        [
+          115.1,
+          94.7
+        ],
+        [
+          115.1,
+          98.9
+        ],
+        [
+          110.9,
+          98.9
+        ],
+        [
+          110.9,
+          94.7
+        ]
+      ],
+      "affine_from_rev_b": null
+    },
+    {
+      "reserve": "DECLARED: charger thermal opposite ground",
+      "owner": "U3",
+      "opposite_side": "F",
+      "polygon_mm": [
+        [
+          106.8,
+          89.85
+        ],
+        [
+          109.9,
+          89.85
+        ],
+        [
+          109.9,
+          92.95
+        ],
+        [
+          106.8,
+          92.95
+        ],
+        [
+          106.8,
+          89.85
+        ]
+      ],
+      "affine_from_rev_b": null
+    },
+    {
+      "reserve": "DECLARED: converter opposite ground",
+      "owner": "U4",
+      "opposite_side": "F",
+      "polygon_mm": [
+        [
+          107.8,
+          102.0
+        ],
+        [
+          110.8,
+          102.0
+        ],
+        [
+          110.8,
+          106.0
+        ],
+        [
+          107.8,
+          106.0
+        ],
+        [
+          107.8,
+          102.0
+        ]
+      ],
+      "affine_from_rev_b": null
+    },
+    {
+      "reserve": "DECLARED: inductor opposite ground",
+      "owner": "L1",
+      "opposite_side": "F",
+      "polygon_mm": [
+        [
+          106.475,
+          107.275
+        ],
+        [
+          111.325,
+          107.275
+        ],
+        [
+          111.325,
+          112.125
+        ],
+        [
+          106.475,
+          112.125
+        ],
+        [
+          106.475,
+          107.275
+        ]
+      ],
+      "affine_from_rev_b": null
+    },
+    {
+      "reserve": "DECLARED: switch-node corridor opposite ground",
+      "owner": "L1",
+      "opposite_side": "F",
+      "polygon_mm": [
+        [
+          106.475,
+          106.0
+        ],
+        [
+          111.325,
+          106.0
+        ],
+        [
+          111.325,
+          107.275
+        ],
+        [
+          106.475,
+          107.275
+        ],
+        [
+          106.475,
+          106.0
+        ]
+      ],
+      "affine_from_rev_b": null
+    },
+    {
+      "reserve": "DECLARED: USB initial escape ground",
+      "owner": "U1",
+      "opposite_side": "B",
+      "polygon_mm": [
+        [
+          106.2,
+          97.3
+        ],
+        [
+          108.6,
+          97.3
+        ],
+        [
+          108.6,
+          99.7
+        ],
+        [
+          106.2,
+          99.7
+        ],
+        [
+          106.2,
+          97.3
+        ]
+      ],
+      "affine_from_rev_b": null
+    },
+    {
+      "reserve": "DECLARED: USB right-side return ground",
+      "owner": "U1",
+      "opposite_side": "B",
+      "polygon_mm": [
+        [
+          106.4,
+          101.0
+        ],
+        [
+          107.1,
+          101.0
+        ],
+        [
+          107.1,
+          104.8
+        ],
+        [
+          106.4,
+          104.8
+        ],
+        [
+          106.4,
+          101.0
+        ]
+      ],
+      "affine_from_rev_b": null
+    },
+    {
+      "reserve": "DECLARED: USB bottom return ground",
+      "owner": "U5",
+      "opposite_side": "B",
+      "polygon_mm": [
+        [
+          97.1,
+          103.9
+        ],
+        [
+          107.1,
+          103.9
+        ],
+        [
+          107.1,
+          104.8
+        ],
+        [
+          97.1,
+          104.8
+        ],
+        [
+          97.1,
+          103.9
+        ]
+      ],
+      "affine_from_rev_b": null
+    },
+    {
+      "reserve": "DECLARED: USB connector return ground",
+      "owner": "J2",
+      "opposite_side": "B",
+      "polygon_mm": [
+        [
+          96.5,
+          105.0
+        ],
+        [
+          101.0,
+          105.0
+        ],
+        [
+          101.0,
+          109.5
+        ],
+        [
+          96.5,
+          109.5
+        ],
+        [
+          96.5,
+          105.0
+        ]
+      ],
+      "affine_from_rev_b": null
+    }
+  ],
+  "quiet_scope": "Pads and switching-island bodies only; uninterrupted routed GND and trace exclusion require later routing checks.",
+  "issues": [],
+  "warnings": [],
+  "minimum_edge_clearances": [
+    {
+      "ref": "J8",
+      "pad": "1",
+      "index": 0,
+      "kind": "copper_F",
+      "clearance_mm": 0.4984972073824423
+    },
+    {
+      "ref": "J8",
+      "pad": "1",
+      "index": 0,
+      "kind": "copper_B",
+      "clearance_mm": 0.4984972073824423
+    },
+    {
+      "ref": "J5",
+      "pad": "1",
+      "index": 0,
+      "kind": "copper_F",
+      "clearance_mm": 0.5911258261770378
+    },
+    {
+      "ref": "J5",
+      "pad": "1",
+      "index": 0,
+      "kind": "copper_B",
+      "clearance_mm": 0.5911258261770378
+    },
+    {
+      "ref": "C24",
+      "pad": "2",
+      "index": 1,
+      "kind": "copper_B",
+      "clearance_mm": 0.6513494274285136
+    },
+    {
+      "ref": "J8",
+      "pad": "3",
+      "index": 2,
+      "kind": "copper_F",
+      "clearance_mm": 0.6514528564832283
+    },
+    {
+      "ref": "J8",
+      "pad": "3",
+      "index": 2,
+      "kind": "copper_B",
+      "clearance_mm": 0.6514528564832283
+    },
+    {
+      "ref": "D2",
+      "pad": "2",
+      "index": 1,
+      "kind": "copper_F",
+      "clearance_mm": 0.7059376812610871
+    },
+    {
+      "ref": "J7",
+      "pad": "1",
+      "index": 0,
+      "kind": "copper_F",
+      "clearance_mm": 0.7138523667070302
+    },
+    {
+      "ref": "J7",
+      "pad": "1",
+      "index": 0,
+      "kind": "copper_B",
+      "clearance_mm": 0.7138523667070302
+    },
+    {
+      "ref": "J8",
+      "pad": "2",
+      "index": 1,
+      "kind": "copper_F",
+      "clearance_mm": 0.8499498419251204
+    },
+    {
+      "ref": "J8",
+      "pad": "2",
+      "index": 1,
+      "kind": "copper_B",
+      "clearance_mm": 0.8499498419251204
+    },
+    {
+      "ref": "D2",
+      "kind": "native_fab_body_envelope",
+      "clearance_mm": 0.9101638392873959
+    },
+    {
+      "ref": "J4",
+      "pad": "2",
+      "index": 1,
+      "kind": "copper_F",
+      "clearance_mm": 0.9241620718494268
+    },
+    {
+      "ref": "J4",
+      "pad": "2",
+      "index": 1,
+      "kind": "copper_B",
+      "clearance_mm": 0.9241620718494268
+    },
+    {
+      "ref": "C21",
+      "pad": "1",
+      "index": 0,
+      "kind": "copper_B",
+      "clearance_mm": 0.9945826866870178
+    },
+    {
+      "ref": "C24",
+      "kind": "native_fab_body_envelope",
+      "clearance_mm": 1.021116055523546
+    },
+    {
+      "ref": "J2",
+      "kind": "native_fab_body_envelope",
+      "clearance_mm": 1.035503986265912
+    },
+    {
+      "ref": "J8",
+      "pad": "1",
+      "index": 0,
+      "kind": "PTH",
+      "clearance_mm": 1.0512617507340138
+    },
+    {
+      "ref": "J8",
+      "pad": "3",
+      "index": 2,
+      "kind": "PTH",
+      "clearance_mm": 1.0512617507340138
+    },
+    {
+      "ref": "J6",
+      "pad": "2",
+      "index": 1,
+      "kind": "copper_F",
+      "clearance_mm": 1.1789230821969952
+    },
+    {
+      "ref": "J6",
+      "pad": "2",
+      "index": 1,
+      "kind": "copper_B",
+      "clearance_mm": 1.1789230821969952
+    },
+    {
+      "ref": "J8",
+      "pad": "2",
+      "index": 1,
+      "kind": "PTH",
+      "clearance_mm": 1.2499715222102097
+    },
+    {
+      "ref": "C21",
+      "kind": "native_fab_body_envelope",
+      "clearance_mm": 1.254086319343454
+    }
+  ],
+  "candidate": "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\tmp\\revc36_feasibility\\placement_candidate.kicad_pcb",
+  "candidate_sha256": "8ef3df66a5b1e31ec03ed83f2e27e4c15af8ac0ddc8b6f70b40f6bbbd4a34a8e",
+  "reference_sha256": "0b51455e61cf20b844c95769e68569cb6ed84d064eb294f1e7841f56c2ebbba6",
+  "source_files_unchanged": true,
+  "validator_sha256": "28756f25466c6011985ef6907c1af106faafebe1ece36161bafc2557b874b3eb"
+}

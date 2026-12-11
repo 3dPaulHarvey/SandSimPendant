@@ -1,0 +1,1133 @@
+{
+  "supplied_placement_sha256": "b3d422ee027833013cca83c9665c588142c1195a090ee2a70fa6b7e474f095ac",
+  "native_positions": {
+    "U1": {
+      "origin_absolute_mm": [
+        104.93,
+        98.85
+      ],
+      "origin_relative_to_circle_mm": [
+        4.93,
+        -1.15
+      ],
+      "angle": 90.0,
+      "side": "Bottom"
+    },
+    "L2": {
+      "origin_absolute_mm": [
+        107.13,
+        104.35
+      ],
+      "origin_relative_to_circle_mm": [
+        7.13,
+        4.35
+      ],
+      "angle": 90.0,
+      "side": "Bottom"
+    },
+    "C1": {
+      "origin_absolute_mm": [
+        96.6,
+        92.4
+      ],
+      "origin_relative_to_circle_mm": [
+        -3.4,
+        -7.6
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "C2": {
+      "origin_absolute_mm": [
+        100.8,
+        104.55
+      ],
+      "origin_relative_to_circle_mm": [
+        0.8,
+        4.55
+      ],
+      "angle": 90.0,
+      "side": "Bottom"
+    },
+    "C3": {
+      "origin_absolute_mm": [
+        105.330001,
+        104.35
+      ],
+      "origin_relative_to_circle_mm": [
+        5.330001,
+        4.35
+      ],
+      "angle": 180.0,
+      "side": "Bottom"
+    },
+    "C4": {
+      "origin_absolute_mm": [
+        110.68,
+        103.08
+      ],
+      "origin_relative_to_circle_mm": [
+        10.68,
+        3.08
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "C5": {
+      "origin_absolute_mm": [
+        110.43,
+        101.75
+      ],
+      "origin_relative_to_circle_mm": [
+        10.43,
+        1.75
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "C6": {
+      "origin_absolute_mm": [
+        100.029999,
+        99.45
+      ],
+      "origin_relative_to_circle_mm": [
+        0.029999,
+        -0.55
+      ],
+      "angle": 90.0,
+      "side": "Bottom"
+    },
+    "C7": {
+      "origin_absolute_mm": [
+        110.43,
+        96.650001
+      ],
+      "origin_relative_to_circle_mm": [
+        10.43,
+        -3.349999
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "C8": {
+      "origin_absolute_mm": [
+        102.330001,
+        93.65
+      ],
+      "origin_relative_to_circle_mm": [
+        2.330001,
+        -6.35
+      ],
+      "angle": 90.0,
+      "side": "Bottom"
+    },
+    "C9": {
+      "origin_absolute_mm": [
+        102.180001,
+        91.449999
+      ],
+      "origin_relative_to_circle_mm": [
+        2.180001,
+        -8.550001
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "C10": {
+      "origin_absolute_mm": [
+        114.5,
+        104.8
+      ],
+      "origin_relative_to_circle_mm": [
+        14.5,
+        4.8
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "R6": {
+      "origin_absolute_mm": [
+        113.8,
+        107.8
+      ],
+      "origin_relative_to_circle_mm": [
+        13.8,
+        7.8
+      ],
+      "angle": 270.0,
+      "side": "Bottom"
+    },
+    "R7": {
+      "origin_absolute_mm": [
+        105.1,
+        105.75
+      ],
+      "origin_relative_to_circle_mm": [
+        5.1,
+        5.75
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "R8": {
+      "origin_absolute_mm": [
+        102.5,
+        105.75
+      ],
+      "origin_relative_to_circle_mm": [
+        2.5,
+        5.75
+      ],
+      "angle": 180.0,
+      "side": "Bottom"
+    },
+    "R9": {
+      "origin_absolute_mm": [
+        109.85,
+        98.6
+      ],
+      "origin_relative_to_circle_mm": [
+        9.85,
+        -1.4
+      ],
+      "angle": 90.0,
+      "side": "Bottom"
+    },
+    "R10": {
+      "origin_absolute_mm": [
+        110.85,
+        98.6
+      ],
+      "origin_relative_to_circle_mm": [
+        10.85,
+        -1.4
+      ],
+      "angle": 90.0,
+      "side": "Bottom"
+    },
+    "Y1": {
+      "origin_absolute_mm": [
+        113.13,
+        99.449999
+      ],
+      "origin_relative_to_circle_mm": [
+        13.13,
+        -0.550001
+      ],
+      "angle": 90.0,
+      "side": "Bottom"
+    },
+    "L3": {
+      "origin_absolute_mm": [
+        110.330001,
+        100.650001
+      ],
+      "origin_relative_to_circle_mm": [
+        10.330001,
+        0.650001
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "C11": {
+      "origin_absolute_mm": [
+        113.13,
+        101.650001
+      ],
+      "origin_relative_to_circle_mm": [
+        13.13,
+        1.650001
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "C12": {
+      "origin_absolute_mm": [
+        113.13,
+        96.75
+      ],
+      "origin_relative_to_circle_mm": [
+        13.13,
+        -3.25
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "U2": {
+      "origin_absolute_mm": [
+        91.41,
+        93.115
+      ],
+      "origin_relative_to_circle_mm": [
+        -8.59,
+        -6.885
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "C13": {
+      "origin_absolute_mm": [
+        91.41,
+        91.014999
+      ],
+      "origin_relative_to_circle_mm": [
+        -8.59,
+        -8.985001
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "C14": {
+      "origin_absolute_mm": [
+        93.91,
+        92.815
+      ],
+      "origin_relative_to_circle_mm": [
+        -6.09,
+        -7.185
+      ],
+      "angle": 270.0,
+      "side": "Bottom"
+    },
+    "C15": {
+      "origin_absolute_mm": [
+        93.21,
+        89.964999
+      ],
+      "origin_relative_to_circle_mm": [
+        -6.79,
+        -10.035001
+      ],
+      "angle": 90.0,
+      "side": "Bottom"
+    },
+    "R11": {
+      "origin_absolute_mm": [
+        87.91,
+        91.414999
+      ],
+      "origin_relative_to_circle_mm": [
+        -12.09,
+        -8.585001
+      ],
+      "angle": 270.0,
+      "side": "Bottom"
+    },
+    "R12": {
+      "origin_absolute_mm": [
+        87.91,
+        88.914999
+      ],
+      "origin_relative_to_circle_mm": [
+        -12.09,
+        -11.085001
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "U3": {
+      "origin_absolute_mm": [
+        107.3,
+        90.55
+      ],
+      "origin_relative_to_circle_mm": [
+        7.3,
+        -9.45
+      ],
+      "angle": 90.0,
+      "side": "Bottom"
+    },
+    "C16": {
+      "origin_absolute_mm": [
+        111.1,
+        88.6
+      ],
+      "origin_relative_to_circle_mm": [
+        11.1,
+        -11.4
+      ],
+      "angle": 180.0,
+      "side": "Bottom"
+    },
+    "C17": {
+      "origin_absolute_mm": [
+        112.2,
+        91.15
+      ],
+      "origin_relative_to_circle_mm": [
+        12.2,
+        -8.85
+      ],
+      "angle": 90.0,
+      "side": "Bottom"
+    },
+    "C18": {
+      "origin_absolute_mm": [
+        107.3,
+        86.8
+      ],
+      "origin_relative_to_circle_mm": [
+        7.3,
+        -13.2
+      ],
+      "angle": 180.0,
+      "side": "Bottom"
+    },
+    "R13": {
+      "origin_absolute_mm": [
+        110.3,
+        91.25
+      ],
+      "origin_relative_to_circle_mm": [
+        10.3,
+        -8.75
+      ],
+      "angle": 90.0,
+      "side": "Bottom"
+    },
+    "R14": {
+      "origin_absolute_mm": [
+        110.6,
+        87.0
+      ],
+      "origin_relative_to_circle_mm": [
+        10.6,
+        -13.0
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "R15": {
+      "origin_absolute_mm": [
+        110.2,
+        94.4
+      ],
+      "origin_relative_to_circle_mm": [
+        10.2,
+        -5.6
+      ],
+      "angle": 90.0,
+      "side": "Bottom"
+    },
+    "R16": {
+      "origin_absolute_mm": [
+        104.25,
+        91.75
+      ],
+      "origin_relative_to_circle_mm": [
+        4.25,
+        -8.25
+      ],
+      "angle": 270.0,
+      "side": "Bottom"
+    },
+    "R17": {
+      "origin_absolute_mm": [
+        107.3,
+        84.9
+      ],
+      "origin_relative_to_circle_mm": [
+        7.3,
+        -15.1
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "Q1": {
+      "origin_absolute_mm": [
+        101.2,
+        113.0
+      ],
+      "origin_relative_to_circle_mm": [
+        1.2,
+        13.0
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "Q2": {
+      "origin_absolute_mm": [
+        97.8,
+        105.4
+      ],
+      "origin_relative_to_circle_mm": [
+        -2.2,
+        5.4
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "Q3": {
+      "origin_absolute_mm": [
+        101.0,
+        109.0
+      ],
+      "origin_relative_to_circle_mm": [
+        1.0,
+        9.0
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "D1": {
+      "origin_absolute_mm": [
+        105.6,
+        120.8
+      ],
+      "origin_relative_to_circle_mm": [
+        5.6,
+        20.8
+      ],
+      "angle": 90.0,
+      "side": "Bottom"
+    },
+    "R1": {
+      "origin_absolute_mm": [
+        90.8,
+        118.2
+      ],
+      "origin_relative_to_circle_mm": [
+        -9.2,
+        18.2
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "R2": {
+      "origin_absolute_mm": [
+        95.2,
+        103.8
+      ],
+      "origin_relative_to_circle_mm": [
+        -4.8,
+        3.8
+      ],
+      "angle": 270.0,
+      "side": "Bottom"
+    },
+    "R3": {
+      "origin_absolute_mm": [
+        98.275,
+        105.5
+      ],
+      "origin_relative_to_circle_mm": [
+        -1.725,
+        5.5
+      ],
+      "angle": 0.0,
+      "side": "Top"
+    },
+    "R4": {
+      "origin_absolute_mm": [
+        94.9,
+        106.3
+      ],
+      "origin_relative_to_circle_mm": [
+        -5.1,
+        6.3
+      ],
+      "angle": 90.0,
+      "side": "Top"
+    },
+    "R5": {
+      "origin_absolute_mm": [
+        105.2,
+        116.6
+      ],
+      "origin_relative_to_circle_mm": [
+        5.2,
+        16.6
+      ],
+      "angle": 90.0,
+      "side": "Bottom"
+    },
+    "U4": {
+      "origin_absolute_mm": [
+        91.35,
+        99.03
+      ],
+      "origin_relative_to_circle_mm": [
+        -8.65,
+        -0.97
+      ],
+      "angle": 180.0,
+      "side": "Bottom"
+    },
+    "L1": {
+      "origin_absolute_mm": [
+        90.95,
+        104.73
+      ],
+      "origin_relative_to_circle_mm": [
+        -9.05,
+        4.73
+      ],
+      "angle": 180.0,
+      "side": "Bottom"
+    },
+    "C19": {
+      "origin_absolute_mm": [
+        91.35,
+        96.08
+      ],
+      "origin_relative_to_circle_mm": [
+        -8.65,
+        -3.92
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "C20": {
+      "origin_absolute_mm": [
+        87.55,
+        101.18
+      ],
+      "origin_relative_to_circle_mm": [
+        -12.45,
+        1.18
+      ],
+      "angle": 180.0,
+      "side": "Bottom"
+    },
+    "C21": {
+      "origin_absolute_mm": [
+        87.525,
+        98.8
+      ],
+      "origin_relative_to_circle_mm": [
+        -12.475,
+        -1.2
+      ],
+      "angle": 180.0,
+      "side": "Bottom"
+    },
+    "C22": {
+      "origin_absolute_mm": [
+        95.6,
+        96.48
+      ],
+      "origin_relative_to_circle_mm": [
+        -4.4,
+        -3.52
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "C23": {
+      "origin_absolute_mm": [
+        95.85,
+        98.93
+      ],
+      "origin_relative_to_circle_mm": [
+        -4.15,
+        -1.07
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "C24": {
+      "origin_absolute_mm": [
+        95.85,
+        101.38
+      ],
+      "origin_relative_to_circle_mm": [
+        -4.15,
+        1.38
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "U6": {
+      "origin_absolute_mm": [
+        95.11,
+        109.64
+      ],
+      "origin_relative_to_circle_mm": [
+        -4.89,
+        9.64
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "Q4": {
+      "origin_absolute_mm": [
+        106.1,
+        108.9
+      ],
+      "origin_relative_to_circle_mm": [
+        6.1,
+        8.9
+      ],
+      "angle": 180.0,
+      "side": "Bottom"
+    },
+    "Q5": {
+      "origin_absolute_mm": [
+        107.8,
+        113.1
+      ],
+      "origin_relative_to_circle_mm": [
+        7.8,
+        13.1
+      ],
+      "angle": 180.0,
+      "side": "Bottom"
+    },
+    "R19": {
+      "origin_absolute_mm": [
+        97.46,
+        109.99
+      ],
+      "origin_relative_to_circle_mm": [
+        -2.54,
+        9.99
+      ],
+      "angle": 90.0,
+      "side": "Bottom"
+    },
+    "R20": {
+      "origin_absolute_mm": [
+        98.21,
+        113.09
+      ],
+      "origin_relative_to_circle_mm": [
+        -1.79,
+        13.09
+      ],
+      "angle": 90.0,
+      "side": "Bottom"
+    },
+    "C25": {
+      "origin_absolute_mm": [
+        95.11,
+        107.89
+      ],
+      "origin_relative_to_circle_mm": [
+        -4.89,
+        7.89
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "R25": {
+      "origin_absolute_mm": [
+        102.175,
+        118.8
+      ],
+      "origin_relative_to_circle_mm": [
+        2.175,
+        18.8
+      ],
+      "angle": 270.0,
+      "side": "Bottom"
+    },
+    "R26": {
+      "origin_absolute_mm": [
+        97.425,
+        118.8
+      ],
+      "origin_relative_to_circle_mm": [
+        -2.575,
+        18.8
+      ],
+      "angle": 90.0,
+      "side": "Bottom"
+    },
+    "R27": {
+      "origin_absolute_mm": [
+        109.95,
+        108.2
+      ],
+      "origin_relative_to_circle_mm": [
+        9.95,
+        8.2
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "R28": {
+      "origin_absolute_mm": [
+        108.4,
+        116.0
+      ],
+      "origin_relative_to_circle_mm": [
+        8.4,
+        16.0
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "J2": {
+      "origin_absolute_mm": [
+        97.025,
+        87.66
+      ],
+      "origin_relative_to_circle_mm": [
+        -2.975,
+        -12.34
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "U5": {
+      "origin_absolute_mm": [
+        99.6,
+        90.6
+      ],
+      "origin_relative_to_circle_mm": [
+        -0.4,
+        -9.4
+      ],
+      "angle": 270.0,
+      "side": "Bottom"
+    },
+    "R21": {
+      "origin_absolute_mm": [
+        98.63,
+        95.7
+      ],
+      "origin_relative_to_circle_mm": [
+        -1.37,
+        -4.3
+      ],
+      "angle": 90.0,
+      "side": "Bottom"
+    },
+    "R22": {
+      "origin_absolute_mm": [
+        100.1,
+        95.7
+      ],
+      "origin_relative_to_circle_mm": [
+        0.1,
+        -4.3
+      ],
+      "angle": 90.0,
+      "side": "Bottom"
+    },
+    "R23": {
+      "origin_absolute_mm": [
+        91.4,
+        88.8
+      ],
+      "origin_relative_to_circle_mm": [
+        -8.6,
+        -11.2
+      ],
+      "angle": 90.0,
+      "side": "Bottom"
+    },
+    "R24": {
+      "origin_absolute_mm": [
+        102.4,
+        89.8
+      ],
+      "origin_relative_to_circle_mm": [
+        2.4,
+        -10.2
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "C26": {
+      "origin_absolute_mm": [
+        96.8,
+        90.1
+      ],
+      "origin_relative_to_circle_mm": [
+        -3.2,
+        -9.9
+      ],
+      "angle": 180.0,
+      "side": "Bottom"
+    },
+    "J1": {
+      "origin_absolute_mm": [
+        109.06,
+        105.4
+      ],
+      "origin_relative_to_circle_mm": [
+        9.06,
+        5.4
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "J3": {
+      "origin_absolute_mm": [
+        92.38,
+        124.75
+      ],
+      "origin_relative_to_circle_mm": [
+        -7.62,
+        24.75
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "J4": {
+      "origin_absolute_mm": [
+        106.1,
+        93.7
+      ],
+      "origin_relative_to_circle_mm": [
+        6.1,
+        -6.3
+      ],
+      "angle": 180.0,
+      "side": "Bottom"
+    },
+    "J5": {
+      "origin_absolute_mm": [
+        89.73,
+        109.7
+      ],
+      "origin_relative_to_circle_mm": [
+        -10.27,
+        9.7
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "J6": {
+      "origin_absolute_mm": [
+        89.73,
+        112.9
+      ],
+      "origin_relative_to_circle_mm": [
+        -10.27,
+        12.9
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "J7": {
+      "origin_absolute_mm": [
+        90.23,
+        116.1
+      ],
+      "origin_relative_to_circle_mm": [
+        -9.77,
+        16.1
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "J8": {
+      "origin_absolute_mm": [
+        111.6,
+        95.4
+      ],
+      "origin_relative_to_circle_mm": [
+        11.6,
+        -4.6
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "TP1": {
+      "origin_absolute_mm": [
+        113.4,
+        110.4
+      ],
+      "origin_relative_to_circle_mm": [
+        13.4,
+        10.4
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "TP2": {
+      "origin_absolute_mm": [
+        108.45,
+        103.35
+      ],
+      "origin_relative_to_circle_mm": [
+        8.45,
+        3.35
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "TP3": {
+      "origin_absolute_mm": [
+        110.0,
+        117.8
+      ],
+      "origin_relative_to_circle_mm": [
+        10.0,
+        17.8
+      ],
+      "angle": 0.0,
+      "side": "Bottom"
+    },
+    "H1": {
+      "origin_absolute_mm": [
+        90.375,
+        121.15
+      ],
+      "origin_relative_to_circle_mm": [
+        -9.625,
+        21.15
+      ],
+      "angle": 0.0,
+      "side": "Top"
+    },
+    "H2": {
+      "origin_absolute_mm": [
+        109.625,
+        121.15
+      ],
+      "origin_relative_to_circle_mm": [
+        9.625,
+        21.15
+      ],
+      "angle": 0.0,
+      "side": "Top"
+    },
+    "R29": {
+      "origin_absolute_mm": [
+        96.55,
+        104.45
+      ],
+      "origin_relative_to_circle_mm": [
+        -3.45,
+        4.45
+      ],
+      "angle": 270.0,
+      "side": "Top"
+    },
+    "R30": {
+      "origin_absolute_mm": [
+        100.0,
+        104.45
+      ],
+      "origin_relative_to_circle_mm": [
+        0.0,
+        4.45
+      ],
+      "angle": 270.0,
+      "side": "Top"
+    }
+  },
+  "coordinate_system": {
+    "origin_absolute_mm": [
+      81.5,
+      81.5
+    ],
+    "circle_center_absolute_mm": [
+      100,
+      100
+    ],
+    "x": "right in LCD front view",
+    "y": "down in LCD front view",
+    "component_face": "See each part side; front passives are explicit exceptions",
+    "angle": "Native KiCad rotation, not an assembly-vendor rotation transform"
+  },
+  "silkscreen_label_updates": [
+    {
+      "text": "BAT",
+      "connector": "J1",
+      "layer": "F.Silkscreen",
+      "before_mm": [
+        109.03,
+        107.9
+      ],
+      "after_mm": [
+        109.03,
+        107.9
+      ]
+    },
+    {
+      "text": "TX",
+      "connector": "J8",
+      "layer": "F.Silkscreen",
+      "before_mm": [
+        111.6,
+        93.65
+      ],
+      "after_mm": [
+        111.6,
+        93.65
+      ]
+    },
+    {
+      "text": "RX",
+      "connector": "J8",
+      "layer": "F.Silkscreen",
+      "before_mm": [
+        112.87,
+        93.65
+      ],
+      "after_mm": [
+        112.87,
+        93.65
+      ]
+    },
+    {
+      "text": "G",
+      "connector": "J8",
+      "layer": "F.Silkscreen",
+      "before_mm": [
+        114.14,
+        93.65
+      ],
+      "after_mm": [
+        114.14,
+        93.65
+      ]
+    },
+    {
+      "text": "NTC",
+      "connector": "J4",
+      "layer": "F.Silkscreen",
+      "before_mm": [
+        104.83,
+        95.45
+      ],
+      "after_mm": [
+        104.83,
+        95.45
+      ]
+    },
+    {
+      "text": "B",
+      "connector": "TP2",
+      "layer": "B.Silkscreen",
+      "before_mm": [
+        109.1,
+        102.45
+      ],
+      "after_mm": [
+        109.1,
+        102.45
+      ]
+    },
+    {
+      "text": "GND",
+      "connector": "TP3",
+      "layer": "B.Silkscreen",
+      "before_mm": [
+        110.0,
+        119.05
+      ],
+      "after_mm": [
+        110.0,
+        119.05
+      ]
+    },
+    {
+      "text": "EN",
+      "connector": "TP1",
+      "layer": "B.Silkscreen",
+      "before_mm": [
+        112.9,
+        111.75
+      ],
+      "after_mm": [
+        112.9,
+        111.75
+      ]
+    }
+  ]
+}

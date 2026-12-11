@@ -1,0 +1,139 @@
+Built-in image_gen. 2026-11-28.
+Converted the user's attached hand drawing into a corrected schematic.
+Final: assets/wiring/momentary-power-latch-single-gpio.png
+Supersedes the two-GPIO/two-pole-button proposal for current design discussion.
+Status: proposed circuit; DC operating-point estimates and visual review only. Not bench-tested. Firmware has not been implemented or uploaded.
+
+ONE LATCH GPIO: GPIO5; GPIO6 unused. Ordinary SPST normally-open button.
+There is still a separate pre-existing factory GPIO3 USB sense signal in the reference board; it requires no added control wire but must be verified on the actual Aideepen board.
+
+NETLIST / BOM
+Q1 DMP2035U: S=BAT_POS; D=BOARD_BPLUS; G=GATE.
+Q2 MMBT3904: C=GATE; B=BASE; E=GND.
+R1 47k: BAT_POS to GATE.
+C1 10nF ceramic: BAT_POS to GATE (parallel R1).
+R2 100k: CTRL to BASE (base current limiting).
+R3 100k: BASE to GND.
+R4 10k: board regulated3V3 to GPIO5 (explicit pull-up/base bias).
+R5 1k: GPIO5 to CTRL (current limiting if GPIO accidentally driven HIGH).
+D1 BAT54C half: anode GATE, cathode BUTTON.
+D2 BAT54C half: anode CTRL, cathode BUTTON.
+S1 SPST-NO momentary: BUTTON to GND.
+Battery negative, BOARD_BMINUS, Q2 emitter, R3 ground, and button ground all common.
+Matching GATE labels are one net. Matching CTRL labels are another net. Never join these two nets.
+
+FIRMWARE CONTRACT
+RUN: GPIO5 high-impedance INPUT, no internal pulls required. ExternalR4 biases Q2 throughR5/R2; the pin reads HIGH with button released.
+Press: D2 pulls CTRL low. Q2 loses base drive, but D1 simultaneously holds Q1 ON. GPIO5 reads LOW.
+Ignore startup-held button until its first debounced release; then a new press may request off.
+OFF or timeout: configure GPIO5 as OUTPUT LOW, with low output level preloaded to avoid glitches. Remain LOW. A held button keeps power on until release.
+Never drive OUTPUT HIGH for normal RUN. R5 is included as a current limiter for erroneous output-HIGH configurations, not as intended operation.
+While USB is present leave GPIO5 INPUT/RUN and defer cutoff to keep Q1's channel fully conducting for charging. Do not substitute the off-state body diode as a charging path.
+Factory GPIO3 USB_IN VBUS/2 detection must be confirmed; use read-only calibrated ADC thresholds/hysteresis. GPIO3 is a strapping pin; do not drive it or add pull resistors.
+Startup timing, bounce, low battery, USB transitions, reverse current, off leakage and current/thermal performance still require bench checks.
+
+DC ESTIMATE (not a simulation or measurement)
+At3V3=3.3V and assumed VBE=0.7V:
+Iseries=(3.3-0.7)/(10k+1k+100k)=23.42uA.
+GPIO5=3.066V; CTRL=3.042V.
+R3 draws7uA, leaving about16.42uA base current.
+Q1 pull-up current at4.2V and assumedQ2VCE=0.2V is85.1uA (forced beta about5.2).
+With pressedD2 Vf assumed0.32V, GPIO5≈0.591V.
+These are engineering estimates using datasheet-backed part selection, not full corner verification.
+
+SOURCES
+MMBT3904 pinout/gain:
+https://assets.nexperia.com/documents/data-sheet/MMBT3904.pdf
+DMP2035U parameters:
+https://www.diodes.com/part/view/DMP2035U
+BAT54C common-cathode/forward-drop:
+https://www.diodes.com/part/view/BAT54C
+Single-GPIO input-mode soft latch principle (the article's Fig3 uses an N-MOSFET; this design adapts it to an NPN with added base resistor and external pull-up):
+https://circuitcellar.com/resources/quickbits/soft-latching-power-circuits/
+Board-reference VBUS/2 divider and charger:
+https://www.nologo.tech/assets/img/esp32/esp32s3supermini/1.png
+
+INITIAL PROMPT
+
+Use case: scientific-educational / sketch-to-diagram.
+Convert the user's attached hand drawing into a precise, clean corrected electronics wiring diagram. The attachment is the structural reference: battery on left, P-channel MOSFET at top, NPN below it, ESP32-S3 block at right, normally-open momentary button lower left, common ground along bottom. Preserve that recognizable basic layout, but redraw professionally and ADD the missing resistor networks and two isolation diodes. Do not simply reproduce the incorrect drawing.
+
+Title: "ONE GPIO • ONE MOMENTARY BUTTON"
+Subtitle: "Corrected version of your drawing — 1S LiPo + ESP32-S3 Super Mini"
+Large clear sans-serif text, white background, readable colored wires, black circuit symbols or labeled terminal blocks, junction dots, no ambiguous crossings. Landscape or broad square composition with generous space. This is an engineering circuit, not a decorative infographic. Follow every net connection exactly.
+
+COMPONENTS AND EXACT CONNECTIONS:
+1) Battery positive (3.7 V nominal / 4.2 V full) connects ONLY to Q1 SOURCE S and the tops of R1/C1.
+Q1 = DMP2035U P-channel MOSFET; use a component block with S (left), D (right), G (bottom).
+Q1 DRAIN D connects to ESP32 rear battery pad B+. Q1 source stays on battery side.
+2) R1 =47 kΩ between Q1 SOURCE and Q1 GATE.
+C1 =10 nF ceramic also between Q1 SOURCE and Q1 GATE, in PARALLEL with R1. Label C1 "power-connection transient control". Do not connect capacitor to ground.
+3) The node Q1 GATE is named GATE. It connects to Q2 COLLECTOR C and diode D1 ANODE A.
+Q2 = MMBT3904 NPN transistor. Label its terminals C, B, E, unmistakably. Its control pin is B (BASE), not G.
+Q2 EMITTER E goes to common GND.
+4) Q2 BASE B connects through R2 =100 kΩ to a separate node named CTRL.
+R3 =100 kΩ from Q2 BASE B (after R2) to GND.
+5) CTRL connects through R5 =1 kΩ to the sole ESP control pin, GPIO5.
+GPIO5 also connects through R4 =10 kΩ to the ESP32 board's regulated 3V3 output.
+Thus the chain is exactly: ESP 3V3 → R4 10k → GPIO5 node → R5 1k → CTRL → R2 100k → Q2 BASE.
+The R3 base pulldown branches from BASE, NOT CTRL, NOT GPIO5.
+6) CTRL ALSO connects to diode D2 ANODE A.
+7) D1 and D2 CATHODES K join at one common BUTTON node. The two ANODES stay entirely separate.
+Show both diodes grouped with a dashed enclosure "D1 + D2: BAT54C — common cathode".
+D1 anode is GATE. D2 anode is CTRL. The shared cathode goes to S1 only.
+8) S1 is a SINGLE normally-open SPST momentary pushbutton between BUTTON node and GND. Label "S1: ordinary momentary button".
+No DPST button. No GPIO6 connection. Only GPIO5 handles BOTH latch and button.
+9) Battery negative, ESP rear B- / GND, Q2 emitter, R3 lower end, S1 lower contact share ONE continuous GND rail.
+
+Important distinction: Do NOT directly connect GATE to CTRL, BASE, or GPIO5. Their only relationships are through transistor action and the two separate diodes. Q2 collector is GATE. Q2 base is reached through R2. Do not connect either collector or gate to the common diode CATHODE. Do not connect GPIO5 directly to 3V3; R4 is compulsory in that branch. Do not connect raw battery to 3V3. Use terminal labels, not guessed physical package leg numbering.
+
+ESP32 block at right with exactly these labeled terminals: rear B+, 3V3 OUT, GPIO5, rear B- / GND. Clearly show ONE GPIO5 terminal only. Annotate it "INPUT = run/read button; OUTPUT LOW = shut down". A tag near the transistor says "Correction: NPN has BASE (B), not gate (G)".
+
+Bottom operating note, concise:
+"RUN: GPIO5 is INPUT (high impedance); R4 biases Q2 on and the input reads HIGH."
+"PRESS: S1 pulls CTRL low through D2; D1 keeps Q1 on while the button is held."
+"OFF: firmware drives GPIO5 LOW; power drops after S1 is released."
+"Timeout uses the same GPIO5 LOW action. Never use OUTPUT HIGH in normal operation."
+Small design status:
+"USB charging: keep this latch in RUN; defer shutdown while USB is present."
+"USB detection still assumes the factory GPIO3 divider — confirm the board variant."
+"Proposed resistor values; not bench-tested. No firmware changes yet."
+
+This design deliberately restores the two isolation diodes to make one GPIO and one ordinary switch possible while retaining the drawn NPN. Label all five resistors with their designators and values. Use just one Q1, one Q2, one S1 and one C1. Keep battery/ESP orientation similar to the supplied drawing. A correct fully readable circuit is the main deliverable.
+
+CORRECTION PROMPT
+
+Correct the supplied diagram with THREE exact edits. Keep all values, resistor connections, battery wiring, ESP terminals, title, operating notes unchanged. The current rendering incorrectly shorts the two diode anodes together and draws an incorrect MOSFET body diode.
+
+1) Fix diode inputs:
+DELETE the entire purple wire currently linking the TOPS (ANODES) of D1 and D2. They must NOT be electrically joined.
+DELETE the long green loop running from CTRL node at R2/R5 around to D2 anode. Avoid its crossing with Q2 collector wire.
+D1 anode gets a short independent PURPLE upward stub ending at its own label "GATE".
+D2 anode gets a short independent GREEN upward stub ending at its own label "CTRL".
+These separate two labeled stubs MUST NOT touch each other.
+Existing GATE label at Q1 gate/Q2 collector remains. Existing CTRL label at R2/R5 junction remains. Matching labels mean a wire connection.
+D1 and D2 CATHODES at the bottoms MUST remain joined to BUTTON and S1 exactly as now.
+Add concise note near diode area, with legible spacing: "Matching GATE / CTRL labels connect; anodes stay separate."
+This is critical: do not connect GATE and CTRL, do not connect Q2 collector to CTRL or BUTTON.
+
+2) Q1:
+REMOVE ALL internal schematic transistor/body-diode symbols from the Q1 rectangle.
+Replace with a plain clearly labeled terminal block: S at left red battery wire; D at right red B+ wire; G at bottom purple gate wire. Inside block text "P-MOS".
+Keep title "Q1: DMP2035U / P-channel MOSFET".
+There must be NO diode drawn inside Q1. Do not connect S,D,G with drawn internal wires.
+
+3) Q2:
+Replace the circular NPN symbol with a small plain labeled terminal block to avoid confusing package directions. C at top existing purple GATE wire; B at right existing R2/base node wire; E at bottom existing ground wire. Inside text "NPN".
+Keep Q2 MMBT3904 NPN text. Keep the existing correction callout "NPN has BASE (B), not gate (G)".
+R2 100k connects CTRL to B; R3 100k from B toground, unchanged.
+
+Do not change anything else. Preserve complete image and readable text. This is a precise electrical wiring diagram. Terminal letters describe electrical connections, not physical package orientation.
+
+FINAL CLEANUP PROMPT
+
+Make a tiny wiring-visibility correction to this exact image. Remove ONLY the small pale-yellow speech bubble at left that says "Matching GATE / CTRL labels connect; anodes stay separate." That bubble currently hides the lower lead of R1.
+In its place, show the wire clearly: R1 47k lower terminal goes vertically down then horizontally right to the LOWER terminal of C1 10nF and onward to the purple GATE net. Put a junction dot at the lower C1 connection. R1 and C1 are in PARALLEL between source/battery+ and gate. No gaps, no obscured wiring, no connection to the diode stubs nearby.
+Leave the separate purple GATE stub on D1 and green CTRL stub on D2 exactly as now; they must not touch. Keep all other components, terminal labels, resistor values, text, geometry and wires unchanged.
+Do not add any replacement speech bubble. At the very bottom add a narrow extra white margin with one short sentence: "Same-name labels connect: GATE to GATE; CTRL to CTRL. These are separate nets."
+Return whole diagram; no other changes.
+

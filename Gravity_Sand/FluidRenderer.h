@@ -7,6 +7,7 @@
 #include "DirtyRenderer.h"
 #include "SandConfig.h"
 #include "FluidShapes.h"
+#include "FluidMorph.h"
 
 // Large overlapping polygons spend their time in bounded coverage/copy loops.
 // Optimize those loops on the ESP32 while retaining finite checks (no fast-math).
@@ -26,10 +27,13 @@ struct Dot {
   Shape shape; // Count means use the population's shape; one dot may override it.
   float vx, vy;
   float impactX, impactY, impactScale, impactWeight;
+  float radius, angle, opacity; // Visual radius 0 uses the population; angle is radians.
+  float shapeWeights[4]; // All zero uses shape/global morph; otherwise a normalized mixture.
 
   Dot(float x = 0, float y = 0, uint8_t color = 0, float vx = 0, float vy = 0)
       : x(x), y(y), color(color), shape(Shape::Count), vx(vx), vy(vy),
-        impactX(0), impactY(0), impactScale(1), impactWeight(0) {}
+        impactX(0), impactY(0), impactScale(1), impactWeight(0),
+        radius(0), angle(0), opacity(1), shapeWeights{} {}
 };
 
 struct PixelRect {
@@ -38,6 +42,7 @@ struct PixelRect {
 
 // Two byte-per-pixel rasters cost 115.2 KB, rather than 230.4 KB for RGB565.
 // 0 is transparent background; 1..32 encode eight colors at four coverages.
+// An optional ring adds 33 * coverage (1..4), retaining the underlying pixel.
 // Dirty tiles only batch transfers: they never quantize particle positions.
 class FluidRaster {
  public:
@@ -66,32 +71,62 @@ class FluidRaster {
   }
 
   void draw(const Dot *dots, int count, float radius, Shape shape = Shape::Circle,
-            float stretchMax = config::kDotStretchMax) {
+            float stretchMax = config::kDotStretchMax,
+            const MorphFrame &morph = MorphFrame(), uint8_t overlayAlpha = 0,
+            uint8_t overlayDotLimit = 4) {
     // The population supplies one stable deformation limit. Sanitize once per
     // draw; wall impacts supply a brief visual-only override per particle.
     if (!isfinite(stretchMax) || stretchMax < 1) stretchMax = 1;
     if (stretchMax > config::kDotStretchMax) stretchMax = config::kDotStretchMax;
     const bool cacheable = dots && count >= 0 && count <= config::kMaxParticleCount &&
                            radius > 0 && isfinite(radius) && radius <= kMaxDotRadius;
-    if (cacheable && sameSnapshot(dots, count, radius, shape, stretchMax)) return;
+    const bool overlayChanged = overlayAlpha != cachedOverlayAlpha_;
+    if (cacheable && sameSnapshot(dots, count, radius, shape, stretchMax, morph) &&
+        (overlayAlpha != 0) == (cachedOverlayAlpha_ != 0) &&
+        overlayDotLimit == cachedOverlayLimit_) {
+      // Fade only the thin ring tiles; the underlying stationary scene and
+      // ring mask can be reused without rasterizing the particles again.
+      if (overlayChanged) invalidateOverlay();
+      cachedOverlayAlpha_ = overlayAlpha;
+      return;
+    }
+    if (overlayChanged) invalidateOverlay();
+    cachedOverlayAlpha_ = overlayAlpha;
+    cachedOverlayLimit_ = overlayDotLimit;
     cachedSnapshot_ = cacheable;
     if (cacheable) {
       cachedCount_ = count;
       cachedRadius_ = radius;
       cachedShape_ = shape;
       cachedStretchMax_ = stretchMax;
+      cachedMorph_ = morph;
       for (int i = 0; i < count; ++i) cachedDots_[i] = dots[i];
     }
     // Keep the committed picture untouched. Swap roles at the next draw,
     // avoiding a complete 57.6KB copy after every SPI update.
     drawing_ = 1 - committed_;
     uint8_t *current = images_[drawing_];
-    memset(current, 0, kPixels);
+    clearReusedImage(current);
     memset(occupied_[drawing_], 0, sizeof(occupied_[drawing_]));
+    memset(overlayTiles_, 0, sizeof(overlayTiles_));
     if (!dots || count < 0 || count > config::kMaxParticleCount ||
         !(radius > 0.0f) || !isfinite(radius) || radius > kMaxDotRadius) return;
     if (!validShape(shape)) shape = Shape::Circle;
     const ShapePolygon populationPolygon = shapePolygon(shape);
+    const bool morphing = validMorph(morph);
+    const bool intermediate = morphing && morph.progress < 65535 &&
+                              (morph.progress > 0 || morph.blendedSource);
+    Shape exactMainBlend = Shape::Count, exactOddBlend = Shape::Count;
+    ShapeVertex mainOutline[kMorphVertexCount], oddOutline[kMorphVertexCount];
+    if (intermediate) {
+      // Both outlines are shared by all particles in this immutable frame.
+      float mainWeights[4], oddWeights[4];
+      captureMorphWeights(morph, mainWeights, oddWeights);
+      exactMainBlend = exactMorphWeightShape(mainWeights);
+      exactOddBlend = exactMorphWeightShape(oddWeights);
+      weightedMorphOutline(mainWeights, mainOutline);
+      weightedMorphOutline(oddWeights, oddOutline);
+    }
     const float outer = radius + 0.5f;
     const float inner = radius > 0.5f ? radius - 0.5f : 0;
     const float outer2 = outer * outer, inner2 = inner * inner;
@@ -100,10 +135,43 @@ class FluidRaster {
         1.0f / (config::kDotStretchFullSpeed - config::kDotStretchStartSpeed);
     for (int i = 0; i < count; ++i) {
       const Dot &dot = dots[i];
-      const Shape dotShape = validShape(dot.shape) ? dot.shape : shape;
+      const float dotRadius = dot.radius == 0 ? radius : dot.radius;
+      if (!(dotRadius > 0) || !isfinite(dotRadius) || dotRadius > kMaxDotRadius ||
+          !(dot.opacity > 0) || !isfinite(dot.opacity) || !isfinite(dot.angle)) continue;
+      const float dotOuter = dotRadius == radius ? outer : dotRadius + .5f;
+      const float dotInner = dotRadius == radius ? inner : fmaxf(0, dotRadius - .5f);
+      const float dotOuter2 = dotRadius == radius ? outer2 : dotOuter * dotOuter;
+      const float dotInner2 = dotRadius == radius ? inner2 : dotInner * dotInner;
+      const float dotEdgeScale = dotRadius == radius ? edgeScale : 4 / (dotOuter2 - dotInner2);
+      Shape dotShape = validShape(dot.shape) ? dot.shape : shape;
+      const bool individualMorph = validMorphWeights(dot.shapeWeights);
+      if (individualMorph) {
+        const Shape exact = exactMorphWeightShape(dot.shapeWeights);
+        if (validShape(exact)) dotShape = exact;
+        else {
+          ShapeVertex outline[kMorphVertexCount];
+          weightedMorphOutline(dot.shapeWeights, outline);
+          drawPolygon(current, dot, dotRadius, {outline, kMorphVertexCount}, stretchMax);
+          continue;
+        }
+      }
+      if (!individualMorph && morphing && (dotShape == morph.from || dotShape == morph.oddFrom)) {
+        const bool odd = dotShape != morph.from;
+        if (intermediate) {
+          const Shape exactBlend = odd ? exactOddBlend : exactMainBlend;
+          if (validShape(exactBlend)) dotShape = exactBlend;
+          else {
+            const ShapePolygon polygon = {odd ? oddOutline : mainOutline, kMorphVertexCount};
+            drawPolygon(current, dot, dotRadius, polygon, stretchMax);
+            continue;
+          }
+        }
+        // Endpoints return to the original low-vertex and analytic-circle paths.
+        if (morph.progress == 65535) dotShape = odd ? morph.oddTo : morph.to;
+      }
       if (dotShape != Shape::Circle) {
         const ShapePolygon polygon = dotShape == shape ? populationPolygon : shapePolygon(dotShape);
-        drawPolygon(current, dot, radius, polygon, stretchMax);
+        drawPolygon(current, dot, dotRadius, polygon, stretchMax);
         continue;
       }
       const float speed2 = dot.vx * dot.vx + dot.vy * dot.vy;
@@ -115,8 +183,8 @@ class FluidRaster {
           const float a = yy * yy + xy * xy;
           const float b = -xy * (xx + yy);
           const float c = xx * xx + xy * xy;
-          drawDot<true>(current, dot, outer * sqrtf(c), outer * sqrtf(a),
-                        inner2, outer2, edgeScale, a, b, c);
+          drawDot<true>(current, dot, dotOuter * sqrtf(c), dotOuter * sqrtf(a),
+                        dotInner2, dotOuter2, dotEdgeScale, a, b, c);
           continue;
         }
       }
@@ -134,12 +202,104 @@ class FluidRaster {
         const float b = directional * dot.vx * dot.vy;
         const float c = across + directional * dot.vy * dot.vy;
         // The quadratic has determinant one, so these are its tight extents.
-        drawDot<true>(current, dot, outer * sqrtf(c), outer * sqrtf(a),
-                      inner2, outer2, edgeScale, a, b, c);
+        drawDot<true>(current, dot, dotOuter * sqrtf(c), dotOuter * sqrtf(a),
+                      dotInner2, dotOuter2, dotEdgeScale, a, b, c);
       } else {
-        drawDot<false>(current, dot, outer, outer, inner2, outer2, edgeScale, 1, 0, 1);
+        drawDot<false>(current, dot, dotOuter, dotOuter, dotInner2, dotOuter2, dotEdgeScale, 1, 0, 1);
       }
     }
+    if (overlayAlpha) {
+      // Ring geometry is circular physical contact, independent of visual
+      // polygon rotation, stretch, pressure, and all neighbor calculations.
+      const int ringCount = minimum(count, overlayDotLimit);
+      for (int ring = 0; ring < ringCount; ++ring) {
+        const int i = ring * count / ringCount;
+        const Dot &dot = dots[i];
+        const float dotRadius = dot.radius == 0 ? radius : dot.radius;
+        if (!(dotRadius > 0) || !isfinite(dotRadius) || dotRadius > kMaxDotRadius ||
+            !(dot.opacity > 0) || !isfinite(dot.opacity)) continue;
+        drawCollisionRing(current, dot, dotRadius * .5f);
+      }
+      if (overlayChanged) invalidateOverlay();
+    }
+  }
+
+  // Vector scenes share the same byte rasters, occupancy masks and dirty-window
+  // planner as fluid. Changing RGB composition still needs a full invalidate
+  // at the mode boundary; the caller owns that palette/background transition.
+  void beginVectorFrame(bool rotateCounterclockwise = false) {
+    vectorRotateCounterclockwise_ = rotateCounterclockwise;
+    if (cachedOverlayAlpha_) invalidateOverlay();
+    cachedSnapshot_ = false;
+    cachedOverlayAlpha_ = 0;
+    drawing_ = 1 - committed_;
+    clearReusedImage(images_[drawing_]);
+    memset(occupied_[drawing_], 0, sizeof(occupied_[drawing_]));
+    memset(overlayTiles_, 0, sizeof(overlayTiles_));
+  }
+
+  // A narrow antialiased capsule. Iterate the major axis and a small strip,
+  // never the bounding rectangle of a long diagonal. Pixel centers retain
+  // subpixel movement, with the raster's existing four coverage levels.
+  void vectorLine(float x0, float y0, float x1, float y1, uint8_t color,
+                  float opacity = 1.0f, float width = 1.1f) {
+    if (color > 7 || !isfinite(x0) || !isfinite(y0) || !isfinite(x1) ||
+        !isfinite(y1) || !isfinite(opacity) || !(opacity > 0) ||
+        !isfinite(width) || !(width > 0)) return;
+    // This API is for bounded screen geometry. Reject corrupted world values
+    // before integer conversion or multiplication can overflow.
+    if (fabsf(x0) > 10000 || fabsf(x1) > 10000 ||
+        fabsf(y0) > 10000 || fabsf(y1) > 10000) return;
+    if (opacity > 1) opacity = 1;
+    if (width > 3) width = 3;
+    const float outer = width * .5f + .5f;
+    if (fmaxf(x0, x1) + outer < 0 || fminf(x0, x1) - outer > kSize - 1 ||
+        fmaxf(y0, y1) + outer < 0 || fminf(y0, y1) - outer > kSize - 1) return;
+    const float dx = x1 - x0, dy = y1 - y0;
+    const float length2 = dx * dx + dy * dy;
+    const float inverseLength2 = length2 > 1e-10f ? 1 / length2 : 0;
+    const bool vertical = fabsf(dy) > fabsf(dx);
+    const float a0 = vertical ? y0 : x0, a1 = vertical ? y1 : x1;
+    const float b0 = vertical ? x0 : y0, b1 = vertical ? x1 : y1;
+    const float da = a1 - a0;
+    const float slope = fabsf(da) > 1e-8f ? (b1 - b0) / da : 0;
+    const float strip = outer * 1.414214f;
+    const int first = maximum(0, static_cast<int>(floorf(fminf(a0, a1) - outer)));
+    const int last = minimum(kSize - 1, static_cast<int>(ceilf(fmaxf(a0, a1) + outer)));
+    for (int a = first; a <= last; ++a) {
+      const float along = fmaxf(fminf(a0, a1), fminf(fmaxf(a0, a1), static_cast<float>(a)));
+      const float middle = b0 + (along - a0) * slope;
+      const int low = maximum(0, static_cast<int>(floorf(middle - strip)));
+      const int high = minimum(kSize - 1, static_cast<int>(ceilf(middle + strip)));
+      for (int b = low; b <= high; ++b) {
+        const int x = vertical ? b : a, y = vertical ? a : b;
+        // Rotate pixel placement after coverage calculation so quarter turns
+        // preserve every antialiased level exactly. Game up becomes panel left.
+        const int pixelX = vectorRotateCounterclockwise_ ? y : x;
+        const int pixelY = vectorRotateCounterclockwise_ ? kSize - 1 - x : y;
+        if (clipCircle_ && (pixelX < clipLeft_[pixelY] || pixelX > clipRight_[pixelY])) continue;
+        const float rx = x - x0, ry = y - y0;
+        const float t = fmaxf(0, fminf(1, (rx * dx + ry * dy) * inverseLength2));
+        const float ex = rx - t * dx, ey = ry - t * dy;
+        const float distance2 = ex * ex + ey * ey;
+        if (distance2 >= outer * outer) continue;
+        const float coverage = fminf(1, outer - sqrtf(distance2)) * opacity;
+        const int level = minimum(4, static_cast<int>(coverage * 4 + .5f));
+        if (!level) continue;
+        uint8_t &pixel = images_[drawing_][pixelY * kSize + pixelX];
+        const unsigned previousCoverage = pixel ? ((pixel - 1) & 3) + 1 : 0;
+        // Crossings keep the brighter coverage; later ink wins an equal tie.
+        if (static_cast<unsigned>(level) >= previousCoverage)
+          pixel = static_cast<uint8_t>(color * 4 + level);
+        occupied_[drawing_][pixelY / kTileSize][(pixelX / kTileSize) / 32] |=
+            uint32_t(1) << ((pixelX / kTileSize) & 31);
+      }
+    }
+  }
+
+  void vectorPoint(float x, float y, uint8_t color, float opacity = 1.0f,
+                   float diameter = 1.1f) {
+    vectorLine(x, y, x, y, color, opacity, diameter);
   }
 
   void invalidate(int x, int y, int width, int height) {
@@ -228,6 +388,19 @@ class FluidRaster {
   uint8_t pixel(int x, int y) const { return images_[drawing_][y * kSize + x]; }
   const uint8_t *row(int y) const { return images_[drawing_] + y * kSize; }
 
+  static uint8_t basePixel(uint8_t encoded) { return encoded < 33 ? encoded : encoded % 33; }
+  static uint8_t overlayCoverage(uint8_t encoded) { return encoded < 33 ? 0 : encoded / 33; }
+  static uint16_t blendOverlay(uint16_t base, uint8_t encoded, uint8_t alpha) {
+    if (encoded < 33 || !alpha) return base;
+    const unsigned coverage = minimum(4, overlayCoverage(encoded));
+    const unsigned amount = (static_cast<unsigned>(alpha) * coverage + 2) / 4;
+    const unsigned inverse = 255 - amount;
+    const unsigned red = (((base >> 11) & 31) * inverse + 31 * amount + 127) / 255;
+    const unsigned green = (((base >> 5) & 63) * inverse + 63 * amount + 127) / 255;
+    const unsigned blue = ((base & 31) * inverse + 31 * amount + 127) / 255;
+    return static_cast<uint16_t>((red << 11) | (green << 5) | blue);
+  }
+
   static uint16_t shade(uint16_t rgb, int coverage) {
     const unsigned red = ((rgb >> 11) & 31) * coverage / 4;
     const unsigned green = ((rgb >> 5) & 63) * coverage / 4;
@@ -241,18 +414,40 @@ class FluidRaster {
   float cachedRadius_ = 0;
   float cachedStretchMax_ = 0;
   Shape cachedShape_ = Shape::Circle;
+  MorphFrame cachedMorph_;
+  uint8_t cachedOverlayAlpha_ = 0;
+  uint8_t cachedOverlayLimit_ = 4;
   bool cachedSnapshot_ = false;
   bool clipCircle_ = false;
   uint8_t clipLeft_[kSize] = {}, clipRight_[kSize] = {};
   alignas(4) uint8_t images_[2][kPixels] = {};
   uint32_t occupied_[2][kTiles][2] = {}, forced_[kTiles][2] = {};
+  uint32_t overlayTiles_[kTiles][2] = {};
   uint8_t drawing_ = 0, committed_ = 1;
+  bool vectorRotateCounterclockwise_ = false;
   uint8_t changed_[kTiles * kTiles] = {}, unchanged_[kTiles * kTiles] = {};
   uint8_t bounds_[kTiles * kTiles] = {};
 
-  bool sameSnapshot(const Dot *dots, int count, float radius, Shape shape, float stretchMax) const {
+  void clearReusedImage(uint8_t *current) {
+    // These masks belong to this buffer's last picture, which can be older
+    // than the committed frame. Every raster write marks its containing tile.
+    // Clear one contiguous row band: settled piles avoid a full-frame clear,
+    // while scattered/dense scenes retain a single large memset instead of
+    // hundreds of small tile clears. Untouched rows are already zero.
+    const uint32_t (*occupied)[2] = occupied_[drawing_];
+    int first = 0;
+    while (first < kTiles && !(occupied[first][0] | occupied[first][1])) ++first;
+    if (first == kTiles) return;
+    int last = kTiles - 1;
+    while (!(occupied[last][0] | occupied[last][1])) --last;
+    memset(current + first * kTileSize * kSize, 0,
+           (last - first + 1) * kTileSize * kSize);
+  }
+
+  bool sameSnapshot(const Dot *dots, int count, float radius, Shape shape, float stretchMax,
+                    const MorphFrame &morph) const {
     if (!cachedSnapshot_ || count != cachedCount_ || radius != cachedRadius_ ||
-        shape != cachedShape_ || stretchMax != cachedStretchMax_)
+        shape != cachedShape_ || stretchMax != cachedStretchMax_ || !sameMorph(morph, cachedMorph_))
       return false;
     // Compare fields, not struct padding. No rounding or motion threshold may
     // suppress visible subpixel changes, and NaNs naturally force a redraw.
@@ -261,10 +456,64 @@ class FluidRaster {
       if (a.x != b.x || a.y != b.y || a.color != b.color || a.shape != b.shape ||
           a.vx != b.vx || a.vy != b.vy || a.impactX != b.impactX ||
           a.impactY != b.impactY || a.impactScale != b.impactScale ||
-          a.impactWeight != b.impactWeight)
+          a.impactWeight != b.impactWeight || a.radius != b.radius ||
+          a.angle != b.angle || a.opacity != b.opacity)
         return false;
+      for (int j = 0; j < 4; ++j)
+        if (a.shapeWeights[j] != b.shapeWeights[j]) return false;
     }
     return true;
+  }
+
+  void invalidateOverlay() {
+    for (int y = 0; y < kTiles; ++y)
+      for (int word = 0; word < 2; ++word) forced_[y][word] |= overlayTiles_[y][word];
+  }
+
+  static int opacityCoverage(int coverage, float opacity) {
+    if (opacity >= 1) return coverage;
+    return static_cast<int>(coverage * opacity + .5f);
+  }
+
+  void drawCollisionRing(uint8_t *current, const Dot &dot, float radius) {
+    const float outer = radius + .9f, inner = fmaxf(0, radius - .9f);
+    if (!isfinite(dot.x) || !isfinite(dot.y) ||
+        dot.x < -outer || dot.y < -outer ||
+        dot.x > kSize - 1 + outer || dot.y > kSize - 1 + outer) return;
+    const int top = maximum(0, shapeCeil(dot.y - outer));
+    const int bottom = minimum(kSize - 1, shapeFloor(dot.y + outer));
+    const float outer2 = outer * outer, inner2 = inner * inner;
+    const float radius2 = radius * radius, inverseEdge = 4 / (1.8f * radius);
+    for (int y = top; y <= bottom; ++y) {
+      const float dy = y - dot.y, dy2 = dy * dy;
+      if (dy2 >= outer2) continue;
+      const float outside = sqrtf(outer2 - dy2);
+      const float inside = dy2 < inner2 ? sqrtf(inner2 - dy2) : 0;
+      const int clipLeft = clipCircle_ ? clipLeft_[y] : 0;
+      const int clipRight = clipCircle_ ? clipRight_[y] : kSize - 1;
+      const int left = maximum(clipLeft, shapeCeil(dot.x - outside));
+      const int right = minimum(clipRight, shapeFloor(dot.x + outside));
+      const int leftEnd = minimum(right, shapeFloor(dot.x - inside));
+      const int rightStart = maximum(maximum(left, leftEnd + 1), shapeCeil(dot.x + inside));
+      for (int side = 0; side < 2; ++side) {
+        const int first = side ? rightStart : left;
+        const int last = side ? right : leftEnd;
+        for (int x = first; x <= last; ++x) {
+          const float dx = x - dot.x, distance2 = dx * dx + dy2;
+          int coverage = static_cast<int>(4.5f - fabsf(distance2 - radius2) * inverseEdge);
+          if (coverage > 4) coverage = 4;
+          coverage = opacityCoverage(coverage, dot.opacity);
+          if (coverage < 1) continue;
+          uint8_t &pixel = current[y * kSize + x];
+          if (coverage > overlayCoverage(pixel))
+            pixel = static_cast<uint8_t>(basePixel(pixel) + 33 * coverage);
+          const int tileX = x / kTileSize, tileY = y / kTileSize;
+          const uint32_t bit = uint32_t(1) << (tileX & 31);
+          occupied_[drawing_][tileY][tileX / 32] |= bit;
+          overlayTiles_[tileY][tileX / 32] |= bit;
+        }
+      }
+    }
   }
 
   static constexpr int kUnclippedShapeRowPixels =
@@ -391,6 +640,7 @@ class FluidRaster {
 
   void drawPolygon(uint8_t *current, const Dot &dot, float radius,
                    const ShapePolygon &polygon, float stretchMax) {
+    if (!polygon.vertices || polygon.count < 3 || polygon.count > kMorphVertexCount) return;
     const float extentScale = dot.impactWeight > 0 ? fmaxf(stretchMax, 1.0f / 0.65f) : stretchMax;
     const float maximumExtent = radius * extentScale + 0.5f;
     if (!isfinite(dot.x) || !isfinite(dot.y) ||
@@ -403,15 +653,19 @@ class FluidRaster {
     xx *= radius;
     xy *= radius;
     yy *= radius;
+    const float cosine = dot.angle == 0 ? 1 : cosf(dot.angle);
+    const float sine = dot.angle == 0 ? 0 : sinf(dot.angle);
+    const float mxx = xx * cosine + xy * sine, mxy = -xx * sine + xy * cosine;
+    const float myx = xy * cosine + yy * sine, myy = -xy * sine + yy * cosine;
 
-    ShapeVertex vertices[10];
+    ShapeVertex vertices[kMorphVertexCount];
     float minX = kSize + maximumExtent, maxX = -maximumExtent;
     float minY = minX, maxY = maxX;
     for (int i = 0; i < polygon.count; ++i) {
       const ShapeVertex &unit = polygon.vertices[i];
       ShapeVertex &vertex = vertices[i];
-      vertex.x = dot.x + xx * unit.x + xy * unit.y;
-      vertex.y = dot.y + xy * unit.x + yy * unit.y;
+      vertex.x = dot.x + mxx * unit.x + mxy * unit.y;
+      vertex.y = dot.y + myx * unit.x + myy * unit.y;
       if (vertex.x < minX) minX = vertex.x;
       if (vertex.x > maxX) maxX = vertex.x;
       if (vertex.y < minY) minY = vertex.y;
@@ -424,7 +678,7 @@ class FluidRaster {
     if (left > right || top > bottom) return;
     mark(occupied_[drawing_], left, top, right, bottom);
 
-    ShapeEdge edges[10];
+    ShapeEdge edges[kMorphVertexCount];
     int edgeCount = 0;
     for (int i = 0; i < polygon.count; ++i) {
       ShapeVertex from = vertices[i], to = vertices[i + 1 == polygon.count ? 0 : i + 1];
@@ -449,7 +703,7 @@ class FluidRaster {
       const int rowRight = clipCircle_ ? minimum(right, clipRight_[y]) : right;
       for (int sample = 0; sample < 2; ++sample) {
         const int scanline = 2 * y + sample;
-        float crossings[10];
+        float crossings[kMorphVertexCount];
         int crossingCount = 0;
         for (int edgeIndex = 0; edgeIndex < edgeCount; ++edgeIndex) {
           ShapeEdge &edge = edges[edgeIndex];
@@ -472,7 +726,7 @@ class FluidRaster {
       uint8_t *destination = current + y * kSize + coverage.first;
       const uint8_t *end = current + y * kSize + coverage.last + 1;
       for (; destination < end; ++destination, ++source) {
-        int amount = (*source + 32) >> 6;
+        int amount = opacityCoverage((*source + 32) >> 6, dot.opacity);
         if (!amount) continue;
         if (amount >= 4) { *destination = solid; continue; }
         uint8_t &pixel = *destination;
@@ -485,6 +739,15 @@ class FluidRaster {
   template <bool Stretched>
   void drawDot(uint8_t *current, const Dot &dot, float extentX, float extentY,
                float inner2, float outer2, float edgeScale, float a, float b, float c) {
+    if (dot.opacity >= 1)
+      drawDotCoverage<Stretched, true>(current, dot, extentX, extentY, inner2, outer2, edgeScale, a, b, c);
+    else
+      drawDotCoverage<Stretched, false>(current, dot, extentX, extentY, inner2, outer2, edgeScale, a, b, c);
+  }
+
+  template <bool Stretched, bool Opaque>
+  void drawDotCoverage(uint8_t *current, const Dot &dot, float extentX, float extentY,
+                       float inner2, float outer2, float edgeScale, float a, float b, float c) {
     // Bound before float-to-int conversion, including corrupt snapshots.
     if (!isfinite(dot.x) || !isfinite(dot.y) ||
         dot.x < -extentX || dot.y < -extentY ||
@@ -495,7 +758,8 @@ class FluidRaster {
     const int bottom = minimum(kSize - 1, static_cast<int>(ceilf(dot.y + extentY)));
     mark(occupied_[drawing_], left, top, right, bottom);
     const uint8_t solid = static_cast<uint8_t>(4 + (dot.color & 7) * 4);
-    if (outer2 >= 400.0f) {
+    const int fullCoverage = Opaque ? 4 : opacityCoverage(4, dot.opacity);
+    if (outer2 >= 400.0f && Opaque) {
       // Large ellipses have broad solid interiors. Solve two horizontal spans
       // per row, fill the interior in bytes, and shade only the narrow edges.
       // This also avoids scanning the empty corners of diagonal ellipses.
@@ -518,11 +782,18 @@ class FluidRaster {
         if (Stretched) { ellipseDistance2 += distanceStep; distanceStep += 2 * a; }
         if (distance2 >= outer2) continue;
         if (distance2 <= inner2) {
-          current[y * kSize + x] = solid;
+          uint8_t &pixel = current[y * kSize + x];
+          if (Opaque) pixel = solid;
+          else {
+            const int oldCoverage = pixel ? ((pixel - 1) & 3) + 1 : 0;
+            if (fullCoverage && fullCoverage >= oldCoverage)
+              pixel = static_cast<uint8_t>(solid - 4 + fullCoverage);
+          }
           continue;
         }
         int coverage = static_cast<int>((outer2 - distance2) * edgeScale + 0.5f);
         if (coverage > 4) coverage = 4;
+        if (!Opaque) coverage = opacityCoverage(coverage, dot.opacity);
         if (coverage < 1) continue;
         uint8_t &pixel = current[y * kSize + x];
         const int oldCoverage = pixel ? ((pixel - 1) & 3) + 1 : 0;

@@ -1,0 +1,133 @@
+{
+  "passed": true,
+  "board_sha256": "0b51455e61cf20b844c95769e68569cb6ed84d064eb294f1e7841f56c2ebbba6",
+  "auditor_sha256": "6690e929f39649247f0e5567410da4ad378a648136c6bc0142b2d87ec47d7f23",
+  "cases": [
+    {
+      "case": "baseline",
+      "expected_acceptance": true,
+      "accepted": true,
+      "passed": true,
+      "error_count": 0
+    },
+    {
+      "case": "missing_drill_hit",
+      "expected_acceptance": false,
+      "accepted": false,
+      "passed": true,
+      "error_count": 1
+    },
+    {
+      "case": "incorrect_drill_tool",
+      "expected_acceptance": false,
+      "accepted": false,
+      "passed": true,
+      "error_count": 1
+    },
+    {
+      "case": "incorrect_slot_endpoint",
+      "expected_acceptance": false,
+      "accepted": false,
+      "passed": true,
+      "error_count": 1
+    },
+    {
+      "case": "incorrect_plating",
+      "expected_acceptance": false,
+      "accepted": false,
+      "passed": true,
+      "error_count": 1
+    },
+    {
+      "case": "incorrect_ipc_net",
+      "expected_acceptance": false,
+      "accepted": false,
+      "passed": true,
+      "error_count": 1
+    },
+    {
+      "case": "incorrect_smd_access",
+      "expected_acceptance": false,
+      "accepted": false,
+      "passed": true,
+      "error_count": 1
+    },
+    {
+      "case": "missing_paste_function",
+      "expected_acceptance": false,
+      "accepted": false,
+      "passed": true,
+      "error_count": 2
+    },
+    {
+      "case": "incorrect_outline",
+      "expected_acceptance": false,
+      "accepted": false,
+      "passed": true,
+      "error_count": 1
+    },
+    {
+      "case": "missing_nname_alias",
+      "expected_acceptance": false,
+      "accepted": false,
+      "passed": true,
+      "error_count": 1
+    },
+    {
+      "case": "incorrect_nname_target",
+      "expected_acceptance": false,
+      "accepted": false,
+      "passed": true,
+      "error_count": 1
+    },
+    {
+      "case": "malformed_nname_alias",
+      "expected_acceptance": false,
+      "accepted": false,
+      "passed": true,
+      "error_count": 1
+    },
+    {
+      "case": "duplicate_nname_alias",
+      "expected_acceptance": false,
+      "accepted": false,
+      "passed": true,
+      "error_count": 1
+    },
+    {
+      "case": "nname_alias_shadows_real_net",
+      "expected_acceptance": false,
+      "accepted": false,
+      "passed": true,
+      "error_count": 1
+    },
+    {
+      "case": "duplicate_nname_target",
+      "expected_acceptance": false,
+      "accepted": false,
+      "passed": true,
+      "error_count": 1
+    },
+    {
+      "case": "truncated_nname_target",
+      "expected_acceptance": false,
+      "accepted": false,
+      "passed": true,
+      "error_count": 1
+    },
+    {
+      "case": "undefined_nname_reference",
+      "expected_acceptance": false,
+      "accepted": false,
+      "passed": true,
+      "error_count": 1
+    },
+    {
+      "case": "merged_singleton_nc_nets",
+      "expected_acceptance": false,
+      "accepted": false,
+      "passed": true,
+      "error_count": 2
+    }
+  ]
+}

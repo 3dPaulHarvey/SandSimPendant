@@ -1,0 +1,98 @@
+{
+  "status": "ICM-42670-P selected for Rev B by parent design task; selection is not a fabrication release",
+  "sources": {
+    "mpu6050_lifecycle": "https://product.tdk.com/en/search/sensor/mortion-inertial/imu/info?part_no=MPU-6050",
+    "mpu6050_datasheet": "https://product.tdk.com/system/files/dam/doc/product/sensor/mortion-inertial/imu/data_sheet/mpu-6000-datasheet1.pdf",
+    "icm42670_lifecycle": "https://product.tdk.com/en/search/sensor/mortion-inertial/imu/info?part_no=ICM-42670-P",
+    "icm42670_datasheet": "https://product.tdk.com/system/files/dam/doc/product/sensor/mortion-inertial/imu/data_sheet/ds-000451-icm-42670-p.pdf",
+    "ws2812b_2020_v6_product": "https://www.world-semi.com/ws2812-family/223.html",
+    "icm_pcb_guidance_primary": "https://invensense.tdk.com/wp-content/uploads/2022/07/AN-000262-TDK-IMU-Devices-PCB-Board-Design-Guidelines_v1.3.pdf",
+    "icm_pcb_guidance_mirror": "https://atta.szlcsc.com/upload/public/pdf/source/20260928/CB1D4D6C8D6D1FEAE79FC9186D0FE99B.pdf"
+  },
+  "recommendation": {
+    "firmware_compatible_option": "Genuine MPU-6050, if authentic stock has been secured; obsolete product status must remain visible in BOM.",
+    "current_production_option": "ICM-42670-P; preferred for a new long-lived design, but needs a different IMU driver and a different footprint.",
+    "do_not": "Treat 0x75 clone identity as a supported purchasable silicon specification, or substitute ICM-42670-P by changing only WHO_AM_I."
+  },
+  "mpu6050": {
+    "manufacturer_status": "Obsolete",
+    "firmware": "Existing MPU6050Motion accepts standard identity 0x68. Keep address 0x68 with AD0 grounded. Board mounting orientation requires calibration.",
+    "supply": "Regulated 3.3 V to VDD and VLOGIC; never connect the bare die to raw LiPo.",
+    "kicad_footprint": "Sensor_Motion:InvenSense_QFN-24_4x4mm_P0.5mm",
+    "pin_nets": {
+      "1": "GND",
+      "2": null,
+      "3": null,
+      "4": null,
+      "5": null,
+      "6": null,
+      "7": null,
+      "8": "3V3",
+      "9": "GND",
+      "10": "IMU_REGOUT",
+      "11": "GND",
+      "12": null,
+      "13": "3V3",
+      "14": null,
+      "15": null,
+      "16": null,
+      "17": null,
+      "18": "GND",
+      "19": null,
+      "20": "IMU_CPOUT",
+      "21": null,
+      "22": null,
+      "23": "IMU_SCL_GPIO13",
+      "24": "IMU_SDA_GPIO12"
+    },
+    "bypass": [
+      {"pin": "8", "value": "10nF", "to": "GND", "dielectric": "X7R"},
+      {"pin": "10", "value": "100nF", "to": "GND", "dielectric": "X7R"},
+      {"pin": "13", "value": "100nF", "to": "GND", "dielectric": "X7R"},
+      {"pin": "20", "value": "2.2nF", "to": "GND", "dielectric": "X7R", "rating": "50V"}
+    ],
+    "pullups": "SDA/SCL each require a pullup to 3V3; 4.7k is a sensible short-board starting value, subject to bus-capacitance timing check.",
+    "layout": [
+      "Do not solder exposed die paddle or add center copper/paste pad.",
+      "No active signal tracks or vias under the die paddle; shield with a ground plane on the other layer.",
+      "Keep away from insertion connectors, mounting stress and heat sources.",
+      "Installed KiCad footprint has 24 perimeter pads and a front copper keepout of +/-1.375 x +/-1.325 mm.",
+      "KiCad pad widths are 0.30 mm; datasheet recommended land width is 0.35 mm. Final footprint/stencil selection must be reviewed with assembly process."
+    ]
+  },
+  "icm42670_p": {
+    "manufacturer_status": "Production",
+    "whoami": "Register 0x75 returns 0x67",
+    "supply_range_v": [1.71, 3.6],
+    "package_mm": [2.5, 3.0, 0.76],
+    "pin_nets_for_i2c": {
+      "1": "GND / AD0=0",
+      "2": null,
+      "3": null,
+      "4": null,
+      "5": "3V3",
+      "6": "GND",
+      "7": "GND",
+      "8": "3V3",
+      "9": null,
+      "10": null,
+      "11": null,
+      "12": "3V3",
+      "13": "IMU_SCL_GPIO13",
+      "14": "IMU_SDA_GPIO12"
+    },
+    "bypass": "Pin8:100nF+2.2uF; pin5:10nF; X7R. I2C pullups needed.",
+    "selected_footprint": "SimCircle_RevB:ICM42670P",
+    "land_size_mm": [0.475, 0.25],
+    "land_centers": "Left/right x=+/-1.1625mm, y=-0.75,-0.25,+0.25,+0.75mm. Top/bottom y=+/-0.9125mm, x=-0.5,0,+0.5mm. Pin1 left upper; then counterclockwise viewed from above.",
+    "mask_expansion_mm": 0.05,
+    "paste": "Suggested 0.10mm stencil, 1:1 apertures gives area ratio0.819 and minimum aspect2.5. No center pad. Assembly supplier must qualify process.",
+    "layout": "No top copper/track/via under central body. Custom footprint includes central F.Cu keepout. Do not run active signal tracks underneath on the opposite layer either. Keep power/ground fanouts at least0.2mm and ground vias at least0.25mm drill, outside lands. Place away from mounting screws, connectors, buckboost, processor heat and board edges.",
+    "firmware_incompatibility": "Power/config registers, packet offsets, data-ready bit and filtering differ from MPU6050. Rev B now selects the separate ICM42670Motion backend with SIMCIRCLE_REV_B=1; see firmware_profile.json for source-verified configuration and validation limits."
+  },
+  "rgb_optional": {
+    "candidate": "Worldsemi WS2812B-2020-V6",
+    "manufacturer_product_voltage_v": [3.3, 5.5],
+    "caution": "Exact revision matters. Nominal 3.3 V rail has no below-nominal margin against the listed 3.3 V minimum. Do not silently substitute older WS2812B-2020 or generic SK6812. Verify full exact-part datasheet, footprint and supply tolerance before fitting."
+  }
+}

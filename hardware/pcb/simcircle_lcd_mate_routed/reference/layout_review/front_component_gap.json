@@ -1,0 +1,131 @@
+{
+  "status": "PASS_GEOMETRY_ONLY",
+  "board": "../../simcircle_lcd_mate.kicad_pcb",
+  "board_sha256": "4421d687e41116fdd43971fb7f5d8cf55c563bce94a360f695bf3af871f8d024",
+  "mechanical_contract_sha256": "49729525fa1c1971fd8e7d017e42f0a93d221e1069f96ec56e4399d2d5b3a1fc",
+  "source_STEP": {
+    "path": "C:\\Users\\kirkpc\\Desktop\\37648490724969314078.STEP",
+    "sha256": "eecfb59070db38a862341b30c157b2f4674bca2f13137d4d9edb6cf341a4fd9a",
+    "units": "mm",
+    "valid_solid": true,
+    "solid_count": 1,
+    "bbox_mm": {
+      "min": [
+        -18.5,
+        -9.0,
+        -18.5
+      ],
+      "max": [
+        18.5,
+        3.0,
+        27.0
+      ]
+    }
+  },
+  "original_STEP_available_for_rehash": false,
+  "derived_measured_model": {
+    "path": "../lcd_body_no_dummy_header.step",
+    "sha256": "5514fc8396dc8440f4fb5cee697f08b7d4dcf66a6a9ba846ba080df26424e5e1"
+  },
+  "additional_solder_lift_allowance_mm": 0.15,
+  "conceptual_LCD_PCB_to_controller_front_gap_mm": 2.5,
+  "links": [
+    {
+      "reference": "R3",
+      "position_mm": [
+        98.275,
+        105.5
+      ],
+      "part": "RC0402FR-07100KL",
+      "footprint": "R_0402_1005Metric",
+      "part_dimensions_source": "https://www.yageogroup.com/component-documentation/download/specsheet/RC0402FR-07100KL",
+      "maximum_body_dimensions_mm": [
+        1.05,
+        0.55,
+        0.4
+      ],
+      "orientation_deg": 0.0,
+      "maximum_body_projection_bounds_mm": [
+        97.75,
+        105.225,
+        98.80000000000001,
+        105.775
+      ],
+      "overlapping_modeled_underside_features": [],
+      "modeled_vertical_clearance_mm": 1.95
+    },
+    {
+      "reference": "R4",
+      "position_mm": [
+        94.9,
+        106.3
+      ],
+      "part": "RC0603FR-07470RL",
+      "footprint": "R_0603_1608Metric",
+      "part_dimensions_source": "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-07470RL",
+      "maximum_body_dimensions_mm": [
+        1.7,
+        0.9,
+        0.55
+      ],
+      "orientation_deg": 90.0,
+      "maximum_body_projection_bounds_mm": [
+        94.45,
+        105.45,
+        95.35000000000001,
+        107.14999999999999
+      ],
+      "overlapping_modeled_underside_features": [],
+      "modeled_vertical_clearance_mm": 1.8
+    },
+    {
+      "reference": "R29",
+      "position_mm": [
+        96.55,
+        104.45
+      ],
+      "part": "RC0603JR-070RL",
+      "footprint": "R_0603_1608Metric",
+      "part_dimensions_source": "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603JR-070RL",
+      "maximum_body_dimensions_mm": [
+        1.7,
+        0.9,
+        0.55
+      ],
+      "orientation_deg": -90.0,
+      "maximum_body_projection_bounds_mm": [
+        96.1,
+        103.60000000000001,
+        97.0,
+        105.3
+      ],
+      "overlapping_modeled_underside_features": [],
+      "modeled_vertical_clearance_mm": 1.8
+    },
+    {
+      "reference": "R30",
+      "position_mm": [
+        100.0,
+        104.45
+      ],
+      "part": "RC0603JR-070RL",
+      "footprint": "R_0603_1608Metric",
+      "part_dimensions_source": "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603JR-070RL",
+      "maximum_body_dimensions_mm": [
+        1.7,
+        0.9,
+        0.55
+      ],
+      "orientation_deg": -90.0,
+      "maximum_body_projection_bounds_mm": [
+        99.55,
+        103.60000000000001,
+        100.45,
+        105.3
+      ],
+      "overlapping_modeled_underside_features": [],
+      "modeled_vertical_clearance_mm": 1.8
+    }
+  ],
+  "qualification": "Measured-model geometry only. The 2.5mm board gap is provisional; actual pins, insulation, solder, component tolerances, board warpage and deflection still require a physical mating check. Dummy header geometry is excluded as documented in the mechanical contract."
+}

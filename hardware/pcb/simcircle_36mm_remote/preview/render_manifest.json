@@ -1,0 +1,11 @@
+{
+  "source_board": "simcircle_36mm_remote.kicad_pcb",
+  "board_sha256": "c697f27501a79390b0c4373d6a9db45127eda500a04fa2bbb0dc07cc3bebe2bc",
+  "project_sha256": "d3ee549c9b5a766ece20de0e8381213d0b3aa17f01b0a37ce02fca06b9ad7865",
+  "remote_button_revision": true,
+  "images": {
+    "top.png": "642e4c2e737d6f237e4cf83d76fb01eddaeedb95404cad8c6ac986bebe280b1d",
+    "bottom.png": "a81c1b2fb06165a63551cb0e09c813aafee19e40a2a9bf8ecec919f014e28a95",
+    "sample_board.png": "b1daba090f02fa729dcf451c2ad0d07ed31f087d8144c3f11e10a9ec19d49518"
+  }
+}

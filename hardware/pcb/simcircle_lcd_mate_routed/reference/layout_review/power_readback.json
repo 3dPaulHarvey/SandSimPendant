@@ -1,0 +1,5 @@
+{
+  "source": "../../simcircle_lcd_mate.kicad_pcb",
+  "source_sha256": "4421d687e41116fdd43971fb7f5d8cf55c563bce94a360f695bf3af871f8d024",
+  "scope": "Native geometry source binding only; power behavior is reviewed separately."
+}

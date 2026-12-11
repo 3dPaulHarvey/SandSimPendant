@@ -118,7 +118,7 @@ static void ignoreRectangle(int, int, int, int) {}
 
 static void catalogAndCoverage() {
   namespace palette = sand::palette;
-  assert(palette::kCount == 21 && palette::kForegroundCount == 5 && palette::kBackgroundCount == 3);
+  assert(palette::kCount == 24 && palette::kForegroundCount == 5 && palette::kBackgroundCount == 3);
   assert(palette::rgb565(0xFF0000) == 0xF800);
   assert(palette::rgb565(0x00FF00) == 0x07E0);
   assert(palette::rgb565(0x0000FF) == 0x001F);

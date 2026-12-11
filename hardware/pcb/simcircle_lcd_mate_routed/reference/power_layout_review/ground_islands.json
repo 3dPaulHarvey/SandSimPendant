@@ -1,0 +1,1022 @@
+{
+  "source": "../../simcircle_lcd_mate.kicad_pcb",
+  "source_sha256": "4421d687e41116fdd43971fb7f5d8cf55c563bce94a360f695bf3af871f8d024",
+  "geometry_sha256": "d8dfc5ab71f6b4f8b247aec887a6c36278fe836b97ea8cb0a691fede1f2a8d00",
+  "method": "Union actual filled ground zones, pads and traces separately on each face; join only through existing ground vias/plated pads. Polygon contact is area-based. Supplements native DRC, does not replace it.",
+  "groups": [
+    {
+      "area_mm2": 1444.392359342561,
+      "pieces": [
+        {
+          "layer": "F.Cu",
+          "area_mm2": 638.6150853686335,
+          "bounds_mm": [
+            82.790792,
+            81.853077,
+            115.113272,
+            126.6495
+          ]
+        },
+        {
+          "layer": "F.Cu",
+          "area_mm2": 0.2700276516724976,
+          "bounds_mm": [
+            97.691963,
+            103.4525,
+            98.47917,
+            103.9553
+          ]
+        },
+        {
+          "layer": "F.Cu",
+          "area_mm2": 5.025475387864329,
+          "bounds_mm": [
+            95.8025,
+            104.6525,
+            99.600827,
+            107.695628
+          ]
+        },
+        {
+          "layer": "F.Cu",
+          "area_mm2": 8.371110559389512,
+          "bounds_mm": [
+            97.861727,
+            107.769185,
+            101.9555,
+            111.571855
+          ]
+        },
+        {
+          "layer": "F.Cu",
+          "area_mm2": 1.1148458808410016,
+          "bounds_mm": [
+            100.275393,
+            102.5488,
+            101.808364,
+            103.958629
+          ]
+        },
+        {
+          "layer": "F.Cu",
+          "area_mm2": 2.4311803178000213,
+          "bounds_mm": [
+            102.6505,
+            103.970831,
+            104.5975,
+            107.189468
+          ]
+        },
+        {
+          "layer": "F.Cu",
+          "area_mm2": 5.370813783029009,
+          "bounds_mm": [
+            98.69353,
+            103.769992,
+            101.9555,
+            107.633335
+          ]
+        },
+        {
+          "layer": "F.Cu",
+          "area_mm2": 72.56124099482365,
+          "bounds_mm": [
+            93.8834,
+            107.9525,
+            106.401491,
+            124.210829
+          ]
+        },
+        {
+          "layer": "F.Cu",
+          "area_mm2": 8.398856445404213,
+          "bounds_mm": [
+            103.329843,
+            118.935143,
+            108.4325,
+            126.0655
+          ]
+        },
+        {
+          "layer": "F.Cu",
+          "area_mm2": 108.11546658249189,
+          "bounds_mm": [
+            97.263478,
+            87.1775,
+            117.209207,
+            126.6495
+          ]
+        },
+        {
+          "layer": "B.Cu",
+          "area_mm2": 1.9950491608980256,
+          "bounds_mm": [
+            91.1025,
+            90.704999,
+            93.0475,
+            92.44
+          ]
+        },
+        {
+          "layer": "B.Cu",
+          "area_mm2": 102.8890343980163,
+          "bounds_mm": [
+            82.790792,
+            89.336876,
+            92.61277,
+            114.80847
+          ]
+        },
+        {
+          "layer": "B.Cu",
+          "area_mm2": 17.932524176313265,
+          "bounds_mm": [
+            89.5175,
+            95.7175,
+            93.05,
+            106.4725
+          ]
+        },
+        {
+          "layer": "B.Cu",
+          "area_mm2": 4.393459490991027,
+          "bounds_mm": [
+            90.26853,
+            111.9275,
+            93.215425,
+            115.0225
+          ]
+        },
+        {
+          "layer": "B.Cu",
+          "area_mm2": 78.79938653710425,
+          "bounds_mm": [
+            87.385388,
+            81.853077,
+            112.285925,
+            90.2225
+          ]
+        },
+        {
+          "layer": "B.Cu",
+          "area_mm2": 13.495112949985135,
+          "bounds_mm": [
+            94.9775,
+            85.4275,
+            101.771307,
+            91.1857
+          ]
+        },
+        {
+          "layer": "B.Cu",
+          "area_mm2": 64.82205175613238,
+          "bounds_mm": [
+            92.7525,
+            91.339241,
+            102.773664,
+            110.895256
+          ]
+        },
+        {
+          "layer": "B.Cu",
+          "area_mm2": 8.854178041234984,
+          "bounds_mm": [
+            90.542015,
+            107.920831,
+            94.81758,
+            112.411891
+          ]
+        },
+        {
+          "layer": "B.Cu",
+          "area_mm2": 10.476132326773948,
+          "bounds_mm": [
+            91.3075,
+            111.370146,
+            97.63544,
+            117.0975
+          ]
+        },
+        {
+          "layer": "B.Cu",
+          "area_mm2": 37.080054440911155,
+          "bounds_mm": [
+            91.997953,
+            112.450136,
+            103.315107,
+            119.7305
+          ]
+        },
+        {
+          "layer": "B.Cu",
+          "area_mm2": 0.5509257949112699,
+          "bounds_mm": [
+            99.265,
+            89.35,
+            99.935,
+            90.682847
+          ]
+        },
+        {
+          "layer": "B.Cu",
+          "area_mm2": 27.041936759366962,
+          "bounds_mm": [
+            100.0025,
+            87.940939,
+            108.245385,
+            94.95647
+          ]
+        },
+        {
+          "layer": "B.Cu",
+          "area_mm2": 45.649323529009024,
+          "bounds_mm": [
+            100.1275,
+            94.376404,
+            109.6975,
+            104.6725
+          ]
+        },
+        {
+          "layer": "B.Cu",
+          "area_mm2": 11.89442243311148,
+          "bounds_mm": [
+            97.70456,
+            107.6525,
+            104.086293,
+            112.525759
+          ]
+        },
+        {
+          "layer": "B.Cu",
+          "area_mm2": 64.1725945375232,
+          "bounds_mm": [
+            88.8505,
+            117.264266,
+            106.97072,
+            126.6495
+          ]
+        },
+        {
+          "layer": "B.Cu",
+          "area_mm2": 61.68834115957621,
+          "bounds_mm": [
+            107.624597,
+            88.535816,
+            117.209207,
+            110.336102
+          ]
+        },
+        {
+          "layer": "B.Cu",
+          "area_mm2": 24.604789451086464,
+          "bounds_mm": [
+            106.17,
+            102.605,
+            113.458433,
+            113.38647
+          ]
+        },
+        {
+          "layer": "B.Cu",
+          "area_mm2": 17.126817256875963,
+          "bounds_mm": [
+            106.514711,
+            116.168319,
+            110.6475,
+            124.001403
+          ]
+        },
+        {
+          "layer": "B.Cu",
+          "area_mm2": 0.6521221707904086,
+          "bounds_mm": [
+            110.63,
+            101.44,
+            111.88147,
+            102.1975
+          ]
+        }
+      ],
+      "pads": [
+        "C1.2",
+        "C10.2",
+        "C11.2",
+        "C12.2",
+        "C13.2",
+        "C14.2",
+        "C15.2",
+        "C16.2",
+        "C17.2",
+        "C18.2",
+        "C19.2",
+        "C2.2",
+        "C20.2",
+        "C21.2",
+        "C22.2",
+        "C23.2",
+        "C24.2",
+        "C26.2",
+        "C3.2",
+        "C4.2",
+        "C5.2",
+        "C6.2",
+        "C7.2",
+        "C8.2",
+        "C9.2",
+        "J2.A1",
+        "J2.A12",
+        "J2.B1",
+        "J2.B12",
+        "J2.SH",
+        "J3.6",
+        "J4.2",
+        "J5.2",
+        "J6.2",
+        "J7.2",
+        "J8.3",
+        "Q2.2",
+        "Q3.2",
+        "R10.2",
+        "R13.2",
+        "R14.2",
+        "R15.2",
+        "R16.2",
+        "R17.2",
+        "R20.1",
+        "R23.2",
+        "R24.2",
+        "R26.2",
+        "R3.2",
+        "R8.2",
+        "R9.2",
+        "TP3.1",
+        "U1.57",
+        "U2.1",
+        "U2.6",
+        "U2.7",
+        "U3.17",
+        "U3.4",
+        "U3.8",
+        "U4.15",
+        "U4.2",
+        "U5.2",
+        "Y1.2",
+        "Y1.4"
+      ],
+      "plated_links": [
+        {
+          "kind": "plated_pad",
+          "label": "U3.17",
+          "position": [
+            106.9,
+            90.95
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "U3.17",
+          "position": [
+            107.7,
+            90.95
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "U3.17",
+          "position": [
+            106.9,
+            90.15
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "U3.17",
+          "position": [
+            107.7,
+            90.15
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "J6.2",
+          "position": [
+            92.27,
+            112.9
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "U1.57",
+          "position": [
+            103.43,
+            100.35
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "U1.57",
+          "position": [
+            104.93,
+            100.35
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "U1.57",
+          "position": [
+            106.43,
+            100.35
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "U1.57",
+          "position": [
+            103.43,
+            98.85
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "U1.57",
+          "position": [
+            104.93,
+            98.85
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "U1.57",
+          "position": [
+            106.43,
+            98.85
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "U1.57",
+          "position": [
+            103.43,
+            97.35
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "U1.57",
+          "position": [
+            104.93,
+            97.35
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "U1.57",
+          "position": [
+            106.43,
+            97.35
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "J2.A1",
+          "position": [
+            97.025,
+            87.66
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "J2.A12",
+          "position": [
+            102.975,
+            87.66
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "J2.B1",
+          "position": [
+            102.975,
+            86.31
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "J2.B12",
+          "position": [
+            97.025,
+            86.31
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "J2.SH",
+          "position": [
+            95.675,
+            83.3
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "J2.SH",
+          "position": [
+            95.675,
+            86.68
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "J2.SH",
+          "position": [
+            104.325,
+            83.3
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "J2.SH",
+          "position": [
+            104.325,
+            86.68
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "U4.15",
+          "position": [
+            91.85,
+            100.03
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "U4.15",
+          "position": [
+            91.85,
+            99.53
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "U4.15",
+          "position": [
+            91.85,
+            99.03
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "U4.15",
+          "position": [
+            91.85,
+            98.53
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "U4.15",
+          "position": [
+            91.85,
+            98.03
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "U4.15",
+          "position": [
+            91.35,
+            100.03
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "U4.15",
+          "position": [
+            91.35,
+            99.53
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "U4.15",
+          "position": [
+            91.35,
+            99.03
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "U4.15",
+          "position": [
+            91.35,
+            98.53
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "U4.15",
+          "position": [
+            91.35,
+            98.03
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "U4.15",
+          "position": [
+            90.85,
+            100.03
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "U4.15",
+          "position": [
+            90.85,
+            99.53
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "U4.15",
+          "position": [
+            90.85,
+            99.03
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "U4.15",
+          "position": [
+            90.85,
+            98.53
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "U4.15",
+          "position": [
+            90.85,
+            98.03
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "J7.2",
+          "position": [
+            92.77,
+            116.1
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "J3.6",
+          "position": [
+            105.08,
+            124.75
+          ]
+        },
+        {
+          "kind": "plated_pad",
+          "label": "J5.2",
+          "position": [
+            92.27,
+            109.7
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            100.5686,
+            109.13
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            111.85,
+            98.75
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            102.325,
+            92.55
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            111.525,
+            101.75
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            109.1,
+            117.8
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            91.4,
+            87.225
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            95.8,
+            114.4
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            98.98,
+            111.01
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            97.9922,
+            103.7159
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            97.425,
+            114.4
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            96.6,
+            114.4
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            100.8938,
+            112.9199
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            111.525,
+            96.65
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            95.8,
+            117.4
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            95.25,
+            90.1
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            99.6,
+            90.3
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            98.5,
+            98.93
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            93.9,
+            93.9
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            114.425,
+            100.15
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            103.55,
+            92.2
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            101.0,
+            106.3
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            105.5,
+            86.8
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            85.5,
+            91.625
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            96.725,
+            92.4
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            115.275,
+            105.9
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            102.475,
+            89.8
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            98.1,
+            100.3
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            89.65,
+            93.865
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            98.9,
+            106.2
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            93.2,
+            88.4
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            114.225,
+            96.75
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            98.4,
+            97.85
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            100.9794,
+            102.9319
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            100.175,
+            118.55
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            104.225,
+            104.35
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            109.25,
+            88.2
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            110.2,
+            94.3
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            110.35,
+            97.55
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            85.4,
+            98.8
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            91.7,
+            91.65
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            100.025,
+            98.35
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            112.25,
+            103.075
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            99.6273,
+            109.1222
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            114.225,
+            101.65
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            108.4,
+            85.15
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            111.25,
+            90.8
+          ]
+        },
+        {
+          "kind": "via",
+          "position": [
+            85.4,
+            101.18
+          ]
+        }
+      ]
+    }
+  ],
+  "groups_with_component_pads": 1,
+  "floating_padless_group_count": 0
+}

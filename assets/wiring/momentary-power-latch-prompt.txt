@@ -1,0 +1,94 @@
+Built-in image_gen tool. Created 2026-11-28.
+Final asset: assets/wiring/momentary-power-latch.png
+Board reference: assets/wiring/esp32-s3-wiring-gpio12-13-v2.png
+Status: proposed circuit; visually reviewed, not bench-tested. Power input and USB/charger isolation remain unverified. No firmware changes.
+
+INITIAL PROMPT
+
+Use case: scientific-educational / infographic-diagram.
+Create a clean high-resolution landscape ELECTRONICS WIRING DIAGRAM with an illustrated ESP32-S3 Super Mini board picture, based on the supplied local reference image. This is a new power-latch diagram, NOT the old LCD/sensor wiring diagram. Use the board pictured in the reference as the visual identity and exact pin-layout reference. Keep USB-C at top. Preserve every actual board pin position, board shape, components, and native pad labels. Remove all old external LCD/IMU/action-button callouts and old notes. Do not invent a new board model.
+
+Title: "SIMCIRCLE — MOMENTARY POWER"
+Subtitle: "Single 3.7 V battery • ESP32-S3 Super Mini • Proposed circuit"
+Use generous clean white space, crisp large black typography, thin professional wiring lines with junction dots, and consistent color-coded net labels. Schematic on the left 65–70%; large board picture on the right 30–35%. Small clear footer below. All text fully within image.
+
+This is a precise schematic. Every electrical connection below must be represented accurately. Use lettered terminals S / D / G for Q1 and C / B / E for Q2; do NOT invent physical SOT-23 pin numbers. Prefer labeled component blocks with explicit terminals over malformed transistor symbols. Diode symbols must have visibly identifiable anode and cathode ends. Use explicit identical net labels instead of long ambiguous crossing wires.
+
+POWER:
+- Draw one battery upper left, label "1-cell battery", "3.7 V nominal / 4.2 V full".
+- Battery positive connects to Q1 SOURCE (S). Q1 label "Q1 • DMP2035U", "P-channel MOSFET".
+- Q1 DRAIN (D) goes to a clearly separate output terminal labeled "SWITCHED +" and "To existing verified power input".
+- That output is NOT connected to any guessed board pad. The board's BAT pad, 5V pin, and 3V3 pin must NOT have a battery or SWITCHED+ leader. Under output terminal print "Board input / charging path must be confirmed".
+- Battery negative connects to common GND.
+- Q1 gate G connects through R1 "47 kΩ" to Q1 SOURCE/battery positive. It is gate-to-source pull-up, NOT series with power/load.
+- Q1 gate G connects to Q2 COLLECTOR C. Q2 label "Q2 • MMBT3904", "NPN transistor".
+- Q2 EMITTER E connects to common GND.
+- Q2 BASE B connects through R2 "10 kΩ" to green net "1 • GPIO5 / HOLD".
+- Q2 BASE B also connects through R3 "100 kΩ" to common GND.
+- Make junction at base correctly after the 10k resistor.
+
+BUTTON SENSE:
+- Q1 gate connects to ANODE of diode D1.
+- purple net "2 • GPIO6 / BUTTON" connects to ANODE of diode D2.
+- The CATHODES of D1 and D2 join at one node labelled "BUTTON NODE". That node connects through normally open momentary switch S1 to common GND.
+- Place a light outline around D1 and D2 labeled "D1 + D2 = BAT54C (common cathode)".
+- Label diode ends A and K, with both K ends meeting at the button node. IMPORTANT: gate and GPIO6 anodes are NOT directly joined.
+- GPIO6 / BUTTON net also connects through R4 "10 kΩ" to orange net "4 • 3V3".
+- S1 label "S1 • MOMENTARY POWER BUTTON".
+- Common ground net uses black label "3 • GND". Battery negative, Q2 emitter, R3 bottom, and S1 bottom all connect here. Show all required ground symbols and text.
+
+BOARD PICTURE:
+- Use same Super Mini board appearance as reference, clearly recognizable, USB-C top.
+- Left edge native pad order from top: TX, RX, GPIO1, GPIO2, GPIO3, GPIO4, GPIO5, GPIO6, GPIO7. GPIO5 is THIRD from bottom; GPIO6 SECOND from bottom. Label leaders precisely to GPIO5 and GPIO6 pads.
+- Right edge native pad order from top: 5V, GND, 3V3, GPIO13, GPIO12, GPIO11, GPIO10, GPIO9, GPIO8. GND is SECOND from top; 3V3 THIRD from top.
+- Exactly four external colored callouts/leaders on board: green "1 • GPIO5 / HOLD"; purple "2 • GPIO6 / BUTTON"; black "3 • GND"; orange "4 • 3V3".
+- These match schematic nets by number and color. Include small legend "Connect matching numbered nets".
+- No external connection to USB, BATTERY/BAT, 5V, or any other GPIO. Keep those native markings but do not label GPIO5/6 unused.
+
+FOOTER exact concise content:
+"ON: hold briefly until startup, then release.  OFF: press and release again."
+"AUTO-OFF: ESP32 lowers GPIO5 after X minutes; a held button delays power-off."
+"Keep USB disconnected for battery testing. USB / charger isolation still needs verification."
+"Q1 does not block reverse current. Never connect raw battery voltage to 3V3."
+"Proposed wiring — not bench-tested. Existing display and sensor wiring omitted."
+
+Need beautiful readable engineering diagram; fidelity and electrical correctness over decorative detail. No extra components, no additional battery connection to board, no guessed pin assignments, no merged diode anodes, no crossed lines mistaken for connections. Ensure all four resistor values and transistor terminals readable.
+
+CONNECTIVITY AND PIN CORRECTION
+
+Edit image 1 (the power diagram) to fix TWO specific accuracy errors. Image 2 (the older annotated board) is the authoritative BOARD APPEARANCE AND PIN PLACEMENT reference. Preserve all other correct schematic content, title, footer, values, layout.
+
+FIX 1 CRITICAL: Q2 collector must connect to Q1 gate, NOT to BUTTON NODE.
+Completely remove the purple wire running from Q2 C upward/right to the common diode cathode/BUTTON NODE. There must be NO connection between Q2 C and the button cathode node.
+Instead give Q2 C a short upward purple stub terminating in a purple net tag "Q1_G". It will connect by matching net name to the existing "Q1_G" label already at the Q1 gate/R1/D1 anode node. Do not draw a long wire between them. These two identical net labels explicitly represent the same wire.
+D1 and D2 cathodes remain joined to S1 ONLY. Q2 collector only connects to Q1_G. Q2 emitter stays ground; base with 10k/100k unchanged.
+Add a short line below right-side legend: "Matching Q1_G labels are one wire."
+
+FIX 2 CRITICAL: Board picture in image1 is inaccurate. Replace the BOARD PICTURE with the board copied faithfully from image2. Keep USB-C at top, preserve all original board pad geometry and native number markings.
+Exactly NINE pads each side.
+Left pads TOP TO BOTTOM MUST be: TX, RX, GP1, GP2, GP3, GP4, GP5, GP6, GP7.
+Right pads TOP TO BOTTOM MUST be: 5V, GND, 3V3, GP13, GP12, GP11, GP10, GP9, GP8.
+NO DUPLICATE GPIO4. Do not shift native numbers. Every outside green label must match the native label by that exact physical pad.
+Four external callout leaders only:
+green "1 • GPIO5 / HOLD" to THIRD FROM BOTTOM left pad marked 5;
+purple "2 • GPIO6 / BUTTON" to SECOND FROM BOTTOM left pad marked 6;
+black "3 • GND" to SECOND FROM TOP right pad marked GND;
+orange "4 • 3V3" to THIRD FROM TOP right pad marked 3V3.
+The BOTTOM LEFT GP7 pad must have NO circuit connection or leader.
+Leave all other pads alone. No battery or SWITCHED+ connection to any board pad.
+Remove all old LCD/IMU callouts from image2; use only its board crop and accurate native pad labels.
+Board callouts can be positioned to avoid hiding native labels.
+Return corrected full readable complete diagram. All other content unchanged. Electrical accuracy is paramount.
+
+BOARD REFERENCE CLEANUP
+
+Make ONE narrow cleanup to this completed electronics diagram. Keep entire left schematic, all components, connections, net labels, numerical values, title, and footer exactly unchanged.
+On the ESP32 board illustration at right ONLY: erase the tiny white internal silkscreen numbers/letters immediately beside all edge pads, because some are incorrectly rendered. Erase tiny internal TX/RX/GPIO numeral markings, tiny 5V/GND/3V3 numerals and the tiny "80" below right bottom pad. Replace them with plain dark PCB surface. Retain components, gold pads, USB-C, chip, BOOT/RESET, RGB component, and board outline. Retain all LARGE EXTERNAL colored pin labels and all four colored wiring callouts exactly as they are.
+Do NOT change any pad positions or external labels. Left side external labels remain TX,RX,GP1,GP2,GP3,GP4, then callout1 to actualGPIO5 third from bottom, callout2 to actualGPIO6 second from bottom, GP7 at bottom. Right external labels remain5V,GND,3V3,GP13,GP12,GP11,GP10,GP9,GP8.
+Change right panel heading to two lines: "ESP32-S3 Super Mini" then smaller "Illustrated pin reference • USB-C at top".
+Everything else unchanged. The image is an illustrated pin reference, not a photograph. In particular do not reconnect Q2 C to button node; its Q1_G net tag stays isolated as now.
+
+FINAL TEXT CORRECTION
+
+Change ONLY the two black text lines directly below the red "SWITCHED +" arrow label. Replace "To existing verified / power input" with "To load power input / connection TBD". Keep every other pixel, circuit connection, component value, board image, footer, heading, net label, and layout unchanged. Do not change any wires or diagrams. This is a tiny text correction to emphasize the power input is not yet verified.
+

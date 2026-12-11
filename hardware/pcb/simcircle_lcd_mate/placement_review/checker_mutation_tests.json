@@ -1,0 +1,121 @@
+{
+  "status": "PASS",
+  "tests": 22,
+  "snapshot_sha256": "53b1ca3dd4534b46d3489f0f6c2c5a520a83084b28d1b82667f7598b9339fb9b",
+  "validator_sha256": "ad99d1bcca83c1c31263df82ae0c3ac69e76c46ed7c3725e47a8a0f6c82c85a5",
+  "tests_sha256": "b26789e8a5e42e4f11ef22f513d6a8a557dc12d240f75ba5e32f1e0778130109",
+  "cases": [
+    {
+      "case": "missing Schottky",
+      "rejected": true,
+      "expected_issue": "reference_contract"
+    },
+    {
+      "case": "MCU wrong MPN",
+      "rejected": true,
+      "expected_issue": "unchanged_component_metadata"
+    },
+    {
+      "case": "front SMT",
+      "rejected": true,
+      "expected_issue": "electrical_footprint_not_on_rear"
+    },
+    {
+      "case": "front USB",
+      "rejected": true,
+      "expected_issue": "electrical_footprint_not_on_rear"
+    },
+    {
+      "case": "IMU wrong angle",
+      "rejected": true,
+      "expected_issue": "imu_firmware_orientation_contract"
+    },
+    {
+      "case": "three layers",
+      "rejected": true,
+      "expected_issue": "copper_layer_count"
+    },
+    {
+      "case": "wrong thickness",
+      "rejected": true,
+      "expected_issue": "board_thickness"
+    },
+    {
+      "case": "hole shifted",
+      "rejected": true,
+      "expected_issue": "mount_hole_center"
+    },
+    {
+      "case": "hole drilled small",
+      "rejected": true,
+      "expected_issue": "mount_hole_contract"
+    },
+    {
+      "case": "hole accidentally plated",
+      "rejected": true,
+      "expected_issue": "mount_hole_contract"
+    },
+    {
+      "case": "reversed LCD pin one",
+      "rejected": true,
+      "expected_issue": "assumed_LCD_header_row_contract"
+    },
+    {
+      "case": "LCD pin wrong net",
+      "rejected": true,
+      "expected_issue": "assumed_LCD_header_row_contract"
+    },
+    {
+      "case": "button black raw battery",
+      "rejected": true,
+      "expected_issue": "remote_button_pair"
+    },
+    {
+      "case": "button on upper right",
+      "rejected": true,
+      "expected_issue": "buttons_not_lower_left_in_display_front_view"
+    },
+    {
+      "case": "wrong MCU physical pad size",
+      "rejected": true,
+      "expected_issue": "physical_pad_net_contract"
+    },
+    {
+      "case": "wrong MCU local pin position",
+      "rejected": true,
+      "expected_issue": "physical_pad_net_contract"
+    },
+    {
+      "case": "wrong USB slot drill",
+      "rejected": true,
+      "expected_issue": "physical_pad_net_contract"
+    },
+    {
+      "case": "lost thermal via",
+      "rejected": true,
+      "expected_issue": "thermal_vippo_count"
+    },
+    {
+      "case": "changed NC net",
+      "rejected": true,
+      "expected_issue": "physical_pad_net_contract"
+    },
+    {
+      "case": "changed physical footprint",
+      "rejected": true,
+      "expected_issue": "unchanged_component_metadata"
+    },
+    {
+      "case": "incorrect BOM flag",
+      "rejected": true,
+      "expected_issue": "unchanged_component_metadata"
+    },
+    {
+      "case": "crystal island moved",
+      "rejected": true,
+      "expected_issue": "clock_island_transform_changed"
+    }
+  ],
+  "candidate_sha256": "d400bb3ed62f07bb1b65f1f857e0865bd06262cc2330a14d21f36ca4e19da640",
+  "final_candidate_binding": "Final caption-only cleanup yields byte-identical native geometry snapshot; all22 mutation results apply unchanged."
+}

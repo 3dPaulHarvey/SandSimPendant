@@ -1,0 +1,43 @@
+{
+  "ref": "J2",
+  "value": "USB4085-GF-A",
+  "mpn": "USB4085-GF-A",
+  "footprint": "Connector_USB:USB_C_Receptacle_GCT_USB4085",
+  "pins": {
+    "A1": "GND",
+    "A4": "VBUS",
+    "A5": "CC1",
+    "A6": "USB_DP",
+    "A7": "USB_DM",
+    "A8": null,
+    "A9": "VBUS",
+    "A12": "GND",
+    "B1": "GND",
+    "B4": "VBUS",
+    "B5": "CC2",
+    "B6": "USB_DP",
+    "B7": "USB_DM",
+    "B8": null,
+    "B9": "VBUS",
+    "B12": "GND",
+    "SH": "GND"
+  },
+  "source_url": "https://gct.co/connector/usb4085",
+  "drawing_url": "https://www.fujitsuelectronics.com/files/e9/usb4085-gf-a.pdf",
+  "drawing_revision": "B, 2023-02-28",
+  "native_origin_mm": [
+    97.025,
+    111.75
+  ],
+  "local_origin_mm": [
+    15.025,
+    29.75
+  ],
+  "angle": 0,
+  "side": "Top",
+  "nominal_axial_body_overhang_mm": 2.36,
+  "pcb_edge_guideline_local_y_mm": 35.85,
+  "body_front_local_y_mm": 38.36,
+  "technology": "Top-mounted right-angle through-hole USB2.0 Type-C receptacle, sixteen signal contacts and four shield slots; no PCB cutout",
+  "circle_center_extension_ahead_of_nominal_guideline_mm": 0.15
+}

@@ -1,0 +1,1931 @@
+<?xml version='1.0' encoding='utf-8'?>
+<module fritzingVersion="1.0.3" icon=".png">
+  <views>
+    <view name="breadboardView" backgroundColor="#ffffff" gridSize="0.1in" showGrid="0" alignToGrid="1" viewFromBelow="0" />
+    <view name="schematicView" backgroundColor="#ffffff" gridSize="0.1in" showGrid="0" alignToGrid="1" viewFromBelow="0" />
+    <view name="pcbView" backgroundColor="#ffffff" gridSize="0.1in" showGrid="0" alignToGrid="1" viewFromBelow="0" />
+  </views>
+  <instances>
+    <instance moduleIdRef="SimCircleLatch_BB1_20261204_v1BreadboardModuleID" modelIndex="100" path="simcircle_latch_BB1.fzp">
+      <title>BB1</title>
+      <views>
+        <breadboardView layer="breadboardbreadboard">
+          <geometry z="1" x="25" y="130" />
+          <titleGeometry visible="false" x="25" y="130" z="4" xOffset="0" yOffset="0" textColor="#000000" fontSize="5" />
+          <connectors>
+            <connector connectorId="connector_a3" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1010" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_a8" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1042" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_a13" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1017" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_a19" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1022" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_a23" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1029" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_b3" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_S" modelIndex="103" layer="breadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_b4" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_G" modelIndex="103" layer="breadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_b5" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_D" modelIndex="103" layer="breadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_b8" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1030" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_b13" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_E" modelIndex="104" layer="breadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_b14" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_B" modelIndex="104" layer="breadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_b15" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_C" modelIndex="104" layer="breadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_b23" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_E" modelIndex="105" layer="breadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_b24" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_B" modelIndex="105" layer="breadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_b25" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_C" modelIndex="105" layer="breadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_c5" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1050" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_c8" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_1" modelIndex="107" layer="breadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_c12" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_2" modelIndex="107" layer="breadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_c25" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1034" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_d3" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_1" modelIndex="106" layer="breadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_d8" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_2" modelIndex="106" layer="breadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_d14" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_1" modelIndex="108" layer="breadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_d19" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_2" modelIndex="108" layer="breadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_d24" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_1" modelIndex="110" layer="breadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_d29" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_2" modelIndex="110" layer="breadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_e4" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1011" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_e8" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1011" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_e12" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1012" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_e14" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1023" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_e15" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1014" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_e29" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1033" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_f14" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1023" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_g14" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_1" modelIndex="109" layer="breadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_g19" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_2" modelIndex="109" layer="breadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_j19" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1024" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_p1" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1003" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_p3" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1008" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_gnd1" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1007" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_gnd9" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1046" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_gnd13" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1015" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_gnd23" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1027" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_gnd30" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1047" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_gnd2_19" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1026" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_gnd2_29" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1056" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_gnd2_30" layer="breadboardbreadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1049" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="SimCircleLatch_BAT_20261204_v1" modelIndex="101" path="simcircle_latch_BAT.fzp">
+      <title>BAT</title>
+      <views>
+        <breadboardView layer="breadboard">
+          <geometry z="2" x="25" y="65" />
+          <titleGeometry visible="false" x="25" y="65" z="4" xOffset="0" yOffset="0" textColor="#000000" fontSize="5" />
+          <connectors>
+            <connector connectorId="connector_PLUS" layer="breadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1000" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_MINUS" layer="breadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1004" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="SimCircleLatch_S1_20261204_v1" modelIndex="102" path="simcircle_latch_S1.fzp">
+      <title>S1</title>
+      <views>
+        <breadboardView layer="breadboard">
+          <geometry z="2" x="98" y="66" />
+          <titleGeometry visible="false" x="98" y="66" z="4" xOffset="0" yOffset="0" textColor="#000000" fontSize="5" />
+          <connectors>
+            <connector connectorId="connector_A" layer="breadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1040" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_B" layer="breadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1043" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="SimCircleLatch_Q1_20261204_v1" modelIndex="103" path="simcircle_latch_Q1.fzp">
+      <title>Q1</title>
+      <views>
+        <breadboardView layer="breadboard">
+          <geometry z="2" x="57" y="164" />
+          <titleGeometry visible="false" x="57" y="164" z="4" xOffset="0" yOffset="0" textColor="#000000" fontSize="5" />
+          <connectors>
+            <connector connectorId="connector_S" layer="breadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_b3" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_G" layer="breadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_b4" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_D" layer="breadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_b5" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="SimCircleLatch_Q2_20261204_v1" modelIndex="104" path="simcircle_latch_Q2.fzp">
+      <title>Q2</title>
+      <views>
+        <breadboardView layer="breadboard">
+          <geometry z="2" x="147" y="164" />
+          <titleGeometry visible="false" x="147" y="164" z="4" xOffset="0" yOffset="0" textColor="#000000" fontSize="5" />
+          <connectors>
+            <connector connectorId="connector_E" layer="breadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_b13" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_B" layer="breadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_b14" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_C" layer="breadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_b15" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="SimCircleLatch_Q3_20261204_v1" modelIndex="105" path="simcircle_latch_Q3.fzp">
+      <title>Q3</title>
+      <views>
+        <breadboardView layer="breadboard">
+          <geometry z="2" x="237" y="164" />
+          <titleGeometry visible="false" x="237" y="164" z="4" xOffset="0" yOffset="0" textColor="#000000" fontSize="5" />
+          <connectors>
+            <connector connectorId="connector_E" layer="breadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_b23" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_B" layer="breadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_b24" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_C" layer="breadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_b25" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="SimCircleLatch_R1_20261204_v1" modelIndex="106" path="simcircle_latch_R1.fzp">
+      <title>R1</title>
+      <views>
+        <breadboardView layer="breadboard">
+          <geometry z="2" x="63" y="203" />
+          <titleGeometry visible="false" x="63" y="203" z="4" xOffset="0" yOffset="0" textColor="#000000" fontSize="5" />
+          <connectors>
+            <connector connectorId="connector_1" layer="breadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_d3" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_2" layer="breadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_d8" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="SimCircleLatch_R4_20261204_v1" modelIndex="107" path="simcircle_latch_R4.fzp">
+      <title>R4</title>
+      <views>
+        <breadboardView layer="breadboard">
+          <geometry z="2" x="108" y="194" />
+          <titleGeometry visible="false" x="108" y="194" z="4" xOffset="0" yOffset="0" textColor="#000000" fontSize="5" />
+          <connectors>
+            <connector connectorId="connector_1" layer="breadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_c8" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_2" layer="breadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_c12" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="SimCircleLatch_R2_20261204_v1" modelIndex="108" path="simcircle_latch_R2.fzp">
+      <title>R2</title>
+      <views>
+        <breadboardView layer="breadboard">
+          <geometry z="2" x="162" y="203" />
+          <titleGeometry visible="false" x="162" y="203" z="4" xOffset="0" yOffset="0" textColor="#000000" fontSize="5" />
+          <connectors>
+            <connector connectorId="connector_1" layer="breadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_d14" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_2" layer="breadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_d19" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="SimCircleLatch_R3_20261204_v1" modelIndex="109" path="simcircle_latch_R3.fzp">
+      <title>R3</title>
+      <views>
+        <breadboardView layer="breadboard">
+          <geometry z="2" x="162" y="248" />
+          <titleGeometry visible="false" x="162" y="248" z="4" xOffset="0" yOffset="0" textColor="#000000" fontSize="5" />
+          <connectors>
+            <connector connectorId="connector_1" layer="breadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_g14" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_2" layer="breadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_g19" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="SimCircleLatch_R5_20261204_v1" modelIndex="110" path="simcircle_latch_R5.fzp">
+      <title>R5</title>
+      <views>
+        <breadboardView layer="breadboard">
+          <geometry z="2" x="252" y="203" />
+          <titleGeometry visible="false" x="252" y="203" z="4" xOffset="0" yOffset="0" textColor="#000000" fontSize="5" />
+          <connectors>
+            <connector connectorId="connector_1" layer="breadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_d24" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_2" layer="breadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_d29" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="SimCircleLatch_ESP_20261204_v1" modelIndex="111" path="simcircle_latch_ESP.fzp">
+      <title>ESP</title>
+      <views>
+        <breadboardView layer="breadboard">
+          <geometry z="2" x="365" y="85" />
+          <titleGeometry visible="false" x="365" y="85" z="4" xOffset="0" yOffset="0" textColor="#000000" fontSize="5" />
+          <connectors>
+            <connector connectorId="connector_GPIO5" layer="breadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1039" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_GPIO6" layer="breadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1018" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_BPLUS" layer="breadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1055" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector_BMINUS" layer="breadboard">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1058" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1000" path="wire.fzp">
+      <title>W01.1</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="80" y="73" x1="0" y1="0" x2="5" y2="0" wireFlags="64" />
+          <wireExtras mils="14" color="#df4242" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_PLUS" modelIndex="101" layer="breadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1001" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1001" path="wire.fzp">
+      <title>W01.2</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="85" y="73" x1="0" y1="0" x2="0" y2="67" wireFlags="64" />
+          <wireExtras mils="14" color="#df4242" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1000" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1002" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1002" path="wire.fzp">
+      <title>W01.3</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="85" y="140" x1="0" y1="0" x2="-40" y2="0" wireFlags="64" />
+          <wireExtras mils="14" color="#df4242" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1001" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1003" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1003" path="wire.fzp">
+      <title>W01.4</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="45" y="140" x1="0" y1="0" x2="0" y2="8" wireFlags="64" />
+          <wireExtras mils="14" color="#df4242" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1002" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_p1" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1004" path="wire.fzp">
+      <title>W02.1</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="80" y="89" x1="0" y1="0" x2="10" y2="0" wireFlags="64" />
+          <wireExtras mils="14" color="#30485f" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_MINUS" modelIndex="101" layer="breadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1005" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1005" path="wire.fzp">
+      <title>W02.2</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="90" y="89" x1="0" y1="0" x2="0" y2="65" wireFlags="64" />
+          <wireExtras mils="14" color="#30485f" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1004" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1006" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1006" path="wire.fzp">
+      <title>W02.3</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="90" y="154" x1="0" y1="0" x2="-45" y2="0" wireFlags="64" />
+          <wireExtras mils="14" color="#30485f" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1005" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1007" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1007" path="wire.fzp">
+      <title>W02.4</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="45" y="154" x1="0" y1="0" x2="0" y2="3" wireFlags="64" />
+          <wireExtras mils="14" color="#30485f" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1006" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_gnd1" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1008" path="wire.fzp">
+      <title>W03.1</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="63" y="148" x1="0" y1="0" x2="-12" y2="0" wireFlags="64" />
+          <wireExtras mils="14" color="#df4242" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_p3" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1009" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1009" path="wire.fzp">
+      <title>W03.2</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="51" y="148" x1="0" y1="0" x2="0" y2="36" wireFlags="64" />
+          <wireExtras mils="14" color="#df4242" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1008" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1010" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1010" path="wire.fzp">
+      <title>W03.3</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="51" y="184" x1="0" y1="0" x2="12" y2="0" wireFlags="64" />
+          <wireExtras mils="14" color="#df4242" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1009" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_a3" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1011" path="wire.fzp">
+      <title>W04.1</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="108" y="220" x1="0" y1="0" x2="-36" y2="0" wireFlags="64" />
+          <wireExtras mils="14" color="#e09a18" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_e8" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_e4" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1012" path="wire.fzp">
+      <title>W05.1</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="144" y="220" x1="0" y1="0" x2="0" y2="-4" wireFlags="64" />
+          <wireExtras mils="14" color="#e09a18" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_e12" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1013" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1013" path="wire.fzp">
+      <title>W05.2</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="144" y="216" x1="0" y1="0" x2="27" y2="0" wireFlags="64" />
+          <wireExtras mils="14" color="#e09a18" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1012" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1014" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1014" path="wire.fzp">
+      <title>W05.3</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="171" y="216" x1="0" y1="0" x2="0" y2="4" wireFlags="64" />
+          <wireExtras mils="14" color="#e09a18" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1013" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_e15" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1015" path="wire.fzp">
+      <title>W06.1</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="153" y="157" x1="0" y1="0" x2="-13" y2="0" wireFlags="64" />
+          <wireExtras mils="14" color="#30485f" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_gnd13" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1016" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1016" path="wire.fzp">
+      <title>W06.2</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="140" y="157" x1="0" y1="0" x2="0" y2="27" wireFlags="64" />
+          <wireExtras mils="14" color="#30485f" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1015" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1017" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1017" path="wire.fzp">
+      <title>W06.3</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="140" y="184" x1="0" y1="0" x2="13" y2="0" wireFlags="64" />
+          <wireExtras mils="14" color="#30485f" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1016" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_a13" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1018" path="wire.fzp">
+      <title>W07.1</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="365" y="163" x1="0" y1="0" x2="-15" y2="0" wireFlags="64" />
+          <wireExtras mils="14" color="#2380cb" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_GPIO6" modelIndex="111" layer="breadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1019" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1019" path="wire.fzp">
+      <title>W07.2</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="350" y="163" x1="0" y1="0" x2="0" y2="-37" wireFlags="64" />
+          <wireExtras mils="14" color="#2380cb" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1018" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1020" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1020" path="wire.fzp">
+      <title>W07.3</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="350" y="126" x1="0" y1="0" x2="-137" y2="0" wireFlags="64" />
+          <wireExtras mils="14" color="#2380cb" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1019" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1021" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1021" path="wire.fzp">
+      <title>W07.4</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="213" y="126" x1="0" y1="0" x2="0" y2="58" wireFlags="64" />
+          <wireExtras mils="14" color="#2380cb" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1020" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1022" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1022" path="wire.fzp">
+      <title>W07.5</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="213" y="184" x1="0" y1="0" x2="-6" y2="0" wireFlags="64" />
+          <wireExtras mils="14" color="#2380cb" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1021" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_a19" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1023" path="wire.fzp">
+      <title>W08.1</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="162" y="220" x1="0" y1="0" x2="0" y2="27" wireFlags="64" />
+          <wireExtras mils="14" color="#187b70" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_e14" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_f14" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1024" path="wire.fzp">
+      <title>W09.1</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="207" y="283" x1="0" y1="0" x2="4" y2="4" wireFlags="64" />
+          <wireExtras mils="14" color="#30485f" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_j19" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1025" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1025" path="wire.fzp">
+      <title>W09.2</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="211" y="287" x1="0" y1="0" x2="0" y2="19" wireFlags="64" />
+          <wireExtras mils="14" color="#30485f" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1024" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1026" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1026" path="wire.fzp">
+      <title>W09.3</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="211" y="306" x1="0" y1="0" x2="-4" y2="4" wireFlags="64" />
+          <wireExtras mils="14" color="#30485f" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1025" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_gnd2_19" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1027" path="wire.fzp">
+      <title>W10.1</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="243" y="157" x1="0" y1="0" x2="-13" y2="0" wireFlags="64" />
+          <wireExtras mils="14" color="#30485f" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_gnd23" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1028" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1028" path="wire.fzp">
+      <title>W10.2</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="230" y="157" x1="0" y1="0" x2="0" y2="27" wireFlags="64" />
+          <wireExtras mils="14" color="#30485f" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1027" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1029" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1029" path="wire.fzp">
+      <title>W10.3</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="230" y="184" x1="0" y1="0" x2="13" y2="0" wireFlags="64" />
+          <wireExtras mils="14" color="#30485f" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1028" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_a23" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1030" path="wire.fzp">
+      <title>W11.1</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="108" y="193" x1="0" y1="0" x2="7" y2="0" wireFlags="64" />
+          <wireExtras mils="14" color="#e09a18" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_b8" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1031" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1031" path="wire.fzp">
+      <title>W11.2</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="115" y="193" x1="0" y1="0" x2="0" y2="38" wireFlags="64" />
+          <wireExtras mils="14" color="#e09a18" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1030" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1032" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1032" path="wire.fzp">
+      <title>W11.3</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="115" y="231" x1="0" y1="0" x2="182" y2="0" wireFlags="64" />
+          <wireExtras mils="14" color="#e09a18" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1031" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1033" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1033" path="wire.fzp">
+      <title>W11.4</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="297" y="231" x1="0" y1="0" x2="0" y2="-11" wireFlags="64" />
+          <wireExtras mils="14" color="#e09a18" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1032" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_e29" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1034" path="wire.fzp">
+      <title>W12.1</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="261" y="202" x1="0" y1="0" x2="0" y2="-4" wireFlags="64" />
+          <wireExtras mils="14" color="#9b4bd0" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_c25" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1035" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1035" path="wire.fzp">
+      <title>W12.2</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="261" y="198" x1="0" y1="0" x2="15" y2="0" wireFlags="64" />
+          <wireExtras mils="14" color="#9b4bd0" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1034" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1036" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1036" path="wire.fzp">
+      <title>W12.3</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="276" y="198" x1="0" y1="0" x2="0" y2="-20" wireFlags="64" />
+          <wireExtras mils="14" color="#9b4bd0" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1035" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1037" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1037" path="wire.fzp">
+      <title>W12.4</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="276" y="178" x1="0" y1="0" x2="68" y2="0" wireFlags="64" />
+          <wireExtras mils="14" color="#9b4bd0" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1036" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1038" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1038" path="wire.fzp">
+      <title>W12.5</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="344" y="178" x1="0" y1="0" x2="0" y2="-24" wireFlags="64" />
+          <wireExtras mils="14" color="#9b4bd0" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1037" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1039" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1039" path="wire.fzp">
+      <title>W12.6</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="344" y="154" x1="0" y1="0" x2="21" y2="0" wireFlags="64" />
+          <wireExtras mils="14" color="#9b4bd0" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1038" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_GPIO5" modelIndex="111" layer="breadboard" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1040" path="wire.fzp">
+      <title>W13.1</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="108" y="110" x1="0" y1="0" x2="-8" y2="0" wireFlags="64" />
+          <wireExtras mils="14" color="#e09a18" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_A" modelIndex="102" layer="breadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1041" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1041" path="wire.fzp">
+      <title>W13.2</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="100" y="110" x1="0" y1="0" x2="0" y2="70" wireFlags="64" />
+          <wireExtras mils="14" color="#e09a18" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1040" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1042" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1042" path="wire.fzp">
+      <title>W13.3</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="100" y="180" x1="0" y1="0" x2="8" y2="4" wireFlags="64" />
+          <wireExtras mils="14" color="#e09a18" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1041" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_a8" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1043" path="wire.fzp">
+      <title>W14.1</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="144" y="110" x1="0" y1="0" x2="0" y2="10" wireFlags="64" />
+          <wireExtras mils="14" color="#30485f" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_B" modelIndex="102" layer="breadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1044" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1044" path="wire.fzp">
+      <title>W14.2</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="144" y="120" x1="0" y1="0" x2="-22" y2="0" wireFlags="64" />
+          <wireExtras mils="14" color="#30485f" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1043" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1045" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1045" path="wire.fzp">
+      <title>W14.3</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="122" y="120" x1="0" y1="0" x2="0" y2="37" wireFlags="64" />
+          <wireExtras mils="14" color="#30485f" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1044" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1046" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1046" path="wire.fzp">
+      <title>W14.4</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="122" y="157" x1="0" y1="0" x2="-5" y2="0" wireFlags="64" />
+          <wireExtras mils="14" color="#30485f" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1045" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_gnd9" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1047" path="wire.fzp">
+      <title>W15.1</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="306" y="157" x1="0" y1="0" x2="16" y2="0" wireFlags="64" />
+          <wireExtras mils="14" color="#30485f" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_gnd30" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1048" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1048" path="wire.fzp">
+      <title>W15.2</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="322" y="157" x1="0" y1="0" x2="0" y2="153" wireFlags="64" />
+          <wireExtras mils="14" color="#30485f" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1047" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1049" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1049" path="wire.fzp">
+      <title>W15.3</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="322" y="310" x1="0" y1="0" x2="-16" y2="0" wireFlags="64" />
+          <wireExtras mils="14" color="#30485f" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1048" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_gnd2_30" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1050" path="wire.fzp">
+      <title>W16.1</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="81" y="202" x1="0" y1="0" x2="0" y2="-4" wireFlags="64" />
+          <wireExtras mils="14" color="#d2565c" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_c5" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1051" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1051" path="wire.fzp">
+      <title>W16.2</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="81" y="198" x1="0" y1="0" x2="-59" y2="0" wireFlags="64" />
+          <wireExtras mils="14" color="#d2565c" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1050" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1052" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1052" path="wire.fzp">
+      <title>W16.3</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="22" y="198" x1="0" y1="0" x2="0" y2="138" wireFlags="64" />
+          <wireExtras mils="14" color="#d2565c" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1051" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1053" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1053" path="wire.fzp">
+      <title>W16.4</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="22" y="336" x1="0" y1="0" x2="318" y2="0" wireFlags="64" />
+          <wireExtras mils="14" color="#d2565c" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1052" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1054" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1054" path="wire.fzp">
+      <title>W16.5</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="340" y="336" x1="0" y1="0" x2="0" y2="-90" wireFlags="64" />
+          <wireExtras mils="14" color="#d2565c" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1053" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1055" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1055" path="wire.fzp">
+      <title>W16.6</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="340" y="246" x1="0" y1="0" x2="49" y2="0" wireFlags="64" />
+          <wireExtras mils="14" color="#d2565c" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1054" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_BPLUS" modelIndex="111" layer="breadboard" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1056" path="wire.fzp">
+      <title>W17.1</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="297" y="310" x1="0" y1="0" x2="193" y2="0" wireFlags="64" />
+          <wireExtras mils="14" color="#30485f" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_gnd2_29" modelIndex="100" layer="breadboardbreadboard" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1057" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1057" path="wire.fzp">
+      <title>W17.2</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="490" y="310" x1="0" y1="0" x2="0" y2="-64" wireFlags="64" />
+          <wireExtras mils="14" color="#30485f" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1056" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector0" modelIndex="1058" layer="breadboardWire" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+    <instance moduleIdRef="WireModuleID" modelIndex="1058" path="wire.fzp">
+      <title>W17.3</title>
+      <views>
+        <breadboardView layer="breadboardWire">
+          <geometry z="3" x="490" y="246" x1="0" y1="0" x2="-63" y2="0" wireFlags="64" />
+          <wireExtras mils="14" color="#30485f" opacity="1" banded="0" />
+          <connectors>
+            <connector connectorId="connector0" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector1" modelIndex="1057" layer="breadboardWire" />
+              </connects>
+            </connector>
+            <connector connectorId="connector1" layer="breadboardWire">
+              <geometry x="0" y="0" />
+              <connects>
+                <connect connectorId="connector_BMINUS" modelIndex="111" layer="breadboard" />
+              </connects>
+            </connector>
+          </connectors>
+        </breadboardView>
+      </views>
+    </instance>
+  </instances>
+</module>

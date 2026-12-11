@@ -1,0 +1,27 @@
+Drill report for simcircle_rev_a.kicad_pcb
+Created on 2026-12-09T01:34:45
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  B.Cu                      back
+
+
+Drill file 'simcircle_rev_a-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0.400mm  0.0157"  (19 holes))
+    T2  0.700mm  0.0276"  (10 holes))
+    T3  0.750mm  0.0295"  (2 holes))
+    T4  0.800mm  0.0315"  (9 holes))
+    T5  1.000mm  0.0394"  (34 holes))
+
+    Total plated holes count 74
+
+
+Drill file 'simcircle_rev_a-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+    T1  2.200mm  0.0866"  (4 holes))
+
+    Total unplated holes count 4

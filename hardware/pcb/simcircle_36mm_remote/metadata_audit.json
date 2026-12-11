@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "physical_geometry_unchanged": true,
+  "before_sha256": "284a761e5733585b665740321398bd072e29ac1e43f67ad4692742fcdf61381a",
+  "after_sha256": "c697f27501a79390b0c4373d6a9db45127eda500a04fa2bbb0dc07cc3bebe2bc",
+  "geometry_sha256": "c3cb1eb15cafd4e8a5b2c9a4f89f18f7eac2e3c60a49cb63c1b403128ac55c02",
+  "scope": "Exact schematic fields, BOM flags and pin-function metadata only; native operations used a unique private PCB/project copy."
+}

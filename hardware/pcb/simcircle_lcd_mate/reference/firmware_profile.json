@@ -1,0 +1,9 @@
+{
+  "flags": [
+    "SIMCIRCLE_REV_B=1",
+    "SIMCIRCLE_LCD_MATE=1"
+  ],
+  "U2": "B.Cu native0degrees",
+  "validation": "firmware_validation.json",
+  "instructions": "../README_FIRMWARE.md"
+}

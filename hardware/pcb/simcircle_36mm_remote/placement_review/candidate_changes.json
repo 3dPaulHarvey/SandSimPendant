@@ -1,0 +1,104 @@
+{
+  "source": "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\hardware\\pcb\\simcircle_36mm\\simcircle_36mm.kicad_pcb",
+  "source_sha256": "876448a262993f77a7b50a17069f4f9d10716eb6156be96f5e2d64b05449636a",
+  "candidate_sha256": "a2263160fe32ad6d5cf13942d1528e2c5641e05b89e793b4920062bcac56ae09",
+  "removed": [
+    "S1",
+    "S2",
+    "D2",
+    "R18"
+  ],
+  "added": [
+    "TP1",
+    "TP2",
+    "TP3"
+  ],
+  "reference_count": 80,
+  "usb": {
+    "ref": "J2",
+    "value": "USB4085-GF-A",
+    "mpn": "USB4085-GF-A",
+    "footprint": "Connector_USB:USB_C_Receptacle_GCT_USB4085",
+    "pins": {
+      "A1": "GND",
+      "A4": "VBUS",
+      "A5": "CC1",
+      "A6": "USB_DP",
+      "A7": "USB_DM",
+      "A8": null,
+      "A9": "VBUS",
+      "A12": "GND",
+      "B1": "GND",
+      "B4": "VBUS",
+      "B5": "CC2",
+      "B6": "USB_DP",
+      "B7": "USB_DM",
+      "B8": null,
+      "B9": "VBUS",
+      "B12": "GND",
+      "SH": "GND"
+    },
+    "source_url": "https://gct.co/connector/usb4085",
+    "drawing_url": "https://www.fujitsuelectronics.com/files/e9/usb4085-gf-a.pdf",
+    "drawing_revision": "B, 2023-02-28",
+    "native_origin_mm": [
+      97.025,
+      111.75
+    ],
+    "local_origin_mm": [
+      15.025,
+      29.75
+    ],
+    "angle": 0,
+    "side": "Top",
+    "nominal_axial_body_overhang_mm": 2.36,
+    "pcb_edge_guideline_local_y_mm": 35.85,
+    "body_front_local_y_mm": 38.36,
+    "technology": "Top-mounted right-angle through-hole USB2.0 Type-C receptacle, sixteen signal contacts and four shield slots; no PCB cutout",
+    "circle_center_extension_ahead_of_nominal_guideline_mm": 0.15
+  },
+  "other_moves": {
+    "Q1": {
+      "local_origin_mm": [
+        18,
+        34
+      ],
+      "side": "Bottom",
+      "angle": 0
+    },
+    "R23": {
+      "local_origin_mm": [
+        18,
+        26.9
+      ],
+      "side": "Top",
+      "angle": 0
+    },
+    "R24": {
+      "local_origin_mm": [
+        21.6,
+        26.9
+      ],
+      "side": "Top",
+      "angle": 0
+    }
+  },
+  "additional_usb_return_reserve": {
+    "side": "B.Cu",
+    "local_box_mm": [
+      14.5,
+      27.5,
+      19.5,
+      29.3
+    ],
+    "note": "Proposed route corridor to rear USB A row; no routing claimed."
+  },
+  "net_change": {
+    "U3.9": "unconnected-(U3-CHG_N-Pad9)",
+    "removed_empty_nets": [
+      "CHG_N",
+      "CHG_LED"
+    ]
+  },
+  "not_a_routed_or_fabrication_release": true
+}

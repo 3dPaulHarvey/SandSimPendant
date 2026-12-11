@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "enabled_profiles": [
+    {
+      "elf": "C:\\Users\\kirkpc\\AppData\\Local\\SimCircle\\build\\RevB\\MPU_Visualizer\\MPU_Visualizer.ino.elf",
+      "sha256": "21285cb85187bf224633176995121702f84cab97210af67229816b016b13bb01",
+      "first_core_entry": "(anonymous namespace)::esp_system_init_fn_assert_power_hold",
+      "checkpoint_constructor_index": 1,
+      "sketch_constructor_index": 0,
+      "constructor_execution_order": "descending index (Xtensa ESP-IDF 5.5.5)"
+    },
+    {
+      "elf": "C:\\Users\\kirkpc\\AppData\\Local\\SimCircle\\build\\RevB\\Gravity_Sand\\Gravity_Sand.ino.elf",
+      "sha256": "a9d4f131755c766089f439895c543cb3ac56b7fd2c038f7e5d33211611f8f7ea",
+      "first_core_entry": "(anonymous namespace)::esp_system_init_fn_assert_power_hold",
+      "checkpoint_constructor_index": 1,
+      "sketch_constructor_index": 0,
+      "constructor_execution_order": "descending index (Xtensa ESP-IDF 5.5.5)"
+    }
+  ],
+  "default_visualizer_sha256": "06a43b48f55bd2d7b38366fbe6943ac795be38acd0451e53c551ecfc42d27021",
+  "default_visualizer_has_no_latch_hook": true,
+  "limitation": "Verifies linked startup ordering, not physical voltage or boot duration."
+}

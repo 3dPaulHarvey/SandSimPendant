@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "file": "momentary-latch.fzz",
+  "parts": 12,
+  "wire_segments": 59,
+  "verified": [
+    "ZIP CRC",
+    "XML well-formed",
+    "SVG layer/connector references",
+    "placement/endpoint geometry",
+    "reciprocal connector references",
+    "expected nets connected and mutually isolated",
+    "one lead or jumper per occupied breadboard hole"
+  ],
+  "nets": {
+    "BAT_POS": [
+      "BAT.PLUS",
+      "Q1.S",
+      "R1.1"
+    ],
+    "BOARD_BPLUS": [
+      "Q1.D",
+      "ESP.BPLUS"
+    ],
+    "GATE": [
+      "Q1.G",
+      "R1.2",
+      "R4.1",
+      "R5.2",
+      "S1.A"
+    ],
+    "HOLD_COLLECTOR": [
+      "Q2.C",
+      "R4.2"
+    ],
+    "HOLD_BASE": [
+      "Q2.B",
+      "R2.1",
+      "R3.1"
+    ],
+    "HOLD_GPIO": [
+      "ESP.GPIO6",
+      "R2.2"
+    ],
+    "SENSE_BASE": [
+      "Q3.B",
+      "R5.1"
+    ],
+    "SENSE_GPIO": [
+      "Q3.C",
+      "ESP.GPIO5"
+    ],
+    "GND": [
+      "BAT.MINUS",
+      "ESP.BMINUS",
+      "ESP.GND",
+      "Q2.E",
+      "Q3.E",
+      "R3.2",
+      "S1.B"
+    ]
+  },
+  "limitations": [
+    "Not opened in Fritzing; application not installed",
+    "Breadboard view only; no PCB footprint or simulation validation"
+  ],
+  "occupied_breadboard_holes": 45
+}

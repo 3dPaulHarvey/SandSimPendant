@@ -1,0 +1,50 @@
+{
+  "path": "hardware/pcb/simcircle_rev_b/SimCircle_RevB.pretty/BQ24074_VQFN16_EP1.6_VIPPO.kicad_mod",
+  "sha256": "ba67c29bbf048bb5c01fa99275b9d6eab0eed33fcc3bacf3dda1c1fb10fe1d67",
+  "source": "C:\\Program Files\\KiCad\\10.0\\share\\kicad\\footprints\\Package_DFN_QFN.pretty\\VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm.kicad_mod",
+  "source_sha256": "a185f5df7f5d7833944c0f89a2c17bcd6c1f61412bda8b107da4a79d9198ef48",
+  "primary_source": "https://www.ti.com/lit/ds/symlink/bq24074.pdf",
+  "generator": "reference/build_bq24074_footprint.py",
+  "all_16_signal_lands_and_EP_copper_unchanged": true,
+  "thermal_pads": {
+    "count": 4,
+    "number": "17",
+    "diameter_mm": 0.45,
+    "drill_mm": 0.2,
+    "centers_mm": [
+      [
+        -0.4,
+        -0.4
+      ],
+      [
+        -0.4,
+        0.4
+      ],
+      [
+        0.4,
+        -0.4
+      ],
+      [
+        0.4,
+        0.4
+      ]
+    ],
+    "property": "pad_prop_heatsink",
+    "zone_connect": 2,
+    "fabrication": "filled, copper capped and planarized VIPPO; do not substitute open vias"
+  },
+  "paste": {
+    "original_standard_apertures_preserved": true,
+    "count": 4,
+    "size_mm": [
+      0.64,
+      0.64
+    ],
+    "corner_radius_mm": 0.16,
+    "nominal_rectangular_coverage_percent": 64,
+    "actual_roundrect_coverage_percent": 60.566370614359165,
+    "stencil_mm": 0.1,
+    "assembly_review_required": true
+  },
+  "parser": "KiCad 10.0.6 FootprintLoad; 25 pad objects, no nets, SMD attribute; 4 thermal plated holes"
+}

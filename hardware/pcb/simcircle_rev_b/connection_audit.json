@@ -1,0 +1,4930 @@
+{
+  "status": "PASS",
+  "board_sha256": "0b51455e61cf20b844c95769e68569cb6ed84d064eb294f1e7841f56c2ebbba6",
+  "design_sha256": "0622f1c06637bc988d977cfeb195174b1db98d1a4f7bf3ec57759e10a3774024",
+  "schematic_netlist_sha256": "453f36e962322615b005ddd4347079cd3fb8785a094a5f916ea0b2c40b690e07",
+  "firmware_sha256": "cafd90ad8b77a5b860d9f964c3f9c9adc2fefa5e149a555acf69d9092b785c72",
+  "part_count": 85,
+  "physical_numbered_pad_count_including_repeated_EP_pads": 341,
+  "net_count": 58,
+  "active_net_count": 58,
+  "nc_singleton_net_count": 37,
+  "native_net_count_including_nc": 95,
+  "nc_nets": {
+    "unconnected-(J2-SBU1-PadA8)": [
+      "J2.A8"
+    ],
+    "unconnected-(J2-SBU2-PadB8)": [
+      "J2.B8"
+    ],
+    "unconnected-(U1-GPIO17-Pad23)": [
+      "U1.23"
+    ],
+    "unconnected-(U1-GPIO18-Pad24)": [
+      "U1.24"
+    ],
+    "unconnected-(U1-GPIO21-Pad27)": [
+      "U1.27"
+    ],
+    "unconnected-(U1-GPIO33-Pad38)": [
+      "U1.38"
+    ],
+    "unconnected-(U1-GPIO34-Pad39)": [
+      "U1.39"
+    ],
+    "unconnected-(U1-GPIO35-Pad40)": [
+      "U1.40"
+    ],
+    "unconnected-(U1-GPIO36-Pad41)": [
+      "U1.41"
+    ],
+    "unconnected-(U1-GPIO37-Pad42)": [
+      "U1.42"
+    ],
+    "unconnected-(U1-GPIO38-Pad43)": [
+      "U1.43"
+    ],
+    "unconnected-(U1-GPIO4-Pad9)": [
+      "U1.9"
+    ],
+    "unconnected-(U1-LNA_IN-Pad1)": [
+      "U1.1"
+    ],
+    "unconnected-(U1-MTCK-Pad44)": [
+      "U1.44"
+    ],
+    "unconnected-(U1-MTDI-Pad47)": [
+      "U1.47"
+    ],
+    "unconnected-(U1-MTDO-Pad45)": [
+      "U1.45"
+    ],
+    "unconnected-(U1-MTMS-Pad48)": [
+      "U1.48"
+    ],
+    "unconnected-(U1-SPICLK-Pad33)": [
+      "U1.33"
+    ],
+    "unconnected-(U1-SPICLK_N-Pad36)": [
+      "U1.36"
+    ],
+    "unconnected-(U1-SPICLK_P-Pad37)": [
+      "U1.37"
+    ],
+    "unconnected-(U1-SPICS0-Pad32)": [
+      "U1.32"
+    ],
+    "unconnected-(U1-SPICS1-Pad28)": [
+      "U1.28"
+    ],
+    "unconnected-(U1-SPID-Pad35)": [
+      "U1.35"
+    ],
+    "unconnected-(U1-SPIHD-Pad30)": [
+      "U1.30"
+    ],
+    "unconnected-(U1-SPIQ-Pad34)": [
+      "U1.34"
+    ],
+    "unconnected-(U1-SPIWP-Pad31)": [
+      "U1.31"
+    ],
+    "unconnected-(U1-XTAL_32K_N-Pad22)": [
+      "U1.22"
+    ],
+    "unconnected-(U2-INT1_{slash}_INT-Pad4)": [
+      "U2.4"
+    ],
+    "unconnected-(U2-INT2-Pad9)": [
+      "U2.9"
+    ],
+    "unconnected-(U2-RESV-Pad10)": [
+      "U2.10"
+    ],
+    "unconnected-(U2-RESV-Pad11)": [
+      "U2.11"
+    ],
+    "unconnected-(U2-RESV-Pad2)": [
+      "U2.2"
+    ],
+    "unconnected-(U2-RESV-Pad3)": [
+      "U2.3"
+    ],
+    "unconnected-(U3-ITERM-Pad15)": [
+      "U3.15"
+    ],
+    "unconnected-(U3-PGOOD_N-Pad7)": [
+      "U3.7"
+    ],
+    "unconnected-(U4-PG-Pad14)": [
+      "U4.14"
+    ],
+    "unconnected-(U6-NC-Pad1)": [
+      "U6.1"
+    ]
+  },
+  "copper_layers": 2,
+  "dimensions_mm": [
+    65.0,
+    50.0
+  ],
+  "errors": [],
+  "checks": [
+    {
+      "name": "U1 independently reviewed pin contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U2 independently reviewed pin contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U3 independently reviewed pin contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U4 independently reviewed pin contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U5 independently reviewed pin contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U6 independently reviewed pin contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Q1 independently reviewed pin contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Q2 independently reviewed pin contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Q3 independently reviewed pin contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Q4 independently reviewed pin contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Q5 independently reviewed pin contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "D1 independently reviewed pin contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "D2 independently reviewed pin contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Y1 independently reviewed pin contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "J1 independently reviewed pin contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "J2 independently reviewed pin contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "J3 independently reviewed pin contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "J4 independently reviewed pin contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "J5 independently reviewed pin contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "J6 independently reviewed pin contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "J7 independently reviewed pin contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "J8 independently reviewed pin contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "R21 independently reviewed pin contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "R22 independently reviewed pin contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "R23 independently reviewed pin contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "R24 independently reviewed pin contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "R25 independently reviewed pin contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "R26 independently reviewed pin contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "R27 independently reviewed pin contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "R28 independently reviewed pin contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Firmware kLcdCS",
+      "passed": true,
+      "detail": [
+        1
+      ]
+    },
+    {
+      "name": "Firmware kLcdDC",
+      "passed": true,
+      "detail": [
+        2
+      ]
+    },
+    {
+      "name": "Firmware kLcdReset",
+      "passed": true,
+      "detail": [
+        8
+      ]
+    },
+    {
+      "name": "Firmware kLcdClock",
+      "passed": true,
+      "detail": [
+        7
+      ]
+    },
+    {
+      "name": "Firmware kLcdMosi",
+      "passed": true,
+      "detail": [
+        9
+      ]
+    },
+    {
+      "name": "Firmware kI2cSda",
+      "passed": true,
+      "detail": [
+        12
+      ]
+    },
+    {
+      "name": "Firmware kI2cScl",
+      "passed": true,
+      "detail": [
+        13
+      ]
+    },
+    {
+      "name": "Firmware kButtonPrimary",
+      "passed": true,
+      "detail": [
+        10
+      ]
+    },
+    {
+      "name": "Firmware kButtonSecondary",
+      "passed": true,
+      "detail": [
+        11
+      ]
+    },
+    {
+      "name": "Firmware kPowerButton",
+      "passed": true,
+      "detail": [
+        5
+      ]
+    },
+    {
+      "name": "Firmware kPowerHold",
+      "passed": true,
+      "detail": [
+        6
+      ]
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(J2-SBU1-PadA8)",
+      "passed": true,
+      "detail": [
+        "J2.A8"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin J2.A8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(J2-SBU2-PadB8)",
+      "passed": true,
+      "detail": [
+        "J2.B8"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin J2.B8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U1-GPIO4-Pad9)",
+      "passed": true,
+      "detail": [
+        "U1.9"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U1.9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U1-GPIO17-Pad23)",
+      "passed": true,
+      "detail": [
+        "U1.23"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U1.23",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U1-GPIO18-Pad24)",
+      "passed": true,
+      "detail": [
+        "U1.24"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U1.24",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U1-GPIO21-Pad27)",
+      "passed": true,
+      "detail": [
+        "U1.27"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U1.27",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U1-GPIO33-Pad38)",
+      "passed": true,
+      "detail": [
+        "U1.38"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U1.38",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U1-GPIO34-Pad39)",
+      "passed": true,
+      "detail": [
+        "U1.39"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U1.39",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U1-GPIO35-Pad40)",
+      "passed": true,
+      "detail": [
+        "U1.40"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U1.40",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U1-GPIO36-Pad41)",
+      "passed": true,
+      "detail": [
+        "U1.41"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U1.41",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U1-GPIO37-Pad42)",
+      "passed": true,
+      "detail": [
+        "U1.42"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U1.42",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U1-GPIO38-Pad43)",
+      "passed": true,
+      "detail": [
+        "U1.43"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U1.43",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U1-LNA_IN-Pad1)",
+      "passed": true,
+      "detail": [
+        "U1.1"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U1.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U1-MTCK-Pad44)",
+      "passed": true,
+      "detail": [
+        "U1.44"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U1.44",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U1-MTDI-Pad47)",
+      "passed": true,
+      "detail": [
+        "U1.47"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U1.47",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U1-MTDO-Pad45)",
+      "passed": true,
+      "detail": [
+        "U1.45"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U1.45",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U1-MTMS-Pad48)",
+      "passed": true,
+      "detail": [
+        "U1.48"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U1.48",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U1-SPICLK-Pad33)",
+      "passed": true,
+      "detail": [
+        "U1.33"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U1.33",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U1-SPICLK_N-Pad36)",
+      "passed": true,
+      "detail": [
+        "U1.36"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U1.36",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U1-SPICLK_P-Pad37)",
+      "passed": true,
+      "detail": [
+        "U1.37"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U1.37",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U1-SPICS0-Pad32)",
+      "passed": true,
+      "detail": [
+        "U1.32"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U1.32",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U1-SPICS1-Pad28)",
+      "passed": true,
+      "detail": [
+        "U1.28"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U1.28",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U1-SPID-Pad35)",
+      "passed": true,
+      "detail": [
+        "U1.35"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U1-SPIHD-Pad30)",
+      "passed": true,
+      "detail": [
+        "U1.30"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U1.30",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U1-SPIQ-Pad34)",
+      "passed": true,
+      "detail": [
+        "U1.34"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U1.34",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U1-SPIWP-Pad31)",
+      "passed": true,
+      "detail": [
+        "U1.31"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U1.31",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U1-XTAL_32K_N-Pad22)",
+      "passed": true,
+      "detail": [
+        "U1.22"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U1.22",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U2-INT1_{slash}_INT-Pad4)",
+      "passed": true,
+      "detail": [
+        "U2.4"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U2.4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U2-INT2-Pad9)",
+      "passed": true,
+      "detail": [
+        "U2.9"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U2.9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U2-RESV-Pad2)",
+      "passed": true,
+      "detail": [
+        "U2.2"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U2.2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U2-RESV-Pad3)",
+      "passed": true,
+      "detail": [
+        "U2.3"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U2.3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U2-RESV-Pad10)",
+      "passed": true,
+      "detail": [
+        "U2.10"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U2.10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U2-RESV-Pad11)",
+      "passed": true,
+      "detail": [
+        "U2.11"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U2.11",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U3-ITERM-Pad15)",
+      "passed": true,
+      "detail": [
+        "U3.15"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U3.15",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U3-PGOOD_N-Pad7)",
+      "passed": true,
+      "detail": [
+        "U3.7"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U3.7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U4-PG-Pad14)",
+      "passed": true,
+      "detail": [
+        "U4.14"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U4.14",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC singleton unconnected-(U6-NC-Pad1)",
+      "passed": true,
+      "detail": [
+        "U6.1"
+      ]
+    },
+    {
+      "name": "Unique schematic NC pin U6.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Schematic NC pins exactly match manifest None pins",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "PCB reference set equals manifest",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "U1 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U1 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U1 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U1 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U1 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U1 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U1 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U1 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U1 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U1 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U1 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U1 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U1 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U1 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U1 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U1 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U1.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U1-LNA_IN-Pad1)",
+        "expected": "unconnected-(U1-LNA_IN-Pad1)"
+      }
+    },
+    {
+      "name": "U1.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "RF_3V3",
+        "expected": "RF_3V3"
+      }
+    },
+    {
+      "name": "U1.3 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "RF_3V3",
+        "expected": "RF_3V3"
+      }
+    },
+    {
+      "name": "U1.4 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "EN",
+        "expected": "EN"
+      }
+    },
+    {
+      "name": "U1.5 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "BOOT",
+        "expected": "BOOT"
+      }
+    },
+    {
+      "name": "U1.6 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "LCD_CS",
+        "expected": "LCD_CS"
+      }
+    },
+    {
+      "name": "U1.7 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "LCD_DC",
+        "expected": "LCD_DC"
+      }
+    },
+    {
+      "name": "U1.8 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "STRAP3",
+        "expected": "STRAP3"
+      }
+    },
+    {
+      "name": "U1.9 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U1-GPIO4-Pad9)",
+        "expected": "unconnected-(U1-GPIO4-Pad9)"
+      }
+    },
+    {
+      "name": "U1.10 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "SENSE",
+        "expected": "SENSE"
+      }
+    },
+    {
+      "name": "U1.11 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "HOLD",
+        "expected": "HOLD"
+      }
+    },
+    {
+      "name": "U1.12 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "LCD_SCK",
+        "expected": "LCD_SCK"
+      }
+    },
+    {
+      "name": "U1.13 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "LCD_RST",
+        "expected": "LCD_RST"
+      }
+    },
+    {
+      "name": "U1.14 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "LCD_MOSI",
+        "expected": "LCD_MOSI"
+      }
+    },
+    {
+      "name": "U1.15 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GAME1",
+        "expected": "GAME1"
+      }
+    },
+    {
+      "name": "U1.16 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GAME2",
+        "expected": "GAME2"
+      }
+    },
+    {
+      "name": "U1.17 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "IMU_SDA",
+        "expected": "IMU_SDA"
+      }
+    },
+    {
+      "name": "U1.18 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "IMU_SCL",
+        "expected": "IMU_SCL"
+      }
+    },
+    {
+      "name": "U1.19 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "USB_EN1",
+        "expected": "USB_EN1"
+      }
+    },
+    {
+      "name": "U1.20 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "3V3",
+        "expected": "3V3"
+      }
+    },
+    {
+      "name": "U1.21 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "USB_EN2",
+        "expected": "USB_EN2"
+      }
+    },
+    {
+      "name": "U1.22 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U1-XTAL_32K_N-Pad22)",
+        "expected": "unconnected-(U1-XTAL_32K_N-Pad22)"
+      }
+    },
+    {
+      "name": "U1.23 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U1-GPIO17-Pad23)",
+        "expected": "unconnected-(U1-GPIO17-Pad23)"
+      }
+    },
+    {
+      "name": "U1.24 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U1-GPIO18-Pad24)",
+        "expected": "unconnected-(U1-GPIO18-Pad24)"
+      }
+    },
+    {
+      "name": "U1.25 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "USB_DM_MCU",
+        "expected": "USB_DM_MCU"
+      }
+    },
+    {
+      "name": "U1.26 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "USB_DP_MCU",
+        "expected": "USB_DP_MCU"
+      }
+    },
+    {
+      "name": "U1.27 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U1-GPIO21-Pad27)",
+        "expected": "unconnected-(U1-GPIO21-Pad27)"
+      }
+    },
+    {
+      "name": "U1.28 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U1-SPICS1-Pad28)",
+        "expected": "unconnected-(U1-SPICS1-Pad28)"
+      }
+    },
+    {
+      "name": "U1.29 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "VDD_SPI",
+        "expected": "VDD_SPI"
+      }
+    },
+    {
+      "name": "U1.30 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U1-SPIHD-Pad30)",
+        "expected": "unconnected-(U1-SPIHD-Pad30)"
+      }
+    },
+    {
+      "name": "U1.31 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U1-SPIWP-Pad31)",
+        "expected": "unconnected-(U1-SPIWP-Pad31)"
+      }
+    },
+    {
+      "name": "U1.32 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U1-SPICS0-Pad32)",
+        "expected": "unconnected-(U1-SPICS0-Pad32)"
+      }
+    },
+    {
+      "name": "U1.33 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U1-SPICLK-Pad33)",
+        "expected": "unconnected-(U1-SPICLK-Pad33)"
+      }
+    },
+    {
+      "name": "U1.34 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U1-SPIQ-Pad34)",
+        "expected": "unconnected-(U1-SPIQ-Pad34)"
+      }
+    },
+    {
+      "name": "U1.35 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U1-SPID-Pad35)",
+        "expected": "unconnected-(U1-SPID-Pad35)"
+      }
+    },
+    {
+      "name": "U1.36 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U1-SPICLK_N-Pad36)",
+        "expected": "unconnected-(U1-SPICLK_N-Pad36)"
+      }
+    },
+    {
+      "name": "U1.37 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U1-SPICLK_P-Pad37)",
+        "expected": "unconnected-(U1-SPICLK_P-Pad37)"
+      }
+    },
+    {
+      "name": "U1.38 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U1-GPIO33-Pad38)",
+        "expected": "unconnected-(U1-GPIO33-Pad38)"
+      }
+    },
+    {
+      "name": "U1.39 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U1-GPIO34-Pad39)",
+        "expected": "unconnected-(U1-GPIO34-Pad39)"
+      }
+    },
+    {
+      "name": "U1.40 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U1-GPIO35-Pad40)",
+        "expected": "unconnected-(U1-GPIO35-Pad40)"
+      }
+    },
+    {
+      "name": "U1.41 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U1-GPIO36-Pad41)",
+        "expected": "unconnected-(U1-GPIO36-Pad41)"
+      }
+    },
+    {
+      "name": "U1.42 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U1-GPIO37-Pad42)",
+        "expected": "unconnected-(U1-GPIO37-Pad42)"
+      }
+    },
+    {
+      "name": "U1.43 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U1-GPIO38-Pad43)",
+        "expected": "unconnected-(U1-GPIO38-Pad43)"
+      }
+    },
+    {
+      "name": "U1.44 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U1-MTCK-Pad44)",
+        "expected": "unconnected-(U1-MTCK-Pad44)"
+      }
+    },
+    {
+      "name": "U1.45 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U1-MTDO-Pad45)",
+        "expected": "unconnected-(U1-MTDO-Pad45)"
+      }
+    },
+    {
+      "name": "U1.46 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "3V3",
+        "expected": "3V3"
+      }
+    },
+    {
+      "name": "U1.47 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U1-MTDI-Pad47)",
+        "expected": "unconnected-(U1-MTDI-Pad47)"
+      }
+    },
+    {
+      "name": "U1.48 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U1-MTMS-Pad48)",
+        "expected": "unconnected-(U1-MTMS-Pad48)"
+      }
+    },
+    {
+      "name": "U1.49 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "UART_TX",
+        "expected": "UART_TX"
+      }
+    },
+    {
+      "name": "U1.50 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "UART_RX",
+        "expected": "UART_RX"
+      }
+    },
+    {
+      "name": "U1.51 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "STRAP45",
+        "expected": "STRAP45"
+      }
+    },
+    {
+      "name": "U1.52 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "STRAP46",
+        "expected": "STRAP46"
+      }
+    },
+    {
+      "name": "U1.53 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "XTAL_N",
+        "expected": "XTAL_N"
+      }
+    },
+    {
+      "name": "U1.54 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "XTAL_P",
+        "expected": "XTAL_P"
+      }
+    },
+    {
+      "name": "U1.55 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "3V3",
+        "expected": "3V3"
+      }
+    },
+    {
+      "name": "U1.56 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "3V3",
+        "expected": "3V3"
+      }
+    },
+    {
+      "name": "U1.57 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U1.57 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U1.57 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U1.57 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U1.57 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U1.57 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U1.57 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U1.57 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U1.57 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U1.57 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U1.57 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U1 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "L2.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "3V3",
+        "expected": "3V3"
+      }
+    },
+    {
+      "name": "L2.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "RF_3V3",
+        "expected": "RF_3V3"
+      }
+    },
+    {
+      "name": "L2 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "C1.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "3V3",
+        "expected": "3V3"
+      }
+    },
+    {
+      "name": "C1.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "C1 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "C2.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "3V3",
+        "expected": "3V3"
+      }
+    },
+    {
+      "name": "C2.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "C2 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "C3.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "RF_3V3",
+        "expected": "RF_3V3"
+      }
+    },
+    {
+      "name": "C3.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "C3 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "C4.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "3V3",
+        "expected": "3V3"
+      }
+    },
+    {
+      "name": "C4.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "C4 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "C5.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "3V3",
+        "expected": "3V3"
+      }
+    },
+    {
+      "name": "C5.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "C5 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "C6.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "3V3",
+        "expected": "3V3"
+      }
+    },
+    {
+      "name": "C6.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "C6 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "C7.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "3V3",
+        "expected": "3V3"
+      }
+    },
+    {
+      "name": "C7.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "C7 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "C8.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "VDD_SPI",
+        "expected": "VDD_SPI"
+      }
+    },
+    {
+      "name": "C8.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "C8 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "C9.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "VDD_SPI",
+        "expected": "VDD_SPI"
+      }
+    },
+    {
+      "name": "C9.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "C9 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "C10.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "EN",
+        "expected": "EN"
+      }
+    },
+    {
+      "name": "C10.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "C10 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "R6.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "3V3",
+        "expected": "3V3"
+      }
+    },
+    {
+      "name": "R6.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "EN",
+        "expected": "EN"
+      }
+    },
+    {
+      "name": "R6 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "R7.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "3V3",
+        "expected": "3V3"
+      }
+    },
+    {
+      "name": "R7.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "BOOT",
+        "expected": "BOOT"
+      }
+    },
+    {
+      "name": "R7 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "R8.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "STRAP3",
+        "expected": "STRAP3"
+      }
+    },
+    {
+      "name": "R8.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "R8 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "R9.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "STRAP45",
+        "expected": "STRAP45"
+      }
+    },
+    {
+      "name": "R9.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "R9 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "R10.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "STRAP46",
+        "expected": "STRAP46"
+      }
+    },
+    {
+      "name": "R10.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "R10 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Y1.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "XTAL_LOAD",
+        "expected": "XTAL_LOAD"
+      }
+    },
+    {
+      "name": "Y1.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "Y1.3 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "XTAL_N",
+        "expected": "XTAL_N"
+      }
+    },
+    {
+      "name": "Y1.4 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "Y1 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "L3.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "XTAL_P",
+        "expected": "XTAL_P"
+      }
+    },
+    {
+      "name": "L3.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "XTAL_LOAD",
+        "expected": "XTAL_LOAD"
+      }
+    },
+    {
+      "name": "L3 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "C11.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "XTAL_LOAD",
+        "expected": "XTAL_LOAD"
+      }
+    },
+    {
+      "name": "C11.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "C11 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "C12.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "XTAL_N",
+        "expected": "XTAL_N"
+      }
+    },
+    {
+      "name": "C12.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "C12 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "U2.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U2.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U2-RESV-Pad2)",
+        "expected": "unconnected-(U2-RESV-Pad2)"
+      }
+    },
+    {
+      "name": "U2.3 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U2-RESV-Pad3)",
+        "expected": "unconnected-(U2-RESV-Pad3)"
+      }
+    },
+    {
+      "name": "U2.4 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U2-INT1_{slash}_INT-Pad4)",
+        "expected": "unconnected-(U2-INT1_{slash}_INT-Pad4)"
+      }
+    },
+    {
+      "name": "U2.5 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "3V3",
+        "expected": "3V3"
+      }
+    },
+    {
+      "name": "U2.6 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U2.7 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U2.8 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "3V3",
+        "expected": "3V3"
+      }
+    },
+    {
+      "name": "U2.9 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U2-INT2-Pad9)",
+        "expected": "unconnected-(U2-INT2-Pad9)"
+      }
+    },
+    {
+      "name": "U2.10 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U2-RESV-Pad10)",
+        "expected": "unconnected-(U2-RESV-Pad10)"
+      }
+    },
+    {
+      "name": "U2.11 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U2-RESV-Pad11)",
+        "expected": "unconnected-(U2-RESV-Pad11)"
+      }
+    },
+    {
+      "name": "U2.12 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "3V3",
+        "expected": "3V3"
+      }
+    },
+    {
+      "name": "U2.13 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "IMU_SCL",
+        "expected": "IMU_SCL"
+      }
+    },
+    {
+      "name": "U2.14 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "IMU_SDA",
+        "expected": "IMU_SDA"
+      }
+    },
+    {
+      "name": "U2 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "C13.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "3V3",
+        "expected": "3V3"
+      }
+    },
+    {
+      "name": "C13.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "C13 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "C14.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "3V3",
+        "expected": "3V3"
+      }
+    },
+    {
+      "name": "C14.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "C14 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "C15.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "3V3",
+        "expected": "3V3"
+      }
+    },
+    {
+      "name": "C15.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "C15 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "R11.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "3V3",
+        "expected": "3V3"
+      }
+    },
+    {
+      "name": "R11.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "IMU_SCL",
+        "expected": "IMU_SCL"
+      }
+    },
+    {
+      "name": "R11 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "R12.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "3V3",
+        "expected": "3V3"
+      }
+    },
+    {
+      "name": "R12.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "IMU_SDA",
+        "expected": "IMU_SDA"
+      }
+    },
+    {
+      "name": "R12 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "U3 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U3 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U3 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U3 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U3.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "BAT_TS",
+        "expected": "BAT_TS"
+      }
+    },
+    {
+      "name": "U3.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "BAT_POS",
+        "expected": "BAT_POS"
+      }
+    },
+    {
+      "name": "U3.3 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "BAT_POS",
+        "expected": "BAT_POS"
+      }
+    },
+    {
+      "name": "U3.4 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U3.5 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "USB_EN2",
+        "expected": "USB_EN2"
+      }
+    },
+    {
+      "name": "U3.6 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "USB_EN1",
+        "expected": "USB_EN1"
+      }
+    },
+    {
+      "name": "U3.7 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U3-PGOOD_N-Pad7)",
+        "expected": "unconnected-(U3-PGOOD_N-Pad7)"
+      }
+    },
+    {
+      "name": "U3.8 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U3.9 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "CHG_N",
+        "expected": "CHG_N"
+      }
+    },
+    {
+      "name": "U3.10 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "SYS_RAW",
+        "expected": "SYS_RAW"
+      }
+    },
+    {
+      "name": "U3.11 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "SYS_RAW",
+        "expected": "SYS_RAW"
+      }
+    },
+    {
+      "name": "U3.12 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "ILIM",
+        "expected": "ILIM"
+      }
+    },
+    {
+      "name": "U3.13 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "VBUS",
+        "expected": "VBUS"
+      }
+    },
+    {
+      "name": "U3.14 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "TMR",
+        "expected": "TMR"
+      }
+    },
+    {
+      "name": "U3.15 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U3-ITERM-Pad15)",
+        "expected": "unconnected-(U3-ITERM-Pad15)"
+      }
+    },
+    {
+      "name": "U3.16 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "ISET",
+        "expected": "ISET"
+      }
+    },
+    {
+      "name": "U3.17 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U3.17 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U3.17 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U3.17 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U3.17 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U3 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "C16.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "VBUS",
+        "expected": "VBUS"
+      }
+    },
+    {
+      "name": "C16.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "C16 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "C17.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "BAT_POS",
+        "expected": "BAT_POS"
+      }
+    },
+    {
+      "name": "C17.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "C17 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "C18.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "SYS_RAW",
+        "expected": "SYS_RAW"
+      }
+    },
+    {
+      "name": "C18.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "C18 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "R13.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "ISET",
+        "expected": "ISET"
+      }
+    },
+    {
+      "name": "R13.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "R13 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "R14.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "ILIM",
+        "expected": "ILIM"
+      }
+    },
+    {
+      "name": "R14.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "R14 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "R15.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "TMR",
+        "expected": "TMR"
+      }
+    },
+    {
+      "name": "R15.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "R15 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "R16.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "USB_EN1",
+        "expected": "USB_EN1"
+      }
+    },
+    {
+      "name": "R16.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "R16 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "R17.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "USB_EN2",
+        "expected": "USB_EN2"
+      }
+    },
+    {
+      "name": "R17.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "R17 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "R18.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "VBUS",
+        "expected": "VBUS"
+      }
+    },
+    {
+      "name": "R18.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "CHG_LED",
+        "expected": "CHG_LED"
+      }
+    },
+    {
+      "name": "R18 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "D2.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "CHG_N",
+        "expected": "CHG_N"
+      }
+    },
+    {
+      "name": "D2.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "CHG_LED",
+        "expected": "CHG_LED"
+      }
+    },
+    {
+      "name": "D2 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Q1.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GATE",
+        "expected": "GATE"
+      }
+    },
+    {
+      "name": "Q1.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "SYS_RAW",
+        "expected": "SYS_RAW"
+      }
+    },
+    {
+      "name": "Q1.3 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "SYS_SW",
+        "expected": "SYS_SW"
+      }
+    },
+    {
+      "name": "Q1 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Q2.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "Q2_BASE",
+        "expected": "Q2_BASE"
+      }
+    },
+    {
+      "name": "Q2.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "Q2.3 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "Q2_COL",
+        "expected": "Q2_COL"
+      }
+    },
+    {
+      "name": "Q2 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Q3.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "Q3_BASE",
+        "expected": "Q3_BASE"
+      }
+    },
+    {
+      "name": "Q3.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "Q3.3 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "SENSE",
+        "expected": "SENSE"
+      }
+    },
+    {
+      "name": "Q3 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "D1.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GATE",
+        "expected": "GATE"
+      }
+    },
+    {
+      "name": "D1.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "Q3_BASE",
+        "expected": "Q3_BASE"
+      }
+    },
+    {
+      "name": "D1 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "R1.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "SYS_RAW",
+        "expected": "SYS_RAW"
+      }
+    },
+    {
+      "name": "R1.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GATE",
+        "expected": "GATE"
+      }
+    },
+    {
+      "name": "R1 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "R2.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "HOLD",
+        "expected": "HOLD"
+      }
+    },
+    {
+      "name": "R2.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "Q2_BASE",
+        "expected": "Q2_BASE"
+      }
+    },
+    {
+      "name": "R2 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "R3.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "Q2_BASE",
+        "expected": "Q2_BASE"
+      }
+    },
+    {
+      "name": "R3.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "R3 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "R4.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GATE",
+        "expected": "GATE"
+      }
+    },
+    {
+      "name": "R4.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "Q2_COL",
+        "expected": "Q2_COL"
+      }
+    },
+    {
+      "name": "R4 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "R5.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "3V3",
+        "expected": "3V3"
+      }
+    },
+    {
+      "name": "R5.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "Q3_BASE",
+        "expected": "Q3_BASE"
+      }
+    },
+    {
+      "name": "R5 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "U4 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U4 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U4 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U4 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U4 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U4 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U4 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U4 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U4 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U4 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U4 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U4 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U4.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "VINA",
+        "expected": "VINA"
+      }
+    },
+    {
+      "name": "U4.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U4.3 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "3V3",
+        "expected": "3V3"
+      }
+    },
+    {
+      "name": "U4.4 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "3V3",
+        "expected": "3V3"
+      }
+    },
+    {
+      "name": "U4.5 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "3V3",
+        "expected": "3V3"
+      }
+    },
+    {
+      "name": "U4.6 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "SW_L2",
+        "expected": "SW_L2"
+      }
+    },
+    {
+      "name": "U4.7 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "SW_L2",
+        "expected": "SW_L2"
+      }
+    },
+    {
+      "name": "U4.8 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "SW_L1",
+        "expected": "SW_L1"
+      }
+    },
+    {
+      "name": "U4.9 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "SW_L1",
+        "expected": "SW_L1"
+      }
+    },
+    {
+      "name": "U4.10 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "SYS_SW",
+        "expected": "SYS_SW"
+      }
+    },
+    {
+      "name": "U4.11 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "SYS_SW",
+        "expected": "SYS_SW"
+      }
+    },
+    {
+      "name": "U4.12 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "VINA",
+        "expected": "VINA"
+      }
+    },
+    {
+      "name": "U4.13 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "VINA",
+        "expected": "VINA"
+      }
+    },
+    {
+      "name": "U4.14 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U4-PG-Pad14)",
+        "expected": "unconnected-(U4-PG-Pad14)"
+      }
+    },
+    {
+      "name": "U4.15 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U4.15 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U4.15 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U4.15 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U4.15 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U4.15 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U4.15 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U4.15 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U4.15 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U4.15 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U4.15 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U4.15 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U4.15 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U4.15 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U4.15 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U4.15 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U4.15 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U4.15 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U4.15 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U4.15 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U4.15 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U4.15 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U4.15 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U4.15 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U4 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "L1.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "SW_L2",
+        "expected": "SW_L2"
+      }
+    },
+    {
+      "name": "L1.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "SW_L1",
+        "expected": "SW_L1"
+      }
+    },
+    {
+      "name": "L1 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "C19.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "VINA",
+        "expected": "VINA"
+      }
+    },
+    {
+      "name": "C19.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "C19 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "C20.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "SYS_SW",
+        "expected": "SYS_SW"
+      }
+    },
+    {
+      "name": "C20.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "C20 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "C21.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "SYS_SW",
+        "expected": "SYS_SW"
+      }
+    },
+    {
+      "name": "C21.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "C21 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "C22.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "3V3",
+        "expected": "3V3"
+      }
+    },
+    {
+      "name": "C22.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "C22 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "C23.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "3V3",
+        "expected": "3V3"
+      }
+    },
+    {
+      "name": "C23.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "C23 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "C24.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "3V3",
+        "expected": "3V3"
+      }
+    },
+    {
+      "name": "C24.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "C24 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "U6 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U6 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U6 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U6 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U6 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U6 unnumbered stencil pad",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U6.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(U6-NC-Pad1)",
+        "expected": "unconnected-(U6-NC-Pad1)"
+      }
+    },
+    {
+      "name": "U6.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "FET_COUT",
+        "expected": "FET_COUT"
+      }
+    },
+    {
+      "name": "U6.3 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "FET_DOUT",
+        "expected": "FET_DOUT"
+      }
+    },
+    {
+      "name": "U6.4 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "CELL_N",
+        "expected": "CELL_N"
+      }
+    },
+    {
+      "name": "U6.5 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "PROT_VDD",
+        "expected": "PROT_VDD"
+      }
+    },
+    {
+      "name": "U6.6 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "PROT_VM",
+        "expected": "PROT_VM"
+      }
+    },
+    {
+      "name": "U6 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Q4.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "CELL_N",
+        "expected": "CELL_N"
+      }
+    },
+    {
+      "name": "Q4.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "CELL_N",
+        "expected": "CELL_N"
+      }
+    },
+    {
+      "name": "Q4.3 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "CELL_N",
+        "expected": "CELL_N"
+      }
+    },
+    {
+      "name": "Q4.4 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "FET_DOUT",
+        "expected": "FET_DOUT"
+      }
+    },
+    {
+      "name": "Q4.5 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "FET_MID",
+        "expected": "FET_MID"
+      }
+    },
+    {
+      "name": "Q4 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Q5.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "SENSE_IN",
+        "expected": "SENSE_IN"
+      }
+    },
+    {
+      "name": "Q5.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "SENSE_IN",
+        "expected": "SENSE_IN"
+      }
+    },
+    {
+      "name": "Q5.3 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "SENSE_IN",
+        "expected": "SENSE_IN"
+      }
+    },
+    {
+      "name": "Q5.4 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "FET_COUT",
+        "expected": "FET_COUT"
+      }
+    },
+    {
+      "name": "Q5.5 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "FET_MID",
+        "expected": "FET_MID"
+      }
+    },
+    {
+      "name": "Q5 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "R19.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "BAT_POS",
+        "expected": "BAT_POS"
+      }
+    },
+    {
+      "name": "R19.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "PROT_VDD",
+        "expected": "PROT_VDD"
+      }
+    },
+    {
+      "name": "R19 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "R20.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "R20.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "PROT_VM",
+        "expected": "PROT_VM"
+      }
+    },
+    {
+      "name": "R20 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "C25.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "PROT_VDD",
+        "expected": "PROT_VDD"
+      }
+    },
+    {
+      "name": "C25.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "CELL_N",
+        "expected": "CELL_N"
+      }
+    },
+    {
+      "name": "C25 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "R25.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "SENSE_IN",
+        "expected": "SENSE_IN"
+      }
+    },
+    {
+      "name": "R25.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "SENSE_MID",
+        "expected": "SENSE_MID"
+      }
+    },
+    {
+      "name": "R25 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "R26.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "SENSE_MID",
+        "expected": "SENSE_MID"
+      }
+    },
+    {
+      "name": "R26.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "R26 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "R27.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "FET_DOUT",
+        "expected": "FET_DOUT"
+      }
+    },
+    {
+      "name": "R27.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "CELL_N",
+        "expected": "CELL_N"
+      }
+    },
+    {
+      "name": "R27 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "R28.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "FET_COUT",
+        "expected": "FET_COUT"
+      }
+    },
+    {
+      "name": "R28.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "SENSE_IN",
+        "expected": "SENSE_IN"
+      }
+    },
+    {
+      "name": "R28 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "J2 unconnected mechanical hole",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "J2 unconnected mechanical hole",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "J2.A1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "J2.A4 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "VBUS",
+        "expected": "VBUS"
+      }
+    },
+    {
+      "name": "J2.A5 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "CC1",
+        "expected": "CC1"
+      }
+    },
+    {
+      "name": "J2.A6 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "USB_DP",
+        "expected": "USB_DP"
+      }
+    },
+    {
+      "name": "J2.A7 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "USB_DM",
+        "expected": "USB_DM"
+      }
+    },
+    {
+      "name": "J2.A8 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(J2-SBU1-PadA8)",
+        "expected": "unconnected-(J2-SBU1-PadA8)"
+      }
+    },
+    {
+      "name": "J2.A9 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "VBUS",
+        "expected": "VBUS"
+      }
+    },
+    {
+      "name": "J2.A12 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "J2.B1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "J2.B4 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "VBUS",
+        "expected": "VBUS"
+      }
+    },
+    {
+      "name": "J2.B5 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "CC2",
+        "expected": "CC2"
+      }
+    },
+    {
+      "name": "J2.B6 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "USB_DP",
+        "expected": "USB_DP"
+      }
+    },
+    {
+      "name": "J2.B7 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "USB_DM",
+        "expected": "USB_DM"
+      }
+    },
+    {
+      "name": "J2.B8 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "unconnected-(J2-SBU2-PadB8)",
+        "expected": "unconnected-(J2-SBU2-PadB8)"
+      }
+    },
+    {
+      "name": "J2.B9 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "VBUS",
+        "expected": "VBUS"
+      }
+    },
+    {
+      "name": "J2.B12 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "J2.SH PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "J2.SH PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "J2.SH PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "J2.SH PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "J2 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "U5.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "USB_DM",
+        "expected": "USB_DM"
+      }
+    },
+    {
+      "name": "U5.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "U5.3 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "USB_DP",
+        "expected": "USB_DP"
+      }
+    },
+    {
+      "name": "U5.4 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "USB_DP",
+        "expected": "USB_DP"
+      }
+    },
+    {
+      "name": "U5.5 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "VBUS",
+        "expected": "VBUS"
+      }
+    },
+    {
+      "name": "U5.6 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "USB_DM",
+        "expected": "USB_DM"
+      }
+    },
+    {
+      "name": "U5 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "R21.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "USB_DM_MCU",
+        "expected": "USB_DM_MCU"
+      }
+    },
+    {
+      "name": "R21.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "USB_DM",
+        "expected": "USB_DM"
+      }
+    },
+    {
+      "name": "R21 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "R22.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "USB_DP_MCU",
+        "expected": "USB_DP_MCU"
+      }
+    },
+    {
+      "name": "R22.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "USB_DP",
+        "expected": "USB_DP"
+      }
+    },
+    {
+      "name": "R22 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "R23.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "CC1",
+        "expected": "CC1"
+      }
+    },
+    {
+      "name": "R23.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "R23 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "R24.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "CC2",
+        "expected": "CC2"
+      }
+    },
+    {
+      "name": "R24.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "R24 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "C26.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "VBUS",
+        "expected": "VBUS"
+      }
+    },
+    {
+      "name": "C26.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "C26 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "J1.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "BAT_POS",
+        "expected": "BAT_POS"
+      }
+    },
+    {
+      "name": "J1.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "CELL_N",
+        "expected": "CELL_N"
+      }
+    },
+    {
+      "name": "J1 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "J3.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "LCD_RST",
+        "expected": "LCD_RST"
+      }
+    },
+    {
+      "name": "J3.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "LCD_CS",
+        "expected": "LCD_CS"
+      }
+    },
+    {
+      "name": "J3.3 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "LCD_DC",
+        "expected": "LCD_DC"
+      }
+    },
+    {
+      "name": "J3.4 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "LCD_MOSI",
+        "expected": "LCD_MOSI"
+      }
+    },
+    {
+      "name": "J3.5 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "LCD_SCK",
+        "expected": "LCD_SCK"
+      }
+    },
+    {
+      "name": "J3.6 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "J3.7 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "SYS_SW",
+        "expected": "SYS_SW"
+      }
+    },
+    {
+      "name": "J3 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "J4.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "BAT_TS",
+        "expected": "BAT_TS"
+      }
+    },
+    {
+      "name": "J4.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "J4 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "J5.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GATE",
+        "expected": "GATE"
+      }
+    },
+    {
+      "name": "J5.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "J5 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "J6.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GAME1",
+        "expected": "GAME1"
+      }
+    },
+    {
+      "name": "J6.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "J6 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "J7.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GAME2",
+        "expected": "GAME2"
+      }
+    },
+    {
+      "name": "J7.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "J7 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "J8.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "UART_TX",
+        "expected": "UART_TX"
+      }
+    },
+    {
+      "name": "J8.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "UART_RX",
+        "expected": "UART_RX"
+      }
+    },
+    {
+      "name": "J8.3 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "J8 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "S1.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "EN",
+        "expected": "EN"
+      }
+    },
+    {
+      "name": "S1.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "EN",
+        "expected": "EN"
+      }
+    },
+    {
+      "name": "S1.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "S1.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "S1 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "S2.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "BOOT",
+        "expected": "BOOT"
+      }
+    },
+    {
+      "name": "S2.1 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "BOOT",
+        "expected": "BOOT"
+      }
+    },
+    {
+      "name": "S2.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "S2.2 PCB net",
+      "passed": true,
+      "detail": {
+        "actual": "GND",
+        "expected": "GND"
+      }
+    },
+    {
+      "name": "S2 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "H1 unconnected mechanical hole",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "H1 M2 2.2 mm drill",
+      "passed": true,
+      "detail": [
+        2.2,
+        2.2
+      ]
+    },
+    {
+      "name": "H1 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "H2 unconnected mechanical hole",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "H2 M2 2.2 mm drill",
+      "passed": true,
+      "detail": [
+        2.2,
+        2.2
+      ]
+    },
+    {
+      "name": "H2 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "H3 unconnected mechanical hole",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "H3 M2 2.2 mm drill",
+      "passed": true,
+      "detail": [
+        2.2,
+        2.2
+      ]
+    },
+    {
+      "name": "H3 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "H4 unconnected mechanical hole",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "H4 M2 2.2 mm drill",
+      "passed": true,
+      "detail": [
+        2.2,
+        2.2
+      ]
+    },
+    {
+      "name": "H4 physical pin number set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(J2-SBU1-PadA8)",
+      "passed": true,
+      "detail": [
+        "J2.A8"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(J2-SBU2-PadB8)",
+      "passed": true,
+      "detail": [
+        "J2.B8"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U1-GPIO4-Pad9)",
+      "passed": true,
+      "detail": [
+        "U1.9"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U1-GPIO17-Pad23)",
+      "passed": true,
+      "detail": [
+        "U1.23"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U1-GPIO18-Pad24)",
+      "passed": true,
+      "detail": [
+        "U1.24"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U1-GPIO21-Pad27)",
+      "passed": true,
+      "detail": [
+        "U1.27"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U1-GPIO33-Pad38)",
+      "passed": true,
+      "detail": [
+        "U1.38"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U1-GPIO34-Pad39)",
+      "passed": true,
+      "detail": [
+        "U1.39"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U1-GPIO35-Pad40)",
+      "passed": true,
+      "detail": [
+        "U1.40"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U1-GPIO36-Pad41)",
+      "passed": true,
+      "detail": [
+        "U1.41"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U1-GPIO37-Pad42)",
+      "passed": true,
+      "detail": [
+        "U1.42"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U1-GPIO38-Pad43)",
+      "passed": true,
+      "detail": [
+        "U1.43"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U1-LNA_IN-Pad1)",
+      "passed": true,
+      "detail": [
+        "U1.1"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U1-MTCK-Pad44)",
+      "passed": true,
+      "detail": [
+        "U1.44"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U1-MTDI-Pad47)",
+      "passed": true,
+      "detail": [
+        "U1.47"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U1-MTDO-Pad45)",
+      "passed": true,
+      "detail": [
+        "U1.45"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U1-MTMS-Pad48)",
+      "passed": true,
+      "detail": [
+        "U1.48"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U1-SPICLK-Pad33)",
+      "passed": true,
+      "detail": [
+        "U1.33"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U1-SPICLK_N-Pad36)",
+      "passed": true,
+      "detail": [
+        "U1.36"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U1-SPICLK_P-Pad37)",
+      "passed": true,
+      "detail": [
+        "U1.37"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U1-SPICS0-Pad32)",
+      "passed": true,
+      "detail": [
+        "U1.32"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U1-SPICS1-Pad28)",
+      "passed": true,
+      "detail": [
+        "U1.28"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U1-SPID-Pad35)",
+      "passed": true,
+      "detail": [
+        "U1.35"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U1-SPIHD-Pad30)",
+      "passed": true,
+      "detail": [
+        "U1.30"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U1-SPIQ-Pad34)",
+      "passed": true,
+      "detail": [
+        "U1.34"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U1-SPIWP-Pad31)",
+      "passed": true,
+      "detail": [
+        "U1.31"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U1-XTAL_32K_N-Pad22)",
+      "passed": true,
+      "detail": [
+        "U1.22"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U2-INT1_{slash}_INT-Pad4)",
+      "passed": true,
+      "detail": [
+        "U2.4"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U2-INT2-Pad9)",
+      "passed": true,
+      "detail": [
+        "U2.9"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U2-RESV-Pad2)",
+      "passed": true,
+      "detail": [
+        "U2.2"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U2-RESV-Pad3)",
+      "passed": true,
+      "detail": [
+        "U2.3"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U2-RESV-Pad10)",
+      "passed": true,
+      "detail": [
+        "U2.10"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U2-RESV-Pad11)",
+      "passed": true,
+      "detail": [
+        "U2.11"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U3-ITERM-Pad15)",
+      "passed": true,
+      "detail": [
+        "U3.15"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U3-PGOOD_N-Pad7)",
+      "passed": true,
+      "detail": [
+        "U3.7"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U4-PG-Pad14)",
+      "passed": true,
+      "detail": [
+        "U4.14"
+      ]
+    },
+    {
+      "name": "PCB NC net has exactly its declared logical pin: unconnected-(U6-NC-Pad1)",
+      "passed": true,
+      "detail": [
+        "U6.1"
+      ]
+    },
+    {
+      "name": "NC singleton nets have no tracks, vias or zones",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Routed copper uses only declared active nets",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Exact active net set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Exactly two copper layers",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "65 x 50 mm outline",
+      "passed": true,
+      "detail": [
+        65.0,
+        50.0
+      ]
+    },
+    {
+      "name": "1.6 mm thickness",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CELL_N has no bypass around protection",
+      "passed": true,
+      "detail": [
+        "C25.2",
+        "J1.2",
+        "Q4.1",
+        "Q4.2",
+        "Q4.3",
+        "R27.2",
+        "U6.4"
+      ]
+    },
+    {
+      "name": "VINA has only internal-feed loads",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "VDD_SPI remains separate from main 3V3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "LNA_IN is its exact isolated schematic NC net",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "nets": {
+    "3V3": [
+      "C1.1",
+      "C13.1",
+      "C14.1",
+      "C15.1",
+      "C2.1",
+      "C22.1",
+      "C23.1",
+      "C24.1",
+      "C4.1",
+      "C5.1",
+      "C6.1",
+      "C7.1",
+      "L2.1",
+      "R11.1",
+      "R12.1",
+      "R5.1",
+      "R6.1",
+      "R7.1",
+      "U1.20",
+      "U1.46",
+      "U1.55",
+      "U1.56",
+      "U2.12",
+      "U2.5",
+      "U2.8",
+      "U4.3",
+      "U4.4",
+      "U4.5"
+    ],
+    "BAT_POS": [
+      "C17.1",
+      "J1.1",
+      "R19.1",
+      "U3.2",
+      "U3.3"
+    ],
+    "BAT_TS": [
+      "J4.1",
+      "U3.1"
+    ],
+    "BOOT": [
+      "R7.2",
+      "S2.1",
+      "U1.5"
+    ],
+    "CC1": [
+      "J2.A5",
+      "R23.1"
+    ],
+    "CC2": [
+      "J2.B5",
+      "R24.1"
+    ],
+    "CELL_N": [
+      "C25.2",
+      "J1.2",
+      "Q4.1",
+      "Q4.2",
+      "Q4.3",
+      "R27.2",
+      "U6.4"
+    ],
+    "CHG_LED": [
+      "D2.2",
+      "R18.2"
+    ],
+    "CHG_N": [
+      "D2.1",
+      "U3.9"
+    ],
+    "EN": [
+      "C10.1",
+      "R6.2",
+      "S1.1",
+      "U1.4"
+    ],
+    "FET_COUT": [
+      "Q5.4",
+      "R28.1",
+      "U6.2"
+    ],
+    "FET_DOUT": [
+      "Q4.4",
+      "R27.1",
+      "U6.3"
+    ],
+    "FET_MID": [
+      "Q4.5",
+      "Q5.5"
+    ],
+    "GAME1": [
+      "J6.1",
+      "U1.15"
+    ],
+    "GAME2": [
+      "J7.1",
+      "U1.16"
+    ],
+    "GATE": [
+      "D1.1",
+      "J5.1",
+      "Q1.1",
+      "R1.2",
+      "R4.1"
+    ],
+    "GND": [
+      "C1.2",
+      "C10.2",
+      "C11.2",
+      "C12.2",
+      "C13.2",
+      "C14.2",
+      "C15.2",
+      "C16.2",
+      "C17.2",
+      "C18.2",
+      "C19.2",
+      "C2.2",
+      "C20.2",
+      "C21.2",
+      "C22.2",
+      "C23.2",
+      "C24.2",
+      "C26.2",
+      "C3.2",
+      "C4.2",
+      "C5.2",
+      "C6.2",
+      "C7.2",
+      "C8.2",
+      "C9.2",
+      "J2.A1",
+      "J2.A12",
+      "J2.B1",
+      "J2.B12",
+      "J2.SH",
+      "J3.6",
+      "J4.2",
+      "J5.2",
+      "J6.2",
+      "J7.2",
+      "J8.3",
+      "Q2.2",
+      "Q3.2",
+      "R10.2",
+      "R13.2",
+      "R14.2",
+      "R15.2",
+      "R16.2",
+      "R17.2",
+      "R20.1",
+      "R23.2",
+      "R24.2",
+      "R26.2",
+      "R3.2",
+      "R8.2",
+      "R9.2",
+      "S1.2",
+      "S2.2",
+      "U1.57",
+      "U2.1",
+      "U2.6",
+      "U2.7",
+      "U3.17",
+      "U3.4",
+      "U3.8",
+      "U4.15",
+      "U4.2",
+      "U5.2",
+      "Y1.2",
+      "Y1.4"
+    ],
+    "HOLD": [
+      "R2.1",
+      "U1.11"
+    ],
+    "ILIM": [
+      "R14.1",
+      "U3.12"
+    ],
+    "IMU_SCL": [
+      "R11.2",
+      "U1.18",
+      "U2.13"
+    ],
+    "IMU_SDA": [
+      "R12.2",
+      "U1.17",
+      "U2.14"
+    ],
+    "ISET": [
+      "R13.1",
+      "U3.16"
+    ],
+    "LCD_CS": [
+      "J3.2",
+      "U1.6"
+    ],
+    "LCD_DC": [
+      "J3.3",
+      "U1.7"
+    ],
+    "LCD_MOSI": [
+      "J3.4",
+      "U1.14"
+    ],
+    "LCD_RST": [
+      "J3.1",
+      "U1.13"
+    ],
+    "LCD_SCK": [
+      "J3.5",
+      "U1.12"
+    ],
+    "PROT_VDD": [
+      "C25.1",
+      "R19.2",
+      "U6.5"
+    ],
+    "PROT_VM": [
+      "R20.2",
+      "U6.6"
+    ],
+    "Q2_BASE": [
+      "Q2.1",
+      "R2.2",
+      "R3.1"
+    ],
+    "Q2_COL": [
+      "Q2.3",
+      "R4.2"
+    ],
+    "Q3_BASE": [
+      "D1.2",
+      "Q3.1",
+      "R5.2"
+    ],
+    "RF_3V3": [
+      "C3.1",
+      "L2.2",
+      "U1.2",
+      "U1.3"
+    ],
+    "SENSE": [
+      "Q3.3",
+      "U1.10"
+    ],
+    "SENSE_IN": [
+      "Q5.1",
+      "Q5.2",
+      "Q5.3",
+      "R25.1",
+      "R28.2"
+    ],
+    "SENSE_MID": [
+      "R25.2",
+      "R26.1"
+    ],
+    "STRAP3": [
+      "R8.1",
+      "U1.8"
+    ],
+    "STRAP45": [
+      "R9.1",
+      "U1.51"
+    ],
+    "STRAP46": [
+      "R10.1",
+      "U1.52"
+    ],
+    "SW_L1": [
+      "L1.2",
+      "U4.8",
+      "U4.9"
+    ],
+    "SW_L2": [
+      "L1.1",
+      "U4.6",
+      "U4.7"
+    ],
+    "SYS_RAW": [
+      "C18.1",
+      "Q1.2",
+      "R1.1",
+      "U3.10",
+      "U3.11"
+    ],
+    "SYS_SW": [
+      "C20.1",
+      "C21.1",
+      "J3.7",
+      "Q1.3",
+      "U4.10",
+      "U4.11"
+    ],
+    "TMR": [
+      "R15.1",
+      "U3.14"
+    ],
+    "UART_RX": [
+      "J8.2",
+      "U1.50"
+    ],
+    "UART_TX": [
+      "J8.1",
+      "U1.49"
+    ],
+    "USB_DM": [
+      "J2.A7",
+      "J2.B7",
+      "R21.2",
+      "U5.1",
+      "U5.6"
+    ],
+    "USB_DM_MCU": [
+      "R21.1",
+      "U1.25"
+    ],
+    "USB_DP": [
+      "J2.A6",
+      "J2.B6",
+      "R22.2",
+      "U5.3",
+      "U5.4"
+    ],
+    "USB_DP_MCU": [
+      "R22.1",
+      "U1.26"
+    ],
+    "USB_EN1": [
+      "R16.1",
+      "U1.19",
+      "U3.6"
+    ],
+    "USB_EN2": [
+      "R17.1",
+      "U1.21",
+      "U3.5"
+    ],
+    "VBUS": [
+      "C16.1",
+      "C26.1",
+      "J2.A4",
+      "J2.A9",
+      "J2.B4",
+      "J2.B9",
+      "R18.1",
+      "U3.13",
+      "U5.5"
+    ],
+    "VDD_SPI": [
+      "C8.1",
+      "C9.1",
+      "U1.29"
+    ],
+    "VINA": [
+      "C19.1",
+      "U4.1",
+      "U4.12",
+      "U4.13"
+    ],
+    "XTAL_LOAD": [
+      "C11.1",
+      "L3.2",
+      "Y1.1"
+    ],
+    "XTAL_N": [
+      "C12.1",
+      "U1.53",
+      "Y1.3"
+    ],
+    "XTAL_P": [
+      "L3.1",
+      "U1.54"
+    ]
+  },
+  "limits": [
+    "This verifies declared copper connectivity, not routing, analog behavior, assembly, DRC, EMC or USB compliance.",
+    "Clock, battery protection, thermal behavior and startup require physical prototype validation."
+  ],
+  "primary_sources": [
+    "https://documentation.espressif.com/esp32-s3_datasheet_en.pdf",
+    "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/schematic-checklist.html",
+    "https://product.tdk.com/system/files/dam/doc/product/sensor/mortion-inertial/imu/data_sheet/ds-000451-icm-42670-p.pdf",
+    "https://www.ti.com/lit/ds/symlink/bq24074.pdf",
+    "https://www.ti.com/lit/ds/symlink/tps63021.pdf",
+    "https://www.ti.com/lit/ds/symlink/bq2970.pdf"
+  ]
+}

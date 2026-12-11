@@ -1,0 +1,555 @@
+{
+  "status": "PASS",
+  "scope": "Candidate matches the explicit authorized remote-button/no-LED/USB4085 revision contract; unchanged parts match Rev B. Not routed connectivity or manufacturing qualification.",
+  "candidate": "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\tmp\\revc36_remote_usb\\candidate.kicad_pcb",
+  "candidate_sha256": "a2263160fe32ad6d5cf13942d1528e2c5641e05b89e793b4920062bcac56ae09",
+  "reference_board_sha256": "0b51455e61cf20b844c95769e68569cb6ed84d064eb294f1e7841f56c2ebbba6",
+  "usb_part_contract_sha256": "a30ef62581c11e21d309771aaa6f14f7c8db3c10d0754f4328970bd570a623ad",
+  "staged_board_sha256": "c697f27501a79390b0c4373d6a9db45127eda500a04fa2bbb0dc07cc3bebe2bc",
+  "physical_geometry_unchanged": true,
+  "geometry_baseline": "Native serialization of private input copy before metadata/model changes",
+  "physical_geometry_sha256": "c3cb1eb15cafd4e8a5b2c9a4f89f18f7eac2e3c60a49cb63c1b403128ac55c02",
+  "model_metadata_excluded_from_geometry_hash": true,
+  "approximate_package_models": [
+    {
+      "reference": "U3",
+      "model": "${KIPRJMOD}/3d_models/BQ24074_RGT16_APPROX.wrl"
+    },
+    {
+      "reference": "U4",
+      "model": "${KIPRJMOD}/3d_models/TPS63021_DSJ14_APPROX.wrl"
+    },
+    {
+      "reference": "U6",
+      "model": "${KIPRJMOD}/3d_models/BQ29700_DSE6_APPROX.wrl"
+    },
+    {
+      "reference": "L1",
+      "model": "${KIPRJMOD}/3d_models/XFL4020_APPROX.wrl"
+    },
+    {
+      "reference": "Q4",
+      "model": "${KIPRJMOD}/3d_models/SiSA40DN_PowerPAK1212_APPROX.wrl"
+    },
+    {
+      "reference": "Q5",
+      "model": "${KIPRJMOD}/3d_models/SiSA40DN_PowerPAK1212_APPROX.wrl"
+    },
+    {
+      "reference": "R25",
+      "model": "${KIPRJMOD}/3d_models/WSL2512_33mR_APPROX.wrl"
+    },
+    {
+      "reference": "R26",
+      "model": "${KIPRJMOD}/3d_models/WSL2512_33mR_APPROX.wrl"
+    }
+  ],
+  "component_count": 80,
+  "smt_count": 69,
+  "tht_component_count": 1,
+  "wire_terminal_count": 20,
+  "service_pad_count": 3,
+  "intentional_changes_from_rev_b": {
+    "removed_references": [
+      "D2",
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "R18",
+      "S1",
+      "S2"
+    ],
+    "added_references": [
+      "TP1",
+      "TP2",
+      "TP3"
+    ],
+    "pin_changes": {
+      "U3.9": "CHG_N output now explicit NC"
+    },
+    "removed_active_nets": [
+      "CHG_LED",
+      "CHG_N"
+    ],
+    "USB": "J2 changed from USB4105 SMT to USB4085-GF-A through-hole with unchanged logical pins; body intentionally overhangs",
+    "remote_buttons": {
+      "J5": [
+        "RED GATE",
+        "BLACK GND"
+      ],
+      "J6": [
+        "RED GAME1",
+        "BLACK GND"
+      ],
+      "J7": [
+        "RED GAME2",
+        "BLACK GND"
+      ]
+    }
+  },
+  "active_net_count": 56,
+  "nc_singleton_net_count": 38,
+  "circle": {
+    "center_absolute_mm": [
+      100.0,
+      100.0
+    ],
+    "radius_mm": 18.0,
+    "diameter_mm": 36.0,
+    "origin_absolute_mm": [
+      82.0,
+      82.0
+    ],
+    "origin_description": "Upper-left corner of circular outline bounding square; X right, Y down"
+  },
+  "placement_sides": {
+    "Top": 50,
+    "Bottom": 30
+  },
+  "track_and_via_count": 0,
+  "zone_count": 0,
+  "usb_fit": {
+    "native_fab_bounds_absolute_mm": [
+      95.475,
+      111.14,
+      104.525,
+      120.41
+    ],
+    "bounding_corner_radial_clearance_mm": -2.9055907594117016,
+    "body_bounds_inside_outline": false,
+    "scope": "Connector body overhang is intentional. Copper/drill edge containment and physical cable mating require separate checks.",
+    "body_overhang_authorized": true,
+    "minimum_native_copper_edge_clearance_mm": 0.482726,
+    "minimum_native_drill_edge_clearance_mm": 0.63204,
+    "native_polygon_error_mm": 0.001,
+    "footprint_origin_local_mm": [
+      15.025000000000006,
+      29.75
+    ],
+    "marked_pcb_edge_offset_y_mm": 6.1,
+    "marked_pcb_edge_local_y_mm": 35.85,
+    "nominal_body_front_local_y_mm": 38.36,
+    "nominal_axial_body_overhang_mm": 2.36,
+    "circle_front_local_y_mm": 36.0,
+    "board_lip_beyond_marked_edge_at_center_mm": 0.15,
+    "board_lip_beyond_marked_edge_at_body_corners_mm": -0.428049,
+    "mating_clearance_status": "UNVERIFIED physically: USB body overhang is intentional; mating plug and enclosure tolerances still require physical fit validation."
+  },
+  "local_supply_and_usb_measurements": [
+    {
+      "from": "C13.1",
+      "to": "U2.5",
+      "straight_pad_center_distance_mm": 1.187668,
+      "same_component_face": true
+    },
+    {
+      "from": "C14.1",
+      "to": "U2.8",
+      "straight_pad_center_distance_mm": 1.337836,
+      "same_component_face": true
+    },
+    {
+      "from": "C15.1",
+      "to": "U2.8",
+      "straight_pad_center_distance_mm": 1.745575,
+      "same_component_face": true
+    },
+    {
+      "from": "C26.1",
+      "to": "U5.5",
+      "straight_pad_center_distance_mm": 1.6,
+      "same_component_face": true
+    },
+    {
+      "from": "C25.1",
+      "to": "U6.5",
+      "straight_pad_center_distance_mm": 2.056429,
+      "same_component_face": true
+    },
+    {
+      "from": "C25.2",
+      "to": "U6.4",
+      "straight_pad_center_distance_mm": 1.255747,
+      "same_component_face": true
+    },
+    {
+      "from": "R19.2",
+      "to": "U6.5",
+      "straight_pad_center_distance_mm": 1.813319,
+      "same_component_face": true
+    },
+    {
+      "from": "C6.1",
+      "to": "U1.20",
+      "straight_pad_center_distance_mm": 1.527383,
+      "same_component_face": true
+    },
+    {
+      "from": "C7.1",
+      "to": "U1.46",
+      "straight_pad_center_distance_mm": 1.762072,
+      "same_component_face": true
+    },
+    {
+      "from": "C5.1",
+      "to": "U1.55",
+      "straight_pad_center_distance_mm": 1.718982,
+      "same_component_face": true
+    },
+    {
+      "from": "C4.1",
+      "to": "U1.56",
+      "straight_pad_center_distance_mm": 2.232157,
+      "same_component_face": true
+    },
+    {
+      "from": "C8.1",
+      "to": "U1.29",
+      "straight_pad_center_distance_mm": 1.27,
+      "same_component_face": true
+    },
+    {
+      "from": "R21.1",
+      "to": "U1.25",
+      "straight_pad_center_distance_mm": 1.475669,
+      "same_component_face": true
+    },
+    {
+      "from": "R22.1",
+      "to": "U1.26",
+      "straight_pad_center_distance_mm": 1.475669,
+      "same_component_face": true
+    }
+  ],
+  "locality_measurement_scope": "Straight native pad-center distances for placement review, not routed lengths or manufacturer numeric limits. U2 pin5 uses C13 10nF; pin8 uses C14 100nF plus C15 2.2uF.",
+  "checks": [
+    {
+      "reference": "U1",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "L2",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "C1",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "C2",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "C3",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "C4",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "C5",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "C6",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "C7",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "C8",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "C9",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "C10",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "R6",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "R7",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "R8",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "R9",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "R10",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "Y1",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "L3",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "C11",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "C12",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "U2",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "C13",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "C14",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "C15",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "R11",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "R12",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "U3",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "C16",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "C17",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "C18",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "R13",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "R14",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "R15",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "R16",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "R17",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "Q1",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "Q2",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "Q3",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "D1",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "R1",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "R2",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "R3",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "R4",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "R5",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "U4",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "L1",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "C19",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "C20",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "C21",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "C22",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "C23",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "C24",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "U6",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "Q4",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "Q5",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "R19",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "R20",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "C25",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "R25",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "R26",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "R27",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "R28",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "J2",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "U5",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "R21",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "R22",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "R23",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "R24",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "C26",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "J1",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "J3",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "J4",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "J5",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "J6",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "J7",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "J8",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "TP1",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "TP2",
+      "value_mpn_footprint_pads_and_nets_match": true
+    },
+    {
+      "reference": "TP3",
+      "value_mpn_footprint_pads_and_nets_match": true
+    }
+  ],
+  "placement_check_counts": {
+    "violations": 0,
+    "unconnected_items": 201,
+    "schematic_parity": 0
+  },
+  "schematic_sha256": "75cf0c4c0a14c470bd88d7e5c13dbae61f91007cc94772e6538c49f037f686e8",
+  "copied_reference_note": "Firmware/memory/startup reports concern the unchanged electrical profile; they do not validate circular board hardware."
+}

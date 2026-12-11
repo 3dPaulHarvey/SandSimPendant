@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "name": "Twenty-one palettes from art, design, video games, and monochromatic color",
+  "name": "Twenty-four palettes from art, design, video games, monochromatic color, and psychedelia",
   "color_space": "sRGB",
-  "description": "Eight art, animation, and design palettes, eight video games, and five user-selected monochromatic palettes. Game colors are sRGB interpretations of game visuals and original cover art. Each game background is a dark shade of the main color identified by shade_of.",
+  "description": "Eight art, animation, and design palettes, seven video games, five monochromatic palettes, and four psychedelic palettes. Game colors are sRGB interpretations of game visuals and original cover art. Each game background is a dark shade of the main color identified by shade_of.",
   "palettes": [
     {
       "id": "paracas-mantle",
@@ -234,25 +234,20 @@
       ]
     },
     {
-      "id": "grand-theft-auto",
-      "name": "Grand Theft Auto",
-      "source": {
-        "medium": "video game",
-        "creator": "DMA Design",
-        "detail": "Top-down streets of Liberty City",
-        "reference_url": "https://www.mobygames.com/game/417/grand-theft-auto/screenshots/windows/102052/"
-      },
+      "id": "acid-bloom",
+      "name": "Acid Bloom",
+      "source": {"medium": "psychedelic palette", "detail": "Original five-color psychedelic palette selected by the user."},
       "main": [
-        {"id": "asphalt", "name": "Asphalt", "hex": "#464650", "rgb": [70, 70, 80]},
-        {"id": "taxi-yellow", "name": "Taxi yellow", "hex": "#E9C333", "rgb": [233, 195, 51]},
-        {"id": "taillight-red", "name": "Taillight red", "hex": "#B53A37", "rgb": [181, 58, 55]},
-        {"id": "pavement", "name": "Pavement", "hex": "#B8B4A6", "rgb": [184, 180, 166]},
-        {"id": "park-green", "name": "Park green", "hex": "#5E773D", "rgb": [94, 119, 61]}
+        {"id": "color-1", "name": "Acid Bloom color 1", "hex": "#E9FF00", "rgb": [233, 255, 0]},
+        {"id": "color-2", "name": "Acid Bloom color 2", "hex": "#7CFF00", "rgb": [124, 255, 0]},
+        {"id": "color-3", "name": "Acid Bloom color 3", "hex": "#FF27B8", "rgb": [255, 39, 184]},
+        {"id": "color-4", "name": "Acid Bloom color 4", "hex": "#A970FF", "rgb": [169, 112, 255]},
+        {"id": "color-5", "name": "Acid Bloom color 5", "hex": "#FFF4B8", "rgb": [255, 244, 184]}
       ],
       "backgrounds": [
-        {"id": "alley-asphalt", "name": "Alley asphalt", "hex": "#141417", "rgb": [20, 20, 23], "shade_of": "asphalt"},
-        {"id": "dark-brick", "name": "Dark brick", "hex": "#321514", "rgb": [50, 21, 20], "shade_of": "taillight-red"},
-        {"id": "night-park", "name": "Night park", "hex": "#1A1F14", "rgb": [26, 31, 20], "shade_of": "park-green"}
+        {"id": "shadow-1", "name": "Acid Bloom shadow 1", "hex": "#180625", "rgb": [24, 6, 37]},
+        {"id": "shadow-2", "name": "Acid Bloom shadow 2", "hex": "#301046", "rgb": [48, 16, 70]},
+        {"id": "shadow-3", "name": "Acid Bloom shadow 3", "hex": "#102618", "rgb": [16, 38, 24]}
       ]
     },
     {
@@ -404,6 +399,57 @@
         {"id": "shadow-1", "name": "Crimson shadow 1", "hex": "#100404", "rgb": [16, 4, 4]},
         {"id": "shadow-2", "name": "Crimson shadow 2", "hex": "#250909", "rgb": [37, 9, 9]},
         {"id": "shadow-3", "name": "Crimson shadow 3", "hex": "#390E0E", "rgb": [57, 14, 14]}
+      ]
+    },
+    {
+      "id": "neon-mirage",
+      "name": "Neon Mirage",
+      "source": {"medium": "psychedelic palette", "detail": "Original five-color psychedelic palette selected by the user."},
+      "main": [
+        {"id": "color-1", "name": "Neon Mirage color 1", "hex": "#00F5FF", "rgb": [0, 245, 255]},
+        {"id": "color-2", "name": "Neon Mirage color 2", "hex": "#4F80FF", "rgb": [79, 128, 255]},
+        {"id": "color-3", "name": "Neon Mirage color 3", "hex": "#C545FF", "rgb": [197, 69, 255]},
+        {"id": "color-4", "name": "Neon Mirage color 4", "hex": "#FF3BBE", "rgb": [255, 59, 190]},
+        {"id": "color-5", "name": "Neon Mirage color 5", "hex": "#E9FCFF", "rgb": [233, 252, 255]}
+      ],
+      "backgrounds": [
+        {"id": "shadow-1", "name": "Neon Mirage shadow 1", "hex": "#041D29", "rgb": [4, 29, 41]},
+        {"id": "shadow-2", "name": "Neon Mirage shadow 2", "hex": "#120824", "rgb": [18, 8, 36]},
+        {"id": "shadow-3", "name": "Neon Mirage shadow 3", "hex": "#32102E", "rgb": [50, 16, 46]}
+      ]
+    },
+    {
+      "id": "molten-candy",
+      "name": "Molten Candy",
+      "source": {"medium": "psychedelic palette", "detail": "Original five-color psychedelic palette selected by the user."},
+      "main": [
+        {"id": "color-1", "name": "Molten Candy color 1", "hex": "#FF4B12", "rgb": [255, 75, 18]},
+        {"id": "color-2", "name": "Molten Candy color 2", "hex": "#FF9426", "rgb": [255, 148, 38]},
+        {"id": "color-3", "name": "Molten Candy color 3", "hex": "#FFD43B", "rgb": [255, 212, 59]},
+        {"id": "color-4", "name": "Molten Candy color 4", "hex": "#F8369F", "rgb": [248, 54, 159]},
+        {"id": "color-5", "name": "Molten Candy color 5", "hex": "#A765FF", "rgb": [167, 101, 255]}
+      ],
+      "backgrounds": [
+        {"id": "shadow-1", "name": "Molten Candy shadow 1", "hex": "#280A0B", "rgb": [40, 10, 11]},
+        {"id": "shadow-2", "name": "Molten Candy shadow 2", "hex": "#35132E", "rgb": [53, 19, 46]},
+        {"id": "shadow-3", "name": "Molten Candy shadow 3", "hex": "#180B33", "rgb": [24, 11, 51]}
+      ]
+    },
+    {
+      "id": "alien-lagoon",
+      "name": "Alien Lagoon",
+      "source": {"medium": "psychedelic palette", "detail": "Original five-color psychedelic palette selected by the user."},
+      "main": [
+        {"id": "color-1", "name": "Alien Lagoon color 1", "hex": "#00F58C", "rgb": [0, 245, 140]},
+        {"id": "color-2", "name": "Alien Lagoon color 2", "hex": "#5BFFD1", "rgb": [91, 255, 209]},
+        {"id": "color-3", "name": "Alien Lagoon color 3", "hex": "#00D5F0", "rgb": [0, 213, 240]},
+        {"id": "color-4", "name": "Alien Lagoon color 4", "hex": "#B09CFF", "rgb": [176, 156, 255]},
+        {"id": "color-5", "name": "Alien Lagoon color 5", "hex": "#FF704F", "rgb": [255, 112, 79]}
+      ],
+      "backgrounds": [
+        {"id": "shadow-1", "name": "Alien Lagoon shadow 1", "hex": "#052219", "rgb": [5, 34, 25]},
+        {"id": "shadow-2", "name": "Alien Lagoon shadow 2", "hex": "#0A1830", "rgb": [10, 24, 48]},
+        {"id": "shadow-3", "name": "Alien Lagoon shadow 3", "hex": "#251130", "rgb": [37, 17, 48]}
       ]
     }
   ],

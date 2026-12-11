@@ -1,0 +1,15 @@
+# IPC-D-356 long-name preservation
+
+The installed KiCad 10.0.6 exporter shortens net names to fourteen characters and does not emit the original names. Rev B has 37 distinct native `unconnected-(...)` singleton nets required by schematic parity. Their full names must remain distinct in the bare-board electrical-test netlist.
+
+`tools/export_simcircle_rev_b_ipc.py` runs with KiCad's bundled Python. It loads a disposable copy of the saved PCB, replaces only names longer than fourteen characters with deterministic five-character aliases that cannot collide with any original net, and exports that copy through the native KiCad CLI. The final PCB is never saved. Before exporting, the helper verifies that the clone's complete native serialization is unchanged except for net-name strings. It rejects names that cannot fit losslessly in the IPC `NNAME` full-name field.
+
+The helper inserts fixed-column `P  NNAME` records that map each alias to its exact case-preserved full name. It does not infer a mapping from truncated native output. The independent fabrication parser resolves the declared aliases and compares every pad/via/hole record, full net name, coordinate, drill, plating and access code with the untouched source PCB. Named unconnected nets must each retain one separate record. Missing, malformed, duplicate, truncated, colliding or unused aliases fail validation.
+
+`ipc_export_audit.json` records the original PCB/project hashes, unchanged-source and unchanged-clone checks, the complete alias map, native intermediate/output hashes, helper/auditor hashes and independent comparison results. The package gate checks this audit against the current source and final IPC file. Keep all `NNAME` parameter records when providing the netlist to the fabricator.
+
+The implementation follows the tagged primary exporter sources: [KiCad 10.0.6](https://raw.githubusercontent.com/KiCad/kicad-source-mirror/10.0.6/pcbnew/exporters/export_d356.cpp) contains the older shortening behavior; [KiCad 10.0.7](https://raw.githubusercontent.com/KiCad/kicad-source-mirror/10.0.7/pcbnew/exporters/export_d356.cpp) adds the five-character aliases and fixed-column `NNAME` records. No KiCad upgrade is required for this compatibility export.
+
+The drill auditor also preserves the native Excellon conversion order: integer internal units are multiplied by `1/IU_PER_MM`, then rounded to the exported three decimal places. Dividing or rounding earlier can select the other side of a binary floating-point tie. This matches the [KiCad 10.0.6 Excellon writer](https://raw.githubusercontent.com/KiCad/kicad-source-mirror/10.0.6/pcbnew/exporters/gendrill_excellon_writer.cpp); it does not add coordinate tolerance or modify drill output.
+
+Scratch validation against the normalized routed board passed with 37 aliases, 37 singleton NC nets and 473 physical records. The parser validation accepted that baseline and rejected all seventeen corrupted exports, including a mutation that merges two singleton nets and removes the second alias declaration. These scratch results are development evidence; final release reports must be regenerated against the final PCB.

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101719"><title>SimCircle — Orbital Tetris</title><link rel="icon" href="data:,"><link rel="stylesheet" href="tetris/style.css"></head>
+<body><main>
+  <header><a class="wordmark" href="asteroids.html">◌ SimCircle <span>/ Asteroids studies</span></a><nav aria-label="Game previews"><a href="safecracker.html">Safecracker ↗</a><a href="surprises/index.html#tetris">All surprises</a></nav></header>
+  <section class="intro"><div><p class="eyebrow">Special-case Randomize / 5% chance</p><h1>Orbital Tetris<span>.</span></h1></div><p>Falling shapes. Open space.</p></section>
+  <section class="play-area" aria-label="Playable Asteroids-themed Tetris">
+    <div class="display-panel"><div class="stage-top"><span id="status" role="status">Ready</span><span>240 × 240</span></div>
+      <div class="device" id="device"><canvas id="screen" width="720" height="720" tabindex="0" aria-label="Orbital Tetris. Left and right move, up rotates, down soft drops. Randomize rotates. Explode or Space instantly hard drops and locks the piece. Drag upward to fall faster."></canvas></div>
+      <div class="stage-bottom"><span id="cue">Tilt. Rotate. Clear.</span><button id="actual" aria-pressed="false">240px view</button></div>
+      <div class="telemetry"><div><span>SCORE</span><strong id="score">000000</strong></div><div><span>LINES</span><strong id="lines">00</strong></div><div><span>LEVEL</span><strong id="level">01</strong></div></div>
+    </div>
+    <aside class="controls"><p class="eyebrow">A little order in space</p><h2>Stack. Clear. Repeat.</h2><p class="instructions">Move the shapes. Fill a row. Make space.</p>
+      <div class="actions"><button id="play" class="primary">Play Tetris</button><button id="pause" disabled>Pause</button></div><button id="demo" class="demo" aria-pressed="false">Watch the autopilot</button>
+      <div class="game-buttons" aria-label="Touch game controls"><button id="left" aria-label="Move left">← Left</button><button id="right" aria-label="Move right">Right →</button><button id="rotate" aria-label="Randomize: rotate">↻ Randomize</button><button id="down">↓ Soft drop</button><button id="drop" aria-label="Explode: hard drop and lock">⇓ Explode</button></div>
+      <div class="tilt-block"><div class="tilt-pad" id="pad" tabindex="0" role="group" aria-label="Tilt pad. Drag left or right to move. Drag upward to speed falling."><span class="cross"></span><i id="knob"></i></div><div><strong>Tilt to line it up</strong><p>Drag the screen or pad.<br>Left / right shifts the piece.<br>Drag up to fall faster.</p><button id="center" class="text-button">Return to level</button></div></div>
+      <div class="keyboard-guide" aria-label="Keyboard controls"><span><kbd>← →</kbd> move / A D</span><span><kbd>↑</kbd> rotate / W</span><span><kbd>↓</kbd> soft drop / S</span><span><kbd>Space</kbd> hard drop</span></div>
+      <div class="utility"><button id="escape" disabled>Leave encounter <kbd>Esc</kbd></button><span><kbd>P</kbd> pause</span></div>
+      <details class="chance"><summary>A special Randomize result</summary><p><strong>5% of ordinary Randomize presses.</strong> Tetris shares one draw with the other special modes. During Tetris, Randomize rotates the current piece and keeps the game running.</p><button id="randomize">Try one Randomize · 5%</button><p id="roll-result" role="status">Play directly any time. No lucky draw needed.</p></details>
+      <p class="preview-note">Randomize rotates. Explode instantly hard drops and locks the piece. Tilt toward the display's left edge to fall faster. Browser tilt is simulated; Space also hard drops, while soft-drop controls and autopilot are preview shortcuts.</p>
+    </aside>
+  </section>
+  <footer><span>SIMCIRCLE / HIDDEN SIGNALS</span><span>Local preview · Original vector artwork · No device connection</span></footer>
+</main><script src="tetris/engine.js"></script><script src="tetris/renderer.js"></script><script src="tetris/app.js"></script></body></html>

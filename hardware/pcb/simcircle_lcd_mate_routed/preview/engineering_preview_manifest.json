@@ -1,0 +1,15 @@
+{
+  "source_sha256": {
+    "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\hardware\\pcb\\simcircle_lcd_mate_routed\\simcircle_lcd_mate.kicad_pcb": "4421d687e41116fdd43971fb7f5d8cf55c563bce94a360f695bf3af871f8d024",
+    "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\hardware\\pcb\\simcircle_lcd_mate_routed\\simcircle_lcd_mate.kicad_sch": "a452205fdd3ef8a1513e87533578dbb170cf72ab801399dd9518ce7ce9ab4868",
+    "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\hardware\\pcb\\simcircle_lcd_mate_routed\\simcircle_lcd_mate.kicad_pro": "73c8405fa9f0a5ba5356fe19fe75bd07dd527bec675f3515be038612910cac6d"
+  },
+  "geometry_sha256": "02b02bc5c0f60d5a80aeecb9bd5c31b88b9084f790adcf9c9ad239ed6df1d0ad",
+  "source_project_unchanged": true,
+  "files": {
+    "schematic_preview\\simcircle_lcd_mate.svg": "6f66e182a3c4d6a8d17bf8dc985a6ea219523addc7faa20eace0e387785e6908",
+    "schematic_preview\\simcircle_lcd_mate.png": "c03192322eec03951ad3f49531939100ec28b567b58e0a8689bfd15d80e5b27d",
+    "preview\\copper_routing.png": "42bb75a9ed9da41f8e1e8fd1a2cce9992b92e20e40e2abf50d1ff272ce695370"
+  },
+  "geometry_binding_manifest_sha256": "ca9ef3a9e18c96e2955769e3b6952081434af46c5276c223f8608ed2a2c2d833"
+}

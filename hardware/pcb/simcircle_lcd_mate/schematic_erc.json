@@ -1,0 +1,19 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-09T16:11:34",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.6",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/4235feb4-1c3f-5102-b1a3-c6a0dbbee678",
+            "violations": []
+        }
+    ],
+    "source": "simcircle_lcd_mate.kicad_sch"
+}

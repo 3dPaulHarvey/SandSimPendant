@@ -1,0 +1,57 @@
+{
+  "profile": "SIMCIRCLE_REV_B=1",
+  "build_only_command": ".\\build-revb-firmware.ps1 -Sketch Gravity_Sand",
+  "diagnostic_build_command": ".\\build-revb-firmware.ps1 -Sketch MPU_Visualizer",
+  "hardware": "ESP32-S3FH4R2, in-package 4MB flash and 2MB QSPI PSRAM; ICM-42670-P at 0x68 with AD0 grounded",
+  "arduino_settings": {
+    "board": "esp32:esp32:esp32s3",
+    "FlashSize": "4M",
+    "FlashMode": "dio",
+    "PartitionScheme": "default",
+    "PSRAM": "enabled (QSPI)",
+    "USBMode": "hwcdc",
+    "CDCOnBoot": "cdc"
+  },
+  "default_profile": "Without SIMCIRCLE_REV_B=1, BoardMotion remains the original MPU6050 driver with its exact opt-in compatibility-ID policy, register settings, filters and motion-cal NVS namespace.",
+  "board_metadata": {
+    "imu_compatibility_id": 0,
+    "charger_en1_gpio": 14,
+    "charger_en2_gpio": 15,
+    "charger_input_limit_ma": 100,
+    "charger_policy": "Both GPIOs remain inputs; external 100k pulldowns select LOW/LOW and the BQ24074 100mA USB input limit. No current increase based on HWCDC connection. Battery required for full-system startup; battery can charge with system switched off.",
+    "rgb": "No LED fitted; GPIO48 NC. kRgbLedPresent=false, kRgbLedEnabled must remain false. Shared adapter performs no GPIO48/RMT writes in this profile.",
+    "visualizer_power": "RevB-only GPIO6 HOLD before global constructors via the shared CORE startup hook. LatchController(0) ignores startup release, accepts a later press/release to request OFF, defers OFF while HWCDC host is active with a two-second grace, and has no diagnostic auto-off timer. Power servicing continues through startup color test and failed-canvas handling. Default visualizer remains unchanged.",
+    "initial_programming": "Battery required. Hold J5 POWER throughout ROM download/flashing and reset until the application asserts HOLD; USB enters before the latch. Enter ROM with S2 BOOT held during S1 RESET. Legacy upload scripts select the wired prototype, not RevB."
+  },
+  "new_driver": {
+    "files": ["shared/ICM42670Motion.h", "shared/BoardMotion.h", "shared/MotionPipeline.h"],
+    "identity": "WHO_AM_I(0x75) must equal 0x67; the MPU compatibility ID is deliberately ignored",
+    "fast_and_raw": "200Hz, +/-4g, +/-500dps, low-noise mode, fixed non-bypassable anti-alias filter, 53Hz selectable UI low-pass filter",
+    "legacy": "100Hz, same ranges, low-noise mode, 16Hz UI low-pass filter",
+    "normalization": "TEMP/ACCEL/GYRO burst 0x09..0x16 normalized to the existing pipeline's STATUS/ACCEL/TEMP/GYRO packet order; 8192LSB/g and 65.5LSB/dps",
+    "freshness": "Read-to-clear DRDY at 0x39 before and after the coherent data burst. If a conversion overlaps the read, retry the burst once using that newly confirmed ready event; this avoids phase-locked starvation. If the retry also races, discard it. Never count ambiguous/duplicate calibration data. Bounded work permits dropped samples under load; no FIFO backlog.",
+    "startup": "Soft reset completion checked. Register read-modify-write preserves reserved bits; configured masks are read back. Each sensor enable waits 50ms, exceeding the 200us register-write exclusion and 45ms minimum gyro-on period.",
+    "calibration": "Separate motion-icm NVS namespace; old MPU offsets never load into the new sensor",
+    "diagnostics": "Both sketches select the proper device name/register addresses for their profile"
+  },
+  "validation": {
+    "native_command": ".\\tests\\run-imu-native.ps1",
+    "native_suites_passed": ["mpu6050_driver_test", "icm42670_driver_test", "motion_calibration_test", "motion_health_test", "arcade_motion_input_test", "tilt_rgb_led_test", "revb_rgb_disabled_test"],
+    "icm_cases": ["strict identity and alternate I2C address", "reset/write/readback failure", "reserved-bit preservation", "startup timing", "ranges/rates/filter changes", "signed big-endian decoding", "DRDY uniqueness", "conversion overlap", "read underflow", "uniform/FF/clipped/reserved-status rejection", "stale disconnect and reconnect", "median warmup", "separate calibration persistence"],
+    "rev_b_gravity_sand_compile": "PASS: Arduino ESP32 core 3.3.12, QSPI PSRAM enabled, 1066292 application bytes, 285304 static RAM bytes; Arduino arithmetic remainder42376 bytes, actual static DRAM linker margin1672 bytes (neither is a measured runtime heap value)",
+    "default_gravity_sand_compile": "PASS: unchanged default hardware settings, 1062970 application bytes, 285216 static RAM bytes, 42464 internal RAM bytes remaining",
+    "rev_b_visualizer_compile": "PASS after RevB latch fix: 366576 application bytes, 29784 static RAM bytes",
+    "default_visualizer_compile": "PASS: 362450 application bytes, 29656 static RAM bytes",
+    "compile_warning": "Existing application uses 87% of Arduino's static RAM budget; Arduino prints Low memory available. Actual static DRAM linker margin is1672 bytes. PSRAM is enabled and malloc/new allocations above4096 bytes prefer it after initialization; existing static arrays, ordinary FreeRTOS queue allocation and default task stacks remain internal. Runtime heap/stack headroom must be measured on assembled hardware.",
+    "memory_audit": "reference/memory_compatibility_audit.json records current source/ELF/map/build hashes, capacities, link limits, allocations and separate historical telemetry.",
+    "power_tests": "PASS: existing latch suite, RevB GPIO5/6 adapter suite, first CORE startup entry and pre-global-constructor checkpoint in both RevB ELFs, absence of latch hook in default visualizer, rejection of incompatible USB mode/CDC settings. See reference/firmware_startup_audit.json."
+  },
+  "unverified_hardware": [
+    "No Rev B board exists to test I2C timing, interrupt-read behavior, sensor response, supply integrity or solder assembly.",
+    "No firmware was flashed. Calibrate and confirm physical tilt directions with the completed PCB/display mounting.",
+    "QSPI PSRAM initialization and sustained workload memory headroom require hardware verification.",
+    "USB power guard currently uses hardware CDC mode and HWCDC::isPlugged(); switching to TinyUSB requires adapting that code. USB charging-current policy is outside this driver implementation."
+  ],
+  "datasheet": "https://product.tdk.com/system/files/dam/doc/product/sensor/mortion-inertial/imu/data_sheet/ds-000451-icm-42670-p.pdf",
+  "datasheet_revision": "DS-000451 revision 1.1, pages 10-11, 23, 47, 56-60, 67-70"
+}

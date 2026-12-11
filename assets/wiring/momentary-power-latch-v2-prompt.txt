@@ -1,0 +1,74 @@
+Built-in image_gen edit, 2026-11-28.
+Final: assets/wiring/momentary-power-latch-v2.png
+Reference: assets/wiring/momentary-power-latch.png
+
+User confirmed: 1S LiPo connected to rear battery pads of ESP32-S3 Mini, with onboard charger. User described charger as '100mAh'; interpreted as approximately 100 mA charging current, not a battery-capacity measurement.
+
+Electrical design status: proposed, not physically tested or installed. Requires firmware update. S1 must provide two independent normally-open contacts (DPST-NO, or momentary DPDT using NO contacts); ordinary four-leg single-pole tactile switches do not suffice.
+
+USB charging requires Q1 fully on: assert GPIO5 HIGH at startup and keep it HIGH on USB. Manual/automatic battery cutoff deferred on USB. Confirm actual board's factory USB_IN divider before relying on GPIO3. Do not drive GPIO3 or enable its pull resistors; read-only ADC after boot. Use calibrated measurements/hysteresis, not simply a digital reading or USB Serial connection status.
+
+Manufacturer reference schematic (not electrical verification of the user's Aideepen board):
+https://www.nologo.tech/assets/img/esp32/esp32s3supermini/1.png
+PR1/PR2 = 100k/100k VBUS/2 => USB_IN => GPIO3. Battery feeds VBUS through BAT60B. Board5V pin is not USB-only. TP4054 charger BAT node goes to B+; default PR3=10k current-setting resistor. Q1 ON channel permits charging in reverse direction; its off-state body diode is not a correct charging bypass.
+
+GPIO6 internal pull-up reference:
+https://docs.espressif.com/projects/arduino-esp32/en/latest/api/gpio.html
+
+PROMPT
+
+Edit the supplied SimCircle power-latch wiring diagram into a NEW SIMPLIFIED REVISION. Preserve the correct ESP32-S3 Super Mini FRONT board picture and correct external pin positions. This new circuit uses the user's rear B+/B- battery pads and built-in USB LiPo charger. NO BAT54C and NO external GPIO6-to-3V3 resistor or wire.
+
+Make the title "SIMCIRCLE — SIMPLIFIED POWER LATCH".
+Subtitle: "1S LiPo • Onboard USB charging • Two-pole momentary button".
+Clean high-resolution landscape engineering diagram. Left 65% complete circuit, right 35% ESP32 front reference and a logical rear battery-pad connection inset. White background, large clear typography, thin readable wires, dots only at electrical junctions, component-terminal blocks S/D/G and C/B/E. Do not guess physical SOT23 pin numbering.
+
+EXACT CIRCUIT:
+Battery: one 1S LiPo, "3.7 V nominal / 4.2 V full".
+Battery positive to Q1 SOURCE S. Q1 DMP2035U P-channel MOSFET. Q1 DRAIN D goes to net "4 • BOARD B+".
+Battery negative to common net "3 • GND / B-".
+R1 =47 kΩ between Q1 SOURCE/battery+ and Q1 GATE G.
+Q1 GATE G has net label "GATE".
+Q2 =MMBT3904 NPN. Its COLLECTOR C connects to same "GATE" net. Use matching GATE net tags for this connection if a long wire would clutter.
+Q2 EMITTER E to common GND.
+GPIO5 "1 • HOLD" through R2=10 kΩ to Q2 BASE B.
+R3=100 kΩ from Q2 BASE B (after R2) to common GND.
+These THREE resistors are the only added external resistors.
+NO BAT54C, NO diodes D1/D2, NO R4, NO added3V3 connection.
+
+ONE TWO-POLE MOMENTARY BUTTON:
+Show S1 as two separate normally-open contact pairs S1A and S1B inside one outlined button assembly. A DASHED MECHANICAL LINK couples the two contacts, not an electrical wire.
+S1A: GATE net on one contact, GND on other contact.
+S1B: GPIO6 net "2 • BUTTON" on one contact, GND on other contact.
+Pressing same physical button closes both independent circuits. GATE and GPIO6 must NEVER be directly joined.
+Label assembly "S1 • DPST-NO momentary button" and "two isolated contacts, one actuator".
+Near GPIO6 net print "INPUT_PULLUP — internal resistor".
+Add small note "Use a genuine two-pole button; an ordinary 4-leg tactile switch is single-pole."
+No direct 3V3 wire to GPIO6 anywhere.
+
+BOARD REFERENCE:
+Use original board illustration USB-C top, same pad layout and native external greenlabels. Never move pins. Left top→bottom TX,RX,GP1,GP2,GP3,GP4,GP5,GP6,GP7. Right top→bottom 5V,GND,3V3,GP13,GP12,GP11,GP10,GP9,GP8.
+Callout1 green to GP5 THIRD FROM BOTTOM left: "1 • GPIO5 / HOLD".
+Callout2 purple to GP6 SECOND FROM BOTTOM left: "2 • GPIO6 / BUTTON".
+Callout3 black to GND SECOND FROM TOP right: "3 • GND".
+REMOVE old orange4/3V3 callout. 3V3 has NO NEW connection.
+Below board draw a simple connector inset labelled "REAR BATTERY PADS — logical connections".
+Its B+ terminal is RED net4 "4 • BOARD B+" (matching Q1 drain).
+Its B- terminal is BLACK net3 "3 • GND / B-" (matching batteryminus).
+Do not invent physical rear pad positions; this is explicitly a logical connector inset.
+On right below this add modest light-gray note:
+"GPIO3: factory USB-voltage sense*"
+"No extra wire; read-only ADC."
+Do not draw any new GPIO3 connection.
+Keep a short legend "Connect matching numbered nets. GATE labels are one wire."
+
+FOOTER IMPORTANT new content, clearly readable:
+"BATTERY: hold briefly to start; press/release to stop; automatic stop after X minutes."
+"USB CONNECTED: firmware keeps GPIO5 HIGH so the MOSFET passes charging current."
+"Shutdown is deferred while USB is present; USB can still power the board."
+"*Assumes the Nologo-reference VBUS/2 divider on GPIO3. Confirm this on your board."
+"Requires updated firmware. Proposed circuit — not bench-tested."
+
+Avoid all old footer text about powerinputTBD (B+nowknown) and disconnectedUSBtesting. Charging is supported ONLY when firmware keeps Q1ON, not a passive fullyautomatic guarantee. Do NOT draw charging path bypassingQ1. An ONMOSFET channel carries both discharge and charge. Indicate near redQ1-to-B+ line "power / charge (Q1 ON)" ifspace.
+The existing image has a known correct circuit layout other than changes above. Preserve accuracy; matching GATE labels join Q1gate andQ2collector andS1A. GPIO6onlyjoins S1B andESP32INPUT_PULLUP. NOTHING fromGPIO6 directlyjoinsGATE or3V3. Complete finaldiagram with clean lines and generousspacing.
+

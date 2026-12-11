@@ -1,0 +1,1236 @@
+{
+  "status": "PASS",
+  "audit_scope": "Independent saved-PCB logical pad assignments, values, firmware pins, and board structure",
+  "does_not_replace": "Native KiCad DRC for copper continuity/clearances; physical circuit/charging/fit validation",
+  "generated_utc": "2026-12-09T09:37:27.207369+00:00",
+  "kicad_version": "10.0.6",
+  "pcb_file": "simcircle_rev_a.kicad_pcb",
+  "pcb_sha256": "613a5f885ac80eb0aad6eaa4063f77eeb78c0ddc897cce7cb565188cd4114110",
+  "sources": {
+    "FINAL_WIRING.md": "fc3611b1420e41ab3cf726e01879b1f37d85f56905e1447f72f146b38331fa3b",
+    "shared\\BoardConfig.h": "b13ecb5dd1dea08a7a2dfc3533250f946ec9607d0b1e4b9c87f8c184f279b51d"
+  },
+  "expected_source_note": "FINAL_WIRING.md accepted nodes and December 8 GPIO8 reset revision; older diagram JSON is not authority",
+  "firmware_gpio_constants": {
+    "kLcdCS": 1,
+    "kLcdDC": 2,
+    "kLcdReset": 8,
+    "kLcdClock": 7,
+    "kLcdMosi": 9,
+    "kI2cSda": 12,
+    "kI2cScl": 13,
+    "kButtonPrimary": 10,
+    "kButtonSecondary": 11,
+    "kPowerButton": 5,
+    "kPowerHold": 6
+  },
+  "copper_layers": 2,
+  "board_thickness_mm": 1.6,
+  "outline_dimensions_mm": [
+    65.0,
+    50.0
+  ],
+  "outline_segments": [
+    {
+      "start_mm": [
+        100.0,
+        100.0
+      ],
+      "end_mm": [
+        165.0,
+        100.0
+      ]
+    },
+    {
+      "start_mm": [
+        100.0,
+        150.0
+      ],
+      "end_mm": [
+        100.0,
+        100.0
+      ]
+    },
+    {
+      "start_mm": [
+        165.0,
+        100.0
+      ],
+      "end_mm": [
+        165.0,
+        150.0
+      ]
+    },
+    {
+      "start_mm": [
+        165.0,
+        150.0
+      ],
+      "end_mm": [
+        100.0,
+        150.0
+      ]
+    }
+  ],
+  "footprints": 20,
+  "electrical_pads": 55,
+  "nets": 19,
+  "track_segments": 253,
+  "vias": 19,
+  "net_membership": {
+    "3V3": {
+      "expected_terminals": [
+        "ESP.3V3",
+        "R5.1"
+      ],
+      "actual_terminals": [
+        "ESP.3V3",
+        "R5.1"
+      ],
+      "actual_pcb_pads": [
+        "J2.4",
+        "R5.1"
+      ],
+      "matches": true
+    },
+    "BAT_RAW": {
+      "expected_terminals": [
+        "BAT.+",
+        "Q1.S",
+        "R1.1"
+      ],
+      "actual_terminals": [
+        "BAT.+",
+        "Q1.S",
+        "R1.1"
+      ],
+      "actual_pcb_pads": [
+        "J1.1",
+        "Q1.1",
+        "R1.1"
+      ],
+      "matches": true
+    },
+    "BAT_SW": {
+      "expected_terminals": [
+        "ESP.B+",
+        "IMU.VCC",
+        "LCD.VCC",
+        "Q1.D"
+      ],
+      "actual_terminals": [
+        "ESP.B+",
+        "IMU.VCC",
+        "LCD.VCC",
+        "Q1.D"
+      ],
+      "actual_pcb_pads": [
+        "J2.1",
+        "J3.7",
+        "J4.1",
+        "Q1.3"
+      ],
+      "matches": true
+    },
+    "GAME1": {
+      "expected_terminals": [
+        "ESP.GPIO10",
+        "S2.1"
+      ],
+      "actual_terminals": [
+        "ESP.GPIO10",
+        "S2.1"
+      ],
+      "actual_pcb_pads": [
+        "J2.14",
+        "J6.1"
+      ],
+      "matches": true
+    },
+    "GAME2": {
+      "expected_terminals": [
+        "ESP.GPIO11",
+        "S3.1"
+      ],
+      "actual_terminals": [
+        "ESP.GPIO11",
+        "S3.1"
+      ],
+      "actual_pcb_pads": [
+        "J2.15",
+        "J7.1"
+      ],
+      "matches": true
+    },
+    "GATE": {
+      "expected_terminals": [
+        "D1.K",
+        "Q1.G",
+        "R1.2",
+        "R4.1",
+        "S1.1"
+      ],
+      "actual_terminals": [
+        "D1.K",
+        "Q1.G",
+        "R1.2",
+        "R4.1",
+        "S1.1"
+      ],
+      "actual_pcb_pads": [
+        "D1.1",
+        "J5.1",
+        "Q1.2",
+        "R1.2",
+        "R4.1"
+      ],
+      "matches": true
+    },
+    "GND": {
+      "expected_terminals": [
+        "BAT.-",
+        "ESP.B-",
+        "ESP.GND",
+        "IMU.GND",
+        "LCD.GND",
+        "Q2.E",
+        "Q3.E",
+        "R3.2",
+        "S1.2",
+        "S2.2",
+        "S3.2"
+      ],
+      "actual_terminals": [
+        "BAT.-",
+        "ESP.B-",
+        "ESP.GND",
+        "IMU.GND",
+        "LCD.GND",
+        "Q2.E",
+        "Q3.E",
+        "R3.2",
+        "S1.2",
+        "S2.2",
+        "S3.2"
+      ],
+      "actual_pcb_pads": [
+        "J1.2",
+        "J2.2",
+        "J2.3",
+        "J3.6",
+        "J4.2",
+        "J5.2",
+        "J6.2",
+        "J7.2",
+        "Q2.1",
+        "Q3.1",
+        "R3.2"
+      ],
+      "matches": true
+    },
+    "HOLD": {
+      "expected_terminals": [
+        "ESP.GPIO6",
+        "R2.2"
+      ],
+      "actual_terminals": [
+        "ESP.GPIO6",
+        "R2.2"
+      ],
+      "actual_pcb_pads": [
+        "J2.6",
+        "R2.2"
+      ],
+      "matches": true
+    },
+    "IMU_SCL": {
+      "expected_terminals": [
+        "ESP.GPIO13",
+        "IMU.SCL"
+      ],
+      "actual_terminals": [
+        "ESP.GPIO13",
+        "IMU.SCL"
+      ],
+      "actual_pcb_pads": [
+        "J2.13",
+        "J4.3"
+      ],
+      "matches": true
+    },
+    "IMU_SDA": {
+      "expected_terminals": [
+        "ESP.GPIO12",
+        "IMU.SDA"
+      ],
+      "actual_terminals": [
+        "ESP.GPIO12",
+        "IMU.SDA"
+      ],
+      "actual_pcb_pads": [
+        "J2.12",
+        "J4.4"
+      ],
+      "matches": true
+    },
+    "LCD_CS": {
+      "expected_terminals": [
+        "ESP.GPIO1",
+        "LCD.CS"
+      ],
+      "actual_terminals": [
+        "ESP.GPIO1",
+        "LCD.CS"
+      ],
+      "actual_pcb_pads": [
+        "J2.7",
+        "J3.2"
+      ],
+      "matches": true
+    },
+    "LCD_DC": {
+      "expected_terminals": [
+        "ESP.GPIO2",
+        "LCD.DC"
+      ],
+      "actual_terminals": [
+        "ESP.GPIO2",
+        "LCD.DC"
+      ],
+      "actual_pcb_pads": [
+        "J2.8",
+        "J3.3"
+      ],
+      "matches": true
+    },
+    "LCD_MOSI": {
+      "expected_terminals": [
+        "ESP.GPIO9",
+        "LCD.SDA"
+      ],
+      "actual_terminals": [
+        "ESP.GPIO9",
+        "LCD.SDA"
+      ],
+      "actual_pcb_pads": [
+        "J2.10",
+        "J3.4"
+      ],
+      "matches": true
+    },
+    "LCD_RST": {
+      "expected_terminals": [
+        "ESP.GPIO8",
+        "LCD.RST"
+      ],
+      "actual_terminals": [
+        "ESP.GPIO8",
+        "LCD.RST"
+      ],
+      "actual_pcb_pads": [
+        "J2.9",
+        "J3.1"
+      ],
+      "matches": true
+    },
+    "LCD_SCK": {
+      "expected_terminals": [
+        "ESP.GPIO7",
+        "LCD.SCL"
+      ],
+      "actual_terminals": [
+        "ESP.GPIO7",
+        "LCD.SCL"
+      ],
+      "actual_pcb_pads": [
+        "J2.11",
+        "J3.5"
+      ],
+      "matches": true
+    },
+    "Q2_BASE": {
+      "expected_terminals": [
+        "Q2.B",
+        "R2.1",
+        "R3.1"
+      ],
+      "actual_terminals": [
+        "Q2.B",
+        "R2.1",
+        "R3.1"
+      ],
+      "actual_pcb_pads": [
+        "Q2.2",
+        "R2.1",
+        "R3.1"
+      ],
+      "matches": true
+    },
+    "Q2_COLLECTOR": {
+      "expected_terminals": [
+        "Q2.C",
+        "R4.2"
+      ],
+      "actual_terminals": [
+        "Q2.C",
+        "R4.2"
+      ],
+      "actual_pcb_pads": [
+        "Q2.3",
+        "R4.2"
+      ],
+      "matches": true
+    },
+    "Q3_BASE": {
+      "expected_terminals": [
+        "D1.A",
+        "Q3.B",
+        "R5.2"
+      ],
+      "actual_terminals": [
+        "D1.A",
+        "Q3.B",
+        "R5.2"
+      ],
+      "actual_pcb_pads": [
+        "D1.2",
+        "Q3.2",
+        "R5.2"
+      ],
+      "matches": true
+    },
+    "SENSE": {
+      "expected_terminals": [
+        "ESP.GPIO5",
+        "Q3.C"
+      ],
+      "actual_terminals": [
+        "ESP.GPIO5",
+        "Q3.C"
+      ],
+      "actual_pcb_pads": [
+        "J2.5",
+        "Q3.3"
+      ],
+      "matches": true
+    }
+  },
+  "connector_destinations": {
+    "J1": [
+      "BAT.+",
+      "BAT.-"
+    ],
+    "J2": [
+      "ESP.B+",
+      "ESP.B-",
+      "ESP.GND",
+      "ESP.3V3",
+      "ESP.GPIO5",
+      "ESP.GPIO6",
+      "ESP.GPIO1",
+      "ESP.GPIO2",
+      "ESP.GPIO8",
+      "ESP.GPIO9",
+      "ESP.GPIO7",
+      "ESP.GPIO12",
+      "ESP.GPIO13",
+      "ESP.GPIO10",
+      "ESP.GPIO11"
+    ],
+    "J3": [
+      "LCD.RST",
+      "LCD.CS",
+      "LCD.DC",
+      "LCD.SDA",
+      "LCD.SCL",
+      "LCD.GND",
+      "LCD.VCC"
+    ],
+    "J4": [
+      "IMU.VCC",
+      "IMU.GND",
+      "IMU.SCL",
+      "IMU.SDA"
+    ],
+    "J5": [
+      "S1.1",
+      "S1.2"
+    ],
+    "J6": [
+      "S2.1",
+      "S2.2"
+    ],
+    "J7": [
+      "S3.1",
+      "S3.2"
+    ]
+  },
+  "pad_details": [
+    {
+      "pcb_pad": "D1.1",
+      "external_or_device_terminal": "D1.K",
+      "net": "GATE",
+      "position_mm": [
+        117.78,
+        119.05
+      ],
+      "drill_mm": [
+        0.75,
+        0.75
+      ]
+    },
+    {
+      "pcb_pad": "D1.2",
+      "external_or_device_terminal": "D1.A",
+      "net": "Q3_BASE",
+      "position_mm": [
+        125.4,
+        119.05
+      ],
+      "drill_mm": [
+        0.75,
+        0.75
+      ]
+    },
+    {
+      "pcb_pad": "J1.1",
+      "external_or_device_terminal": "BAT.+",
+      "net": "BAT_RAW",
+      "position_mm": [
+        125.4,
+        105.08
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J1.2",
+      "external_or_device_terminal": "BAT.-",
+      "net": "GND",
+      "position_mm": [
+        127.94,
+        105.08
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J2.1",
+      "external_or_device_terminal": "ESP.B+",
+      "net": "BAT_SW",
+      "position_mm": [
+        105.08,
+        107.62
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J2.10",
+      "external_or_device_terminal": "ESP.GPIO9",
+      "net": "LCD_MOSI",
+      "position_mm": [
+        105.08,
+        130.48
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J2.11",
+      "external_or_device_terminal": "ESP.GPIO7",
+      "net": "LCD_SCK",
+      "position_mm": [
+        105.08,
+        133.02
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J2.12",
+      "external_or_device_terminal": "ESP.GPIO12",
+      "net": "IMU_SDA",
+      "position_mm": [
+        105.08,
+        135.56
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J2.13",
+      "external_or_device_terminal": "ESP.GPIO13",
+      "net": "IMU_SCL",
+      "position_mm": [
+        105.08,
+        138.1
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J2.14",
+      "external_or_device_terminal": "ESP.GPIO10",
+      "net": "GAME1",
+      "position_mm": [
+        105.08,
+        140.64
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J2.15",
+      "external_or_device_terminal": "ESP.GPIO11",
+      "net": "GAME2",
+      "position_mm": [
+        105.08,
+        143.18
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J2.2",
+      "external_or_device_terminal": "ESP.B-",
+      "net": "GND",
+      "position_mm": [
+        105.08,
+        110.16
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J2.3",
+      "external_or_device_terminal": "ESP.GND",
+      "net": "GND",
+      "position_mm": [
+        105.08,
+        112.7
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J2.4",
+      "external_or_device_terminal": "ESP.3V3",
+      "net": "3V3",
+      "position_mm": [
+        105.08,
+        115.24
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J2.5",
+      "external_or_device_terminal": "ESP.GPIO5",
+      "net": "SENSE",
+      "position_mm": [
+        105.08,
+        117.78
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J2.6",
+      "external_or_device_terminal": "ESP.GPIO6",
+      "net": "HOLD",
+      "position_mm": [
+        105.08,
+        120.32
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J2.7",
+      "external_or_device_terminal": "ESP.GPIO1",
+      "net": "LCD_CS",
+      "position_mm": [
+        105.08,
+        122.86
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J2.8",
+      "external_or_device_terminal": "ESP.GPIO2",
+      "net": "LCD_DC",
+      "position_mm": [
+        105.08,
+        125.4
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J2.9",
+      "external_or_device_terminal": "ESP.GPIO8",
+      "net": "LCD_RST",
+      "position_mm": [
+        105.08,
+        127.94
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J3.1",
+      "external_or_device_terminal": "LCD.RST",
+      "net": "LCD_RST",
+      "position_mm": [
+        159.69,
+        108.89
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J3.2",
+      "external_or_device_terminal": "LCD.CS",
+      "net": "LCD_CS",
+      "position_mm": [
+        159.69,
+        111.43
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J3.3",
+      "external_or_device_terminal": "LCD.DC",
+      "net": "LCD_DC",
+      "position_mm": [
+        159.69,
+        113.97
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J3.4",
+      "external_or_device_terminal": "LCD.SDA",
+      "net": "LCD_MOSI",
+      "position_mm": [
+        159.69,
+        116.51
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J3.5",
+      "external_or_device_terminal": "LCD.SCL",
+      "net": "LCD_SCK",
+      "position_mm": [
+        159.69,
+        119.05
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J3.6",
+      "external_or_device_terminal": "LCD.GND",
+      "net": "GND",
+      "position_mm": [
+        159.69,
+        121.59
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J3.7",
+      "external_or_device_terminal": "LCD.VCC",
+      "net": "BAT_SW",
+      "position_mm": [
+        159.69,
+        124.13
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J4.1",
+      "external_or_device_terminal": "IMU.VCC",
+      "net": "BAT_SW",
+      "position_mm": [
+        159.69,
+        131.75
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J4.2",
+      "external_or_device_terminal": "IMU.GND",
+      "net": "GND",
+      "position_mm": [
+        159.69,
+        134.29
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J4.3",
+      "external_or_device_terminal": "IMU.SCL",
+      "net": "IMU_SCL",
+      "position_mm": [
+        159.69,
+        136.83
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J4.4",
+      "external_or_device_terminal": "IMU.SDA",
+      "net": "IMU_SDA",
+      "position_mm": [
+        159.69,
+        139.37
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J5.1",
+      "external_or_device_terminal": "S1.1",
+      "net": "GATE",
+      "position_mm": [
+        120.32,
+        145.72
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J5.2",
+      "external_or_device_terminal": "S1.2",
+      "net": "GND",
+      "position_mm": [
+        122.86,
+        145.72
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J6.1",
+      "external_or_device_terminal": "S2.1",
+      "net": "GAME1",
+      "position_mm": [
+        135.56,
+        145.72
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J6.2",
+      "external_or_device_terminal": "S2.2",
+      "net": "GND",
+      "position_mm": [
+        138.1,
+        145.72
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J7.1",
+      "external_or_device_terminal": "S3.1",
+      "net": "GAME2",
+      "position_mm": [
+        149.53,
+        145.72
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "J7.2",
+      "external_or_device_terminal": "S3.2",
+      "net": "GND",
+      "position_mm": [
+        152.07,
+        145.72
+      ],
+      "drill_mm": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "pcb_pad": "Q1.1",
+      "external_or_device_terminal": "Q1.S",
+      "net": "BAT_RAW",
+      "position_mm": [
+        138.1,
+        110.16
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "pcb_pad": "Q1.2",
+      "external_or_device_terminal": "Q1.G",
+      "net": "GATE",
+      "position_mm": [
+        140.64,
+        110.16
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "pcb_pad": "Q1.3",
+      "external_or_device_terminal": "Q1.D",
+      "net": "BAT_SW",
+      "position_mm": [
+        143.18,
+        110.16
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "pcb_pad": "Q2.1",
+      "external_or_device_terminal": "Q2.E",
+      "net": "GND",
+      "position_mm": [
+        138.1,
+        127.94
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "pcb_pad": "Q2.2",
+      "external_or_device_terminal": "Q2.B",
+      "net": "Q2_BASE",
+      "position_mm": [
+        140.64,
+        127.94
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "pcb_pad": "Q2.3",
+      "external_or_device_terminal": "Q2.C",
+      "net": "Q2_COLLECTOR",
+      "position_mm": [
+        143.18,
+        127.94
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "pcb_pad": "Q3.1",
+      "external_or_device_terminal": "Q3.E",
+      "net": "GND",
+      "position_mm": [
+        120.32,
+        125.4
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "pcb_pad": "Q3.2",
+      "external_or_device_terminal": "Q3.B",
+      "net": "Q3_BASE",
+      "position_mm": [
+        122.86,
+        125.4
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "pcb_pad": "Q3.3",
+      "external_or_device_terminal": "Q3.C",
+      "net": "SENSE",
+      "position_mm": [
+        125.4,
+        125.4
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "pcb_pad": "R1.1",
+      "external_or_device_terminal": "R1.1",
+      "net": "BAT_RAW",
+      "position_mm": [
+        120.32,
+        115.24
+      ],
+      "drill_mm": [
+        0.7,
+        0.7
+      ]
+    },
+    {
+      "pcb_pad": "R1.2",
+      "external_or_device_terminal": "R1.2",
+      "net": "GATE",
+      "position_mm": [
+        127.94,
+        115.24
+      ],
+      "drill_mm": [
+        0.7,
+        0.7
+      ]
+    },
+    {
+      "pcb_pad": "R2.1",
+      "external_or_device_terminal": "R2.1",
+      "net": "Q2_BASE",
+      "position_mm": [
+        138.1,
+        135.56
+      ],
+      "drill_mm": [
+        0.7,
+        0.7
+      ]
+    },
+    {
+      "pcb_pad": "R2.2",
+      "external_or_device_terminal": "R2.2",
+      "net": "HOLD",
+      "position_mm": [
+        145.72,
+        135.56
+      ],
+      "drill_mm": [
+        0.7,
+        0.7
+      ]
+    },
+    {
+      "pcb_pad": "R3.1",
+      "external_or_device_terminal": "R3.1",
+      "net": "Q2_BASE",
+      "position_mm": [
+        127.94,
+        130.479999
+      ],
+      "drill_mm": [
+        0.7,
+        0.7
+      ]
+    },
+    {
+      "pcb_pad": "R3.2",
+      "external_or_device_terminal": "R3.2",
+      "net": "GND",
+      "position_mm": [
+        135.56,
+        130.479999
+      ],
+      "drill_mm": [
+        0.7,
+        0.7
+      ]
+    },
+    {
+      "pcb_pad": "R4.1",
+      "external_or_device_terminal": "R4.1",
+      "net": "GATE",
+      "position_mm": [
+        133.02,
+        120.32
+      ],
+      "drill_mm": [
+        0.7,
+        0.7
+      ]
+    },
+    {
+      "pcb_pad": "R4.2",
+      "external_or_device_terminal": "R4.2",
+      "net": "Q2_COLLECTOR",
+      "position_mm": [
+        140.64,
+        120.32
+      ],
+      "drill_mm": [
+        0.7,
+        0.7
+      ]
+    },
+    {
+      "pcb_pad": "R5.1",
+      "external_or_device_terminal": "R5.1",
+      "net": "3V3",
+      "position_mm": [
+        116.51,
+        135.56
+      ],
+      "drill_mm": [
+        0.7,
+        0.7
+      ]
+    },
+    {
+      "pcb_pad": "R5.2",
+      "external_or_device_terminal": "R5.2",
+      "net": "Q3_BASE",
+      "position_mm": [
+        124.13,
+        135.56
+      ],
+      "drill_mm": [
+        0.7,
+        0.7
+      ]
+    }
+  ],
+  "mounting_holes": [
+    {
+      "reference": "H1",
+      "position_mm": [
+        102.54,
+        102.54
+      ],
+      "drill_mm": [
+        2.2,
+        2.2
+      ],
+      "plated": false
+    },
+    {
+      "reference": "H2",
+      "position_mm": [
+        162.46,
+        102.54
+      ],
+      "drill_mm": [
+        2.2,
+        2.2
+      ],
+      "plated": false
+    },
+    {
+      "reference": "H3",
+      "position_mm": [
+        102.54,
+        147.46
+      ],
+      "drill_mm": [
+        2.2,
+        2.2
+      ],
+      "plated": false
+    },
+    {
+      "reference": "H4",
+      "position_mm": [
+        162.46,
+        147.46
+      ],
+      "drill_mm": [
+        2.2,
+        2.2
+      ],
+      "plated": false
+    }
+  ],
+  "failures": []
+}

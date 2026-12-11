@@ -1,0 +1,57 @@
+{
+  "source_file": "source.gif",
+  "source_sha256": "1b9b2f052747a3b792133e064a9d82fde4975b1ba7b59bff4b5d1ca0d778129c",
+  "source_bytes": 264071,
+  "source_dimensions": [
+    220,
+    220
+  ],
+  "source_frames": 23,
+  "source_frame_durations_ms": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+  ],
+  "source_loop_duration_ms": 2300,
+  "conversion": {
+    "pillow_version": "12.1.0",
+    "dimensions": [
+      160,
+      160
+    ],
+    "resize": "LANCZOS",
+    "palette": "128 colors; global MEDIANCUT; RGB565",
+    "dither": "NONE",
+    "packing": "7-bit indices, least-significant bit first; byte-aligned frames",
+    "playback_scaling": "floor/corner nearest neighbor to 240x240; panel clips corners"
+  },
+  "output_frames": 23,
+  "output_frame_duration_ms": 100,
+  "packed_frame_bytes": 22400,
+  "packed_pixel_bytes": 515200,
+  "palette_bytes": 256,
+  "asset_payload_bytes": 515456,
+  "packed_pixels_sha256": "d8d43858c3b8707a8042d5b81b6117d5cc0908606ffd05531cdf368130100ddc",
+  "header_bytes": 3135695,
+  "verified_roundtrip_pixels": 588800
+}

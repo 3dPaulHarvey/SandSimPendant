@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "SimCircleRevB") (type "KiCad") (uri "${KIPRJMOD}/SimCircleRevB.kicad_sym") (options "") (descr "Self-contained Rev B schematic symbols")))

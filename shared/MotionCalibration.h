@@ -5,8 +5,9 @@
 #include <stdint.h>
 
 // Portable sensor math. Acceleration units are g; gyro units are degrees/sec.
-// Flat calibration requires the physical MPU6050 +Z axis pointing upward.
-// Keep the board still, face-up, for 400 samples (2 seconds at 200 Hz).
+// Default flat calibration requires the physical MPU6050 +Z axis pointing
+// upward; finishFlat(true) explicitly supports an assembled face-down module.
+// Keep the board flat and still for 400 samples (2 seconds at 200 Hz).
 // This one-pose procedure corrects offsets; it does not calibrate axis gains.
 namespace motion {
 
@@ -141,7 +142,12 @@ class StationaryCalibrator {
     return true;
   }
 
-  CalibrationResult finish() const {
+  CalibrationResult finish() const { return finishFlat(false); }
+
+  // Select the expected face explicitly for each attempt. Both poses center
+  // chip X/Y and correct gyro bias while preserving physical +/-1 g on Z.
+  // The caller must add only fresh accepted sensor samples.
+  CalibrationResult finishFlat(bool faceDown) const {
     CalibrationResult result;
     result.sampleCount = count_;
     result.accelMean = accelMean_;
@@ -153,6 +159,8 @@ class StationaryCalibrator {
       result.accelStd = squareRoot(result.accelVariance);
       result.gyroStd = squareRoot(result.gyroVariance);
     }
+    const float targetZ = faceDown ? -1.0f : 1.0f;
+    const float orientedZ = accelMean_.z * targetZ;
     if (invalidSample_) result.error = CalibrationError::InvalidSample;
     else if (!ready()) result.error = CalibrationError::TooFewSamples;
     else if (exceedsAxis(result.accelStd, 0.020f)) result.error = CalibrationError::AccelMoving;
@@ -164,13 +172,13 @@ class StationaryCalibrator {
     else if (norm(accelMean_) < 0.85f || norm(accelMean_) > 1.15f)
       result.error = CalibrationError::GravityMagnitude;
     else if (fabsf(accelMean_.x) > 0.20f || fabsf(accelMean_.y) > 0.20f ||
-             accelMean_.z < 0.8f || accelMean_.z > 1.2f)
+             orientedZ < 0.8f || orientedZ > 1.2f)
       result.error = CalibrationError::NotFlat;
     else {
       result.error = CalibrationError::None;
       // Preserve physical gravity. Subtracting the entire mean would erase
-      // the required 1g +Z reference and corrupt subsequent tilt readings.
-      result.calibration = Calibration(Vec3(accelMean_.x, accelMean_.y, accelMean_.z - 1.0f),
+      // the required 1g reference and corrupt subsequent tilt readings.
+      result.calibration = Calibration(Vec3(accelMean_.x, accelMean_.y, accelMean_.z - targetZ),
                                        gyroMean_, true);
     }
     return result;

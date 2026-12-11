@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="0.611111111in" height="0.355555556in" viewBox="0 0 55 32">
+  <g id="breadboard">
+    <g id="source_breadboard">
+      <rect x="0" y="0" width="49" height="32" rx="2" fill="#ced5da" stroke="#80909b" stroke-width="0.7" />
+      <rect x="2" y="3" width="43" height="26" rx="1" fill="#eef1f3" />
+      <text x="24" y="13" font-size="5" fill="#27334a" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold">1S LiPo</text>
+      <text x="24" y="21" font-size="3.4" fill="#27334a" text-anchor="middle" font-family="Arial, sans-serif" font-weight="normal">3.7 V nominal</text>
+      <line x1="49" y1="8" x2="55" y2="8" stroke="#df4242" stroke-width="1.5" />
+      <text x="46" y="9" font-size="4" fill="#27334a" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold">+</text>
+      <line x1="49" y1="24" x2="55" y2="24" stroke="#30485f" stroke-width="1.5" />
+      <text x="46" y="25" font-size="4" fill="#27334a" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold">-</text>
+      <circle id="connector_PLUS" cx="55" cy="8" r="1.6" fill="#c2c8ca" stroke="#7c8a93" stroke-width="0.35" />
+      <circle cx="55" cy="8" r="0.65" fill="#46515b" />
+      <rect id="terminal_PLUS" x="54.9" y="7.9" width="0.2" height="0.2" fill="none" />
+      <circle id="connector_MINUS" cx="55" cy="24" r="1.6" fill="#c2c8ca" stroke="#7c8a93" stroke-width="0.35" />
+      <circle cx="55" cy="24" r="0.65" fill="#46515b" />
+      <rect id="terminal_MINUS" x="54.9" y="23.9" width="0.2" height="0.2" fill="none" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,356 @@
+{
+  "only_declared_schematic_changes": true,
+  "test_point_footprint_filter_added": "BOOT_ProbePad_D0.8mm (embedded and project symbol library; electrical pins unchanged)",
+  "authorized_same_value_package_replacements": [
+    {
+      "reference": "J4",
+      "value": "NTC 103AT-2",
+      "old_footprint": "SimCircle_RevB:WirePads_1x2_P2.54",
+      "footprint": "SimCircle_RevB:NTC_WirePads_1x2_P1.50_SMD",
+      "old_mpn": "",
+      "mpn": "",
+      "pad_nets_preserved": true,
+      "reason": "Rear NTC solder lands: 1.5 mm pitch, 1.2 mm round lands, no drill/paste/fitted connector; external lead strain relief required",
+      "canonical_footprint_sha256": "99b4de31fc8fcb4c187f7dab73920e161175dab6bb55b9b892d82e8a3b5fca49"
+    },
+    {
+      "reference": "J8",
+      "value": "UART TX RX GND",
+      "old_footprint": "SimCircle_RevB:WirePads_1x3_P2.54",
+      "footprint": "SimCircle_RevB:UART_ProbePads_1x3_P1.27_SMD",
+      "old_mpn": "",
+      "mpn": "",
+      "pad_nets_preserved": true,
+      "reason": "Rear exposed 0.8 mm UART probe pads at 1.27 mm pitch, no holes or paste; fixed remote-button and LCD holes preserved",
+      "canonical_footprint_sha256": "e26d76a3f805e19de61ba14f1cfd6e30c2d3d39a070ae50fb1eed3d4865aca51"
+    },
+    {
+      "reference": "R10",
+      "value": "10k",
+      "old_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "old_mpn": "RC0603FR-0710KL",
+      "mpn": "RC0402FR-0710KL",
+      "pad_nets_preserved": true,
+      "old_side": "Bottom",
+      "side": "Bottom",
+      "reason": "Smaller same-value resistor to clear local routing"
+    },
+    {
+      "reference": "R16",
+      "value": "100k",
+      "old_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "old_mpn": "RC0603FR-07100KL",
+      "mpn": "RC0402FR-07100KL",
+      "pad_nets_preserved": true,
+      "old_side": "Bottom",
+      "side": "Bottom",
+      "reason": "Smaller same-value resistor to clear local routing"
+    },
+    {
+      "reference": "R17",
+      "value": "100k",
+      "old_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "old_mpn": "RC0603FR-07100KL",
+      "mpn": "RC0402FR-07100KL",
+      "pad_nets_preserved": true,
+      "old_side": "Bottom",
+      "side": "Bottom",
+      "reason": "Smaller same-value resistor to clear local routing"
+    },
+    {
+      "reference": "R2",
+      "value": "4.7k",
+      "old_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "old_mpn": "RC0603FR-074K7L",
+      "mpn": "RC0402FR-074K7L",
+      "pad_nets_preserved": true,
+      "old_side": "Bottom",
+      "side": "Bottom",
+      "reason": "Smaller same-value resistor to clear local routing"
+    },
+    {
+      "reference": "R21",
+      "value": "22",
+      "old_footprint": "Resistor_SMD:R_0402_1005Metric",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "old_mpn": "RC0402FR-0722RL",
+      "mpn": "RC0603FR-0722RL",
+      "pad_nets_preserved": true,
+      "old_side": "Bottom",
+      "side": "Bottom",
+      "reason": "Same-value 0603 USB series resistor provides a legal rear routing gap for both charger controls"
+    },
+    {
+      "reference": "R22",
+      "value": "22",
+      "old_footprint": "Resistor_SMD:R_0402_1005Metric",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "old_mpn": "RC0402FR-0722RL",
+      "mpn": "RC0603FR-0722RL",
+      "pad_nets_preserved": true,
+      "old_side": "Bottom",
+      "side": "Bottom",
+      "reason": "Same-value 0603 USB series resistor provides a legal rear routing gap for both charger controls"
+    },
+    {
+      "reference": "R3",
+      "value": "100k",
+      "old_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "old_mpn": "RC0603FR-07100KL",
+      "mpn": "RC0402FR-07100KL",
+      "pad_nets_preserved": true,
+      "old_side": "Bottom",
+      "side": "Top",
+      "reason": "Same-value front 0402 Q2 base pulldown removes a long control-net branch"
+    },
+    {
+      "reference": "R4",
+      "value": "470",
+      "old_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "old_mpn": "RC0603FR-07470RL",
+      "mpn": "RC0603FR-07470RL",
+      "pad_nets_preserved": true,
+      "old_side": "Bottom",
+      "side": "Top",
+      "reason": "Existing 470 ohm 0603 gate resistor moves to front with unchanged part and pad nets"
+    },
+    {
+      "reference": "R7",
+      "value": "10k",
+      "old_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "old_mpn": "RC0603FR-0710KL",
+      "mpn": "RC0402FR-0710KL",
+      "pad_nets_preserved": true,
+      "old_side": "Bottom",
+      "side": "Bottom",
+      "reason": "Smaller same-value resistor to clear local routing"
+    },
+    {
+      "reference": "R8",
+      "value": "10k",
+      "old_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "old_mpn": "RC0603FR-0710KL",
+      "mpn": "RC0402FR-0710KL",
+      "pad_nets_preserved": true,
+      "old_side": "Bottom",
+      "side": "Bottom",
+      "reason": "Smaller same-value resistor to clear local routing"
+    },
+    {
+      "reference": "R9",
+      "value": "10k",
+      "old_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "old_mpn": "RC0603FR-0710KL",
+      "mpn": "RC0402FR-0710KL",
+      "pad_nets_preserved": true,
+      "old_side": "Bottom",
+      "side": "Bottom",
+      "reason": "Smaller same-value resistor to clear local routing"
+    },
+    {
+      "reference": "TP2",
+      "value": "BOOT SERVICE",
+      "old_footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+      "footprint": "SimCircle_RevB:BOOT_ProbePad_D0.8mm",
+      "old_mpn": "",
+      "mpn": "",
+      "pad_nets_preserved": true,
+      "reason": "Compact rear exposed 0.8 mm BOOT probe pad, no hole or paste; short local service access",
+      "canonical_footprint_sha256": "1e047f036af97dba51890a860cf7e5342b72e9c6badb680dc20338f56813a78f"
+    }
+  ],
+  "native_graph_matches_exact_LCD_MATE_remap": true,
+  "authorized_button_links": [
+    {
+      "reference": "R29",
+      "value": "0",
+      "mpn": "RC0603JR-070RL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "side": "Top",
+      "position_mm": [
+        96.55,
+        104.45
+      ],
+      "orientation_deg": -90.0,
+      "schematic_path": "/4235feb4-1c3f-5102-b1a3-c6a0dbbee678/4b051921-6933-49da-987d-03f222245a48",
+      "pins": {
+        "1": "GAME1",
+        "2": "GAME1_BUTTON"
+      },
+      "connector": "J6",
+      "mcu_net": "GAME1",
+      "button_net": "GAME1_BUTTON",
+      "body_max_mm": [
+        1.7,
+        0.95,
+        0.55
+      ],
+      "solder_height_allowance_mm": 0.15,
+      "datasheet": "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603JR-070RL"
+    },
+    {
+      "reference": "R30",
+      "value": "0",
+      "mpn": "RC0603JR-070RL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "side": "Top",
+      "position_mm": [
+        100.0,
+        104.45
+      ],
+      "orientation_deg": -90.0,
+      "schematic_path": "/4235feb4-1c3f-5102-b1a3-c6a0dbbee678/203c78c1-bad6-4f66-9dda-d3a32c1c3af1",
+      "pins": {
+        "1": "GAME2",
+        "2": "GAME2_BUTTON"
+      },
+      "connector": "J7",
+      "mcu_net": "GAME2",
+      "button_net": "GAME2_BUTTON",
+      "body_max_mm": [
+        1.7,
+        0.95,
+        0.55
+      ],
+      "solder_height_allowance_mm": 0.15,
+      "datasheet": "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603JR-070RL"
+    }
+  ],
+  "authorized_LCD_MATE_gpio_remap": {
+    "profile": "SIMCIRCLE_LCD_MATE",
+    "applied_groups": [
+      "lcd",
+      "charger",
+      "imu"
+    ],
+    "U1_pad_net_changes": {
+      "6": {
+        "before": "LCD_CS",
+        "after": "unconnected-(U1-GPIO1-Pad6)"
+      },
+      "7": {
+        "before": "LCD_DC",
+        "after": "LCD_SCK"
+      },
+      "9": {
+        "before": "unconnected-(U1-GPIO4-Pad9)",
+        "after": "LCD_MOSI"
+      },
+      "12": {
+        "before": "LCD_SCK",
+        "after": "LCD_DC"
+      },
+      "13": {
+        "before": "LCD_RST",
+        "after": "LCD_CS"
+      },
+      "14": {
+        "before": "LCD_MOSI",
+        "after": "LCD_RST"
+      },
+      "17": {
+        "before": "IMU_SDA",
+        "after": "unconnected-(U1-GPIO12-Pad17)"
+      },
+      "18": {
+        "before": "IMU_SCL",
+        "after": "unconnected-(U1-GPIO13-Pad18)"
+      },
+      "19": {
+        "before": "USB_EN1",
+        "after": "unconnected-(U1-GPIO14-Pad19)"
+      },
+      "21": {
+        "before": "USB_EN2",
+        "after": "unconnected-(U1-XTAL_32K_P-Pad21)"
+      },
+      "41": {
+        "before": "unconnected-(U1-GPIO36-Pad41)",
+        "after": "USB_EN1"
+      },
+      "42": {
+        "before": "unconnected-(U1-GPIO37-Pad42)",
+        "after": "USB_EN2"
+      },
+      "38": {
+        "before": "unconnected-(U1-GPIO33-Pad38)",
+        "after": "IMU_SDA"
+      },
+      "39": {
+        "before": "unconnected-(U1-GPIO34-Pad39)",
+        "after": "IMU_SCL"
+      }
+    },
+    "signals": {
+      "LCD_RST": {
+        "old_pad": "13",
+        "pad": "14",
+        "old_gpio": 8,
+        "gpio": 9
+      },
+      "LCD_CS": {
+        "old_pad": "6",
+        "pad": "13",
+        "old_gpio": 1,
+        "gpio": 8
+      },
+      "LCD_DC": {
+        "old_pad": "7",
+        "pad": "12",
+        "old_gpio": 2,
+        "gpio": 7
+      },
+      "LCD_MOSI": {
+        "old_pad": "14",
+        "pad": "9",
+        "old_gpio": 9,
+        "gpio": 4
+      },
+      "LCD_SCK": {
+        "old_pad": "12",
+        "pad": "7",
+        "old_gpio": 7,
+        "gpio": 2
+      },
+      "USB_EN1": {
+        "old_pad": "19",
+        "pad": "41",
+        "old_gpio": 14,
+        "gpio": 36
+      },
+      "USB_EN2": {
+        "old_pad": "21",
+        "pad": "42",
+        "old_gpio": 15,
+        "gpio": 37
+      },
+      "IMU_SDA": {
+        "old_pad": "17",
+        "pad": "38",
+        "old_gpio": 12,
+        "gpio": 33
+      },
+      "IMU_SCL": {
+        "old_pad": "18",
+        "pad": "39",
+        "old_gpio": 13,
+        "gpio": 34
+      }
+    },
+    "legacy_profiles_unchanged": true,
+    "USB_input_limit_mA": 100,
+    "reason": "Order LCD exits with fixed header and use upper I2C/charger GPIOs for short routes; exact FH4R2 Quad memories retained"
+  },
+  "source_schematic_sha256": "21b53b7b175b46238974022ea558057f01f9ff008da2c157ba1c90f0c6d15028",
+  "staged_schematic_sha256": "a452205fdd3ef8a1513e87533578dbb170cf72ab801399dd9518ce7ce9ab4868",
+  "ERC_violations": 0
+}

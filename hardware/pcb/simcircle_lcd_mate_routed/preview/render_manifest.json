@@ -1,0 +1,14 @@
+{
+  "status": "ROUTED PROTOTYPE",
+  "source_board_sha256": "4421d687e41116fdd43971fb7f5d8cf55c563bce94a360f695bf3af871f8d024",
+  "source_project_unchanged": true,
+  "LCD_gap_mm": 2.5,
+  "LCD_header": "Illustrative 0.64 mm square pins; 2.54 mm pitch; absolute mating geometry unverified",
+  "images": {
+    "front.png": "c10ac7c88e6610e4b4747ce253f99b44b3c127330622dd300a4e3e3a2c9dbe8e",
+    "rear.png": "3717e0fd3450402ea16357ddb5bd93766a5a7e18d47feedcbea6d5f0ca2221a7",
+    "sample_board.png": "4c3321de79a7bff9319068a9ef3f78a80495c606fb527ddbfa6dc32cc20e1d80",
+    "stack.png": "d886ca11fcb914ffe9162aa533878a3ad3ac60885c039b0c4181be21f8666709",
+    "stack_side.png": "23df4584552463a09aee5e3da76fb13a582e72e20997392dfc81fff86583c025"
+  }
+}

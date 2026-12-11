@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101b24"><meta name="description" content="Play and shortlist 27 possible surprises for your SimCircle pendant.">
+  <title>SimCircle · Surprise lab</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#" aria-label="SimCircle Surprise lab"><span class="brand-mark" aria-hidden="true"><i></i><b></b></span><strong>SimCircle</strong><span class="brand-divider"></span><span>Surprise lab</span></a><span class="preview-label">Browser prototypes</span></header>
+  <main>
+    <section class="intro"><div><p class="eyebrow">A little personality for your pendant</p><h1>Small screen.<br><span>Big mischief.</span></h1><p class="intro-copy">Try all 27 ideas. Find the ones that make you smile.<br>Build a shortlist for the next firmware round.</p></div><div class="intro-aside"><span class="count-big">27</span><span>experiments<br>waiting to happen</span></div></section>
+    <p style="margin:0 0 24px;color:var(--mint)">Asteroids studies: <a href="../safecracker.html">Safecracker</a> and <a href="../tetris.html">Orbital Tetris</a>.</p>
+    <div class="workspace">
+      <section class="player-panel" aria-labelledby="selected-title">
+        <div class="selected-heading"><span id="selected-category" class="eyebrow">Quick gags</span><button id="keep-current" class="keep-button" aria-pressed="false">☆ Shortlist</button></div>
+        <h2 id="selected-title">Tiny janitor</h2><p id="selected-description" class="description"></p>
+        <div class="stage" id="stage"><div class="pendant"><canvas id="screen" width="240" height="240" tabindex="0" aria-label="Interactive round pendant. Drag to tilt, arrow keys or WASD to move, Space for A, Shift for B."></canvas></div><span class="stage-label">240 × 240 · round display</span></div>
+        <p id="scene-cue" class="scene-cue" aria-live="polite"></p>
+        <div class="timeline"><div id="progress"></div></div>
+        <div class="transport"><button id="play-pause" class="icon-button" aria-label="Pause preview">Pause</button><button id="replay">Replay</button><button id="next">Next idea</button><span id="elapsed">0.0 / 10s</span></div>
+        <div class="buttons-row"><button id="primary" class="hardware-button"><b>A</b><span>Primary action</span><kbd>Space</kbd></button><button id="secondary" class="hardware-button"><b>B</b><span>Secondary action</span><kbd>Shift</kbd></button></div>
+        <p id="controls-copy" class="controls-copy"></p>
+        <div class="tilt-panel"><div class="tilt-header"><strong>Tilt the pendant</strong><button id="level" class="text-button">Return to level</button></div><div class="tilt-controls"><div class="tilt-map" aria-hidden="true"><span></span><i id="tilt-dot"></i></div><div class="sliders"><label for="tilt-x">Left / right <output id="x-value">0.00</output></label><input id="tilt-x" type="range" min="-1" max="1" step=".01" value="0"><label for="tilt-y">Up / down <output id="y-value">0.00</output></label><input id="tilt-y" type="range" min="-1" max="1" step=".01" value="0"></div></div><p>Drag the screen, use arrow keys / WASD, or move the sliders.</p></div>
+        <div class="options"><label><input id="auto-tilt" type="checkbox" checked> Demo tilt</label><label><input id="loop" type="checkbox" checked> Loop</label><label><input id="actual-size" type="checkbox"> Actual size</label><label><input id="rare" type="checkbox"> Rare ending</label></div>
+        <details class="budget-details"><summary>Rough firmware budget</summary><div class="budget-grid"><div><small>Storage</small><strong id="flash-cost"></strong></div><div><small>Shared RAM state</small><strong id="ram-cost"></strong></div><div><small>Active display core</small><strong id="cpu-cost"></strong></div></div><p>Concept estimates only. Browser performance does not predict pendant performance. These are drawn prototypes, not firmware implementations.</p></details>
+        <label class="notes-label" for="idea-notes">Your notes for this idea</label><textarea id="idea-notes" rows="2" maxlength="1000" placeholder="What works? What would you change?"></textarea>
+      </section>
+      <section class="collection" aria-labelledby="collection-title">
+        <div class="collection-heading"><div><p class="eyebrow">The collection</p><h2 id="collection-title">Find your favorites</h2></div><button id="shuffle" class="shuffle-button">Surprise me</button></div>
+        <div class="filters" role="group" aria-label="Filter ideas"><button data-filter="all" aria-pressed="true">All <span>27</span></button><button data-filter="gags" aria-pressed="false">Quick gags</button><button data-filter="games" aria-pressed="false">Mini games</button><button data-filter="oddities" aria-pressed="false">Oddities</button><button data-filter="shortlist" aria-pressed="false">Shortlist <span id="filter-count">0</span></button></div>
+        <label class="search"><span>Find an idea</span><input id="search" type="search" placeholder="Search creatures, games, gravity…" autocomplete="off"></label>
+        <p id="result-count" class="result-count">27 ideas</p><div id="gallery" class="gallery"></div><p id="empty-state" class="empty-state" hidden>No ideas here yet. Try another filter or shortlist a favorite.</p>
+        <section class="shortlist-panel" aria-labelledby="shortlist-title"><div class="shortlist-heading"><div><p class="eyebrow">Your next firmware round</p><h2 id="shortlist-title">The shortlist <span id="shortlist-count">0</span></h2></div><button id="export" disabled>Export choices</button></div><p>Saved in this browser. Put your favorites first, add notes, then export your choices.</p><ol id="ranked-list"></ol><p id="shortlist-empty" class="empty-shortlist">Choose ☆ Shortlist on any idea to start a collection.</p><div id="budget-summary" hidden><div class="budget-total"><span>Estimated added storage</span><strong id="total-flash"></strong></div><div class="storage-meter"><span class="existing"></span><span id="storage-addition"></span></div><p id="budget-note"></p></div><div class="file-actions"><label class="import-button">Import choices<input id="import" type="file" accept="application/json,.json"></label><button id="copy" class="text-button" disabled>Copy summary</button><span id="saved-status" role="status">Saved on this device</span></div></section>
+      </section>
+    </div>
+    <footer><strong>Play first. Decide later.</strong><span>This preview never connects to the pendant or changes its firmware.</span></footer>
+  </main>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="catalog.js"></script><script src="engine.js"></script><script src="scenes-gags.js"></script><script src="scenes-games.js"></script><script src="scenes-oddities.js"></script><script src="../safecracker/engine.js"></script><script src="../safecracker/renderer.js"></script><script src="scenes-safe.js"></script><script src="../tetris/engine.js"></script><script src="../tetris/renderer.js"></script><script src="scenes-tetris.js"></script><script src="app.js"></script>
+</body></html>

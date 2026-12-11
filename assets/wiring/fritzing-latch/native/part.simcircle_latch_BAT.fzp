@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<module moduleId="SimCircleLatch_BAT_20261204_v1" fritzingVersion="1.0.3">
+  <version>1</version>
+  <author>SimCircle / Codex</author>
+  <title>1S LiPo</title>
+  <label>BAT</label>
+  <date>2026-12-04</date>
+  <description>Original connection-layout part for the LP0701 latch. Breadboard view only; no manufacturing PCB footprint or simulation model.</description>
+  <properties>
+    <property name="family">SimCircle latch battery</property>
+    <property name="part number">1S LiPo</property>
+  </properties>
+  <views>
+    <iconView>
+      <layers image="icon/simcircle_latch_BAT.svg">
+        <layer layerId="icon" />
+      </layers>
+    </iconView>
+    <breadboardView>
+      <layers image="breadboard/simcircle_latch_BAT.svg">
+        <layer layerId="breadboard" />
+      </layers>
+    </breadboardView>
+  </views>
+  <connectors>
+    <connector id="connector_PLUS" name="+" type="male">
+      <description>+</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector_PLUS" terminalId="terminal_PLUS" />
+        </breadboardView>
+      </views>
+    </connector>
+    <connector id="connector_MINUS" name="-" type="male">
+      <description>-</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector_MINUS" terminalId="terminal_MINUS" />
+        </breadboardView>
+      </views>
+    </connector>
+  </connectors>
+</module>

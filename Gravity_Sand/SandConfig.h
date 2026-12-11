@@ -7,6 +7,10 @@
 // Fluid prototype. All simulation distances are display pixels, time is seconds.
 namespace sand {
 namespace config {
+// Keep the onboard RGB dark and its data line quiet near the display wiring.
+constexpr bool kRgbLedEnabled = false;
+static_assert(hardware::kRgbLedPresent || !kRgbLedEnabled,
+              "Rev B has no RGB LED: keep kRgbLedEnabled=false (GPIO48 is NC)");
 constexpr int kParticleCount = 100;
 constexpr int kMinParticleCount = 3;
 constexpr int kMaxParticleCount = 120;
@@ -33,9 +37,11 @@ constexpr uint32_t kPhysicsHz = 240;
 constexpr uint32_t kDisplayHz = 60; // Fixed visual cadence; leave comfortable drawing headroom.
 constexpr uint32_t kLcdSPIHz = hardware::kLcdSpiHz;
 constexpr uint32_t kImuI2cHz = 100000; // More margin for the pendant's wired GY-521 bus.
-constexpr int kRenderMergeGapCells = 1;      // Renderer tiles, independent of physics.
+// At 20MHz with direct LCD commands, measured pixel cost favors tight windows.
+// Contiguous tiles and zero-overdraw vertical spans still batch together.
+constexpr int kRenderMergeGapCells = 0;      // Do not bridge unchanged tile gaps.
 constexpr int kRenderBandRows = 4;
-constexpr int kRenderMergeOverdrawCells = 3;
+constexpr int kRenderMergeOverdrawCells = 0; // Merge vertically without extra tile area.
 constexpr uint32_t kRenderTaskStackBytes = 8192;
 constexpr uint32_t kRenderTaskPriority = 1;
 constexpr int kMaxCatchUpSteps = 4;
@@ -72,6 +78,12 @@ constexpr bool kButtonsEnabled = true;
 constexpr int kButtonExplosionPin = hardware::kButtonPrimary;
 constexpr int kButtonPopulationPin = hardware::kButtonSecondary;
 constexpr uint32_t kButtonDebounceMs = 25;
+
+// Auto-off requires this many uninterrupted minutes in screensaver mode.
+// Every wake resets the interval; fluid/games/video have no uptime limit.
+// Set minutes to 0 to disable automatic shutdown. USB still prevents cutoff.
+constexpr uint32_t kPowerAutoOffMinutes = 1;
+constexpr uint32_t kPowerAutoOffMs = kPowerAutoOffMinutes * 60UL * 1000UL;
 
 static_assert(kParticleCount >= kMinParticleCount && kParticleCount <= kMaxParticleCount &&
               kMinParticleCount >= 2 && kMaxParticleCount <= 200,

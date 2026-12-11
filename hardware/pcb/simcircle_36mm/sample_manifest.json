@@ -1,0 +1,248 @@
+{
+  "status": "PLACEMENT SAMPLE - UNROUTED; NOT FOR FABRICATION",
+  "board_sha256": "876448a262993f77a7b50a17069f4f9d10716eb6156be96f5e2d64b05449636a",
+  "diameter_mm": 36,
+  "copper_layers": 2,
+  "electrical_references": 81,
+  "placement_sides": {
+    "Top": 49,
+    "Bottom": 32
+  },
+  "native_geometry_findings": 0,
+  "native_schematic_parity_findings": 0,
+  "unconnected_items": 205,
+  "independent_placement_issues": 0,
+  "independent_placement_warnings": 0,
+  "remaining_work": [
+    "Copper routing",
+    "USB cable/housing and enclosure clearance",
+    "Fresh fabrication exports and checks",
+    "Physical prototype validation"
+  ],
+  "files": {
+    "3d_models/BQ24074_RGT16_APPROX.wrl": {
+      "sha256": "0f7246862c733e2e08de30b66c2c9243327b8dee7875ffb04db111097e8e1237",
+      "bytes": 10977
+    },
+    "3d_models/BQ29700_DSE6_APPROX.wrl": {
+      "sha256": "039a0256f1065653ffb221c12b19e807436ffacecf0cc705a8ebe564f7ddeca5",
+      "bytes": 4977
+    },
+    "3d_models/model_manifest.json": {
+      "sha256": "4936d235a96c8aa6304b66bd6ffd8006c3cc9d835917d4671865d730c80e2031",
+      "bytes": 7340
+    },
+    "3d_models/README.md": {
+      "sha256": "8a9b3b9b59ff8fea1e9b0f1d3448067749ebf7bf78fcc25c4ad28679f95a71e0",
+      "bytes": 6435
+    },
+    "3d_models/SiSA40DN_PowerPAK1212_APPROX.wrl": {
+      "sha256": "9797a12cde3e7fd14fd6f7b14bad59c96350f397e37e52b57327b86e9c7239ba",
+      "bytes": 7377
+    },
+    "3d_models/TPS63021_DSJ14_APPROX.wrl": {
+      "sha256": "c6bf304c188a5b14011c27c09917d8ea6bcd5a91ae7a52239402b7ed198e4143",
+      "bytes": 9777
+    },
+    "3d_models/WSL2512_33mR_APPROX.wrl": {
+      "sha256": "24d66d2036ab386caf658d6ceba2a36b0c9c6a2285288c92cca23303d59ad45f",
+      "bytes": 1979
+    },
+    "3d_models/XFL4020_APPROX.wrl": {
+      "sha256": "f5c96b7f66a5fe5db61e2bcc49f952751f3902f0c461345ecb316aa641ed5602",
+      "bytes": 1977
+    },
+    "assembly_bom.csv": {
+      "sha256": "20f846135f81cddb2e6fd205f6bd13476f069c38182df33e1e2684953f334fcb",
+      "bytes": 2850
+    },
+    "bom.csv": {
+      "sha256": "75179fbf871aeb715d56140df3ce3abfd8c27f69d1e1d5c6e56219b302245e6b",
+      "bytes": 8255
+    },
+    "candidate_preservation_audit.json": {
+      "sha256": "5a7ce4b59ee36654ca0f44d38d074eaecff59b36a6a3dcf2d5ca3be8a7f7adfd",
+      "bytes": 13642
+    },
+    "design.json": {
+      "sha256": "0a97e15e0e3579ffae64bf7ac475d25d9f3d0d3c2aa7cd513f20a2bb0e44409f",
+      "bytes": 39392
+    },
+    "FABRICATION_NOTES.txt": {
+      "sha256": "b8937dd509debfc105b67c58eca49643463ec00d5c2275799c3e7f3ff28d7b64",
+      "bytes": 640
+    },
+    "fp-lib-table": {
+      "sha256": "5d0b005224a5251cbe9f8e2ee47851c541c3878480b5f8c50a156afe34ad8570",
+      "bytes": 184
+    },
+    "offboard_parts.csv": {
+      "sha256": "e484b794b43cbe119d665297e62ef63c941e864d870b060dd9bbcd1731fe8fda",
+      "bytes": 1631
+    },
+    "placement_checks.json": {
+      "sha256": "4770f18ce4a8e7ce8fa094ac3ca8b335460204210ad15b432239f29b043022fe",
+      "bytes": 165505
+    },
+    "placement_review/electrical_constraints.json": {
+      "sha256": "20ccf351bbec71cbbf80fbc04f70d658e0df4a301cc0151c1aeaebbc1e2f58b7",
+      "bytes": 10699
+    },
+    "placement_review/feasibility_report.json": {
+      "sha256": "a7245b4bd7d647f2cc4fb0c02d2ac9920793632ad57a47811af05e5846030085",
+      "bytes": 3612
+    },
+    "placement_review/independent_placement_audit.json": {
+      "sha256": "6ce6a188c5f56ee67ca6e5dc7b26e0881346e808bbbec960cc030cee20a7b8c6",
+      "bytes": 13435
+    },
+    "placement_review/placement_map.png": {
+      "sha256": "303201841f745ebc9564391a6ba6a0cbda1614fd193109dd2f814b3faf2e4c51",
+      "bytes": 203869
+    },
+    "placement_review/placement_map.svg": {
+      "sha256": "b503f21daf13f5a9e113248c4204ac7bed1bc7e9a502b6f7040ae75c4205f3ed",
+      "bytes": 219423
+    },
+    "placement_review/placements_and_reserves.json": {
+      "sha256": "5ef3f9e9efcc283bdd4602f4be100e64d9178f80636e9502e3c2c7ed39b2a1f3",
+      "bytes": 126792
+    },
+    "preview/bottom.png": {
+      "sha256": "a6c882733f065e895b5d46c22d2b224e7347d648bf3a1fffce8f79c2869f915e",
+      "bytes": 419371
+    },
+    "preview/sample_board.png": {
+      "sha256": "2ccb19aa4568c218f14f5c5783f1680d9b10e7246f44d79fc33aea4fccccdc7c",
+      "bytes": 692218
+    },
+    "preview/top.png": {
+      "sha256": "0a63d8fda8468f4d607f662221bc7da4db3fd97d45f7a2647ec996598cbe62ad",
+      "bytes": 448286
+    },
+    "README.md": {
+      "sha256": "ec86bfaabf6b7da57efb63a460a55f4e9559c8f3e01c176ec575389e52bd2a74",
+      "bytes": 4859
+    },
+    "README_FIRMWARE.md": {
+      "sha256": "dda702b8acdc5fb022cee1c751030646d12aab3a46fd3bcce38929d08e014ef9",
+      "bytes": 5141
+    },
+    "reference/esp32_notes.json": {
+      "sha256": "70f376068f3b31f14d322c7367b84882de82d3c5672f1ed4924cb36bd8782535",
+      "bytes": 7230
+    },
+    "reference/firmware_profile.json": {
+      "sha256": "772af803eff65c9ee6634b1926b9675a8b127b084f2b93f694099c579e3a8c15",
+      "bytes": 6436
+    },
+    "reference/firmware_startup_audit.json": {
+      "sha256": "192751c3ae573153b4684ccc72129ed9e875740021b257adb916ac5567cd33f6",
+      "bytes": 1224
+    },
+    "reference/imu_notes.json": {
+      "sha256": "fa8e3801ded52a62234612a57df298ba4366ed5e600280d063c7251034ce954c",
+      "bytes": 5434
+    },
+    "reference/lcd_interface_evidence.json": {
+      "sha256": "7d8ea492c16183a00014df4e5baebadd4833477ec3816051d901a709be51bbb4",
+      "bytes": 1586
+    },
+    "reference/memory_compatibility_audit.json": {
+      "sha256": "1be09efb312df1f2dc616410ab8b9090ed739a6188992d6bc6a3810e88ffd229",
+      "bytes": 31707
+    },
+    "reference/power_notes.json": {
+      "sha256": "a4804a022255422cb6d72075220143119e862e33f86cfd9d2aa7c68099eebc7c",
+      "bytes": 21465
+    },
+    "schematic_erc.json": {
+      "sha256": "2a12e311ea8493f374970f94cc32cff74b3bfa1375602458f7eda664b2ce18ee",
+      "bytes": 476
+    },
+    "schematic_net_audit.json": {
+      "sha256": "185a197eaef88c26f4c3a4c515eae55b5523ddd4f5e2574da13a3875d5b6f230",
+      "bytes": 5863
+    },
+    "schematic_paths.json": {
+      "sha256": "b7bbecd8824483a8b9cb601d4bdada2102b24941ca66c919e48f02d545749211",
+      "bytes": 18868
+    },
+    "schematic_preview/simcircle_36mm.pdf": {
+      "sha256": "5e3c15a0912f91019caa9eb39d1d12b51ed29c07fe0ed7265e16ee80a6d7f955",
+      "bytes": 361790
+    },
+    "schematic_preview/simcircle_36mm.png": {
+      "sha256": "de2be4d88d524a78136d040de6fa3b032651451159ad12994bf9ffd7b095cc12",
+      "bytes": 378297
+    },
+    "schematic_preview/simcircle_36mm.svg": {
+      "sha256": "155485edb6f4cd01d552f1c51e8d4bc2479a622461dfe0297f48426e54c806d5",
+      "bytes": 2549865
+    },
+    "simcircle_36mm.kicad_pcb": {
+      "sha256": "876448a262993f77a7b50a17069f4f9d10716eb6156be96f5e2d64b05449636a",
+      "bytes": 416372
+    },
+    "simcircle_36mm.kicad_pro": {
+      "sha256": "273de406964ef1ed702bfddc5e8c8b62f6e774cf855c3a4a3653541a8eb01c2d",
+      "bytes": 1219
+    },
+    "simcircle_36mm.kicad_sch": {
+      "sha256": "6066a2e2412bcdc1c5d861ac0fe928f2f4af171fa006fd89cf03d24e7d89fab4",
+      "bytes": 262068
+    },
+    "simcircle_36mm.net": {
+      "sha256": "2c885f3e19e15240aa4afdc998483430fd5241496fb5b5d1e1a62415447bad02",
+      "bytes": 136650
+    },
+    "SimCircle_RevB.pretty/BQ24074_VQFN16_EP1.6_VIPPO.kicad_mod": {
+      "sha256": "2db43787cded64f438317bab1e5bc70da8b61bb41a676d60c644ae747643b618",
+      "bytes": 8495
+    },
+    "SimCircle_RevB.pretty/BQ29700_DSE.kicad_mod": {
+      "sha256": "d0cfd9402c54c178bf83b965b3ce899f354faa30414a1fb8ec23e74bdc253ba0",
+      "bytes": 3141
+    },
+    "SimCircle_RevB.pretty/ESP32-S3FH4R2_QFN56_7x7_EP5.7_VIPPO.kicad_mod": {
+      "sha256": "c981da74966730adcd466c1b863efea7cca5af2f0307c646b8e3052b49f244d4",
+      "bytes": 23012
+    },
+    "SimCircle_RevB.pretty/ICM42670P.kicad_mod": {
+      "sha256": "d29c704b3bc4530f5aa4c3a025616d2b8feb2bf83dffe5995a010456874577e8",
+      "bytes": 5107
+    },
+    "SimCircle_RevB.pretty/TPS63021DSJ.kicad_mod": {
+      "sha256": "90351a7f072c32876c955502f1af3b51ec1908c35b596a2a6d284c4cb1473f4c",
+      "bytes": 14707
+    },
+    "SimCircle_RevB.pretty/WirePads_1x2_P2.54.kicad_mod": {
+      "sha256": "41597d95c3327b3802d1e525ca999d01bf967638f9fe010fcd3753b66b7d951c",
+      "bytes": 2012
+    },
+    "SimCircle_RevB.pretty/WirePads_1x3_P2.54.kicad_mod": {
+      "sha256": "7514d240cbceaa742cfa74a013d73f4d527f67bbd8cc1c0653676501ee3b669c",
+      "bytes": 2198
+    },
+    "SimCircle_RevB.pretty/WirePads_1x7_P2.54.kicad_mod": {
+      "sha256": "3f7d806f56c37b81a3ff989af21ed106a2ef5f63207d4c0f1f81bea40b0ab8c0",
+      "bytes": 2948
+    },
+    "SimCircle_RevB.pretty/WSL2512_18_7m_40m.kicad_mod": {
+      "sha256": "06e9fc4ded66112dfac544579001315db1834087bd456b15c7239e0d112ff9d1",
+      "bytes": 1415
+    },
+    "SimCircle_RevB.pretty/XFL4020.kicad_mod": {
+      "sha256": "4e35a50a245a89b0f4550014824a5874b223e7deef2bbb0dbac0b64fd2730cc5",
+      "bytes": 1617
+    },
+    "SimCircleRevB.kicad_sym": {
+      "sha256": "633c5eee071c17daf4cfdb8d0718b699782b108a79852103190dffce1c863e47",
+      "bytes": 62980
+    },
+    "sym-lib-table": {
+      "sha256": "0683acbed0f38a5229a936133889ea875c610425c0964667d36e681f657b5ee9",
+      "bytes": 179
+    }
+  }
+}

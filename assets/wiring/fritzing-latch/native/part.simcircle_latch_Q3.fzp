@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<module moduleId="SimCircleLatch_Q3_20261204_v1" fritzingVersion="1.0.3">
+  <version>1</version>
+  <author>SimCircle / Codex</author>
+  <title>2N2222</title>
+  <label>Q3</label>
+  <date>2026-12-04</date>
+  <description>Original connection-layout part for the LP0701 latch. Breadboard view only; no manufacturing PCB footprint or simulation model.</description>
+  <properties>
+    <property name="family">SimCircle latch npn</property>
+    <property name="part number">2N2222</property>
+  </properties>
+  <views>
+    <iconView>
+      <layers image="icon/simcircle_latch_Q3.svg">
+        <layer layerId="icon" />
+      </layers>
+    </iconView>
+    <breadboardView>
+      <layers image="breadboard/simcircle_latch_Q3.svg">
+        <layer layerId="breadboard" />
+      </layers>
+    </breadboardView>
+  </views>
+  <connectors>
+    <connector id="connector_E" name="1 E" type="male">
+      <description>1 E</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector_E" terminalId="terminal_E" />
+        </breadboardView>
+      </views>
+    </connector>
+    <connector id="connector_B" name="2 B" type="male">
+      <description>2 B</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector_B" terminalId="terminal_B" />
+        </breadboardView>
+      </views>
+    </connector>
+    <connector id="connector_C" name="3 C" type="male">
+      <description>3 C</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector_C" terminalId="terminal_C" />
+        </breadboardView>
+      </views>
+    </connector>
+  </connectors>
+</module>

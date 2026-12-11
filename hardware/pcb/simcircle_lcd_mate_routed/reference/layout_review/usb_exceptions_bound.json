@@ -1,0 +1,179 @@
+{
+  "schema": "simcircle.exact-copper-exceptions.v1",
+  "source_geometry": "usb_exception_source.geometry.json",
+  "source_geometry_sha256": "f30c6cdd464b25b954883b7a67de4a4848c54b3a1addda3d92a62a6181ccc01e",
+  "draft_sha256": "fe92bd33cd06c70512a074284a13f3650020e921720ce6c0834ac69675579240",
+  "source_native_board_sha256": "bd68fc410714a248129515fc2f2d25690d4f641bd71a9398ba6ccbcd2970ba84",
+  "scope": "Only exact listed source copper; ground allowance is its geometry plus stated clearance, not the bounding rectangle.",
+  "exceptions": [
+    {
+      "net": "USB_DP",
+      "reason": "connector polarity crossover",
+      "bounds_absolute_mm": [
+        99.25,
+        86.0,
+        100.775,
+        89.225
+      ],
+      "clearance_mm": 0.127,
+      "items": [
+        {
+          "sha256": "1ed608c69affc1a00570b37822094c1678d7ab54162fca3a013bb95c20174ac5",
+          "geometry": {
+            "kind": "track",
+            "net": "USB_DP",
+            "layer": "F.Cu",
+            "start": [
+              99.575,
+              88.375
+            ],
+            "end": [
+              100.2,
+              89.0
+            ],
+            "width": 0.15
+          }
+        },
+        {
+          "sha256": "266ab59d40d5c3746663612f12440daf9e0ab48f490d7cd7f0c7c4c6126904a4",
+          "geometry": {
+            "kind": "via",
+            "net": "USB_DP",
+            "position": [
+              100.2,
+              89.0
+            ],
+            "width": 0.45,
+            "drill": 0.2
+          }
+        },
+        {
+          "sha256": "32c6b0f70308ce055781b9428e26e8a5632bb131f5c4da0ec78dbaa3a25cb047",
+          "geometry": {
+            "kind": "track",
+            "net": "USB_DP",
+            "layer": "F.Cu",
+            "start": [
+              99.575,
+              87.45
+            ],
+            "end": [
+              99.575,
+              87.66
+            ],
+            "width": 0.15
+          }
+        },
+        {
+          "sha256": "4b10f8c6b26fc002de81e5893b1278827a290dde7a8c60e50b57e752928c5372",
+          "geometry": {
+            "kind": "track",
+            "net": "USB_DP",
+            "layer": "F.Cu",
+            "start": [
+              100.425,
+              86.31
+            ],
+            "end": [
+              100.425,
+              86.6
+            ],
+            "width": 0.15
+          }
+        },
+        {
+          "sha256": "6cf02e646ce3f268368b1486ddc3e280eeceb18792852c73a76feca15af8f531",
+          "geometry": {
+            "kind": "track",
+            "net": "USB_DP",
+            "layer": "F.Cu",
+            "start": [
+              100.425,
+              86.6
+            ],
+            "end": [
+              99.575,
+              87.45
+            ],
+            "width": 0.15
+          }
+        },
+        {
+          "sha256": "fa7e24c81b8a78b2f45e6ebd0a157171bbaddb1e44365d35b2d5ffab753e22d2",
+          "geometry": {
+            "kind": "track",
+            "net": "USB_DP",
+            "layer": "F.Cu",
+            "start": [
+              99.575,
+              87.66
+            ],
+            "end": [
+              99.575,
+              88.375
+            ],
+            "width": 0.15
+          }
+        }
+      ]
+    },
+    {
+      "net": "VBUS",
+      "reason": "ESD reference underbody bridge",
+      "bounds_absolute_mm": [
+        97.975,
+        90.725,
+        99.825,
+        91.175
+      ],
+      "clearance_mm": 0.127,
+      "items": [
+        {
+          "sha256": "36f7c8d87c91127a194b48a20cc1fbc837e59515915b74c6fb84c66f4a6ca375",
+          "geometry": {
+            "kind": "track",
+            "net": "VBUS",
+            "layer": "F.Cu",
+            "start": [
+              99.6,
+              90.95
+            ],
+            "end": [
+              98.2,
+              90.95
+            ],
+            "width": 0.18
+          }
+        },
+        {
+          "sha256": "99f18762058154ad657d4a17be7465752c12a025bbf5ace1063dcf5a9bf2134a",
+          "geometry": {
+            "kind": "via",
+            "net": "VBUS",
+            "position": [
+              98.2,
+              90.95
+            ],
+            "width": 0.45,
+            "drill": 0.2
+          }
+        },
+        {
+          "sha256": "f027af9d2d557464dea4d357389f94be56acbdff28af8af61b19ee1e3b3733c2",
+          "geometry": {
+            "kind": "via",
+            "net": "VBUS",
+            "position": [
+              99.6,
+              90.95
+            ],
+            "width": 0.45,
+            "drill": 0.2
+          }
+        }
+      ]
+    }
+  ],
+  "original_manifest_sha256": "8d30f104d29b5658077ae1fde247e77e55f2a8b214d23220bcb4d328f9dadc77",
+  "portability_note": "Only the source_geometry locator was made relative; exact original geometry and all source-bound copper hashes are unchanged."
+}

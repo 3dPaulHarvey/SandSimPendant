@@ -1,0 +1,12 @@
+{
+  "source_board_sha256": "42543d73889a1e4a096dd2b8cadb774e55528e3083d0ce24a382818ea67cc64b",
+  "LCD_gap_mm": 2.5,
+  "LCD_header": "Illustrative0.64mm square pins at inferred2.54mm row; not physical qualification",
+  "images": {
+    "front.png": "d03b686b689abb1c42612310b12d68c7b9bd9c2f5abb0ad307b3889da377c9bb",
+    "rear.png": "64defd126b89fae6af6746ee792d182538342dd289cf4f81f96419403f716b0a",
+    "sample_board.png": "cebd89a31d4af1dcaa64fb8e4697a6aa156c6f06287dbbd88723ef253c937609",
+    "stack.png": "7edd9310c8b22fb9e86604a3343d2fc2b2b2afd26e693c8e8e4e1452c5705d07",
+    "stack_side.png": "cc54d28a3c1a69c4827c944c6f3152d8a10af49a5533ce3d37efdf38239e6df9"
+  }
+}

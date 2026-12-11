@@ -1,0 +1,72 @@
+{
+  "scope": "Read-only contract review; placement sample remains unrouted and physically unqualified.",
+  "remote_buttons": [
+    {
+      "function": "POWER",
+      "connector": "J5",
+      "pin1": "GATE",
+      "pin2": "GND",
+      "button": "remote normally-open momentary contact",
+      "hardware_action": "Closing GATE to GND turns on Q1; Q3 collector SENSE is read active-high on GPIO5. GPIO6 HOLD drives Q2 through R2 to sustain power after release.",
+      "mcu_pads": {
+        "10": "SENSE/GPIO5",
+        "11": "HOLD/GPIO6"
+      }
+    },
+    {
+      "function": "GAME1",
+      "connector": "J6",
+      "pin1": "GAME1",
+      "pin2": "GND",
+      "gpio": 10,
+      "mcu_pad": "15",
+      "logic": "INPUT_PULLUP; LOW means pressed; 25ms debounce"
+    },
+    {
+      "function": "GAME2",
+      "connector": "J7",
+      "pin1": "GAME2",
+      "pin2": "GND",
+      "gpio": 11,
+      "mcu_pad": "16",
+      "logic": "INPUT_PULLUP; LOW means pressed; 25ms debounce"
+    }
+  ],
+  "service_pads": {
+    "TP1": {
+      "pad": "1",
+      "net": "EN",
+      "mcu_pad": "4",
+      "pullup": "R6=10k to3V3"
+    },
+    "TP2": {
+      "pad": "1",
+      "net": "BOOT",
+      "mcu_pad": "5/GPIO0",
+      "pullup": "R7=10k to3V3"
+    },
+    "TP3": {
+      "pad": "1",
+      "net": "GND"
+    }
+  },
+  "service_pad_construction": "TestPoint:TestPoint_Pad_D1.0mm; flat1mm SMD copper and mask opening; no drill or paste; no component or assembly placement.",
+  "removed_hardware": [
+    "S1 RESET switch",
+    "S2 BOOT switch",
+    "D2 GREEN charger-status LED",
+    "R18 LED series resistor"
+  ],
+  "retained_diode": "D1 BAT54GW,115 is the latch Schottky diode, not an LED; its pins and part must remain unchanged.",
+  "charger_status_output": "U3.9 no longer drives an LED; exact singleton NC net unconnected-(U3-CHG_N-Pad9).",
+  "rgb": "No RGB LED hardware; GPIO48 remains NC. Firmware kRgbLedEnabled=false.",
+  "firmware_profile": "SIMCIRCLE_REV_B=1 retained. No firmware input remap is required for this physical-layout revision.",
+  "source_files": {
+    "shared/BoardConfig.h": "cafd90ad8b77a5b860d9f964c3f9c9adc2fefa5e149a555acf69d9092b785c72",
+    "Gravity_Sand/SandConfig.h": "186ef2474861ddb7ab50c6cbfb13384ebfcb754c76a16456ff85c4495cab2e30",
+    "Gravity_Sand/Gravity_Sand.ino": "18021218e942fad3ce8cb82c5b971bcbf1f36fe48784144fd28a24f8e9958eee",
+    "shared/PendantButtons.h": "bb83bc6e66c0c2d45f1541569f06ca2ab247b115a13a34cec21aa978a391c2da",
+    "shared/PowerHoldStartupImpl.h": "ab3c75443a09320ef2759f5947dd6dca7100a54fc1405208e569391290c88f4a"
+  },
+  "validation": "The candidate validator checks native pads and nets against this mapping, the unchanged RevB pin contracts, and design_contract.json; this evidence is not a hardware test."
+}

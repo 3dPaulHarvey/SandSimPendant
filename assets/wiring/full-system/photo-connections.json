@@ -1,0 +1,278 @@
+{
+  "orientation": "Front, USB at top",
+  "photo": "reference/esp32s3-front.webp",
+  "routes": [
+    {
+      "pin": "GPIO1",
+      "terminal": "LCD.CS",
+      "net": "LCD_CS",
+      "side": "left",
+      "source_pixel": [
+        610,
+        292
+      ],
+      "picture_point": [
+        1107.2,
+        612.5
+      ],
+      "destination_point": [
+        615,
+        612.5
+      ],
+      "destination": "LCD  CS"
+    },
+    {
+      "pin": "GPIO2",
+      "terminal": "LCD.DC",
+      "net": "LCD_DC",
+      "side": "left",
+      "source_pixel": [
+        541,
+        293
+      ],
+      "picture_point": [
+        1108.55,
+        705.65
+      ],
+      "destination_point": [
+        615,
+        705.65
+      ],
+      "destination": "LCD  DC"
+    },
+    {
+      "pin": "GPIO4",
+      "terminal": "LCD.RST",
+      "net": "LCD_RST",
+      "side": "left",
+      "source_pixel": [
+        405,
+        295
+      ],
+      "picture_point": [
+        1111.25,
+        889.25
+      ],
+      "destination_point": [
+        615,
+        889.25
+      ],
+      "destination": "LCD  RST"
+    },
+    {
+      "pin": "GPIO5",
+      "terminal": "Q3.C",
+      "net": "SENSE",
+      "side": "left",
+      "source_pixel": [
+        337,
+        295
+      ],
+      "picture_point": [
+        1111.25,
+        981.05
+      ],
+      "destination_point": [
+        615,
+        981.05
+      ],
+      "destination": "Q3  COLLECTOR"
+    },
+    {
+      "pin": "GPIO6",
+      "terminal": "R2.2",
+      "net": "HOLD",
+      "side": "left",
+      "source_pixel": [
+        268,
+        296
+      ],
+      "picture_point": [
+        1112.6,
+        1074.2
+      ],
+      "destination_point": [
+        615,
+        1074.2
+      ],
+      "destination": "R2  4.7k"
+    },
+    {
+      "pin": "GPIO7",
+      "terminal": "LCD.SCL",
+      "net": "LCD_SCK",
+      "side": "left",
+      "source_pixel": [
+        200,
+        297
+      ],
+      "picture_point": [
+        1113.95,
+        1166.0
+      ],
+      "destination_point": [
+        615,
+        1166.0
+      ],
+      "destination": "LCD  SCL / SCK"
+    },
+    {
+      "pin": "GND",
+      "terminal": "GND",
+      "net": "GND",
+      "side": "right",
+      "source_pixel": [
+        681,
+        676
+      ],
+      "picture_point": [
+        1625.6,
+        516.65
+      ],
+      "destination_point": [
+        1920,
+        516.65
+      ],
+      "destination": "COMMON GND"
+    },
+    {
+      "pin": "3V3",
+      "terminal": "R5.1",
+      "net": "3V3",
+      "side": "right",
+      "source_pixel": [
+        612,
+        676
+      ],
+      "picture_point": [
+        1625.6,
+        609.8
+      ],
+      "destination_point": [
+        1920,
+        609.8
+      ],
+      "destination": "R5  22k"
+    },
+    {
+      "pin": "GPIO13",
+      "terminal": "IMU.SCL",
+      "net": "IMU_SCL",
+      "side": "right",
+      "source_pixel": [
+        544,
+        677
+      ],
+      "picture_point": [
+        1626.95,
+        701.5999999999999
+      ],
+      "destination_point": [
+        1920,
+        701.5999999999999
+      ],
+      "destination": "GY-521  SCL"
+    },
+    {
+      "pin": "GPIO12",
+      "terminal": "IMU.SDA",
+      "net": "IMU_SDA",
+      "side": "right",
+      "source_pixel": [
+        475,
+        677
+      ],
+      "picture_point": [
+        1626.95,
+        794.75
+      ],
+      "destination_point": [
+        1920,
+        794.75
+      ],
+      "destination": "GY-521  SDA"
+    },
+    {
+      "pin": "GPIO11",
+      "terminal": "S3.1",
+      "net": "GAME2",
+      "side": "right",
+      "source_pixel": [
+        407,
+        677
+      ],
+      "picture_point": [
+        1626.95,
+        886.55
+      ],
+      "destination_point": [
+        1920,
+        886.55
+      ],
+      "destination": "S3  RANDOMIZE"
+    },
+    {
+      "pin": "GPIO10",
+      "terminal": "S2.1",
+      "net": "GAME1",
+      "side": "right",
+      "source_pixel": [
+        338,
+        677
+      ],
+      "picture_point": [
+        1626.95,
+        979.7
+      ],
+      "destination_point": [
+        1920,
+        979.7
+      ],
+      "destination": "S2  PRIMARY"
+    },
+    {
+      "pin": "GPIO9",
+      "terminal": "LCD.SDA",
+      "net": "LCD_MOSI",
+      "side": "right",
+      "source_pixel": [
+        269,
+        677
+      ],
+      "picture_point": [
+        1626.95,
+        1072.85
+      ],
+      "destination_point": [
+        1920,
+        1072.85
+      ],
+      "destination": "LCD  SDA / MOSI"
+    }
+  ],
+  "rear_pads": {
+    "B+": {
+      "source_pixel": [
+        319,
+        684
+      ],
+      "picture_point": [
+        1204.8,
+        1550.8
+      ],
+      "net": "BAT_SW"
+    },
+    "B-": {
+      "source_pixel": [
+        367,
+        633
+      ],
+      "picture_point": [
+        1262.4,
+        1489.6
+      ],
+      "net": "GND"
+    }
+  },
+  "source": "FINAL_WIRING.md"
+}

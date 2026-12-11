@@ -1,0 +1,943 @@
+{
+  "name": "simcircle_rev_a",
+  "status": "PROTOTYPE - circuit operating margins and enclosure fit unvalidated",
+  "dimensions_mm": [
+    65.0,
+    50.0
+  ],
+  "layers": 2,
+  "thickness_mm": 1.6,
+  "nets": [
+    "BAT_RAW",
+    "BAT_SW",
+    "GND",
+    "GATE",
+    "Q2_COLLECTOR",
+    "Q2_BASE",
+    "HOLD",
+    "3V3",
+    "Q3_BASE",
+    "SENSE",
+    "LCD_RST",
+    "LCD_CS",
+    "LCD_DC",
+    "LCD_MOSI",
+    "LCD_SCK",
+    "IMU_SDA",
+    "IMU_SCL",
+    "GAME1",
+    "GAME2"
+  ],
+  "parts": [
+    {
+      "reference": "J1",
+      "value": "BATTERY_1S",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "x_mm": 25.4,
+      "y_mm": 5.08,
+      "rotation_deg": 90,
+      "pads": {
+        "1": "BAT_RAW",
+        "2": "GND"
+      }
+    },
+    {
+      "reference": "J2",
+      "value": "ESP_WIRED_HARNESS",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x15_P2.54mm_Vertical",
+      "x_mm": 5.08,
+      "y_mm": 7.62,
+      "rotation_deg": 0,
+      "pads": {
+        "1": "BAT_SW",
+        "2": "GND",
+        "3": "GND",
+        "4": "3V3",
+        "5": "SENSE",
+        "6": "HOLD",
+        "7": "LCD_CS",
+        "8": "LCD_DC",
+        "9": "LCD_RST",
+        "10": "LCD_MOSI",
+        "11": "LCD_SCK",
+        "12": "IMU_SDA",
+        "13": "IMU_SCL",
+        "14": "GAME1",
+        "15": "GAME2"
+      }
+    },
+    {
+      "reference": "J3",
+      "value": "LCD_WIRED_HARNESS",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical",
+      "x_mm": 59.69,
+      "y_mm": 8.89,
+      "rotation_deg": 0,
+      "pads": {
+        "1": "LCD_RST",
+        "2": "LCD_CS",
+        "3": "LCD_DC",
+        "4": "LCD_MOSI",
+        "5": "LCD_SCK",
+        "6": "GND",
+        "7": "BAT_SW"
+      }
+    },
+    {
+      "reference": "J4",
+      "value": "IMU_WIRED_HARNESS",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+      "x_mm": 59.69,
+      "y_mm": 31.75,
+      "rotation_deg": 0,
+      "pads": {
+        "1": "BAT_SW",
+        "2": "GND",
+        "3": "IMU_SCL",
+        "4": "IMU_SDA"
+      }
+    },
+    {
+      "reference": "J5",
+      "value": "POWER_BUTTON",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "x_mm": 20.32,
+      "y_mm": 45.72,
+      "rotation_deg": 90,
+      "pads": {
+        "1": "GATE",
+        "2": "GND"
+      }
+    },
+    {
+      "reference": "J6",
+      "value": "GAME1_BUTTON",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "x_mm": 35.56,
+      "y_mm": 45.72,
+      "rotation_deg": 90,
+      "pads": {
+        "1": "GAME1",
+        "2": "GND"
+      }
+    },
+    {
+      "reference": "J7",
+      "value": "GAME2_BUTTON",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "x_mm": 49.53,
+      "y_mm": 45.72,
+      "rotation_deg": 90,
+      "pads": {
+        "1": "GAME2",
+        "2": "GND"
+      }
+    },
+    {
+      "reference": "R1",
+      "value": "1k",
+      "footprint": "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal",
+      "x_mm": 20.32,
+      "y_mm": 15.24,
+      "rotation_deg": 0,
+      "pads": {
+        "1": "BAT_RAW",
+        "2": "GATE"
+      }
+    },
+    {
+      "reference": "R2",
+      "value": "4.7k",
+      "footprint": "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal",
+      "x_mm": 38.1,
+      "y_mm": 35.56,
+      "rotation_deg": 0,
+      "pads": {
+        "1": "Q2_BASE",
+        "2": "HOLD"
+      }
+    },
+    {
+      "reference": "R3",
+      "value": "100k",
+      "footprint": "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal",
+      "x_mm": 27.94,
+      "y_mm": 30.48,
+      "rotation_deg": 0,
+      "pads": {
+        "1": "Q2_BASE",
+        "2": "GND"
+      }
+    },
+    {
+      "reference": "R4",
+      "value": "470",
+      "footprint": "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal",
+      "x_mm": 33.02,
+      "y_mm": 20.32,
+      "rotation_deg": 0,
+      "pads": {
+        "1": "GATE",
+        "2": "Q2_COLLECTOR"
+      }
+    },
+    {
+      "reference": "R5",
+      "value": "22k",
+      "footprint": "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal",
+      "x_mm": 16.51,
+      "y_mm": 35.56,
+      "rotation_deg": 0,
+      "pads": {
+        "1": "3V3",
+        "2": "Q3_BASE"
+      }
+    },
+    {
+      "reference": "Q1",
+      "value": "LP0701N3-G",
+      "footprint": "Package_TO_SOT_THT:TO-92_Inline_Wide",
+      "x_mm": 38.1,
+      "y_mm": 10.16,
+      "rotation_deg": 0,
+      "pads": {
+        "1": "BAT_RAW",
+        "2": "GATE",
+        "3": "BAT_SW"
+      }
+    },
+    {
+      "reference": "Q2",
+      "value": "2N2222_EBC",
+      "footprint": "Package_TO_SOT_THT:TO-92_Inline_Wide",
+      "x_mm": 38.1,
+      "y_mm": 27.94,
+      "rotation_deg": 0,
+      "pads": {
+        "1": "GND",
+        "2": "Q2_BASE",
+        "3": "Q2_COLLECTOR"
+      }
+    },
+    {
+      "reference": "Q3",
+      "value": "2N2222_EBC",
+      "footprint": "Package_TO_SOT_THT:TO-92_Inline_Wide",
+      "x_mm": 20.32,
+      "y_mm": 25.4,
+      "rotation_deg": 0,
+      "pads": {
+        "1": "GND",
+        "2": "Q3_BASE",
+        "3": "SENSE"
+      }
+    },
+    {
+      "reference": "D1",
+      "value": "BAT85",
+      "footprint": "Diode_THT:D_DO-34_SOD68_P7.62mm_Horizontal",
+      "x_mm": 17.78,
+      "y_mm": 19.05,
+      "rotation_deg": 0,
+      "pads": {
+        "1": "GATE",
+        "2": "Q3_BASE"
+      }
+    },
+    {
+      "reference": "H1",
+      "value": "M2_NPTH",
+      "footprint": "MountingHole:MountingHole_2.2mm_M2",
+      "x_mm": 2.54,
+      "y_mm": 2.54,
+      "rotation_deg": 0,
+      "pads": {}
+    },
+    {
+      "reference": "H2",
+      "value": "M2_NPTH",
+      "footprint": "MountingHole:MountingHole_2.2mm_M2",
+      "x_mm": 62.46,
+      "y_mm": 2.54,
+      "rotation_deg": 0,
+      "pads": {}
+    },
+    {
+      "reference": "H3",
+      "value": "M2_NPTH",
+      "footprint": "MountingHole:MountingHole_2.2mm_M2",
+      "x_mm": 2.54,
+      "y_mm": 47.46,
+      "rotation_deg": 0,
+      "pads": {}
+    },
+    {
+      "reference": "H4",
+      "value": "M2_NPTH",
+      "footprint": "MountingHole:MountingHole_2.2mm_M2",
+      "x_mm": 62.46,
+      "y_mm": 47.46,
+      "rotation_deg": 0,
+      "pads": {}
+    }
+  ],
+  "pads": [
+    {
+      "ref": "J1",
+      "pin": "1",
+      "net": "BAT_RAW",
+      "x": 25.4,
+      "y": 5.08,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 1
+    },
+    {
+      "ref": "J1",
+      "pin": "2",
+      "net": "GND",
+      "x": 27.94,
+      "y": 5.08,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 0
+    },
+    {
+      "ref": "J2",
+      "pin": "1",
+      "net": "BAT_SW",
+      "x": 5.08,
+      "y": 7.62,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 1
+    },
+    {
+      "ref": "J2",
+      "pin": "2",
+      "net": "GND",
+      "x": 5.08,
+      "y": 10.16,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 0
+    },
+    {
+      "ref": "J2",
+      "pin": "3",
+      "net": "GND",
+      "x": 5.08,
+      "y": 12.7,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 0
+    },
+    {
+      "ref": "J2",
+      "pin": "4",
+      "net": "3V3",
+      "x": 5.08,
+      "y": 15.24,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 0
+    },
+    {
+      "ref": "J2",
+      "pin": "5",
+      "net": "SENSE",
+      "x": 5.08,
+      "y": 17.78,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 0
+    },
+    {
+      "ref": "J2",
+      "pin": "6",
+      "net": "HOLD",
+      "x": 5.08,
+      "y": 20.32,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 0
+    },
+    {
+      "ref": "J2",
+      "pin": "7",
+      "net": "LCD_CS",
+      "x": 5.08,
+      "y": 22.86,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 0
+    },
+    {
+      "ref": "J2",
+      "pin": "8",
+      "net": "LCD_DC",
+      "x": 5.08,
+      "y": 25.4,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 0
+    },
+    {
+      "ref": "J2",
+      "pin": "9",
+      "net": "LCD_RST",
+      "x": 5.08,
+      "y": 27.94,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 0
+    },
+    {
+      "ref": "J2",
+      "pin": "10",
+      "net": "LCD_MOSI",
+      "x": 5.08,
+      "y": 30.48,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 0
+    },
+    {
+      "ref": "J2",
+      "pin": "11",
+      "net": "LCD_SCK",
+      "x": 5.08,
+      "y": 33.02,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 0
+    },
+    {
+      "ref": "J2",
+      "pin": "12",
+      "net": "IMU_SDA",
+      "x": 5.08,
+      "y": 35.56,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 0
+    },
+    {
+      "ref": "J2",
+      "pin": "13",
+      "net": "IMU_SCL",
+      "x": 5.08,
+      "y": 38.1,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 0
+    },
+    {
+      "ref": "J2",
+      "pin": "14",
+      "net": "GAME1",
+      "x": 5.08,
+      "y": 40.64,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 0
+    },
+    {
+      "ref": "J2",
+      "pin": "15",
+      "net": "GAME2",
+      "x": 5.08,
+      "y": 43.18,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 0
+    },
+    {
+      "ref": "J3",
+      "pin": "1",
+      "net": "LCD_RST",
+      "x": 59.69,
+      "y": 8.89,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 1
+    },
+    {
+      "ref": "J3",
+      "pin": "2",
+      "net": "LCD_CS",
+      "x": 59.69,
+      "y": 11.43,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 0
+    },
+    {
+      "ref": "J3",
+      "pin": "3",
+      "net": "LCD_DC",
+      "x": 59.69,
+      "y": 13.97,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 0
+    },
+    {
+      "ref": "J3",
+      "pin": "4",
+      "net": "LCD_MOSI",
+      "x": 59.69,
+      "y": 16.51,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 0
+    },
+    {
+      "ref": "J3",
+      "pin": "5",
+      "net": "LCD_SCK",
+      "x": 59.69,
+      "y": 19.05,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 0
+    },
+    {
+      "ref": "J3",
+      "pin": "6",
+      "net": "GND",
+      "x": 59.69,
+      "y": 21.59,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 0
+    },
+    {
+      "ref": "J3",
+      "pin": "7",
+      "net": "BAT_SW",
+      "x": 59.69,
+      "y": 24.13,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 0
+    },
+    {
+      "ref": "J4",
+      "pin": "1",
+      "net": "BAT_SW",
+      "x": 59.69,
+      "y": 31.75,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 1
+    },
+    {
+      "ref": "J4",
+      "pin": "2",
+      "net": "GND",
+      "x": 59.69,
+      "y": 34.29,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 0
+    },
+    {
+      "ref": "J4",
+      "pin": "3",
+      "net": "IMU_SCL",
+      "x": 59.69,
+      "y": 36.83,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 0
+    },
+    {
+      "ref": "J4",
+      "pin": "4",
+      "net": "IMU_SDA",
+      "x": 59.69,
+      "y": 39.37,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 0
+    },
+    {
+      "ref": "J5",
+      "pin": "1",
+      "net": "GATE",
+      "x": 20.32,
+      "y": 45.72,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 1
+    },
+    {
+      "ref": "J5",
+      "pin": "2",
+      "net": "GND",
+      "x": 22.86,
+      "y": 45.72,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 0
+    },
+    {
+      "ref": "J6",
+      "pin": "1",
+      "net": "GAME1",
+      "x": 35.56,
+      "y": 45.72,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 1
+    },
+    {
+      "ref": "J6",
+      "pin": "2",
+      "net": "GND",
+      "x": 38.1,
+      "y": 45.72,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 0
+    },
+    {
+      "ref": "J7",
+      "pin": "1",
+      "net": "GAME2",
+      "x": 49.53,
+      "y": 45.72,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 1
+    },
+    {
+      "ref": "J7",
+      "pin": "2",
+      "net": "GND",
+      "x": 52.07,
+      "y": 45.72,
+      "sx": 1.7,
+      "sy": 1.7,
+      "drill": 1.0,
+      "shape": 0
+    },
+    {
+      "ref": "R1",
+      "pin": "1",
+      "net": "BAT_RAW",
+      "x": 20.32,
+      "y": 15.24,
+      "sx": 1.4,
+      "sy": 1.4,
+      "drill": 0.7,
+      "shape": 0
+    },
+    {
+      "ref": "R1",
+      "pin": "2",
+      "net": "GATE",
+      "x": 27.94,
+      "y": 15.24,
+      "sx": 1.4,
+      "sy": 1.4,
+      "drill": 0.7,
+      "shape": 0
+    },
+    {
+      "ref": "R2",
+      "pin": "1",
+      "net": "Q2_BASE",
+      "x": 38.1,
+      "y": 35.56,
+      "sx": 1.4,
+      "sy": 1.4,
+      "drill": 0.7,
+      "shape": 0
+    },
+    {
+      "ref": "R2",
+      "pin": "2",
+      "net": "HOLD",
+      "x": 45.72,
+      "y": 35.56,
+      "sx": 1.4,
+      "sy": 1.4,
+      "drill": 0.7,
+      "shape": 0
+    },
+    {
+      "ref": "R3",
+      "pin": "1",
+      "net": "Q2_BASE",
+      "x": 27.94,
+      "y": 30.479999,
+      "sx": 1.4,
+      "sy": 1.4,
+      "drill": 0.7,
+      "shape": 0
+    },
+    {
+      "ref": "R3",
+      "pin": "2",
+      "net": "GND",
+      "x": 35.56,
+      "y": 30.479999,
+      "sx": 1.4,
+      "sy": 1.4,
+      "drill": 0.7,
+      "shape": 0
+    },
+    {
+      "ref": "R4",
+      "pin": "1",
+      "net": "GATE",
+      "x": 33.02,
+      "y": 20.32,
+      "sx": 1.4,
+      "sy": 1.4,
+      "drill": 0.7,
+      "shape": 0
+    },
+    {
+      "ref": "R4",
+      "pin": "2",
+      "net": "Q2_COLLECTOR",
+      "x": 40.64,
+      "y": 20.32,
+      "sx": 1.4,
+      "sy": 1.4,
+      "drill": 0.7,
+      "shape": 0
+    },
+    {
+      "ref": "R5",
+      "pin": "1",
+      "net": "3V3",
+      "x": 16.51,
+      "y": 35.56,
+      "sx": 1.4,
+      "sy": 1.4,
+      "drill": 0.7,
+      "shape": 0
+    },
+    {
+      "ref": "R5",
+      "pin": "2",
+      "net": "Q3_BASE",
+      "x": 24.13,
+      "y": 35.56,
+      "sx": 1.4,
+      "sy": 1.4,
+      "drill": 0.7,
+      "shape": 0
+    },
+    {
+      "ref": "Q1",
+      "pin": "1",
+      "net": "BAT_RAW",
+      "x": 38.1,
+      "y": 10.16,
+      "sx": 1.5,
+      "sy": 1.5,
+      "drill": 0.8,
+      "shape": 1
+    },
+    {
+      "ref": "Q1",
+      "pin": "2",
+      "net": "GATE",
+      "x": 40.64,
+      "y": 10.16,
+      "sx": 1.5,
+      "sy": 1.5,
+      "drill": 0.8,
+      "shape": 0
+    },
+    {
+      "ref": "Q1",
+      "pin": "3",
+      "net": "BAT_SW",
+      "x": 43.18,
+      "y": 10.16,
+      "sx": 1.5,
+      "sy": 1.5,
+      "drill": 0.8,
+      "shape": 0
+    },
+    {
+      "ref": "Q2",
+      "pin": "1",
+      "net": "GND",
+      "x": 38.1,
+      "y": 27.94,
+      "sx": 1.5,
+      "sy": 1.5,
+      "drill": 0.8,
+      "shape": 1
+    },
+    {
+      "ref": "Q2",
+      "pin": "2",
+      "net": "Q2_BASE",
+      "x": 40.64,
+      "y": 27.94,
+      "sx": 1.5,
+      "sy": 1.5,
+      "drill": 0.8,
+      "shape": 0
+    },
+    {
+      "ref": "Q2",
+      "pin": "3",
+      "net": "Q2_COLLECTOR",
+      "x": 43.18,
+      "y": 27.94,
+      "sx": 1.5,
+      "sy": 1.5,
+      "drill": 0.8,
+      "shape": 0
+    },
+    {
+      "ref": "Q3",
+      "pin": "1",
+      "net": "GND",
+      "x": 20.32,
+      "y": 25.4,
+      "sx": 1.5,
+      "sy": 1.5,
+      "drill": 0.8,
+      "shape": 1
+    },
+    {
+      "ref": "Q3",
+      "pin": "2",
+      "net": "Q3_BASE",
+      "x": 22.86,
+      "y": 25.4,
+      "sx": 1.5,
+      "sy": 1.5,
+      "drill": 0.8,
+      "shape": 0
+    },
+    {
+      "ref": "Q3",
+      "pin": "3",
+      "net": "SENSE",
+      "x": 25.4,
+      "y": 25.4,
+      "sx": 1.5,
+      "sy": 1.5,
+      "drill": 0.8,
+      "shape": 0
+    },
+    {
+      "ref": "D1",
+      "pin": "1",
+      "net": "GATE",
+      "x": 17.78,
+      "y": 19.05,
+      "sx": 1.5,
+      "sy": 1.5,
+      "drill": 0.75,
+      "shape": 4
+    },
+    {
+      "ref": "D1",
+      "pin": "2",
+      "net": "Q3_BASE",
+      "x": 25.4,
+      "y": 19.05,
+      "sx": 1.5,
+      "sy": 1.5,
+      "drill": 0.75,
+      "shape": 0
+    },
+    {
+      "ref": "H1",
+      "pin": "",
+      "net": null,
+      "x": 2.54,
+      "y": 2.54,
+      "sx": 2.2,
+      "sy": 2.2,
+      "drill": 2.2,
+      "shape": 0
+    },
+    {
+      "ref": "H2",
+      "pin": "",
+      "net": null,
+      "x": 62.46,
+      "y": 2.54,
+      "sx": 2.2,
+      "sy": 2.2,
+      "drill": 2.2,
+      "shape": 0
+    },
+    {
+      "ref": "H3",
+      "pin": "",
+      "net": null,
+      "x": 2.54,
+      "y": 47.46,
+      "sx": 2.2,
+      "sy": 2.2,
+      "drill": 2.2,
+      "shape": 0
+    },
+    {
+      "ref": "H4",
+      "pin": "",
+      "net": null,
+      "x": 62.46,
+      "y": 47.46,
+      "sx": 2.2,
+      "sy": 2.2,
+      "drill": 2.2,
+      "shape": 0
+    }
+  ],
+  "tracks": 253,
+  "vias": 19,
+  "authority": [
+    "FINAL_WIRING.md",
+    "shared/BoardConfig.h"
+  ],
+  "lcd_reset_gpio": 8,
+  "interface": "Off-board modules connected by labeled wires; no direct module mounting"
+}

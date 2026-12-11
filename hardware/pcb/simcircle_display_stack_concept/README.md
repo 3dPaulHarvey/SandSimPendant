@@ -1,0 +1,29 @@
+# SimCircle display-stack concept
+
+The user-supplied measured model has now been incorporated into [the actual LCD-mating placement sample](../simcircle_lcd_mate/README.md). That sample has all controller SMT on the rear, USB at the top and lower-left remote-button wire pads. This earlier conceptual study is retained for its architecture and cost research; its unverified outline and side USB proposal are superseded.
+
+This is an engineering concept for 5–10 prototypes, not a new routed or dimensionally fitted PCB. Open [the drawing](display_stack_concept.svg) or [its PNG preview](display_stack_concept.png).
+
+The proposed construction uses two copper layers, all controller SMT components on the motherboard rear, and the existing round display module on the front. Seven aligned plated holes accept the display pins. Install the module after SMT reflow and support it with verified spacers or enclosure features; the header must not carry screen and cable loads by itself. A socket can make prototype repair easier if the available height permits it. Soldered pins are the lower-part-count option requested by the owner.
+
+The proposed USB exit is at a side edge, leaving the lower tab available for the display header and remote wiring. Exact locations, the outline, support geometry and clearances have not been selected. Maintain soldering access; account for the USB's through-hole tails on the opposite face. There are three remote button pairs, no status LEDs, and no onboard user pushbuttons. The LCD backlight remains. Existing firmware GPIO assignments remain the design contract.
+
+The owner identified the purchased screen as Amazon ASIN [B0GFDQ7MWW](https://www.amazon.com/dp/B0GFDQ7MWW). The supplied listing says 45.5 × 48 × 11.5 mm; the earlier repository record says 38 × 45.5 × 3.2 mm. These are conflicting claims, not verified drawing dimensions. The exact Amazon page could not be inspected: the web lookup failed, direct access returned a shopping challenge, and the browser connection was unavailable. A related listing repeats the supplied text and shows a similar seven-pin module, but it is not proof of the exact ASIN's geometry. No 2.54 mm pitch or mounting coordinates have been assumed as final.
+
+Before making the mating footprint, obtain a dimensioned drawing or measure the actual module: outline and tab, pin pitch, pin row position, pin dimensions and protrusion, mounting holes, and rear component/flex heights. Check the electrical labels at both mating faces to avoid mirroring the pinout. Measure the first-to-last of seven pin centers and divide by six for pitch.
+
+The [read-only area study](area_feasibility.json) measures 69 SMT courtyard bounding boxes at about 543 mm², and all 80 existing footprints at about 787 mm². An explicitly hypothetical Ø38 mm outline with a 22–24 mm lower tab reaching 45.5 mm overall height gives roughly 59% total courtyard occupancy. That suggests one populated SMT face is worth attempting. It does not prove packing, thermal performance, ground continuity, routing, mechanical fit or manufacturability; the hypothetical outline does not resolve the listing discrepancy.
+
+## Assembly cost and factory display fitting
+
+JLCPCB's published Standard setup plus stencil fees are $33.77 for one populated side and $67.54 for two. The $33.77 difference is $6.75 each at five units or $3.38 each at ten. These are only two fixed fee categories, not a full quotation. Components, PCB fabrication, inspection, feeder loading, manual/display assembly, panelization, shipping and taxes are additional. Economic assembly has different eligibility and cannot be assumed for this BOM. Sources checked December 9, 2026: [assembly pricing](https://jlcpcb.com/help/article/pcb-assembly-price), [assembly capabilities](https://jlcpcb.com/capabilities/pcb-assembly-capabilities).
+
+A factory can quote the controller plus display as one complete assembly. Display procurement or customer supply, pin soldering, mechanical support, firmware flashing and functional acceptance testing need to be part of that quote. [PCBWay describes OEM assembly](https://www.pcbway.com/helpcenter/placingorders/How_to_Place_an_OEM_Order_.html) and [functional testing](https://www.pcbway.com/pcb_prototype/PCB_Assembly_Functional_Testing.html). No files have been uploaded and no order or quotation request has been sent.
+
+The current circuitry also uses 28 filled, planarized and copper-capped thermal holes. Two-layer VIPPO availability and price need vendor review; published JLC information does not establish that this construction qualifies for its basic two-layer service. This process can matter more than a second assembly face. Sources: [JLC capabilities](https://jlcpcb.com/capabilities/pcb-capabilities), [VIPPO information](https://jlcpcb.com/blog/via-in-pad-pcb), [PCBWay VIPPO](https://www.pcbway.com/pcb_prototype/PCB_Via_in_Pad.html).
+
+## True single-motherboard alternative
+
+Using an LCD panel with an FPC cable and a suitable connector would remove the separate display breakout PCB. Its GC9A01 driver is normally already bonded to the panel/flex. The motherboard would need the exact panel power, backlight drive, FPC pinout and mechanical design. Existing SYS_SW can approach 4.4 V and cannot be assumed safe for a bare panel. See [panel architecture research](panel_architecture_research.json) for documented examples, not selected replacement parts. The same resolution and display protocol do not require another external RAM chip; retain the ESP32-S3FH4R2 memory configuration and validate the selected panel's initialization and power sequencing.
+
+The [machine-readable design contract](design_contract.json) distinguishes proposed decisions, source evidence and unresolved measurements. Existing KiCad projects are unchanged. This concept contains no drill file, Gerber or manufacturing outline.

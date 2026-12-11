@@ -1,0 +1,46 @@
+{
+  "status": "ROUTED PROTOTYPE",
+  "source_sha256": {
+    "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\tmp\\lcd_mate_routing\\final_clean01\\board.kicad_pcb": "d07ddda21b9a00a4b5e8f9ff8f01e814ff3fcb5aec8b6a4b5c2e29b6a0b4cc72",
+    "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\tmp\\lcd_mate_routing\\final_clean01\\placements.json": "b3d422ee027833013cca83c9665c588142c1195a090ee2a70fa6b7e474f095ac",
+    "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\hardware\\pcb\\simcircle_power_review.md": "abfd1b110e196f8381088944b7c3c4271435aa5dbf63feccc8fa2c144b633006",
+    "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\shared\\BoardConfig.h": "c8631792ec45a446d59ef1524e2af67e0d6b5a368c3aad9c956158bf6cd6153e",
+    "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\tmp\\lcd_mate_routing\\firmware_routed_validation.json": "7725888acae3a2dae56a94f2a31a92fad5d9dd52e925b1af3994477808e139eb",
+    "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\hardware\\pcb\\simcircle_lcd_mate\\design.json": "c760c7cb0fdd2d135aaccb3f9242feb054a86dfa50c6fe4f92588b9eb609cd18",
+    "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\hardware\\pcb\\simcircle_lcd_mate\\simcircle_lcd_mate.kicad_pcb": "42543d73889a1e4a096dd2b8cadb774e55528e3083d0ce24a382818ea67cc64b",
+    "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\hardware\\pcb\\simcircle_lcd_mate\\simcircle_lcd_mate.kicad_pro": "8cfbe6fd2a2abdbc9eff04b0fb800c15962d13d634bf42ea5c102b3688d269d1",
+    "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\hardware\\pcb\\simcircle_lcd_mate\\simcircle_lcd_mate.kicad_sch": "21b53b7b175b46238974022ea558057f01f9ff008da2c157ba1c90f0c6d15028",
+    "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\hardware\\pcb\\simcircle_lcd_mate\\simcircle_lcd_mate.net": "d207fbb9b10ee8128301e0f074270d728e4783602af999e631fbbc91ab623f2f",
+    "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\tmp\\lcd_mate_routing\\final_clean01\\board.kicad_pro": "8cfbe6fd2a2abdbc9eff04b0fb800c15962d13d634bf42ea5c102b3688d269d1",
+    "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\tools\\pcb_footprints\\SimCircle_Routed.pretty\\WirePads_1x3_P1.27.kicad_mod": "45fbd152558c8316ba378074e149e2b853b1111d0172f701721a06954ec11f73",
+    "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\tools\\pcb_footprints\\SimCircle_Routed.pretty\\UART_ProbePads_1x3_P1.27_SMD.kicad_mod": "e26d76a3f805e19de61ba14f1cfd6e30c2d3d39a070ae50fb1eed3d4865aca51",
+    "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\tools\\pcb_footprints\\SimCircle_Routed.pretty\\BOOT_ProbePad_D0.8mm.kicad_mod": "1e047f036af97dba51890a860cf7e5342b72e9c6badb680dc20338f56813a78f",
+    "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\tools\\pcb_footprints\\SimCircle_Routed.pretty\\NTC_WirePads_1x2_P1.50_D0.60.kicad_mod": "26b35f4fb6422f80ae1c974edb08a9f29653b7992f3a31f5907ef08ece5f0c27",
+    "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\tools\\pcb_footprints\\SimCircle_Routed.pretty\\NTC_WirePads_1x2_P1.50_SMD.kicad_mod": "99b4de31fc8fcb4c187f7dab73920e161175dab6bb55b9b892d82e8a3b5fca49",
+    "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\tmp\\lcd_mate_routing\\approved_resistor_replacements.json": "17b23690a35ce5ee1a1bd2d63c987fefa2dd2c65f8b4a7ea6292b90b6ce27060"
+  },
+  "input_native_checks": {
+    "violations": 0,
+    "unconnected_items": 0,
+    "schematic_parity": 0
+  },
+  "final_native_checks": {
+    "violations": 0,
+    "unconnected_items": 0,
+    "schematic_parity": 0
+  },
+  "input_schematic_parity_checked": false,
+  "final_schematic_parity_checked": true,
+  "electrical_rules_violations": 0,
+  "board_sha256": "4421d687e41116fdd43971fb7f5d8cf55c563bce94a360f695bf3af871f8d024",
+  "schematic_sha256": "a452205fdd3ef8a1513e87533578dbb170cf72ab801399dd9518ce7ce9ab4868",
+  "design_sha256": "3828d5d2d990a10b4fc2e81d335eaa85f109e64ec1f7a467f6063834a78a2019",
+  "firmware_config_snapshot_sha256": "c8631792ec45a446d59ef1524e2af67e0d6b5a368c3aad9c956158bf6cd6153e",
+  "original_sources_unchanged": true,
+  "Gerbers_exported": false,
+  "preview_generated": false,
+  "limits": [
+    "Physical mating and runtime untested",
+    "Battery/USB/current/thermal and fabrication process qualification pending"
+  ]
+}

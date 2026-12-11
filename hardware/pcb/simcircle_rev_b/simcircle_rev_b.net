@@ -1,0 +1,3526 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\Users\kirkpc\AppData\Local\Temp\simcircle_rev_b_schematic_td1v0wn8\simcircle_rev_b.kicad_sch</source>
+    <date>2026-12-09T03:45:05</date>
+    <tool>Eeschema 10.0.6</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>SimCircle Rev B - bare IC, wired functions</title>
+        <company>SimCircle</company>
+        <rev>B PROTOTYPE</rev>
+        <date>2026-12-09</date>
+        <source>simcircle_rev_b.kicad_sch</source>
+        <comment number="1" value="Engineering prototype; production/USB compliance not validated"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">GRM21BR71A106KE51L</field>
+        <field name="Block">MCU</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM21BR71A106KE51L"/>
+      <property name="Block" value="MCU"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>720996d1-12b7-59b8-8ec4-7479cd8ab8d9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">C1608X7R1C105K080AC</field>
+        <field name="Block">MCU</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="C1608X7R1C105K080AC"/>
+      <property name="Block" value="MCU"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a732cf99-094a-5ac6-9a7a-3ea0ccf5423e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">GRM155R71C104KA88D</field>
+        <field name="Block">MCU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM155R71C104KA88D"/>
+      <property name="Block" value="MCU"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b5072a42-4a1f-5f70-b19a-40bab807fc5c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">C1608X7R1C105K080AC</field>
+        <field name="Block">MCU</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="C1608X7R1C105K080AC"/>
+      <property name="Block" value="MCU"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3d7fd4be-121e-5161-943f-c93e1539f221</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>10nF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">GRM155R71H103KA88D</field>
+        <field name="Block">MCU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM155R71H103KA88D"/>
+      <property name="Block" value="MCU"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>924f8c93-2f82-5f3e-9eb8-0c61fd39ac73</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">GRM155R71C104KA88D</field>
+        <field name="Block">MCU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM155R71C104KA88D"/>
+      <property name="Block" value="MCU"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c64ea121-82b9-53ec-aefc-15fedaabb4c9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">GRM155R71C104KA88D</field>
+        <field name="Block">MCU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM155R71C104KA88D"/>
+      <property name="Block" value="MCU"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>db61129e-8569-5773-b895-2da1e8bf1b69</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">GRM155R71C104KA88D</field>
+        <field name="Block">MCU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM155R71C104KA88D"/>
+      <property name="Block" value="MCU"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>42c7c0e0-f3af-5f26-bd8b-fbde046a5ef1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">C1608X7R1C105K080AC</field>
+        <field name="Block">MCU</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="C1608X7R1C105K080AC"/>
+      <property name="Block" value="MCU"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fef11338-93f6-59c4-ae2a-2afb80e8b9be</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">C1608X7R1C105K080AC</field>
+        <field name="Block">MCU</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="C1608X7R1C105K080AC"/>
+      <property name="Block" value="MCU"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>10eb9bef-ea1b-5298-89cc-39a236e1a200</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>16pF C0G</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">GRM1555C1H160JA01D</field>
+        <field name="Block">MCU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM1555C1H160JA01D"/>
+      <property name="Block" value="MCU"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>317c92bd-d2cd-5fae-b3a4-da218f0163ce</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>16pF C0G</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">GRM1555C1H160JA01D</field>
+        <field name="Block">MCU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM1555C1H160JA01D"/>
+      <property name="Block" value="MCU"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>03fe1ce0-8728-5641-9927-92dd685d7bd3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C13">
+      <value>10nF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">GRM155R71H103KA88D</field>
+        <field name="Block">IMU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM155R71H103KA88D"/>
+      <property name="Block" value="IMU"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b60dada2-dbf2-51f9-a182-240649e87125</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C14">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">GRM155R71C104KA88D</field>
+        <field name="Block">IMU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM155R71C104KA88D"/>
+      <property name="Block" value="IMU"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f8e846b6-868c-5823-ac22-6bb6e719fba2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C15">
+      <value>2.2uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">C1608X7R1A225K080AC</field>
+        <field name="Block">IMU</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="C1608X7R1A225K080AC"/>
+      <property name="Block" value="IMU"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>62ac0305-f2f5-5574-833a-c703f14497d1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C16">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">C1608X7R1C105K080AC</field>
+        <field name="Block">CHARGER</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="C1608X7R1C105K080AC"/>
+      <property name="Block" value="CHARGER"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>780688d4-ec2f-5456-8066-7b35313d7306</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C17">
+      <value>10uF 10V X7R</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">GRM21BR71A106KE51L</field>
+        <field name="Block">CHARGER</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM21BR71A106KE51L"/>
+      <property name="Block" value="CHARGER"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>369fbc4a-88e0-5059-b2e2-5ec409e6c3c1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C18">
+      <value>10uF 10V X7R</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">GRM21BR71A106KE51L</field>
+        <field name="Block">CHARGER</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM21BR71A106KE51L"/>
+      <property name="Block" value="CHARGER"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a01ab6f2-dbb2-5c3a-b122-342331551acc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C19">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">GRM155R71C104KA88D</field>
+        <field name="Block">REGULATOR</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM155R71C104KA88D"/>
+      <property name="Block" value="REGULATOR"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0f263fc0-da56-5b71-b712-7fa2ae8a8099</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C20">
+      <value>10uF 10V X7R</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">GRM21BR71A106KE51L</field>
+        <field name="Block">REGULATOR</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM21BR71A106KE51L"/>
+      <property name="Block" value="REGULATOR"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cc965bda-29c6-5469-b5fc-707a3b19c394</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C21">
+      <value>10uF 10V X7R</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">GRM21BR71A106KE51L</field>
+        <field name="Block">REGULATOR</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM21BR71A106KE51L"/>
+      <property name="Block" value="REGULATOR"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>02241cd6-4816-58b4-946e-f9284b210048</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C22">
+      <value>22uF 10V X5R</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="MPN">GRM31CR61A226KE19L</field>
+        <field name="Block">REGULATOR</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM31CR61A226KE19L"/>
+      <property name="Block" value="REGULATOR"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>834eb3d5-d89e-5359-92ab-7a9273ab9d6b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C23">
+      <value>22uF 10V X5R</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="MPN">GRM31CR61A226KE19L</field>
+        <field name="Block">REGULATOR</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM31CR61A226KE19L"/>
+      <property name="Block" value="REGULATOR"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1d735f12-b7e3-57dd-b648-fb6d026ddef8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C24">
+      <value>22uF 10V X5R</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="MPN">GRM31CR61A226KE19L</field>
+        <field name="Block">REGULATOR</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM31CR61A226KE19L"/>
+      <property name="Block" value="REGULATOR"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a7b40a56-dae7-5331-8c8e-dc6c2eb25aec</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C25">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">GRM155R71C104KA88D</field>
+        <field name="Block">PROTECTION</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM155R71C104KA88D"/>
+      <property name="Block" value="PROTECTION"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b228482d-4330-5724-866c-a9f736457799</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C26">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">CGA3E2X7R1H104K080AA</field>
+        <field name="Block">USB</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CGA3E2X7R1H104K080AA"/>
+      <property name="Block" value="USB"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5782ea9a-bd3f-542a-99ca-23f6a057a8e7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>BAT54GW,115</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <datasheet>https://assets.nexperia.com/documents/data-sheet/BAT54GW.pdf</datasheet>
+      <fields>
+        <field name="MPN">BAT54GW,115</field>
+        <field name="Block">LATCH</field>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet">https://assets.nexperia.com/documents/data-sheet/BAT54GW.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_D_Schottky" description="Schottky diode"/>
+      <property name="MPN" value="BAT54GW,115"/>
+      <property name="Block" value="LATCH"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a62044e0-8a44-5a58-b0cd-1f5b7254b48c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>GREEN</value>
+      <footprint>LED_SMD:LED_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">Kingbright APG1608ZGC</field>
+        <field name="Block">CHARGER</field>
+        <field name="Footprint">LED_SMD:LED_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_LED" description="Light emitting diode"/>
+      <property name="MPN" value="Kingbright APG1608ZGC"/>
+      <property name="Block" value="CHARGER"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>62d04d45-a912-5b16-8969-a8b1a5311a12</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H1">
+      <value>M2</value>
+      <footprint>MountingHole:MountingHole_2.2mm_M2</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Block">MECHANICAL</field>
+        <field name="Footprint">MountingHole:MountingHole_2.2mm_M2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Mechanical_MountingHole" description="Mounting Hole without connection"/>
+      <property name="MPN" value=""/>
+      <property name="Block" value="MECHANICAL"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>daf04f73-7319-5e54-bc72-2cdcbf227121</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H2">
+      <value>M2</value>
+      <footprint>MountingHole:MountingHole_2.2mm_M2</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Block">MECHANICAL</field>
+        <field name="Footprint">MountingHole:MountingHole_2.2mm_M2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Mechanical_MountingHole" description="Mounting Hole without connection"/>
+      <property name="MPN" value=""/>
+      <property name="Block" value="MECHANICAL"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fce60ea7-f851-5be5-8728-a89142539864</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H3">
+      <value>M2</value>
+      <footprint>MountingHole:MountingHole_2.2mm_M2</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Block">MECHANICAL</field>
+        <field name="Footprint">MountingHole:MountingHole_2.2mm_M2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Mechanical_MountingHole" description="Mounting Hole without connection"/>
+      <property name="MPN" value=""/>
+      <property name="Block" value="MECHANICAL"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>582d7900-d4bd-5bc7-ae4a-b6c028032ff2</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H4">
+      <value>M2</value>
+      <footprint>MountingHole:MountingHole_2.2mm_M2</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Block">MECHANICAL</field>
+        <field name="Footprint">MountingHole:MountingHole_2.2mm_M2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Mechanical_MountingHole" description="Mounting Hole without connection"/>
+      <property name="MPN" value=""/>
+      <property name="Block" value="MECHANICAL"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>61ede131-5c99-52c1-968c-d3e1f889ce9b</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>CELL + -</value>
+      <footprint>SimCircle_RevB:WirePads_1x2_P2.54</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Block">PROTECTION</field>
+        <field name="Footprint">SimCircle_RevB:WirePads_1x2_P2.54</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="SimCircle_J1" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Block" value="PROTECTION"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>650d9921-5aa8-5d49-9ebd-f9c590db7dfc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>USB4105-GF-A-120</value>
+      <footprint>Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal</footprint>
+      <fields>
+        <field name="MPN">USB4105-GF-A-120</field>
+        <field name="Block">USB</field>
+        <field name="Footprint">Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="SimCircle_J2" description=""/>
+      <property name="MPN" value="USB4105-GF-A-120"/>
+      <property name="Block" value="USB"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4d70ce7c-23e1-50a1-addc-e68b30c5541b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="A1"/>
+            <pin num="A4"/>
+            <pin num="A5"/>
+            <pin num="A6"/>
+            <pin num="A7"/>
+            <pin num="A8"/>
+            <pin num="A9"/>
+            <pin num="A12"/>
+            <pin num="B1"/>
+            <pin num="B4"/>
+            <pin num="B5"/>
+            <pin num="B6"/>
+            <pin num="B7"/>
+            <pin num="B8"/>
+            <pin num="B9"/>
+            <pin num="B12"/>
+            <pin num="SH"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>LCD RST CS DC SDA SCL GND VCC</value>
+      <footprint>SimCircle_RevB:WirePads_1x7_P2.54</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Block">INTERFACE</field>
+        <field name="Footprint">SimCircle_RevB:WirePads_1x7_P2.54</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="SimCircle_J3" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Block" value="INTERFACE"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1c8444f6-f601-5618-83b7-bbffdbeb76b4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>NTC 103AT-2</value>
+      <footprint>SimCircle_RevB:WirePads_1x2_P2.54</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Block">CHARGER</field>
+        <field name="Footprint">SimCircle_RevB:WirePads_1x2_P2.54</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="SimCircle_J4" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Block" value="CHARGER"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5fb6559e-f327-5b27-9a40-0384b46d2948</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J5">
+      <value>REMOTE POWER</value>
+      <footprint>SimCircle_RevB:WirePads_1x2_P2.54</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Block">INTERFACE</field>
+        <field name="Footprint">SimCircle_RevB:WirePads_1x2_P2.54</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="SimCircle_J5" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Block" value="INTERFACE"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>59b302b1-b77d-5265-8529-140e45adcb5a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J6">
+      <value>REMOTE GAME1</value>
+      <footprint>SimCircle_RevB:WirePads_1x2_P2.54</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Block">INTERFACE</field>
+        <field name="Footprint">SimCircle_RevB:WirePads_1x2_P2.54</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="SimCircle_J6" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Block" value="INTERFACE"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f0e1419b-dd2c-5ffe-81ed-41d2a452691d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J7">
+      <value>REMOTE GAME2</value>
+      <footprint>SimCircle_RevB:WirePads_1x2_P2.54</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Block">INTERFACE</field>
+        <field name="Footprint">SimCircle_RevB:WirePads_1x2_P2.54</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="SimCircle_J7" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Block" value="INTERFACE"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2bc37cd4-ceb8-5ccd-85e2-54d37bbb0ebd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J8">
+      <value>UART TX RX GND</value>
+      <footprint>SimCircle_RevB:WirePads_1x3_P2.54</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Block">INTERFACE</field>
+        <field name="Footprint">SimCircle_RevB:WirePads_1x3_P2.54</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="SimCircle_J8" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Block" value="INTERFACE"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>29739bda-9edb-5ae4-a3bc-e0d9ed623523</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L1">
+      <value>1.5uH</value>
+      <footprint>SimCircle_RevB:XFL4020</footprint>
+      <datasheet>https://www.coilcraft.com/getmedia/50632d43-da1b-4cdb-8ab4-3029cab51df3/xfl4020.pdf</datasheet>
+      <fields>
+        <field name="MPN">XFL4020-152MEC</field>
+        <field name="Block">REGULATOR</field>
+        <field name="Footprint">SimCircle_RevB:XFL4020</field>
+        <field name="Datasheet">https://www.coilcraft.com/getmedia/50632d43-da1b-4cdb-8ab4-3029cab51df3/xfl4020.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_L" description="Inductor"/>
+      <property name="MPN" value="XFL4020-152MEC"/>
+      <property name="Block" value="REGULATOR"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="inductor choke coil reactor magnetic"/>
+      <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_* XFL4020"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>672b27e4-7aad-5e49-b2ee-6d28b00f05c8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L2">
+      <value>2nH</value>
+      <footprint>Inductor_SMD:L_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">LQG15HS2N0S02D</field>
+        <field name="Block">MCU</field>
+        <field name="Footprint">Inductor_SMD:L_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_L" description="Inductor"/>
+      <property name="MPN" value="LQG15HS2N0S02D"/>
+      <property name="Block" value="MCU"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="inductor choke coil reactor magnetic"/>
+      <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_* XFL4020"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f64b01ce-4b60-59ce-ab97-b02bd2986a78</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L3">
+      <value>24nH</value>
+      <footprint>Inductor_SMD:L_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">LQG15HS24NJ02D</field>
+        <field name="Block">MCU</field>
+        <field name="Footprint">Inductor_SMD:L_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_L" description="Inductor"/>
+      <property name="MPN" value="LQG15HS24NJ02D"/>
+      <property name="Block" value="MCU"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="inductor choke coil reactor magnetic"/>
+      <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_* XFL4020"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a6372d46-aa6a-5c2b-b9a8-72caf954af91</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>DMP2035U-7</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <datasheet>https://www.diodes.com/datasheet/download/DMP2035U.pdf</datasheet>
+      <fields>
+        <field name="MPN">DMP2035U-7</field>
+        <field name="Block">LATCH</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://www.diodes.com/datasheet/download/DMP2035U.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Transistor_FET_Q_PMOS_GSD" description="P-MOSFET transistor, gate/source/drain"/>
+      <property name="MPN" value="DMP2035U-7"/>
+      <property name="Block" value="LATCH"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="transistor PMOS P-MOS P-MOSFET"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ef888575-1acc-551d-b88a-0aef5c3de884</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q2">
+      <value>MMBT3904,215</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <datasheet>https://assets.nexperia.com/documents/data-sheet/MMBT3904.pdf</datasheet>
+      <fields>
+        <field name="MPN">MMBT3904,215</field>
+        <field name="Block">LATCH</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://assets.nexperia.com/documents/data-sheet/MMBT3904.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Transistor_BJT_Q_NPN_BEC" description="NPN transistor, base/emitter/collector"/>
+      <property name="MPN" value="MMBT3904,215"/>
+      <property name="Block" value="LATCH"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="BJT"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>78996285-a902-59b6-a01e-e8b84d50cbf7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q3">
+      <value>MMBT3904,215</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <datasheet>https://assets.nexperia.com/documents/data-sheet/MMBT3904.pdf</datasheet>
+      <fields>
+        <field name="MPN">MMBT3904,215</field>
+        <field name="Block">LATCH</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://assets.nexperia.com/documents/data-sheet/MMBT3904.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Transistor_BJT_Q_NPN_BEC" description="NPN transistor, base/emitter/collector"/>
+      <property name="MPN" value="MMBT3904,215"/>
+      <property name="Block" value="LATCH"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="BJT"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4ed2c150-f051-5f13-9397-d95bad15d0c7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q4">
+      <value>SiSA40DN-T1-GE3</value>
+      <footprint>Package_SO:Vishay_PowerPAK_1212-8_Single</footprint>
+      <fields>
+        <field name="MPN">SiSA40DN-T1-GE3</field>
+        <field name="Block">PROTECTION</field>
+        <field name="Footprint">Package_SO:Vishay_PowerPAK_1212-8_Single</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="SimCircle_Q4" description=""/>
+      <property name="MPN" value="SiSA40DN-T1-GE3"/>
+      <property name="Block" value="PROTECTION"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e422f64d-eeac-5121-b173-31b614eb187b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q5">
+      <value>SiSA40DN-T1-GE3</value>
+      <footprint>Package_SO:Vishay_PowerPAK_1212-8_Single</footprint>
+      <fields>
+        <field name="MPN">SiSA40DN-T1-GE3</field>
+        <field name="Block">PROTECTION</field>
+        <field name="Footprint">Package_SO:Vishay_PowerPAK_1212-8_Single</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="SimCircle_Q5" description=""/>
+      <property name="MPN" value="SiSA40DN-T1-GE3"/>
+      <property name="Block" value="PROTECTION"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2d32452c-0769-5540-87c9-2c97b9815f1b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">RC0603FR-071KL</field>
+        <field name="Block">LATCH</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-071KL"/>
+      <property name="Block" value="LATCH"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_* WSL2512_18_7m_40m"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7921cdf3-ebf8-59f5-b445-af699fd68abd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">RC0603FR-074K7L</field>
+        <field name="Block">LATCH</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-074K7L"/>
+      <property name="Block" value="LATCH"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_* WSL2512_18_7m_40m"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0f5f1787-e0bc-5c5f-9d19-29fd16f06e74</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">RC0603FR-07100KL</field>
+        <field name="Block">LATCH</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-07100KL"/>
+      <property name="Block" value="LATCH"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_* WSL2512_18_7m_40m"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a89a2459-1627-568c-8a28-516e1092e287</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>470</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">RC0603FR-07470RL</field>
+        <field name="Block">LATCH</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-07470RL"/>
+      <property name="Block" value="LATCH"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_* WSL2512_18_7m_40m"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>961f016d-3519-5c12-9a63-383ab2536b64</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>22k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">RC0603FR-0722KL</field>
+        <field name="Block">LATCH</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-0722KL"/>
+      <property name="Block" value="LATCH"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_* WSL2512_18_7m_40m"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b6de84d5-29ad-5e35-b724-cfd7c0175c84</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">RC0603FR-0710KL</field>
+        <field name="Block">MCU</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-0710KL"/>
+      <property name="Block" value="MCU"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_* WSL2512_18_7m_40m"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3295d6e3-8f51-569a-9c8a-1f38d7c6a094</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">RC0603FR-0710KL</field>
+        <field name="Block">MCU</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-0710KL"/>
+      <property name="Block" value="MCU"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_* WSL2512_18_7m_40m"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>944b88de-379d-52d1-986c-9cb0c1d72ae7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">RC0603FR-0710KL</field>
+        <field name="Block">MCU</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-0710KL"/>
+      <property name="Block" value="MCU"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_* WSL2512_18_7m_40m"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>766d4854-3b3e-508e-805c-974941fc7816</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">RC0603FR-0710KL</field>
+        <field name="Block">MCU</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-0710KL"/>
+      <property name="Block" value="MCU"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_* WSL2512_18_7m_40m"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ea1c5f5e-ba40-58cb-bfcf-ef32ffd5416e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">RC0603FR-0710KL</field>
+        <field name="Block">MCU</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-0710KL"/>
+      <property name="Block" value="MCU"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_* WSL2512_18_7m_40m"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>64482333-9dcd-5303-8ee2-133397c80549</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">RC0603FR-074K7L</field>
+        <field name="Block">IMU</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-074K7L"/>
+      <property name="Block" value="IMU"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_* WSL2512_18_7m_40m"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b4111fcf-889a-5d59-8f6d-fd55895e7341</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">RC0603FR-074K7L</field>
+        <field name="Block">IMU</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-074K7L"/>
+      <property name="Block" value="IMU"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_* WSL2512_18_7m_40m"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eecd9589-c8b7-56db-a2dd-fd380370d7e8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>8.87k 0.1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">RT0603BRD078K87L</field>
+        <field name="Block">CHARGER</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_R" description="Resistor"/>
+      <property name="MPN" value="RT0603BRD078K87L"/>
+      <property name="Block" value="CHARGER"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_* WSL2512_18_7m_40m"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b034e4b1-29ef-532f-b955-4e8601928060</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>3.24k 1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">RC0603FR-073K24L</field>
+        <field name="Block">CHARGER</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-073K24L"/>
+      <property name="Block" value="CHARGER"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_* WSL2512_18_7m_40m"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>195349b4-b2de-5b6e-885a-9a9c048d74cf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>71.5k 0.1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">RT0603BRD0771K5L</field>
+        <field name="Block">CHARGER</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_R" description="Resistor"/>
+      <property name="MPN" value="RT0603BRD0771K5L"/>
+      <property name="Block" value="CHARGER"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_* WSL2512_18_7m_40m"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>857069a6-78ef-5992-b14c-0ddd8a3359e4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R16">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">RC0603FR-07100KL</field>
+        <field name="Block">CHARGER</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-07100KL"/>
+      <property name="Block" value="CHARGER"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_* WSL2512_18_7m_40m"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>22ee958c-0dcf-59f2-83b6-d5c3a744daf3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R17">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">RC0603FR-07100KL</field>
+        <field name="Block">CHARGER</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-07100KL"/>
+      <property name="Block" value="CHARGER"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_* WSL2512_18_7m_40m"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8c73331c-97a5-527d-b517-2a5f9f31efe1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R18">
+      <value>2.2k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">RC0603FR-072K2L</field>
+        <field name="Block">CHARGER</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-072K2L"/>
+      <property name="Block" value="CHARGER"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_* WSL2512_18_7m_40m"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9c414b88-babf-5b33-899e-f6c70355ce67</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R19">
+      <value>330</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">RC0603FR-07330RL</field>
+        <field name="Block">PROTECTION</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-07330RL"/>
+      <property name="Block" value="PROTECTION"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_* WSL2512_18_7m_40m"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5d85b1f0-8304-51c1-9efd-162039622889</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R20">
+      <value>2.2k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">RC0603FR-072K2L</field>
+        <field name="Block">PROTECTION</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-072K2L"/>
+      <property name="Block" value="PROTECTION"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_* WSL2512_18_7m_40m"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0b3c63fa-6705-5c11-b2d3-5edc4b354b1e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R21">
+      <value>22</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">RC0402FR-0722RL</field>
+        <field name="Block">USB</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_R" description="Resistor"/>
+      <property name="MPN" value="RC0402FR-0722RL"/>
+      <property name="Block" value="USB"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_* WSL2512_18_7m_40m"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>41274999-2d81-5b08-81ce-0b722d826d48</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R22">
+      <value>22</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">RC0402FR-0722RL</field>
+        <field name="Block">USB</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_R" description="Resistor"/>
+      <property name="MPN" value="RC0402FR-0722RL"/>
+      <property name="Block" value="USB"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_* WSL2512_18_7m_40m"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>39a4ada8-b192-580d-9e28-239521c7d3c8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R23">
+      <value>5.1k 1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">RC0603FR-075K1L</field>
+        <field name="Block">USB</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-075K1L"/>
+      <property name="Block" value="USB"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_* WSL2512_18_7m_40m"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5487ab3a-3912-5895-a990-7b1b361e6344</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R24">
+      <value>5.1k 1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">RC0603FR-075K1L</field>
+        <field name="Block">USB</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-075K1L"/>
+      <property name="Block" value="USB"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_* WSL2512_18_7m_40m"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fe9cd33c-6793-590d-836b-301a7f5aa1be</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R25">
+      <value>33mohm 2W</value>
+      <footprint>SimCircle_RevB:WSL2512_18_7m_40m</footprint>
+      <fields>
+        <field name="MPN">WSL2512R0330FEA18</field>
+        <field name="Block">PROTECTION</field>
+        <field name="Footprint">SimCircle_RevB:WSL2512_18_7m_40m</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_R" description="Resistor"/>
+      <property name="MPN" value="WSL2512R0330FEA18"/>
+      <property name="Block" value="PROTECTION"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_* WSL2512_18_7m_40m"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b802d421-d388-5048-91da-ec29a488cfe3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R26">
+      <value>33mohm 2W</value>
+      <footprint>SimCircle_RevB:WSL2512_18_7m_40m</footprint>
+      <fields>
+        <field name="MPN">WSL2512R0330FEA18</field>
+        <field name="Block">PROTECTION</field>
+        <field name="Footprint">SimCircle_RevB:WSL2512_18_7m_40m</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_R" description="Resistor"/>
+      <property name="MPN" value="WSL2512R0330FEA18"/>
+      <property name="Block" value="PROTECTION"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_* WSL2512_18_7m_40m"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>680f4a1d-390f-581a-bce5-549e202ec253</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R27">
+      <value>5.1M 1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">RC0603FR-075M1L</field>
+        <field name="Block">PROTECTION</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-075M1L"/>
+      <property name="Block" value="PROTECTION"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_* WSL2512_18_7m_40m"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c837253c-466b-5959-99e1-7ee9fdcff5f0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R28">
+      <value>5.1M 1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">RC0603FR-075M1L</field>
+        <field name="Block">PROTECTION</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-075M1L"/>
+      <property name="Block" value="PROTECTION"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_* WSL2512_18_7m_40m"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>386bcbb7-d3c5-57d0-aefb-dd483c5416b7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="S1">
+      <value>RESET</value>
+      <footprint>Button_Switch_SMD:SW_SPST_TL3342</footprint>
+      <fields>
+        <field name="MPN">TL3342F160QG</field>
+        <field name="Block">INTERFACE</field>
+        <field name="Footprint">Button_Switch_SMD:SW_SPST_TL3342</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Switch_SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="MPN" value="TL3342F160QG"/>
+      <property name="Block" value="INTERFACE"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>34d56b6f-fffb-5572-bbae-232ebd842cf7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="S2">
+      <value>BOOT</value>
+      <footprint>Button_Switch_SMD:SW_SPST_TL3342</footprint>
+      <fields>
+        <field name="MPN">TL3342F160QG</field>
+        <field name="Block">INTERFACE</field>
+        <field name="Footprint">Button_Switch_SMD:SW_SPST_TL3342</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Switch_SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="MPN" value="TL3342F160QG"/>
+      <property name="Block" value="INTERFACE"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a885bf70-ebd5-5b54-8115-069972c1f91a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>ESP32-S3FH4R2</value>
+      <footprint>SimCircle_RevB:ESP32-S3FH4R2_QFN56_7x7_EP5.7_VIPPO</footprint>
+      <datasheet>https://documentation.espressif.com/esp32-s3_datasheet_en.pdf</datasheet>
+      <fields>
+        <field name="MPN">ESP32-S3FH4R2</field>
+        <field name="Block">MCU</field>
+        <field name="Footprint">SimCircle_RevB:ESP32-S3FH4R2_QFN56_7x7_EP5.7_VIPPO</field>
+        <field name="Datasheet">https://documentation.espressif.com/esp32-s3_datasheet_en.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="SimCircle_U1" description=""/>
+      <property name="MPN" value="ESP32-S3FH4R2"/>
+      <property name="Block" value="MCU"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e25153ce-be7b-540a-a9a1-063a7747a8a4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="29"/>
+            <pin num="30"/>
+            <pin num="31"/>
+            <pin num="32"/>
+            <pin num="33"/>
+            <pin num="34"/>
+            <pin num="35"/>
+            <pin num="36"/>
+            <pin num="37"/>
+            <pin num="38"/>
+            <pin num="39"/>
+            <pin num="40"/>
+            <pin num="41"/>
+            <pin num="42"/>
+            <pin num="43"/>
+            <pin num="44"/>
+            <pin num="45"/>
+            <pin num="46"/>
+            <pin num="47"/>
+            <pin num="48"/>
+            <pin num="49"/>
+            <pin num="50"/>
+            <pin num="51"/>
+            <pin num="52"/>
+            <pin num="53"/>
+            <pin num="54"/>
+            <pin num="55"/>
+            <pin num="56"/>
+            <pin num="57"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>ICM-42670-P</value>
+      <footprint>SimCircle_RevB:ICM42670P</footprint>
+      <datasheet>https://product.tdk.com/system/files/dam/doc/product/sensor/mortion-inertial/imu/data_sheet/ds-000451-icm-42670-p.pdf</datasheet>
+      <fields>
+        <field name="MPN">ICM-42670-P</field>
+        <field name="Block">IMU</field>
+        <field name="Footprint">SimCircle_RevB:ICM42670P</field>
+        <field name="Datasheet">https://product.tdk.com/system/files/dam/doc/product/sensor/mortion-inertial/imu/data_sheet/ds-000451-icm-42670-p.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="SimCircle_U2" description=""/>
+      <property name="MPN" value="ICM-42670-P"/>
+      <property name="Block" value="IMU"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>81e6e476-70d3-57c0-a0d9-28e9f108ede1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>BQ24074RGTR</value>
+      <footprint>SimCircle_RevB:BQ24074_VQFN16_EP1.6_VIPPO</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/bq24074.pdf</datasheet>
+      <fields>
+        <field name="MPN">BQ24074RGTR</field>
+        <field name="Block">CHARGER</field>
+        <field name="Footprint">SimCircle_RevB:BQ24074_VQFN16_EP1.6_VIPPO</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/bq24074.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="SimCircle_U3" description=""/>
+      <property name="MPN" value="BQ24074RGTR"/>
+      <property name="Block" value="CHARGER"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9d9254e5-b253-527e-99e5-69c555e9fc03</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>TPS63021DSJR</value>
+      <footprint>SimCircle_RevB:TPS63021DSJ</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tps63021.pdf</datasheet>
+      <fields>
+        <field name="MPN">TPS63021DSJR</field>
+        <field name="Block">REGULATOR</field>
+        <field name="Footprint">SimCircle_RevB:TPS63021DSJ</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps63021.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="SimCircle_U4" description=""/>
+      <property name="MPN" value="TPS63021DSJR"/>
+      <property name="Block" value="REGULATOR"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9a51cc47-0e38-57cc-b926-ef4e41ff23bb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U5">
+      <value>USBLC6-2P6</value>
+      <footprint>Package_TO_SOT_SMD:SOT-666</footprint>
+      <fields>
+        <field name="MPN">USBLC6-2P6</field>
+        <field name="Block">USB</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-666</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="SimCircle_U5" description=""/>
+      <property name="MPN" value="USBLC6-2P6"/>
+      <property name="Block" value="USB"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7856dde9-2d8e-5da9-b96d-da294b738f9c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U6">
+      <value>BQ29700DSER</value>
+      <footprint>SimCircle_RevB:BQ29700_DSE</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/bq2970.pdf</datasheet>
+      <fields>
+        <field name="MPN">BQ29700DSER</field>
+        <field name="Block">PROTECTION</field>
+        <field name="Footprint">SimCircle_RevB:BQ29700_DSE</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/bq2970.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="SimCircle_U6" description=""/>
+      <property name="MPN" value="BQ29700DSER"/>
+      <property name="Block" value="PROTECTION"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6f7e626a-21f9-5b7d-9749-cd0c126c473e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Y1">
+      <value>40MHz CL10pF</value>
+      <footprint>Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm</footprint>
+      <datasheet>https://ecsxtal.com/store/pdf/ECX-1637B.pdf</datasheet>
+      <fields>
+        <field name="MPN">ECS-400-10-37B-CKY-TR</field>
+        <field name="Block">MCU</field>
+        <field name="Footprint">Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm</field>
+        <field name="Datasheet">https://ecsxtal.com/store/pdf/ECX-1637B.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SimCircleRevB" part="Device_Crystal_GND24" description="Four pin crystal, GND on pins 2 and 4"/>
+      <property name="MPN" value="ECS-400-10-37B-CKY-TR"/>
+      <property name="Block" value="MCU"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="simcircle_rev_b.kicad_sch"/>
+      <property name="ki_keywords" value="quartz ceramic resonator oscillator"/>
+      <property name="ki_fp_filters" value="Crystal*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c7ba9c1f-2952-5522-b95f-c9fb9d6902ac</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="SimCircleRevB" part="Device_C">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SimCircleRevB" part="Device_Crystal_GND24">
+      <description>Four pin crystal, GND on pins 2 and 4</description>
+      <footprints>
+        <fp>Crystal*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">Y</field>
+        <field name="Value">Crystal_GND24</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Four pin crystal, GND on pins 2 and 4</field>
+        <field name="KLC_S3.3">The rectangle is not a symbol body but a graphical element</field>
+        <field name="KLC_S4.1">Some pins are on 50mil grid to make the symbol small</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="G" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="G" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SimCircleRevB" part="Device_D_Schottky">
+      <description>Schottky diode</description>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_Schottky</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Schottky diode</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SimCircleRevB" part="Device_L">
+      <description>Inductor</description>
+      <footprints>
+        <fp>Choke_*</fp>
+        <fp>*Coil*</fp>
+        <fp>Inductor_*</fp>
+        <fp>L_*</fp>
+        <fp>XFL4020</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value">L</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Inductor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SimCircleRevB" part="Device_LED">
+      <description>Light emitting diode</description>
+      <footprints>
+        <fp>LED*</fp>
+        <fp>LED_SMD:*</fp>
+        <fp>LED_THT:*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Light emitting diode</field>
+        <field name="Sim.Pins">1=K 2=A</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SimCircleRevB" part="Device_R">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+        <fp>WSL2512_18_7m_40m</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SimCircleRevB" part="Mechanical_MountingHole">
+      <description>Mounting Hole without connection</description>
+      <footprints>
+        <fp>MountingHole*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">H</field>
+        <field name="Value">MountingHole</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Mounting Hole without connection</field>
+      </fields>
+    </libpart>
+    <libpart lib="SimCircleRevB" part="SimCircle_J1">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">J1</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SimCircleRevB" part="SimCircle_J2">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">J2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="A1" name="GND" type="passive"/>
+        <pin num="A4" name="VBUS" type="passive"/>
+        <pin num="A5" name="CC1" type="passive"/>
+        <pin num="A6" name="D+" type="passive"/>
+        <pin num="A7" name="D-" type="passive"/>
+        <pin num="A8" name="SBU1" type="passive"/>
+        <pin num="A9" name="VBUS" type="passive"/>
+        <pin num="A12" name="GND" type="passive"/>
+        <pin num="B1" name="GND" type="passive"/>
+        <pin num="B4" name="VBUS" type="passive"/>
+        <pin num="B5" name="CC2" type="passive"/>
+        <pin num="B6" name="D+" type="passive"/>
+        <pin num="B7" name="D-" type="passive"/>
+        <pin num="B8" name="SBU2" type="passive"/>
+        <pin num="B9" name="VBUS" type="passive"/>
+        <pin num="B12" name="GND" type="passive"/>
+        <pin num="SH" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SimCircleRevB" part="SimCircle_J3">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">J3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="RST" type="passive"/>
+        <pin num="2" name="CS" type="passive"/>
+        <pin num="3" name="DC" type="passive"/>
+        <pin num="4" name="SDA_/_MOSI" type="passive"/>
+        <pin num="5" name="SCL_/_SCK" type="passive"/>
+        <pin num="6" name="GND" type="passive"/>
+        <pin num="7" name="VCC" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SimCircleRevB" part="SimCircle_J4">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">J4</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SimCircleRevB" part="SimCircle_J5">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">J5</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SimCircleRevB" part="SimCircle_J6">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">J6</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SimCircleRevB" part="SimCircle_J7">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">J7</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SimCircleRevB" part="SimCircle_J8">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">J8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SimCircleRevB" part="SimCircle_Q4">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Q4</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="S" type="passive"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="S" type="passive"/>
+        <pin num="4" name="G" type="passive"/>
+        <pin num="5" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SimCircleRevB" part="SimCircle_Q5">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Q5</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="S" type="passive"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="S" type="passive"/>
+        <pin num="4" name="G" type="passive"/>
+        <pin num="5" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SimCircleRevB" part="SimCircle_U1">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">U1</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="LNA_IN" type="input"/>
+        <pin num="2" name="VDD3P3" type="power_in"/>
+        <pin num="3" name="VDD3P3" type="power_in"/>
+        <pin num="4" name="CHIP_PU" type="input"/>
+        <pin num="5" name="GPIO0" type="input"/>
+        <pin num="6" name="GPIO1" type="bidirectional"/>
+        <pin num="7" name="GPIO2" type="bidirectional"/>
+        <pin num="8" name="GPIO3" type="input"/>
+        <pin num="9" name="GPIO4" type="bidirectional"/>
+        <pin num="10" name="GPIO5" type="bidirectional"/>
+        <pin num="11" name="GPIO6" type="bidirectional"/>
+        <pin num="12" name="GPIO7" type="bidirectional"/>
+        <pin num="13" name="GPIO8" type="bidirectional"/>
+        <pin num="14" name="GPIO9" type="bidirectional"/>
+        <pin num="15" name="GPIO10" type="bidirectional"/>
+        <pin num="16" name="GPIO11" type="bidirectional"/>
+        <pin num="17" name="GPIO12" type="bidirectional"/>
+        <pin num="18" name="GPIO13" type="bidirectional"/>
+        <pin num="19" name="GPIO14" type="bidirectional"/>
+        <pin num="20" name="VDD3P3_RTC" type="power_in"/>
+        <pin num="21" name="XTAL_32K_P" type="bidirectional"/>
+        <pin num="22" name="XTAL_32K_N" type="bidirectional"/>
+        <pin num="23" name="GPIO17" type="bidirectional"/>
+        <pin num="24" name="GPIO18" type="bidirectional"/>
+        <pin num="25" name="GPIO19/USB_D-" type="bidirectional"/>
+        <pin num="26" name="GPIO20/USB_D+" type="bidirectional"/>
+        <pin num="27" name="GPIO21" type="bidirectional"/>
+        <pin num="28" name="SPICS1" type="passive"/>
+        <pin num="29" name="VDD_SPI" type="power_out"/>
+        <pin num="30" name="SPIHD" type="passive"/>
+        <pin num="31" name="SPIWP" type="passive"/>
+        <pin num="32" name="SPICS0" type="passive"/>
+        <pin num="33" name="SPICLK" type="passive"/>
+        <pin num="34" name="SPIQ" type="passive"/>
+        <pin num="35" name="SPID" type="passive"/>
+        <pin num="36" name="SPICLK_N" type="bidirectional"/>
+        <pin num="37" name="SPICLK_P" type="bidirectional"/>
+        <pin num="38" name="GPIO33" type="bidirectional"/>
+        <pin num="39" name="GPIO34" type="bidirectional"/>
+        <pin num="40" name="GPIO35" type="bidirectional"/>
+        <pin num="41" name="GPIO36" type="bidirectional"/>
+        <pin num="42" name="GPIO37" type="bidirectional"/>
+        <pin num="43" name="GPIO38" type="bidirectional"/>
+        <pin num="44" name="MTCK" type="bidirectional"/>
+        <pin num="45" name="MTDO" type="bidirectional"/>
+        <pin num="46" name="VDD3P3_CPU" type="power_in"/>
+        <pin num="47" name="MTDI" type="bidirectional"/>
+        <pin num="48" name="MTMS" type="bidirectional"/>
+        <pin num="49" name="U0TXD" type="output"/>
+        <pin num="50" name="U0RXD" type="input"/>
+        <pin num="51" name="GPIO45" type="input"/>
+        <pin num="52" name="GPIO46" type="input"/>
+        <pin num="53" name="XTAL_N" type="output"/>
+        <pin num="54" name="XTAL_P" type="input"/>
+        <pin num="55" name="VDDA" type="power_in"/>
+        <pin num="56" name="VDDA" type="power_in"/>
+        <pin num="57" name="EP_GND" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="SimCircleRevB" part="SimCircle_U2">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">U2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="AP_SDO_/_AP_AD0" type="input"/>
+        <pin num="2" name="RESV" type="passive"/>
+        <pin num="3" name="RESV" type="passive"/>
+        <pin num="4" name="INT1_/_INT" type="output"/>
+        <pin num="5" name="VDDIO" type="power_in"/>
+        <pin num="6" name="GND" type="power_in"/>
+        <pin num="7" name="FSYNC" type="input"/>
+        <pin num="8" name="VDD" type="power_in"/>
+        <pin num="9" name="INT2" type="output"/>
+        <pin num="10" name="RESV" type="passive"/>
+        <pin num="11" name="RESV" type="passive"/>
+        <pin num="12" name="AP_CS" type="input"/>
+        <pin num="13" name="AP_SCL_/_AP_SCLK" type="input"/>
+        <pin num="14" name="AP_SDA_/_AP_SDIO_/_AP_SDI" type="bidirectional"/>
+      </pins>
+    </libpart>
+    <libpart lib="SimCircleRevB" part="SimCircle_U3">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">U3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="TS" type="passive"/>
+        <pin num="2" name="BAT" type="passive"/>
+        <pin num="3" name="BAT" type="passive"/>
+        <pin num="4" name="CE_N" type="input"/>
+        <pin num="5" name="EN2" type="input"/>
+        <pin num="6" name="EN1" type="input"/>
+        <pin num="7" name="PGOOD_N" type="open_collector"/>
+        <pin num="8" name="VSS" type="power_in"/>
+        <pin num="9" name="CHG_N" type="open_collector"/>
+        <pin num="10" name="OUT" type="power_out"/>
+        <pin num="11" name="OUT" type="passive"/>
+        <pin num="12" name="ILIM" type="passive"/>
+        <pin num="13" name="IN" type="power_in"/>
+        <pin num="14" name="TMR" type="passive"/>
+        <pin num="15" name="ITERM" type="passive"/>
+        <pin num="16" name="ISET" type="passive"/>
+        <pin num="17" name="EP_GND" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="SimCircleRevB" part="SimCircle_U4">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">U4</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VINA" type="power_out"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="FB" type="input"/>
+        <pin num="4" name="VOUT" type="power_out"/>
+        <pin num="5" name="VOUT" type="passive"/>
+        <pin num="6" name="L2" type="passive"/>
+        <pin num="7" name="L2" type="passive"/>
+        <pin num="8" name="L1" type="passive"/>
+        <pin num="9" name="L1" type="passive"/>
+        <pin num="10" name="VIN" type="power_in"/>
+        <pin num="11" name="VIN" type="power_in"/>
+        <pin num="12" name="EN" type="input"/>
+        <pin num="13" name="PS_SYNC" type="input"/>
+        <pin num="14" name="PG" type="open_collector"/>
+        <pin num="15" name="EP_PGND" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="SimCircleRevB" part="SimCircle_U5">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">U5</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="I/O1" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="I/O2" type="passive"/>
+        <pin num="4" name="I/O2" type="passive"/>
+        <pin num="5" name="VBUS" type="passive"/>
+        <pin num="6" name="I/O1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SimCircleRevB" part="SimCircle_U6">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">U6</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NC" type="passive"/>
+        <pin num="2" name="COUT" type="output"/>
+        <pin num="3" name="DOUT" type="output"/>
+        <pin num="4" name="VSS" type="power_in"/>
+        <pin num="5" name="BAT" type="power_in"/>
+        <pin num="6" name="V-" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="SimCircleRevB" part="Switch_SW_Push">
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">SW_Push</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SimCircleRevB" part="Transistor_BJT_Q_NPN_BEC">
+      <description>NPN transistor, base/emitter/collector</description>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Q_NPN_BEC</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">NPN transistor, base/emitter/collector</field>
+        <field name="Sim.Device">NPN</field>
+        <field name="Sim.Pins">1=B 2=E 3=C</field>
+      </fields>
+      <pins>
+        <pin num="1" name="B" type="input"/>
+        <pin num="2" name="E" type="passive"/>
+        <pin num="3" name="C" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SimCircleRevB" part="Transistor_FET_Q_PMOS_GSD">
+      <description>P-MOSFET transistor, gate/source/drain</description>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Q_PMOS_GSD</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">P-MOSFET transistor, gate/source/drain</field>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="input"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="SimCircleRevB">
+      <uri>${KIPRJMOD}/SimCircleRevB.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="3V3" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="C14" pin="1" pintype="passive"/>
+      <node ref="C15" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C22" pin="1" pintype="passive"/>
+      <node ref="C23" pin="1" pintype="passive"/>
+      <node ref="C24" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="L2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="U1" pin="20" pinfunction="VDD3P3_RTC_20" pintype="power_in"/>
+      <node ref="U1" pin="46" pinfunction="VDD3P3_CPU_46" pintype="power_in"/>
+      <node ref="U1" pin="55" pinfunction="VDDA_55" pintype="power_in"/>
+      <node ref="U1" pin="56" pinfunction="VDDA_56" pintype="power_in"/>
+      <node ref="U2" pin="12" pinfunction="AP_CS_12" pintype="input"/>
+      <node ref="U2" pin="5" pinfunction="VDDIO_5" pintype="power_in"/>
+      <node ref="U2" pin="8" pinfunction="VDD_8" pintype="power_in"/>
+      <node ref="U4" pin="3" pinfunction="FB_3" pintype="input"/>
+      <node ref="U4" pin="4" pinfunction="VOUT_4" pintype="power_out"/>
+      <node ref="U4" pin="5" pinfunction="VOUT_5" pintype="passive"/>
+    </net>
+    <net code="2" name="BAT_POS" class="Default">
+      <node ref="C17" pin="1" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R19" pin="1" pintype="passive"/>
+      <node ref="U3" pin="2" pinfunction="BAT_2" pintype="passive"/>
+      <node ref="U3" pin="3" pinfunction="BAT_3" pintype="passive"/>
+    </net>
+    <net code="3" name="BAT_TS" class="Default">
+      <node ref="J4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U3" pin="1" pinfunction="TS_1" pintype="passive"/>
+    </net>
+    <net code="4" name="BOOT" class="Default">
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="S2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="GPIO0_5" pintype="input"/>
+    </net>
+    <net code="5" name="CC1" class="Default">
+      <node ref="J2" pin="A5" pinfunction="CC1_A5" pintype="passive"/>
+      <node ref="R23" pin="1" pintype="passive"/>
+    </net>
+    <net code="6" name="CC2" class="Default">
+      <node ref="J2" pin="B5" pinfunction="CC2_B5" pintype="passive"/>
+      <node ref="R24" pin="1" pintype="passive"/>
+    </net>
+    <net code="7" name="CELL_N" class="Default">
+      <node ref="C25" pin="2" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Q4" pin="1" pinfunction="S_1" pintype="passive"/>
+      <node ref="Q4" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q4" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="R27" pin="2" pintype="passive"/>
+      <node ref="U6" pin="4" pinfunction="VSS_4" pintype="power_in"/>
+    </net>
+    <net code="8" name="CHG_LED" class="Default">
+      <node ref="D2" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R18" pin="2" pintype="passive"/>
+    </net>
+    <net code="9" name="CHG_N" class="Default">
+      <node ref="D2" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="U3" pin="9" pinfunction="CHG_N_9" pintype="open_collector"/>
+    </net>
+    <net code="10" name="EN" class="Default">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="S1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="CHIP_PU_4" pintype="input"/>
+    </net>
+    <net code="11" name="FET_COUT" class="Default">
+      <node ref="Q5" pin="4" pinfunction="G_4" pintype="passive"/>
+      <node ref="R28" pin="1" pintype="passive"/>
+      <node ref="U6" pin="2" pinfunction="COUT_2" pintype="output"/>
+    </net>
+    <net code="12" name="FET_DOUT" class="Default">
+      <node ref="Q4" pin="4" pinfunction="G_4" pintype="passive"/>
+      <node ref="R27" pin="1" pintype="passive"/>
+      <node ref="U6" pin="3" pinfunction="DOUT_3" pintype="output"/>
+    </net>
+    <net code="13" name="FET_MID" class="Default">
+      <node ref="Q4" pin="5" pinfunction="D_5" pintype="passive"/>
+      <node ref="Q5" pin="5" pinfunction="D_5" pintype="passive"/>
+    </net>
+    <net code="14" name="GAME1" class="Default">
+      <node ref="J6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="15" pinfunction="GPIO10_15" pintype="bidirectional"/>
+    </net>
+    <net code="15" name="GAME2" class="Default">
+      <node ref="J7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="16" pinfunction="GPIO11_16" pintype="bidirectional"/>
+    </net>
+    <net code="16" name="GATE" class="Default">
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="J5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Q1" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+    </net>
+    <net code="17" name="GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C13" pin="2" pintype="passive"/>
+      <node ref="C14" pin="2" pintype="passive"/>
+      <node ref="C15" pin="2" pintype="passive"/>
+      <node ref="C16" pin="2" pintype="passive"/>
+      <node ref="C17" pin="2" pintype="passive"/>
+      <node ref="C18" pin="2" pintype="passive"/>
+      <node ref="C19" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C20" pin="2" pintype="passive"/>
+      <node ref="C21" pin="2" pintype="passive"/>
+      <node ref="C22" pin="2" pintype="passive"/>
+      <node ref="C23" pin="2" pintype="passive"/>
+      <node ref="C24" pin="2" pintype="passive"/>
+      <node ref="C26" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="J2" pin="A1" pinfunction="GND_A1" pintype="passive"/>
+      <node ref="J2" pin="A12" pinfunction="GND_A12" pintype="passive"/>
+      <node ref="J2" pin="B1" pinfunction="GND_B1" pintype="passive"/>
+      <node ref="J2" pin="B12" pinfunction="GND_B12" pintype="passive"/>
+      <node ref="J2" pin="SH" pinfunction="SHIELD_SH" pintype="passive"/>
+      <node ref="J3" pin="6" pinfunction="GND_6" pintype="passive"/>
+      <node ref="J4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J7" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J8" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="Q2" pin="2" pinfunction="E_2" pintype="passive"/>
+      <node ref="Q3" pin="2" pinfunction="E_2" pintype="passive"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="R15" pin="2" pintype="passive"/>
+      <node ref="R16" pin="2" pintype="passive"/>
+      <node ref="R17" pin="2" pintype="passive"/>
+      <node ref="R20" pin="1" pintype="passive"/>
+      <node ref="R23" pin="2" pintype="passive"/>
+      <node ref="R24" pin="2" pintype="passive"/>
+      <node ref="R26" pin="2" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+      <node ref="S1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="S2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="57" pinfunction="EP_GND_57" pintype="power_in"/>
+      <node ref="U2" pin="1" pinfunction="AP_SDO_/_AP_AD0_1" pintype="input"/>
+      <node ref="U2" pin="6" pinfunction="GND_6" pintype="power_in"/>
+      <node ref="U2" pin="7" pinfunction="FSYNC_7" pintype="input"/>
+      <node ref="U3" pin="17" pinfunction="EP_GND_17" pintype="power_in"/>
+      <node ref="U3" pin="4" pinfunction="CE_N_4" pintype="input"/>
+      <node ref="U3" pin="8" pinfunction="VSS_8" pintype="power_in"/>
+      <node ref="U4" pin="15" pinfunction="EP_PGND_15" pintype="power_in"/>
+      <node ref="U4" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U5" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="Y1" pin="2" pinfunction="G_2" pintype="passive"/>
+      <node ref="Y1" pin="4" pinfunction="G_4" pintype="passive"/>
+    </net>
+    <net code="18" name="HOLD" class="Default">
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="GPIO6_11" pintype="bidirectional"/>
+    </net>
+    <net code="19" name="ILIM" class="Default">
+      <node ref="R14" pin="1" pintype="passive"/>
+      <node ref="U3" pin="12" pinfunction="ILIM_12" pintype="passive"/>
+    </net>
+    <net code="20" name="IMU_SCL" class="Default">
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="U1" pin="18" pinfunction="GPIO13_18" pintype="bidirectional"/>
+      <node ref="U2" pin="13" pinfunction="AP_SCL_/_AP_SCLK_13" pintype="input"/>
+    </net>
+    <net code="21" name="IMU_SDA" class="Default">
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="U1" pin="17" pinfunction="GPIO12_17" pintype="bidirectional"/>
+      <node ref="U2" pin="14" pinfunction="AP_SDA_/_AP_SDIO_/_AP_SDI_14" pintype="bidirectional"/>
+    </net>
+    <net code="22" name="ISET" class="Default">
+      <node ref="R13" pin="1" pintype="passive"/>
+      <node ref="U3" pin="16" pinfunction="ISET_16" pintype="passive"/>
+    </net>
+    <net code="23" name="LCD_CS" class="Default">
+      <node ref="J3" pin="2" pinfunction="CS_2" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="GPIO1_6" pintype="bidirectional"/>
+    </net>
+    <net code="24" name="LCD_DC" class="Default">
+      <node ref="J3" pin="3" pinfunction="DC_3" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="GPIO2_7" pintype="bidirectional"/>
+    </net>
+    <net code="25" name="LCD_MOSI" class="Default">
+      <node ref="J3" pin="4" pinfunction="SDA_/_MOSI_4" pintype="passive"/>
+      <node ref="U1" pin="14" pinfunction="GPIO9_14" pintype="bidirectional"/>
+    </net>
+    <net code="26" name="LCD_RST" class="Default">
+      <node ref="J3" pin="1" pinfunction="RST_1" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="GPIO8_13" pintype="bidirectional"/>
+    </net>
+    <net code="27" name="LCD_SCK" class="Default">
+      <node ref="J3" pin="5" pinfunction="SCL_/_SCK_5" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="GPIO7_12" pintype="bidirectional"/>
+    </net>
+    <net code="28" name="PROT_VDD" class="Default">
+      <node ref="C25" pin="1" pintype="passive"/>
+      <node ref="R19" pin="2" pintype="passive"/>
+      <node ref="U6" pin="5" pinfunction="BAT_5" pintype="power_in"/>
+    </net>
+    <net code="29" name="PROT_VM" class="Default">
+      <node ref="R20" pin="2" pintype="passive"/>
+      <node ref="U6" pin="6" pinfunction="V-_6" pintype="input"/>
+    </net>
+    <net code="30" name="Q2_BASE" class="Default">
+      <node ref="Q2" pin="1" pinfunction="B_1" pintype="input"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+    </net>
+    <net code="31" name="Q2_COL" class="Default">
+      <node ref="Q2" pin="3" pinfunction="C_3" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+    </net>
+    <net code="32" name="Q3_BASE" class="Default">
+      <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="Q3" pin="1" pinfunction="B_1" pintype="input"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+    </net>
+    <net code="33" name="RF_3V3" class="Default">
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="L2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="VDD3P3_2" pintype="power_in"/>
+      <node ref="U1" pin="3" pinfunction="VDD3P3_3" pintype="power_in"/>
+    </net>
+    <net code="34" name="SENSE" class="Default">
+      <node ref="Q3" pin="3" pinfunction="C_3" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="GPIO5_10" pintype="bidirectional"/>
+    </net>
+    <net code="35" name="SENSE_IN" class="Default">
+      <node ref="Q5" pin="1" pinfunction="S_1" pintype="passive"/>
+      <node ref="Q5" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q5" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="R25" pin="1" pintype="passive"/>
+      <node ref="R28" pin="2" pintype="passive"/>
+    </net>
+    <net code="36" name="SENSE_MID" class="Default">
+      <node ref="R25" pin="2" pintype="passive"/>
+      <node ref="R26" pin="1" pintype="passive"/>
+    </net>
+    <net code="37" name="STRAP3" class="Default">
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="GPIO3_8" pintype="input"/>
+    </net>
+    <net code="38" name="STRAP45" class="Default">
+      <node ref="R9" pin="1" pintype="passive"/>
+      <node ref="U1" pin="51" pinfunction="GPIO45_51" pintype="input"/>
+    </net>
+    <net code="39" name="STRAP46" class="Default">
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="U1" pin="52" pinfunction="GPIO46_52" pintype="input"/>
+    </net>
+    <net code="40" name="SW_L1" class="Default">
+      <node ref="L1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U4" pin="8" pinfunction="L1_8" pintype="passive"/>
+      <node ref="U4" pin="9" pinfunction="L1_9" pintype="passive"/>
+    </net>
+    <net code="41" name="SW_L2" class="Default">
+      <node ref="L1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U4" pin="6" pinfunction="L2_6" pintype="passive"/>
+      <node ref="U4" pin="7" pinfunction="L2_7" pintype="passive"/>
+    </net>
+    <net code="42" name="SYS_RAW" class="Default">
+      <node ref="C18" pin="1" pintype="passive"/>
+      <node ref="Q1" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="U3" pin="10" pinfunction="OUT_10" pintype="power_out"/>
+      <node ref="U3" pin="11" pinfunction="OUT_11" pintype="passive"/>
+    </net>
+    <net code="43" name="SYS_SW" class="Default">
+      <node ref="C20" pin="1" pintype="passive"/>
+      <node ref="C21" pin="1" pintype="passive"/>
+      <node ref="J3" pin="7" pinfunction="VCC_7" pintype="passive"/>
+      <node ref="Q1" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="U4" pin="10" pinfunction="VIN_10" pintype="power_in"/>
+      <node ref="U4" pin="11" pinfunction="VIN_11" pintype="power_in"/>
+    </net>
+    <net code="44" name="TMR" class="Default">
+      <node ref="R15" pin="1" pintype="passive"/>
+      <node ref="U3" pin="14" pinfunction="TMR_14" pintype="passive"/>
+    </net>
+    <net code="45" name="UART_RX" class="Default">
+      <node ref="J8" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="50" pinfunction="U0RXD_50" pintype="input"/>
+    </net>
+    <net code="46" name="UART_TX" class="Default">
+      <node ref="J8" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="49" pinfunction="U0TXD_49" pintype="output"/>
+    </net>
+    <net code="47" name="USB_DM" class="Default">
+      <node ref="J2" pin="A7" pinfunction="D-_A7" pintype="passive"/>
+      <node ref="J2" pin="B7" pinfunction="D-_B7" pintype="passive"/>
+      <node ref="R21" pin="2" pintype="passive"/>
+      <node ref="U5" pin="1" pinfunction="I/O1_1" pintype="passive"/>
+      <node ref="U5" pin="6" pinfunction="I/O1_6" pintype="passive"/>
+    </net>
+    <net code="48" name="USB_DM_MCU" class="Default">
+      <node ref="R21" pin="1" pintype="passive"/>
+      <node ref="U1" pin="25" pinfunction="GPIO19/USB_D-_25" pintype="bidirectional"/>
+    </net>
+    <net code="49" name="USB_DP" class="Default">
+      <node ref="J2" pin="A6" pinfunction="D+_A6" pintype="passive"/>
+      <node ref="J2" pin="B6" pinfunction="D+_B6" pintype="passive"/>
+      <node ref="R22" pin="2" pintype="passive"/>
+      <node ref="U5" pin="3" pinfunction="I/O2_3" pintype="passive"/>
+      <node ref="U5" pin="4" pinfunction="I/O2_4" pintype="passive"/>
+    </net>
+    <net code="50" name="USB_DP_MCU" class="Default">
+      <node ref="R22" pin="1" pintype="passive"/>
+      <node ref="U1" pin="26" pinfunction="GPIO20/USB_D+_26" pintype="bidirectional"/>
+    </net>
+    <net code="51" name="USB_EN1" class="Default">
+      <node ref="R16" pin="1" pintype="passive"/>
+      <node ref="U1" pin="19" pinfunction="GPIO14_19" pintype="bidirectional"/>
+      <node ref="U3" pin="6" pinfunction="EN1_6" pintype="input"/>
+    </net>
+    <net code="52" name="USB_EN2" class="Default">
+      <node ref="R17" pin="1" pintype="passive"/>
+      <node ref="U1" pin="21" pinfunction="XTAL_32K_P_21" pintype="bidirectional"/>
+      <node ref="U3" pin="5" pinfunction="EN2_5" pintype="input"/>
+    </net>
+    <net code="53" name="VBUS" class="Default">
+      <node ref="C16" pin="1" pintype="passive"/>
+      <node ref="C26" pin="1" pintype="passive"/>
+      <node ref="J2" pin="A4" pinfunction="VBUS_A4" pintype="passive"/>
+      <node ref="J2" pin="A9" pinfunction="VBUS_A9" pintype="passive"/>
+      <node ref="J2" pin="B4" pinfunction="VBUS_B4" pintype="passive"/>
+      <node ref="J2" pin="B9" pinfunction="VBUS_B9" pintype="passive"/>
+      <node ref="R18" pin="1" pintype="passive"/>
+      <node ref="U3" pin="13" pinfunction="IN_13" pintype="power_in"/>
+      <node ref="U5" pin="5" pinfunction="VBUS_5" pintype="passive"/>
+    </net>
+    <net code="54" name="VDD_SPI" class="Default">
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="U1" pin="29" pinfunction="VDD_SPI_29" pintype="power_out"/>
+    </net>
+    <net code="55" name="VINA" class="Default">
+      <node ref="C19" pin="1" pintype="passive"/>
+      <node ref="U4" pin="1" pinfunction="VINA_1" pintype="power_out"/>
+      <node ref="U4" pin="12" pinfunction="EN_12" pintype="input"/>
+      <node ref="U4" pin="13" pinfunction="PS_SYNC_13" pintype="input"/>
+    </net>
+    <net code="56" name="XTAL_LOAD" class="Default">
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="L3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Y1" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="57" name="XTAL_N" class="Default">
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="U1" pin="53" pinfunction="XTAL_N_53" pintype="output"/>
+      <node ref="Y1" pin="3" pinfunction="3_3" pintype="passive"/>
+    </net>
+    <net code="58" name="XTAL_P" class="Default">
+      <node ref="L3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="54" pinfunction="XTAL_P_54" pintype="input"/>
+    </net>
+    <net code="59" name="unconnected-(J2-SBU1-PadA8)" class="Default">
+      <node ref="J2" pin="A8" pinfunction="SBU1_A8" pintype="passive+no_connect"/>
+    </net>
+    <net code="60" name="unconnected-(J2-SBU2-PadB8)" class="Default">
+      <node ref="J2" pin="B8" pinfunction="SBU2_B8" pintype="passive+no_connect"/>
+    </net>
+    <net code="61" name="unconnected-(U1-GPIO4-Pad9)" class="Default">
+      <node ref="U1" pin="9" pinfunction="GPIO4_9" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="62" name="unconnected-(U1-GPIO17-Pad23)" class="Default">
+      <node ref="U1" pin="23" pinfunction="GPIO17_23" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="63" name="unconnected-(U1-GPIO18-Pad24)" class="Default">
+      <node ref="U1" pin="24" pinfunction="GPIO18_24" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="64" name="unconnected-(U1-GPIO21-Pad27)" class="Default">
+      <node ref="U1" pin="27" pinfunction="GPIO21_27" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="65" name="unconnected-(U1-GPIO33-Pad38)" class="Default">
+      <node ref="U1" pin="38" pinfunction="GPIO33_38" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="66" name="unconnected-(U1-GPIO34-Pad39)" class="Default">
+      <node ref="U1" pin="39" pinfunction="GPIO34_39" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="67" name="unconnected-(U1-GPIO35-Pad40)" class="Default">
+      <node ref="U1" pin="40" pinfunction="GPIO35_40" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="68" name="unconnected-(U1-GPIO36-Pad41)" class="Default">
+      <node ref="U1" pin="41" pinfunction="GPIO36_41" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="69" name="unconnected-(U1-GPIO37-Pad42)" class="Default">
+      <node ref="U1" pin="42" pinfunction="GPIO37_42" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="70" name="unconnected-(U1-GPIO38-Pad43)" class="Default">
+      <node ref="U1" pin="43" pinfunction="GPIO38_43" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="71" name="unconnected-(U1-LNA_IN-Pad1)" class="Default">
+      <node ref="U1" pin="1" pinfunction="LNA_IN_1" pintype="input+no_connect"/>
+    </net>
+    <net code="72" name="unconnected-(U1-MTCK-Pad44)" class="Default">
+      <node ref="U1" pin="44" pinfunction="MTCK_44" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="73" name="unconnected-(U1-MTDI-Pad47)" class="Default">
+      <node ref="U1" pin="47" pinfunction="MTDI_47" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="74" name="unconnected-(U1-MTDO-Pad45)" class="Default">
+      <node ref="U1" pin="45" pinfunction="MTDO_45" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="75" name="unconnected-(U1-MTMS-Pad48)" class="Default">
+      <node ref="U1" pin="48" pinfunction="MTMS_48" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="76" name="unconnected-(U1-SPICLK-Pad33)" class="Default">
+      <node ref="U1" pin="33" pinfunction="SPICLK_33" pintype="passive+no_connect"/>
+    </net>
+    <net code="77" name="unconnected-(U1-SPICLK_N-Pad36)" class="Default">
+      <node ref="U1" pin="36" pinfunction="SPICLK_N_36" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="78" name="unconnected-(U1-SPICLK_P-Pad37)" class="Default">
+      <node ref="U1" pin="37" pinfunction="SPICLK_P_37" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="79" name="unconnected-(U1-SPICS0-Pad32)" class="Default">
+      <node ref="U1" pin="32" pinfunction="SPICS0_32" pintype="passive+no_connect"/>
+    </net>
+    <net code="80" name="unconnected-(U1-SPICS1-Pad28)" class="Default">
+      <node ref="U1" pin="28" pinfunction="SPICS1_28" pintype="passive+no_connect"/>
+    </net>
+    <net code="81" name="unconnected-(U1-SPID-Pad35)" class="Default">
+      <node ref="U1" pin="35" pinfunction="SPID_35" pintype="passive+no_connect"/>
+    </net>
+    <net code="82" name="unconnected-(U1-SPIHD-Pad30)" class="Default">
+      <node ref="U1" pin="30" pinfunction="SPIHD_30" pintype="passive+no_connect"/>
+    </net>
+    <net code="83" name="unconnected-(U1-SPIQ-Pad34)" class="Default">
+      <node ref="U1" pin="34" pinfunction="SPIQ_34" pintype="passive+no_connect"/>
+    </net>
+    <net code="84" name="unconnected-(U1-SPIWP-Pad31)" class="Default">
+      <node ref="U1" pin="31" pinfunction="SPIWP_31" pintype="passive+no_connect"/>
+    </net>
+    <net code="85" name="unconnected-(U1-XTAL_32K_N-Pad22)" class="Default">
+      <node ref="U1" pin="22" pinfunction="XTAL_32K_N_22" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="86" name="unconnected-(U2-INT1_{slash}_INT-Pad4)" class="Default">
+      <node ref="U2" pin="4" pinfunction="INT1_/_INT_4" pintype="output+no_connect"/>
+    </net>
+    <net code="87" name="unconnected-(U2-INT2-Pad9)" class="Default">
+      <node ref="U2" pin="9" pinfunction="INT2_9" pintype="output+no_connect"/>
+    </net>
+    <net code="88" name="unconnected-(U2-RESV-Pad2)" class="Default">
+      <node ref="U2" pin="2" pinfunction="RESV_2" pintype="passive+no_connect"/>
+    </net>
+    <net code="89" name="unconnected-(U2-RESV-Pad3)" class="Default">
+      <node ref="U2" pin="3" pinfunction="RESV_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="90" name="unconnected-(U2-RESV-Pad10)" class="Default">
+      <node ref="U2" pin="10" pinfunction="RESV_10" pintype="passive+no_connect"/>
+    </net>
+    <net code="91" name="unconnected-(U2-RESV-Pad11)" class="Default">
+      <node ref="U2" pin="11" pinfunction="RESV_11" pintype="passive+no_connect"/>
+    </net>
+    <net code="92" name="unconnected-(U3-ITERM-Pad15)" class="Default">
+      <node ref="U3" pin="15" pinfunction="ITERM_15" pintype="passive+no_connect"/>
+    </net>
+    <net code="93" name="unconnected-(U3-PGOOD_N-Pad7)" class="Default">
+      <node ref="U3" pin="7" pinfunction="PGOOD_N_7" pintype="open_collector+no_connect"/>
+    </net>
+    <net code="94" name="unconnected-(U4-PG-Pad14)" class="Default">
+      <node ref="U4" pin="14" pinfunction="PG_14" pintype="open_collector+no_connect"/>
+    </net>
+    <net code="95" name="unconnected-(U6-NC-Pad1)" class="Default">
+      <node ref="U6" pin="1" pinfunction="NC_1" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

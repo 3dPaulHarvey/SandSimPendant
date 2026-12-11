@@ -1,0 +1,172 @@
+SIMPLIFIED GPIO6 POWER LATCH — RESISTOR-EQUIPPED NPN REVISION
+Date: 2026-11-28
+Status: proposed, not built, not bench-tested. No firmware changed or uploaded.
+Image: momentary-power-latch-gpio6-hold-prebiased.png
+Built-in image_gen was used to edit the previous diagram. Final prompt is below.
+
+REVIEW RESULT
+Five separately fitted component packages plus one SPST button, excluding ESP board and battery:
+Q1 DMP2035U P-channel MOSFET
+Q2 PDTC115ET resistor-equipped NPN, SOT23
+Q3 DMN1019USN low-threshold N-channel MOSFET
+R1 47k, 1/8 W, 1%
+R4 22k, 1/8 W, 1%
+S1 SPST normally-open momentary button
+
+Q2 replaces the old MMBT3904 AND external R2 100k AND external R3 100k.
+It contains the two resistor functions internally; this is fewer separate parts/wires, not fewer
+electrical resistor functions. It remains an ordinary transistor with bias resistors, not a latch
+controller IC. Keep its manufacturer pinout: 1=IN, 2=GND/emitter, 3=OUT/collector.
+Do not connect GPIO6 directly to the base of a plain MMBT3904 using this revised drawing.
+The PDTC115ET internal input resistor is nominal 100k, specified 70k to 130k at 25 C;
+its base/emitter resistor ratio is 0.8 to 1.2. Internal resistors are not 1% parts.
+
+WHY THE REMAINING PARTS STAY
+Q1 switches battery power before the board's rear B+ pad.
+Q2 lets the 3.3 V GPIO6 control the battery-level gate node without direct connection.
+R1 returns Q1 gate to its source for turn-off.
+R4 distinguishes a latched-on gate voltage from a button-grounded gate voltage.
+Q3 converts that distinction into a GPIO-level signal and separates the battery-level node.
+Removing R4 or Q3 from this topology loses reliable second-press sensing or safe level separation.
+The internal input resistor limits base current and the internal pull-down defines off with GPIO6
+unpowered or high-impedance. These functions are retained inside Q2.
+No BAT54C, other external diode, C1, or external GPIO5 pull-up is fitted.
+The on-board ESP/regulator decoupling capacitors are not removed.
+
+ALTERNATIVES REVIEWED
+- Plain N-MOSFET driver instead of NPN: removes the base series resistor, but still needs a
+  gate pull-down. Three transistor packages and three resistors = six parts plus switch.
+  This really eliminates one electrical resistor, but saves fewer soldered pieces than the RET.
+- Standard diode-isolated button circuit: two MOSFETs, two resistors and two individual
+  Schottky diodes = six parts; using one BAT54C dual diode yields five packages. This changes
+  the no-BAT54C preference. Its diode isolation avoids the analog Q3/R4 sensing threshold.
+- Driving a battery-level PMOS gate directly from an ESP pin is not an equivalent simplification.
+- A direct battery-gate resistor divider into an unpowered GPIO risks back-powering the MCU.
+- Omitting input/gate pull-downs makes unpowered/reset behavior dependent on leakage/coupling.
+- Deep sleep or modifying the board's regulator-enable wiring changes the hard-power-cut or
+  board-modification requirements and was not silently substituted.
+This is the recommended package reduction using three-terminal transistor parts and the existing
+no-external-diode topology; it is not proof of a universal theoretical minimum package count.
+
+EXACT NETLIST
+BAT_POS: LiPo+, Q1 source, R1 upper end.
+BOARD_BPLUS: Q1 drain, board rear B+.
+GATE: Q1 gate, R1 lower end, R4 first end, Q3 gate, S1 upper contact.
+Q2_OUTPUT: R4 second end, Q2 OUT/collector pin 3.
+HOLD: GPIO6, Q2 IN pin 1. Direct connection, no external series resistor.
+SENSE: GPIO5, Q3 drain. GPIO5 is INPUT_PULLUP.
+GND: LiPo-, board B-/GND, Q2 GND/emitter pin 2, Q3 source, S1 lower contact.
+Inside Q2: IN -> 100k nominal -> base; base -> 100k nominal -> emitter/GND.
+The picture uses terminal blocks; placement is not a physical package footprint.
+
+OPERATION
+GPIO6 OUTPUT HIGH holds the power on through Q2 and Q1.
+GPIO6 LOW releases Q2 so R1 turns Q1 off once S1 is released.
+GPIO5 INPUT_PULLUP: while powered, released=LOW and pressed=HIGH.
+Hold the first press through boot until firmware asserts GPIO6 HIGH.
+Ignore this startup press until stable release. Debounce and arm a subsequent press/release.
+Subsequent press/release or configured X-minute timeout lowers GPIO6.
+A held button keeps Q1 on until released. A reset may drop power.
+No timer capacitor is required; timing is in firmware.
+
+USB / CHARGER
+Battery+ must pass through Q1 before the board B+ pad. The battery itself remains on Q1 source.
+USB can power the board independently. Keep GPIO6 HIGH during USB presence so the channel is
+conducting for charging; defer cutoff while USB is present.
+Do not rely on the PMOS body diode as the intended off-state charge path.
+Confirm the actual Aideepen board's charger wiring and current.
+The Nologo reference has a VBUS divider on GPIO3 and battery-to-VBUS diode. GPIO3 factory ADC
+USB sensing needs board confirmation; a digital HIGH on the 5V header is not sufficient.
+GPIO3 is a strapping pin and should not be driven or given new pull resistors for this proposal.
+
+DESK CALCULATIONS / LIMITS
+Conditional calculation: assume Q2 collector voltage is between 0 and 0.3 V while on.
+VGATE = (VBAT*R4 + VCOLLECTOR*R1)/(R1+R4).
+External resistors include +/-1% tolerance; semiconductor gate leakage is omitted in this table.
+VBAT=3.0 V: VGATE=0.944..1.173 V; min |Q1 VGS|=1.827 V; max collector current=43.92 uA.
+VBAT=3.3 V: VGATE=1.038..1.270 V; min |Q1 VGS|=2.030 V; max collector current=48.31 uA.
+VBAT=3.7 V: VGATE=1.164..1.399 V; min |Q1 VGS|=2.301 V; max collector current=54.16 uA.
+VBAT=4.2 V: VGATE=1.321..1.560 V; min |Q1 VGS|=2.640 V; max collector current=61.48 uA.
+At 3.3 V GPIO drive and assumed VBE=0.7 V, using internal input R=130k and ratio 0.8:
+base current example = 13.27 uA (load current is only around 60 uA maximum).
+This example is not a measured saturation voltage or a complete transistor corner model.
+PDTC115ET data includes an input-on test at VCE=0.3 V, IC=1 mA, 25 C; verify actual operation.
+Q1 specifies on resistance at VGS=-1.8 V. Q3 has Vth max 0.8 V at ID=250 uA, 25 C, and
+an RDS(on) rating at VGS=1.2 V. Threshold voltage is not a full-on guarantee.
+Near a 3.0 V cell, the sensing gate can be below 1.2 V. This remains a bench-validation item.
+Gate leakage also shifts VGATE by approximately leakage current times (R1 parallel R4);
+2 uA would shift it by about 30 mV. Full temperature/leakage corners have not been verified.
+A 3.0 V cell in this calculation does not imply the board regulator supports the ESP at that voltage.
+
+External resistor power, conservatively assuming 4.2 V across each at -1% resistance:
+R1 <= 0.379 mW; R4 <= 0.810 mW; both far below 125 mW.
+Normal R4 dissipation is lower. Resistor wattage does not require changed resistance values.
+
+C1 / VALIDATION STILL REQUIRED
+C1 remains omitted to minimize parts, with the previously identified limitation:
+battery insertion can cause unintended startup due to gate capacitance/transients.
+For a requirement to reliably remain off during battery insertion, revisit source-to-gate
+startup capacitance and bench-test rather than asserting C1 has no purpose.
+Before treating this as a build-verified circuit, test low-battery sense levels, startup press time,
+insertion/reset behavior, actual load voltage drop, off leakage, button/timer cutoff, and USB charging.
+
+PRIMARY SOURCES
+https://assets.nexperia.com/documents/data-sheet/PDTC115ET.pdf
+https://www.nexperia.com/product/PDTC115ET
+https://www.diodes.com/datasheet/download/DMP2035U.pdf
+https://www.diodes.com/datasheet/download/DMN1019USN.pdf
+https://docs.espressif.com/projects/arduino-esp32/en/latest/api/gpio.html
+https://www.nologo.tech/assets/img/esp32/esp32s3supermini/1.png
+Alternative diode-isolated circuit, original author explanation:
+https://circuitcellar.com/resources/quickbits/soft-latching-power-circuits/
+https://www.diodes.com/datasheet/download/BAT54.pdf
+
+FINAL IMAGE GENERATION PROMPT
+Use case: precise-object-edit, engineering wiring diagram.
+Edit the supplied existing diagram to reduce the NUMBER OF SEPARATE PARTS while keeping the circuit's electrical functions. Keep its battery-left, Q1-top, ESP-right layout and all existing connections except the exact replacement specified here. White background, clean readable labels, thin colored wires and unambiguous junction dots.
+
+CHANGE TITLE to "SIMPLIFIED POWER LATCH — 5 PARTS + BUTTON".
+Subtitle: "One SPST momentary • GPIO6 HOLD • GPIO5 SENSE • No BAT54C".
+The 5 parts count excludes the ESP board and battery and includes 3 transistor packages and 2 external resistors. This is package consolidation, NOT removal of resistor functions.
+
+REPLACE OLD Q2 MMBT3904 AND EXTERNAL R2 AND R3 WITH ONE BLOCK:
+Label "Q2: PDTC115ET" and "NPN with two built-in 100 kΩ resistors".
+This is a resistor-equipped transistor, not an MCU or controller.
+Terminals:
+top = "OUT / C" (pin 3),
+right = "IN" (pin 1),
+bottom = "GND / E" (pin 2).
+R4 22 kΩ connects the existing green GATE node to this top OUT/C terminal, exactly as before.
+GPIO6 connects DIRECTLY by one continuous orange wire to IN. Remove the external R2 100k box entirely, connecting its previous path directly through.
+Delete the external R3 100k box AND its entire vertical branch to ground. No external resistor may connect GPIO6/IN to ground in this revised diagram.
+Q2 GND/E connects directly to common ground.
+Put a small clear callout in the freed space: "R2 + R3 are inside Q2 — do not fit externally."
+No invented internal transistor symbols: draw a labeled block, state the two internal resistors in text.
+
+KEEP EXACTLY:
+Q1 DMP2035U P-MOS: S at BAT+, D at ESP rear B+, G at green GATE.
+R1 47 kΩ from BAT+ to GATE.
+R4 22 kΩ from GATE to Q2 OUT/C.
+S1 ordinary single-pole normally-open momentary: GATE to common ground.
+Q3 DMN1019USN N-MOS: G connected by continuous green wire/junction to GATE, S direct ground, D only to GPIO5.
+GPIO5 INPUT_PULLUP, released LOW, pressed HIGH.
+GPIO6 OUTPUT, HIGH ON / LOW OFF.
+All negatives and ground terminals common. A crossing without a junction dot is NOT a connection.
+There are EXACTLY TWO EXTERNAL RESISTORS: 47k and 22k.
+Add clear text "External resistors: 1/8 W, 1%".
+Keep the exact Q3 gate wire branching above the switch; do not leave Q3 gate floating.
+No BAT54C, no external diodes, no C1. No base resistor outside Q2. No GPIO6-to-3V3 wire.
+
+UPDATE bottom common-ground explanation to "(battery −, ESP B−/GND, Q2 GND/E, Q3 S, S1)" because external R3 no longer exists.
+Update operating estimate to "GPIO6 HIGH: GATE about 1.0–1.6 V; Q1 conducts; GPIO5 reads LOW."
+Keep the other essential notes:
+"Button pressed: GATE = 0 V; GPIO5 reads HIGH."
+"Firmware lowers GPIO6 after a new press/release or after X minutes."
+"Hold button through startup; ignore that first press."
+"USB charging: keep GPIO6 HIGH; defer shutdown while USB is present."
+"No C1: battery connection may cause unintended startup."
+"Proposed circuit, not bench-tested. Verify low-battery sensing, startup and USB charging."
+"Factory GPIO3 USB sensing needs board confirmation."
+
+Make all wires continuous and keep notes clear of wires. Output one complete corrected wiring diagram.
+

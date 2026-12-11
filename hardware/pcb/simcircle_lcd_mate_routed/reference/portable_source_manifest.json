@@ -1,0 +1,21 @@
+{
+  "original_review_source": "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\hardware\\pcb\\simcircle_power_review.md",
+  "original_review_sha256": "abfd1b110e196f8381088944b7c3c4271435aa5dbf63feccc8fa2c144b633006",
+  "packaged_review_sha256": "e6a1e48ff15fe754733488d6cace28c06a94bd6947c5505cdc15753e2d36b1ef",
+  "firmware_config_source": "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\shared\\BoardConfig.h",
+  "firmware_config_sha256": "c8631792ec45a446d59ef1524e2af67e0d6b5a368c3aad9c956158bf6cd6153e",
+  "packaged_firmware_config": "firmware_sources/BoardConfig.h",
+  "links_rewritten": [
+    {
+      "label": "current BOM",
+      "source_target": "simcircle_lcd_mate_routed/bom.csv",
+      "packaged_target": "../bom.csv"
+    },
+    {
+      "label": "BoardConfig.h",
+      "source_target": "../../shared/BoardConfig.h",
+      "packaged_target": "firmware_sources/BoardConfig.h"
+    }
+  ],
+  "scope": "Reference source snapshot only; firmware has not been rebuilt or flashed by PCB staging."
+}

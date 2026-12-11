@@ -1,0 +1,112 @@
+{
+  "board": "simcircle_rev_a.kicad_pcb",
+  "board_sha256": "613a5f885ac80eb0aad6eaa4063f77eeb78c0ddc897cce7cb565188cd4114110",
+  "checked_at_utc": "2026-12-09T09:37:28.650633+00:00",
+  "kicad_version": "10.0.6",
+  "scope": "Saved-board comparison of drill hits, X2 layer functions, outline geometry and IPC nodes",
+  "drills": [
+    {
+      "file": "simcircle_rev_a-NPTH.drl",
+      "function": "NonPlated,1,2,NPTH",
+      "tools_mm": {
+        "1": 2.2
+      },
+      "holes": 4
+    },
+    {
+      "file": "simcircle_rev_a-PTH.drl",
+      "function": "Plated,1,2,PTH",
+      "tools_mm": {
+        "1": 0.4,
+        "2": 0.7,
+        "3": 0.75,
+        "4": 0.8,
+        "5": 1.0
+      },
+      "holes": 74
+    }
+  ],
+  "drill_counts": {
+    "expected": 78,
+    "exported": 78,
+    "plated": 74,
+    "nonplated": 4
+  },
+  "gerber_layers": {
+    "Copper,L2,Bot": [
+      "simcircle_rev_a-B_Cu.gbl"
+    ],
+    "Soldermask,Bot": [
+      "simcircle_rev_a-B_Mask.gbs"
+    ],
+    "Legend,Bot": [
+      "simcircle_rev_a-B_Silkscreen.gbo"
+    ],
+    "Profile,NP": [
+      "simcircle_rev_a-Edge_Cuts.gm1"
+    ],
+    "Copper,L1,Top": [
+      "simcircle_rev_a-F_Cu.gtl"
+    ],
+    "Soldermask,Top": [
+      "simcircle_rev_a-F_Mask.gts"
+    ],
+    "Legend,Top": [
+      "simcircle_rev_a-F_Silkscreen.gto"
+    ]
+  },
+  "outline": {
+    "dimensions_mm": [
+      65.0,
+      50.0
+    ],
+    "segments": 4,
+    "closed": true
+  },
+  "ipc": {
+    "file": "simcircle_rev_a.d356",
+    "expected_records": 78,
+    "exported_records": 78,
+    "coordinate_resolution_mm": 0.00254,
+    "net_record_counts": {
+      "3V3": 2,
+      "BAT_RAW": 3,
+      "BAT_SW": 4,
+      "GAME1": 2,
+      "GAME2": 2,
+      "GATE": 5,
+      "GND": 20,
+      "HOLD": 2,
+      "IMU_SCL": 3,
+      "IMU_SDA": 2,
+      "LCD_CS": 4,
+      "LCD_DC": 4,
+      "LCD_MOSI": 4,
+      "LCD_RST": 3,
+      "LCD_SCK": 2,
+      "N/C": 4,
+      "Q2_BASE": 3,
+      "Q2_COLLECTOR": 2,
+      "Q3_BASE": 3,
+      "SENSE": 4
+    }
+  },
+  "export_sha256": {
+    "simcircle_rev_a-B_Cu.gbl": "43e27533763b54ddf2a7991040f3fd90c22b094edd7f9947d0d92d291f8431d7",
+    "simcircle_rev_a-B_Mask.gbs": "5ad530f5d15fecb6c17146893b46430fad33f8587714c6482434949a41a5f0b3",
+    "simcircle_rev_a-B_Silkscreen.gbo": "5fb3f9e0b20825915fbf694224f8ed5ffc2487c52a2e4e0a24b7ed67274b592f",
+    "simcircle_rev_a-drill.rpt": "21e2a3ae67327c12470ef28585108b531dd6c5346f57bdce8526f82ed76a9c20",
+    "simcircle_rev_a-Edge_Cuts.gm1": "99d8b6dfd7d113a6c166985e507b58416d6abbb36875f4cc2dbeb3a0eb63ec55",
+    "simcircle_rev_a-F_Cu.gtl": "4778a956f4bec68de1a5202d5b44bf1c8896189d76bcf254bd45f29b854f94c2",
+    "simcircle_rev_a-F_Mask.gts": "979ad68bb3333add6cb26d33121c71ac40f2969d5ab24af5b6232e24e9612cd0",
+    "simcircle_rev_a-F_Silkscreen.gto": "13b659b7cc0425b298479223797ede40ac12cc1743d32c46dcdf4c024e54e4d6",
+    "simcircle_rev_a-job.gbrjob": "8b354ecc45fb41c2861f66cb20ca00b6b2f61fc4cab8733649d2f39812fda24e",
+    "simcircle_rev_a-NPTH-drl_map.svg": "22cd266d2488c8077699840c5cea0e513eb063298d6c565e456f181ff506c26d",
+    "simcircle_rev_a-NPTH.drl": "edae5f38f46b428aa9ceb35dfc760a3ee413b2425e986034203f2cd3a1550abb",
+    "simcircle_rev_a-PTH-drl_map.svg": "d8240676100a776ec874f36a99925ebb9fa9eafcfa6854e5ae3eff61b332c67b",
+    "simcircle_rev_a-PTH.drl": "5021e9ee80eaa6675747851ab28aa41580004522c7f8765b49a1bd41032628fc",
+    "simcircle_rev_a.d356": "d6c520b10c45601471dd789ec70bfc43b4348d2b809313b22fd1ecdfe0974c3d"
+  },
+  "errors": [],
+  "passed": true
+}

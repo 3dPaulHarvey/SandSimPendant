@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<module moduleId="SimCircleLatch_R4_20261204_v1" fritzingVersion="1.0.3">
+  <version>1</version>
+  <author>SimCircle / Codex</author>
+  <title>470 Ω</title>
+  <label>R4</label>
+  <date>2026-12-04</date>
+  <description>Original connection-layout part for the LP0701 latch. Breadboard view only; no manufacturing PCB footprint or simulation model.</description>
+  <properties>
+    <property name="family">SimCircle latch resistor</property>
+    <property name="part number">470 Ω</property>
+  </properties>
+  <views>
+    <iconView>
+      <layers image="icon/simcircle_latch_R4.svg">
+        <layer layerId="icon" />
+      </layers>
+    </iconView>
+    <breadboardView>
+      <layers image="breadboard/simcircle_latch_R4.svg">
+        <layer layerId="breadboard" />
+      </layers>
+    </breadboardView>
+  </views>
+  <connectors>
+    <connector id="connector_1" name="" type="male">
+      <description />
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector_1" terminalId="terminal_1" />
+        </breadboardView>
+      </views>
+    </connector>
+    <connector id="connector_2" name="" type="male">
+      <description />
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector_2" terminalId="terminal_2" />
+        </breadboardView>
+      </views>
+    </connector>
+  </connectors>
+</module>

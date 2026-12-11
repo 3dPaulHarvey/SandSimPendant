@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "baseline_sha256": "c697f27501a79390b0c4373d6a9db45127eda500a04fa2bbb0dc07cc3bebe2bc",
+  "candidate_sha256": "d400bb3ed62f07bb1b65f1f857e0865bd06262cc2330a14d21f36ca4e19da640",
+  "electrical_references": 80,
+  "mechanical_holes": 2,
+  "total_references": 82,
+  "installed_SMT": 69,
+  "installed_THT": 1,
+  "all_installed_components_rear": true,
+  "physical_pad_net_size_drill_contract_unchanged": true,
+  "limitation": "Circuit preservation does not establish routing, electrical performance or physical header fit."
+}

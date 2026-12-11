@@ -1,0 +1,272 @@
+{
+  "status": "Electrical packing constraints for a placement sample; not a fabricated or routed RevC qualification",
+  "source_board": "hardware/pcb/simcircle_rev_b/simcircle_rev_b.kicad_pcb",
+  "requested_outline": {
+    "shape": "circle",
+    "diameter_mm": 36,
+    "copper_layers": 2,
+    "circle_area_mm2": 1017.8760197630929,
+    "rev_b_area_mm2": 3250,
+    "remaining_area_ratio": 0.31319262146556703
+  },
+  "measured_footprint_budget": {
+    "source": "tmp\\revc36_footprint_envelopes.json",
+    "method": "Sum of native courtyard shape bounding rectangles including strokes; excludes reference/value text. This is a placement warning, not an impossibility or routing proof.",
+    "all_85_refs_mm2": 972.9141,
+    "without_four_mounting_holes_81_refs_mm2": 874.9041,
+    "two_sided_proposal": "Root coordinated placement of all81 electrical references across both sides, with H1..H4 omitted only for provisional clip mounting. No part/MPN reduction."
+  },
+  "critical_islands": [
+    {
+      "name": "ESP32 and memory",
+      "refs": [
+        "U1",
+        "L2",
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9"
+      ],
+      "requirements": [
+        "Keep bare FH4R2 exact footprint and all nine EP thermal vias; VIPPO remains required.",
+        "Maintain continuous opposite-layer GND below7x7mm MCU body and short local supply decoupling paths.",
+        "Place RF_3V3 filter/decoupling on same side as chip. Radio omission does not remove RF supply requirements.",
+        "VDD_SPI29 decoupling remains100nF+1uF; internal flash/PSRAM pins stay NC externally.",
+        "Avoid placing opposite-side active pads or switch loops in the MCU ground reserve."
+      ]
+    },
+    {
+      "name": "40MHz oscillator",
+      "refs": [
+        "Y1",
+        "L3",
+        "C11",
+        "C12"
+      ],
+      "requirements": [
+        "Crystal-body to chip clock-pin side gap at least2mm per Espressif guidance.",
+        "No vias in clock signal traces; keep L3 near MCU, load capacitors at crystal ends with short grounds.",
+        "No active signal copper or switcher magnetic component beneath/adjacent oscillator; continuous opposite-layer GND.",
+        "Preserve40MHz exact crystal and16pF starting caps; stray capacitance changes with layout and must be measured."
+      ],
+      "rev_b_quiet_boxes_relative_to_U1_center_mm": {
+        "MCU": [
+          -3.5,
+          -3.5,
+          3.5,
+          3.5
+        ],
+        "XTAL": [
+          -3.8,
+          -9.8,
+          3.2,
+          -6.6
+        ],
+        "XTAL_LEADS": [
+          -2.4,
+          -6.6,
+          -0.8,
+          -3.5
+        ]
+      },
+      "box_note": "Existing seed geometry, rotate/translate with cluster. Crystal2mm gap is manufacturer guidance; these larger boxes are not universal minimum dimensions."
+    },
+    {
+      "name": "USB",
+      "refs": [
+        "J2",
+        "U5",
+        "R21",
+        "R22",
+        "R23",
+        "R24",
+        "C26"
+      ],
+      "requirements": [
+        "Route GPIO19/20 via22ohm series resistors near MCU and ESD near J2 on one face where practical.",
+        "Keep DP/DM paired, short, over continuous opposite GND; no switching nodes/plane breaks beneath them.",
+        "Confirm actual stackup and differential behavior; native DRC is not impedance validation.",
+        "Retain both CC5.1k pull-downs, shell/ground links and plated mechanical slots."
+      ]
+    },
+    {
+      "name": "Buck-boost converter",
+      "refs": [
+        "U4",
+        "L1",
+        "C19",
+        "C20",
+        "C21",
+        "C22",
+        "C23",
+        "C24"
+      ],
+      "requirements": [
+        "Keep complete switch-loop group on one face; L1 directly adjacent L1/L2 pins.",
+        "Keep C20/C21 atVIN/PGND and C22/C23/C24 atVOUT/PGND, using short wide local power paths.",
+        "Retain separate quiet control ground and short FB pickup; join power/control grounds locally.",
+        "Retain U4 EP thermal connection and VIPPO; do not put this island beneath MCU/crystal/IMU/USB reserves.",
+        "Keep C19=100nF atVINA; do not externally tieVINA toSYS_SW."
+      ],
+      "manufacturer_capacitor_constraints": {
+        "output": "TI recommends3x22uF nominal ceramic closeVOUT/PGND, no minimum ESR requirement and no upper capacitance limit. Retain all three selected Murata GRM31CR61A226KE19L parts.",
+        "input": "TI recommends10uF ceramic closeVIN/PGND; current design retains2x10uF GRM21BR71A106KE51L. Do not reduce selected count in placement task.",
+        "VINA": "100nF recommended; must not exceed220nF.",
+        "effective_capacitance": "DC bias, temperature and tolerance remain part-specific qualification; nominal capacitance is not guaranteed effective capacitance."
+      },
+      "packing_hint": {
+        "C22_C23_C24_current_courtyard_each_mm": [
+          4.65,
+          2.35
+        ],
+        "parallel_center_pitch_mm": 2.4,
+        "three_parallel_bank_envelope_mm": [
+          4.65,
+          7.15
+        ],
+        "note": "Orient VOUT pads toward IC and GND pads toward a short ground bus; verify native courtyard separation and actual copper fanout."
+      }
+    },
+    {
+      "name": "Charger power path",
+      "refs": [
+        "U3",
+        "C16",
+        "C17",
+        "C18",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17"
+      ],
+      "requirements": [
+        "Keep IN/OUT/BAT decoupling closeU3 and EPground; preserve all four EP VIPPO vias.",
+        "Keep ISET/TMR/ILIM returns quiet and separate from pulsed power-current return until local ground connection.",
+        "Charger BAT path remains ahead of latchQ1 so battery charges with systemoff.",
+        "NTC remains remote cell-mounted103AT-2 onJ4; no thermal sensing substitute on crowdedPCB."
+      ]
+    },
+    {
+      "name": "Battery protection",
+      "refs": [
+        "U6",
+        "Q4",
+        "Q5",
+        "R19",
+        "R20",
+        "C25",
+        "R25",
+        "R26",
+        "R27",
+        "R28",
+        "J1"
+      ],
+      "requirements": [
+        "Keep Q4/Q5 adjacent with short broad common-drain copper.",
+        "Retain both33mohm2512 pulse-rated shunts and exact MOSFETs; size is required for reviewed fault pulse design.",
+        "Route CELL_N->Q4->Q5->R25->R26->GND without any alternate ground/shield/button/USB bridge.",
+        "Keep U6 RC filter local and VSS/VM sense points tied to their intended ends, not arbitrary points on high-current buses.",
+        "Preserve broad0.8..1.2mm-class current trunks and adequate copper heat spreading; short fine-pitch necks are unavoidable but must not become long signal-width routes.",
+        "Use multiple parallel ground/power vias where a high-current path changes layer; retain wide ground return afterR26.",
+        "Changed trace resistance affects trip current; re-evaluate startup, fault timing and thermal margins on the final layout."
+      ]
+    },
+    {
+      "name": "IMU",
+      "refs": [
+        "U2",
+        "C13",
+        "C14",
+        "C15",
+        "R11",
+        "R12"
+      ],
+      "requirements": [
+        "Keep decoupling besideU2 and pullups on3V3.",
+        "Honor custom central no-copper footprint keepout; no active tracks/pads beneath die on opposite face.",
+        "Reserve roughly4.2x4.2mm oppositeGND region as prior design starting point, adjusted after actualrouting review.",
+        "Keep away from power inductor, charger heat, edge clips and USB insertion stress."
+      ]
+    }
+  ],
+  "interfaces": {
+    "wire_terminal_count": 20,
+    "J1": [
+      "BAT_POS",
+      "CELL_N"
+    ],
+    "J3": [
+      "LCD_RST",
+      "LCD_CS",
+      "LCD_DC",
+      "LCD_MOSI",
+      "LCD_SCK",
+      "GND",
+      "SYS_SW"
+    ],
+    "J4": [
+      "BAT_TS",
+      "GND"
+    ],
+    "J5": [
+      "GATE",
+      "GND"
+    ],
+    "J6": [
+      "GAME1",
+      "GND"
+    ],
+    "J7": [
+      "GAME2",
+      "GND"
+    ],
+    "J8": [
+      "UART_TX",
+      "UART_RX",
+      "GND"
+    ],
+    "J3_existing_courtyard_mm": [
+      2.45,
+      17.69
+    ],
+    "J2_courtyard_mm": [
+      10.69,
+      8.99
+    ],
+    "J2_fab_body_bounds_size_mm": [
+      9.04,
+      7.45
+    ]
+  },
+  "mechanical_constraints": [
+    "A true circular outline requires all pad/drill/slot edge clearances to be measured radially, not against square bounds.",
+    "Check USB housing corners and plug/cable access, not only PCB holes; a fully enclosed36mm assembly is a separate mechanical envelope.",
+    "Existing LCD module is38x45.5mm and cannot fit wholly inside36mm circle; current proposal can only guarantee controllerPCB diameter with remoteLCD.",
+    "Four M2 holes removal is provisional underroot coordination; clip contact zones must be reserved and kept away from IMU/parts/wire solder joints.",
+    "Two-sided assembly needs bottom-component clearance and support during reflow; preserve VIPPO,0.10mm stencil patterns and hidden-joint inspection."
+  ],
+  "feasibility_boundary": {
+    "placement_sample": "Can demonstrate unchanged parts/netlist on a36mm two-layer two-sided native board with mechanical annotations.",
+    "fabrication_file_release_requires": [
+      "No courtyard/body/pad/slot/edge violations on finalnativeboard.",
+      "All58 active nets routed, exact37NC singleton nets isolated, and nativeDRC/schematicparity0.",
+      "Quiet-reference planes and actualpower/clock/USB topology reviewed beyondnativeDRC.",
+      "Fresh both-sideassembly output,Gerber/drill/IPC audits and fabrication requirements generatedfromsameboardhash."
+    ],
+    "physical_validation": "Sample manufacture still requiresbenchclock,PSRAM,power/USB/load,charger/protection,IMUandfitvalidation; do notpromisezeroelectricalmistakes."
+  },
+  "sources": {
+    "esp_layout": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/pcb-layout-design.html",
+    "converter": "https://www.ti.com/lit/ds/symlink/tps63021.pdf",
+    "charger": "https://www.ti.com/lit/ds/symlink/bq24074.pdf",
+    "protection": "https://www.ti.com/lit/ds/symlink/bq2970.pdf",
+    "IMU_layout": "https://invensense.tdk.com/wp-content/uploads/2022/07/AN-000262-TDK-IMU-Devices-PCB-Board-Design-Guidelines_v1.3.pdf",
+    "local_source": "hardware/pcb/simcircle_rev_b/reference/power_notes.json; reference/esp32_notes.json; reference/imu_notes.json; reference/lcd_interface_evidence.json"
+  }
+}

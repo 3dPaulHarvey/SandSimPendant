@@ -1,0 +1,964 @@
+{
+  "scope": "Copper geometry review, not runtime/thermal/impedance or continuous return-path qualification",
+  "method": [
+    "Front GND includes filled zones, pads, tracks and via annuli; nominal drill apertures are excluded, conservatively including specified filled/capped thermal drills.",
+    "All front non-GND copper, including pads and zones, is checked against quiet regions.",
+    "No ordinary via annulus may touch any SMT land on either copper layer, including the same net.",
+    "Exceptions require exact source geometry and source hash; coverage allowance is actual copper plus explicit clearance.",
+    "Area coverage and piece counts do not establish a continuous ground return path or heat flow."
+  ],
+  "issues": [],
+  "documented_exceptions": [
+    {
+      "type": "non_GND_copper_in_quiet_region",
+      "region": "USB main reference corridor",
+      "copper": {
+        "kind": "track",
+        "net": "VBUS",
+        "layer": "F.Cu",
+        "start": [
+          99.6,
+          90.95
+        ],
+        "end": [
+          98.2,
+          90.95
+        ],
+        "width": 0.18
+      },
+      "area_mm2": 0.26471834118567483,
+      "exception": {
+        "net": "VBUS",
+        "reason": "ESD reference underbody bridge",
+        "clearance_mm": 0.127,
+        "source_geometry_sha256": "f30c6cdd464b25b954883b7a67de4a4848c54b3a1addda3d92a62a6181ccc01e",
+        "copper_sha256": "36f7c8d87c91127a194b48a20cc1fbc837e59515915b74c6fb84c66f4a6ca375",
+        "geometry": {
+          "kind": "track",
+          "net": "VBUS",
+          "layer": "F.Cu",
+          "start": [
+            99.6,
+            90.95
+          ],
+          "end": [
+            98.2,
+            90.95
+          ],
+          "width": 0.18
+        }
+      }
+    },
+    {
+      "type": "non_GND_copper_in_quiet_region",
+      "region": "USB main reference corridor",
+      "copper": {
+        "kind": "via",
+        "net": "VBUS",
+        "position": [
+          99.6,
+          90.95
+        ],
+        "width": 0.45,
+        "drill": 0.2
+      },
+      "area_mm2": 0.1590271608284722,
+      "exception": {
+        "net": "VBUS",
+        "reason": "ESD reference underbody bridge",
+        "clearance_mm": 0.127,
+        "source_geometry_sha256": "f30c6cdd464b25b954883b7a67de4a4848c54b3a1addda3d92a62a6181ccc01e",
+        "copper_sha256": "f027af9d2d557464dea4d357389f94be56acbdff28af8af61b19ee1e3b3733c2",
+        "geometry": {
+          "kind": "via",
+          "net": "VBUS",
+          "position": [
+            99.6,
+            90.95
+          ],
+          "width": 0.45,
+          "drill": 0.2
+        }
+      }
+    },
+    {
+      "type": "non_GND_copper_in_quiet_region",
+      "region": "USB main reference corridor",
+      "copper": {
+        "kind": "via",
+        "net": "VBUS",
+        "position": [
+          98.2,
+          90.95
+        ],
+        "width": 0.45,
+        "drill": 0.2
+      },
+      "area_mm2": 0.07951358041423612,
+      "exception": {
+        "net": "VBUS",
+        "reason": "ESD reference underbody bridge",
+        "clearance_mm": 0.127,
+        "source_geometry_sha256": "f30c6cdd464b25b954883b7a67de4a4848c54b3a1addda3d92a62a6181ccc01e",
+        "copper_sha256": "99f18762058154ad657d4a17be7465752c12a025bbf5ace1063dcf5a9bf2134a",
+        "geometry": {
+          "kind": "via",
+          "net": "VBUS",
+          "position": [
+            98.2,
+            90.95
+          ],
+          "width": 0.45,
+          "drill": 0.2
+        }
+      }
+    },
+    {
+      "type": "non_GND_copper_in_quiet_region",
+      "region": "USB main reference corridor",
+      "copper": {
+        "kind": "track",
+        "net": "USB_DP",
+        "layer": "F.Cu",
+        "start": [
+          99.575,
+          88.375
+        ],
+        "end": [
+          100.2,
+          89.0
+        ],
+        "width": 0.15
+      },
+      "area_mm2": 0.15024688423036422,
+      "exception": {
+        "net": "USB_DP",
+        "reason": "connector polarity crossover",
+        "clearance_mm": 0.127,
+        "source_geometry_sha256": "f30c6cdd464b25b954883b7a67de4a4848c54b3a1addda3d92a62a6181ccc01e",
+        "copper_sha256": "1ed608c69affc1a00570b37822094c1678d7ab54162fca3a013bb95c20174ac5",
+        "geometry": {
+          "kind": "track",
+          "net": "USB_DP",
+          "layer": "F.Cu",
+          "start": [
+            99.575,
+            88.375
+          ],
+          "end": [
+            100.2,
+            89.0
+          ],
+          "width": 0.15
+        }
+      }
+    },
+    {
+      "type": "non_GND_copper_in_quiet_region",
+      "region": "USB main reference corridor",
+      "copper": {
+        "kind": "track",
+        "net": "USB_DP",
+        "layer": "F.Cu",
+        "start": [
+          99.575,
+          87.66
+        ],
+        "end": [
+          99.575,
+          88.375
+        ],
+        "width": 0.15
+      },
+      "area_mm2": 0.0350821813789362,
+      "exception": {
+        "net": "USB_DP",
+        "reason": "connector polarity crossover",
+        "clearance_mm": 0.127,
+        "source_geometry_sha256": "f30c6cdd464b25b954883b7a67de4a4848c54b3a1addda3d92a62a6181ccc01e",
+        "copper_sha256": "fa7e24c81b8a78b2f45e6ebd0a157171bbaddb1e44365d35b2d5ffab753e22d2",
+        "geometry": {
+          "kind": "track",
+          "net": "USB_DP",
+          "layer": "F.Cu",
+          "start": [
+            99.575,
+            87.66
+          ],
+          "end": [
+            99.575,
+            88.375
+          ],
+          "width": 0.15
+        }
+      }
+    },
+    {
+      "type": "non_GND_copper_in_quiet_region",
+      "region": "USB main reference corridor",
+      "copper": {
+        "kind": "via",
+        "net": "USB_DP",
+        "position": [
+          100.2,
+          89.0
+        ],
+        "width": 0.45,
+        "drill": 0.2
+      },
+      "area_mm2": 0.1590271608284722,
+      "exception": {
+        "net": "USB_DP",
+        "reason": "connector polarity crossover",
+        "clearance_mm": 0.127,
+        "source_geometry_sha256": "f30c6cdd464b25b954883b7a67de4a4848c54b3a1addda3d92a62a6181ccc01e",
+        "copper_sha256": "266ab59d40d5c3746663612f12440daf9e0ab48f490d7cd7f0c7c4c6126904a4",
+        "geometry": {
+          "kind": "via",
+          "net": "USB_DP",
+          "position": [
+            100.2,
+            89.0
+          ],
+          "width": 0.45,
+          "drill": 0.2
+        }
+      }
+    }
+  ],
+  "exception_sources": [
+    {
+      "path": "usb_exceptions_bound.json",
+      "sha256": "23e8bc8270fef9b73a3a1f63b1e244e6ff2ac059a8556b2952f1cd01504592c9"
+    }
+  ],
+  "zero_area_native_contour_normalizations": [
+    {
+      "native_polygon_sha256": "f52865f238ecb8c20780f7c990ce57ebcd018fbc3a39406092ac344218eedc63",
+      "reason": "Ring Self-intersection[100.5525 89.017289]",
+      "area_change_mm2": 1.9326762412674725e-12
+    },
+    {
+      "native_polygon_sha256": "e999030ed34d565437fd599e5c283db03585c9be7ec4dfb3b9e0826ea6de8992",
+      "reason": "Ring Self-intersection[108.4975 121.061262]",
+      "area_change_mm2": 2.1316282072803006e-13
+    },
+    {
+      "native_polygon_sha256": "d545c46f160c0d842493e6941afbf4b86cb20b07d8668c1ca9ac1ec290c2b731",
+      "reason": "Ring Self-intersection[98.91 106.019999]",
+      "area_change_mm2": 2.6645352591003757e-15
+    }
+  ],
+  "quiet_ground_coverage": [
+    {
+      "region": "MCU opposite ground",
+      "region_area_mm2": 49.0,
+      "nominal_drill_area_excluded_mm2": 0.6361086433138852,
+      "documented_clearance_allowance_area_mm2": 0.0,
+      "required_area_mm2": 48.363891356686125,
+      "uncovered_area_mm2": 0.04737336750661821,
+      "largest_uncovered_piece_mm2": 0.03564657828352008,
+      "front_GND_coverage_percent": 99.902048,
+      "minimum_coverage_percent": 95.0,
+      "ground_pieces_larger_than_0_01mm2": 1,
+      "uncovered_bounds_mm": [
+        101.42999999999999,
+        95.3500005,
+        101.92350871560093,
+        102.05172457593521
+      ]
+    },
+    {
+      "region": "clock crystal opposite ground",
+      "region_area_mm2": 22.40000000000002,
+      "nominal_drill_area_excluded_mm2": 0.1550647949646598,
+      "documented_clearance_allowance_area_mm2": 0.0,
+      "required_area_mm2": 22.244935205035375,
+      "uncovered_area_mm2": 0.4290775967743808,
+      "largest_uncovered_piece_mm2": 0.31047609219846456,
+      "front_GND_coverage_percent": 98.071122,
+      "minimum_coverage_percent": 95.0,
+      "ground_pieces_larger_than_0_01mm2": 1,
+      "uncovered_bounds_mm": [
+        111.52999999999999,
+        95.6500005,
+        114.72999999999999,
+        102.6500005
+      ]
+    },
+    {
+      "region": "clock leads opposite ground",
+      "region_area_mm2": 4.959999999999973,
+      "nominal_drill_area_excluded_mm2": 0.0,
+      "documented_clearance_allowance_area_mm2": 0.0,
+      "required_area_mm2": 4.959999999999973,
+      "uncovered_area_mm2": 0.0,
+      "largest_uncovered_piece_mm2": 0.0,
+      "front_GND_coverage_percent": 100.0,
+      "minimum_coverage_percent": 95.0,
+      "ground_pieces_larger_than_0_01mm2": 1,
+      "uncovered_bounds_mm": []
+    },
+    {
+      "region": "IMU opposite ground",
+      "region_area_mm2": 17.639999999999965,
+      "nominal_drill_area_excluded_mm2": 0.06282554501865424,
+      "documented_clearance_allowance_area_mm2": 0.0,
+      "required_area_mm2": 17.57717445498131,
+      "uncovered_area_mm2": 0.37535240660844593,
+      "largest_uncovered_piece_mm2": 0.37535240660844593,
+      "front_GND_coverage_percent": 97.864546,
+      "minimum_coverage_percent": 95.0,
+      "ground_pieces_larger_than_0_01mm2": 1,
+      "uncovered_bounds_mm": [
+        89.398621,
+        95.1225,
+        93.50999999999999,
+        95.21499999999999
+      ]
+    },
+    {
+      "region": "charger thermal opposite ground",
+      "region_area_mm2": 4.840000000000012,
+      "nominal_drill_area_excluded_mm2": 0.12565109003730848,
+      "documented_clearance_allowance_area_mm2": 0.0,
+      "required_area_mm2": 4.714348909962704,
+      "uncovered_area_mm2": 0.0,
+      "largest_uncovered_piece_mm2": 0.0,
+      "front_GND_coverage_percent": 100.0,
+      "minimum_coverage_percent": 95.0,
+      "ground_pieces_larger_than_0_01mm2": 1,
+      "uncovered_bounds_mm": []
+    },
+    {
+      "region": "converter opposite ground",
+      "region_area_mm2": 12.0,
+      "nominal_drill_area_excluded_mm2": 0.4711915876399069,
+      "documented_clearance_allowance_area_mm2": 0.0,
+      "required_area_mm2": 11.528808412360092,
+      "uncovered_area_mm2": 0.0,
+      "largest_uncovered_piece_mm2": 0.0,
+      "front_GND_coverage_percent": 100.0,
+      "minimum_coverage_percent": 95.0,
+      "ground_pieces_larger_than_0_01mm2": 1,
+      "uncovered_bounds_mm": []
+    },
+    {
+      "region": "inductor opposite ground",
+      "region_area_mm2": 23.522500000000015,
+      "nominal_drill_area_excluded_mm2": 0.0,
+      "documented_clearance_allowance_area_mm2": 0.0,
+      "required_area_mm2": 23.522500000000015,
+      "uncovered_area_mm2": 0.000856069441999776,
+      "largest_uncovered_piece_mm2": 0.000856069441999776,
+      "front_GND_coverage_percent": 99.996361,
+      "minimum_coverage_percent": 95.0,
+      "ground_pieces_larger_than_0_01mm2": 1,
+      "uncovered_bounds_mm": [
+        93.333622,
+        107.113622,
+        93.375,
+        107.155
+      ]
+    },
+    {
+      "region": "switch-node corridor opposite ground",
+      "region_area_mm2": 6.183750000000038,
+      "nominal_drill_area_excluded_mm2": 0.0,
+      "documented_clearance_allowance_area_mm2": 0.0,
+      "required_area_mm2": 6.183750000000038,
+      "uncovered_area_mm2": 0.0,
+      "largest_uncovered_piece_mm2": 0.0,
+      "front_GND_coverage_percent": 100.0,
+      "minimum_coverage_percent": 95.0,
+      "ground_pieces_larger_than_0_01mm2": 1,
+      "uncovered_bounds_mm": []
+    },
+    {
+      "region": "USB MCU series exit reference",
+      "region_area_mm2": 9.79999999999999,
+      "nominal_drill_area_excluded_mm2": 0.007741810420145715,
+      "documented_clearance_allowance_area_mm2": 0.0,
+      "required_area_mm2": 9.79225818957984,
+      "uncovered_area_mm2": 0.013537331696527453,
+      "largest_uncovered_piece_mm2": 0.013537331696527453,
+      "front_GND_coverage_percent": 99.861755,
+      "minimum_coverage_percent": 95.0,
+      "ground_pieces_larger_than_0_01mm2": 1,
+      "uncovered_bounds_mm": [
+        101.48961497271793,
+        95.4,
+        101.8603847207378,
+        95.4525
+      ]
+    },
+    {
+      "region": "USB main reference corridor",
+      "region_area_mm2": 23.04000000000003,
+      "nominal_drill_area_excluded_mm2": 0.10994470378264497,
+      "documented_clearance_allowance_area_mm2": 1.5102094055893307,
+      "required_area_mm2": 21.419845890628057,
+      "uncovered_area_mm2": 0.07011640327326446,
+      "largest_uncovered_piece_mm2": 0.03565331116841545,
+      "front_GND_coverage_percent": 99.672657,
+      "minimum_coverage_percent": 95.0,
+      "ground_pieces_larger_than_0_01mm2": 1,
+      "uncovered_bounds_mm": [
+        98.2,
+        88.2,
+        101.4,
+        95.32351
+      ]
+    },
+    {
+      "region": "converter capacitor return ground",
+      "region_area_mm2": 62.100000000000115,
+      "nominal_drill_area_excluded_mm2": 0.8091016575295582,
+      "documented_clearance_allowance_area_mm2": 0.0,
+      "required_area_mm2": 61.29089834247053,
+      "uncovered_area_mm2": 0.0,
+      "largest_uncovered_piece_mm2": 0.0,
+      "front_GND_coverage_percent": 100.0,
+      "minimum_coverage_percent": 95.0,
+      "ground_pieces_larger_than_0_01mm2": 1,
+      "uncovered_bounds_mm": []
+    }
+  ],
+  "slotted_holes_without_native_polygons": [
+    {
+      "ref": "J2",
+      "pin": "SH",
+      "size": [
+        0.6,
+        1.4
+      ]
+    },
+    {
+      "ref": "J2",
+      "pin": "SH",
+      "size": [
+        0.6,
+        2.1
+      ]
+    },
+    {
+      "ref": "J2",
+      "pin": "SH",
+      "size": [
+        0.6,
+        1.4
+      ]
+    },
+    {
+      "ref": "J2",
+      "pin": "SH",
+      "size": [
+        0.6,
+        2.1
+      ]
+    }
+  ],
+  "net_statistics": {
+    "GATE": {
+      "length_mm": 46.3846,
+      "widths_mm": [
+        0.15,
+        0.18
+      ],
+      "vias": 1,
+      "tracks": 53
+    },
+    "Q2_COL": {
+      "length_mm": 4.2621,
+      "widths_mm": [
+        0.18
+      ],
+      "vias": 1,
+      "tracks": 4
+    },
+    "GAME2": {
+      "length_mm": 3.5278,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 1,
+      "tracks": 13
+    },
+    "GAME2_BUTTON": {
+      "length_mm": 17.4186,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 1,
+      "tracks": 50
+    },
+    "GAME1": {
+      "length_mm": 5.9922,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 1,
+      "tracks": 21
+    },
+    "GAME1_BUTTON": {
+      "length_mm": 15.3518,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 2,
+      "tracks": 42
+    },
+    "Q2_BASE": {
+      "length_mm": 5.0368,
+      "widths_mm": [
+        0.15,
+        0.18
+      ],
+      "vias": 1,
+      "tracks": 25
+    },
+    "GND": {
+      "length_mm": 48.4558,
+      "widths_mm": [
+        0.15,
+        0.18,
+        0.2,
+        0.25,
+        0.3,
+        1.0
+      ],
+      "vias": 47,
+      "tracks": 78
+    },
+    "VBUS": {
+      "length_mm": 34.1906,
+      "widths_mm": [
+        0.18,
+        0.24,
+        0.3,
+        0.35,
+        0.4,
+        0.5
+      ],
+      "vias": 6,
+      "tracks": 93
+    },
+    "3V3": {
+      "length_mm": 163.8292,
+      "widths_mm": [
+        0.15,
+        0.18,
+        0.2,
+        0.24,
+        0.25,
+        0.3,
+        0.4,
+        0.45,
+        0.8
+      ],
+      "vias": 10,
+      "tracks": 318
+    },
+    "BAT_TS": {
+      "length_mm": 4.2838,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 2,
+      "tracks": 12
+    },
+    "BAT_POS": {
+      "length_mm": 40.5434,
+      "widths_mm": [
+        0.24,
+        0.25,
+        0.3,
+        0.6
+      ],
+      "vias": 2,
+      "tracks": 50
+    },
+    "USB_EN2": {
+      "length_mm": 20.3337,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 3,
+      "tracks": 78
+    },
+    "USB_EN1": {
+      "length_mm": 10.0702,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 2,
+      "tracks": 32
+    },
+    "SYS_RAW": {
+      "length_mm": 57.6468,
+      "widths_mm": [
+        0.24,
+        0.25,
+        0.3,
+        0.6
+      ],
+      "vias": 2,
+      "tracks": 88
+    },
+    "ILIM": {
+      "length_mm": 11.0707,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 4,
+      "tracks": 18
+    },
+    "TMR": {
+      "length_mm": 5.7946,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 2,
+      "tracks": 9
+    },
+    "ISET": {
+      "length_mm": 1.9189,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 0,
+      "tracks": 7
+    },
+    "SW_L2": {
+      "length_mm": 4.9547,
+      "widths_mm": [
+        0.24,
+        0.6
+      ],
+      "vias": 0,
+      "tracks": 4
+    },
+    "SW_L1": {
+      "length_mm": 4.7766,
+      "widths_mm": [
+        0.24,
+        0.6
+      ],
+      "vias": 0,
+      "tracks": 4
+    },
+    "SENSE_MID": {
+      "length_mm": 4.75,
+      "widths_mm": [
+        1.2
+      ],
+      "vias": 0,
+      "tracks": 1
+    },
+    "SENSE_IN": {
+      "length_mm": 14.2173,
+      "widths_mm": [
+        0.3,
+        0.6
+      ],
+      "vias": 0,
+      "tracks": 9
+    },
+    "FET_COUT": {
+      "length_mm": 32.2504,
+      "widths_mm": [
+        0.18
+      ],
+      "vias": 2,
+      "tracks": 22
+    },
+    "FET_MID": {
+      "length_mm": 4.9042,
+      "widths_mm": [
+        1.0
+      ],
+      "vias": 0,
+      "tracks": 2
+    },
+    "Q3_BASE": {
+      "length_mm": 18.9125,
+      "widths_mm": [
+        0.18
+      ],
+      "vias": 3,
+      "tracks": 13
+    },
+    "USB_DM_MCU": {
+      "length_mm": 3.4968,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 0,
+      "tracks": 3
+    },
+    "USB_DM": {
+      "length_mm": 9.9402,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 0,
+      "tracks": 11
+    },
+    "SENSE": {
+      "length_mm": 10.6603,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 2,
+      "tracks": 11
+    },
+    "SYS_SW": {
+      "length_mm": 40.7177,
+      "widths_mm": [
+        0.24,
+        0.45,
+        0.6
+      ],
+      "vias": 4,
+      "tracks": 36
+    },
+    "PROT_VDD": {
+      "length_mm": 6.1663,
+      "widths_mm": [
+        0.18
+      ],
+      "vias": 2,
+      "tracks": 15
+    },
+    "USB_DP_MCU": {
+      "length_mm": 1.5975,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 0,
+      "tracks": 2
+    },
+    "USB_DP": {
+      "length_mm": 9.4659,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 1,
+      "tracks": 12
+    },
+    "IMU_SDA": {
+      "length_mm": 30.2424,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 6,
+      "tracks": 70
+    },
+    "VDD_SPI": {
+      "length_mm": 4.3464,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 0,
+      "tracks": 8
+    },
+    "RF_3V3": {
+      "length_mm": 3.5485,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 0,
+      "tracks": 14
+    },
+    "EN": {
+      "length_mm": 21.618,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 2,
+      "tracks": 72
+    },
+    "BOOT": {
+      "length_mm": 8.7439,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 3,
+      "tracks": 32
+    },
+    "LCD_SCK": {
+      "length_mm": 27.0121,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 1,
+      "tracks": 13
+    },
+    "STRAP3": {
+      "length_mm": 4.6246,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 2,
+      "tracks": 6
+    },
+    "LCD_MOSI": {
+      "length_mm": 30.4559,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 4,
+      "tracks": 14
+    },
+    "HOLD": {
+      "length_mm": 13.4746,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 2,
+      "tracks": 21
+    },
+    "LCD_DC": {
+      "length_mm": 46.3156,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 3,
+      "tracks": 27
+    },
+    "LCD_CS": {
+      "length_mm": 44.902,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 6,
+      "tracks": 89
+    },
+    "LCD_RST": {
+      "length_mm": 40.075,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 5,
+      "tracks": 131
+    },
+    "IMU_SCL": {
+      "length_mm": 29.4734,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 4,
+      "tracks": 83
+    },
+    "UART_TX": {
+      "length_mm": 4.9909,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 2,
+      "tracks": 9
+    },
+    "UART_RX": {
+      "length_mm": 6.3255,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 2,
+      "tracks": 28
+    },
+    "STRAP45": {
+      "length_mm": 1.6494,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 0,
+      "tracks": 6
+    },
+    "STRAP46": {
+      "length_mm": 2.7736,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 0,
+      "tracks": 6
+    },
+    "XTAL_N": {
+      "length_mm": 8.4641,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 0,
+      "tracks": 22
+    },
+    "XTAL_P": {
+      "length_mm": 1.465,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 0,
+      "tracks": 2
+    },
+    "CC1": {
+      "length_mm": 11.6592,
+      "widths_mm": [
+        0.18
+      ],
+      "vias": 2,
+      "tracks": 10
+    },
+    "CC2": {
+      "length_mm": 7.53,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 2,
+      "tracks": 11
+    },
+    "CELL_N": {
+      "length_mm": 24.4997,
+      "widths_mm": [
+        0.18,
+        0.25,
+        0.3,
+        0.8
+      ],
+      "vias": 2,
+      "tracks": 24
+    },
+    "PROT_VM": {
+      "length_mm": 3.5192,
+      "widths_mm": [
+        0.18
+      ],
+      "vias": 0,
+      "tracks": 11
+    },
+    "VINA": {
+      "length_mm": 9.0253,
+      "widths_mm": [
+        0.18
+      ],
+      "vias": 0,
+      "tracks": 7
+    },
+    "XTAL_LOAD": {
+      "length_mm": 3.5128,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 0,
+      "tracks": 6
+    },
+    "FET_DOUT": {
+      "length_mm": 43.1616,
+      "widths_mm": [
+        0.18
+      ],
+      "vias": 2,
+      "tracks": 16
+    }
+  },
+  "status": "PASS",
+  "geometry_sha256": "02b02bc5c0f60d5a80aeecb9bd5c31b88b9084f790adcf9c9ad239ed6df1d0ad",
+  "placement_spec_sha256": "fd20a014b9a2465277739e689f65155cae960c27d057bf3af12aa0fa739b12b9"
+}

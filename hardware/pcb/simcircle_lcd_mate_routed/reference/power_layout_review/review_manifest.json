@@ -1,0 +1,154 @@
+{
+  "source": "../../simcircle_lcd_mate.kicad_pcb",
+  "source_sha256": "4421d687e41116fdd43971fb7f5d8cf55c563bce94a360f695bf3af871f8d024",
+  "scope": "Read-only prototype power/ground/USB layout and selected DC-copper review; no hardware qualification.",
+  "source_artifacts": [
+    {
+      "path": "../../simcircle_lcd_mate.kicad_pcb",
+      "sha256": "4421d687e41116fdd43971fb7f5d8cf55c563bce94a360f695bf3af871f8d024"
+    },
+    {
+      "path": "../../simcircle_lcd_mate.kicad_pro",
+      "sha256": "73c8405fa9f0a5ba5356fe19fe75bd07dd527bec675f3515be038612910cac6d"
+    },
+    {
+      "path": "../../simcircle_lcd_mate.kicad_sch",
+      "sha256": "a452205fdd3ef8a1513e87533578dbb170cf72ab801399dd9518ce7ce9ab4868"
+    },
+    {
+      "path": "../../routing_drc.json",
+      "sha256": "3c1d30c2d53df6e92c797b4df240773ec73ce7f0641b08de8170047927b4820b"
+    },
+    {
+      "path": "../../schematic_erc.json",
+      "sha256": "1d5ea8401a6c41008178089ef77a416c309622c1c7c0da79374c63989ea2bdb6"
+    },
+    {
+      "path": "../../design.json",
+      "sha256": "3828d5d2d990a10b4fc2e81d335eaa85f109e64ec1f7a467f6063834a78a2019"
+    },
+    {
+      "path": "../../reference/power_notes.json",
+      "sha256": "2f079fd3f036e77248359f8f5170a839e2f6328efd45f142000e7026a032b556"
+    },
+    {
+      "path": "../../reference/firmware_routed_validation.json",
+      "sha256": "7725888acae3a2dae56a94f2a31a92fad5d9dd52e925b1af3994477808e139eb"
+    },
+    {
+      "path": "../../reference/layout_review/copper_audit.json",
+      "sha256": "aad689a05cee6e60ada43a2309a8e78e35ea29c9fcf8db34be943ae6febf74ae"
+    },
+    {
+      "path": "../../reference/layout_review/mechanical_review.json",
+      "sha256": "b562e8049a79ecb6c1484753f0b32f47308e7d2c8bd8ec6b824200d433106fd3"
+    },
+    {
+      "path": "../../reference/firmware_sources/BoardConfig.h",
+      "sha256": "c8631792ec45a446d59ef1524e2af67e0d6b5a368c3aad9c956158bf6cd6153e"
+    }
+  ],
+  "analysis_implementation_provenance": [
+    {
+      "repository_path": "tmp/lcd_mate_routing/power/review_combined_power.py",
+      "sha256": "2fa8d50732c78437a77dced98d8264b65d3d101fd41cae052e41d0e78854a021"
+    },
+    {
+      "repository_path": "tmp/lcd_mate_routing/power/ground_return_paths.py",
+      "sha256": "db07dcdf340c1b214f25e4d812203125a6152163780fd9be3adefd3d79ad4635"
+    },
+    {
+      "repository_path": "tmp/lcd_mate_routing/power/ground_islands.py",
+      "sha256": "a324b5101237f8c2144e236c8c8e48022191c0db4f788214e18466f3f582d3db"
+    },
+    {
+      "repository_path": "tmp/lcd_mate_routing/power/measure_negative_copper.py",
+      "sha256": "5373c7f29354e11631631ac36cab10515bdfb094fe6107e0921e12d57d146aa3"
+    },
+    {
+      "repository_path": "tmp/lcd_mate_routing/power/review_usb_layout.py",
+      "sha256": "ba1e85b17a235e6e9b96fee77a363d30bffc34f6708f5c81f94316251e561a5c"
+    },
+    {
+      "repository_path": "tmp/lcd_mate_routing/power/write_power_layout_review.py",
+      "sha256": "fd15c6f3b6109c02bf39fe39429ef04ae9749d0a4d17ea13f479e937e783de35"
+    },
+    {
+      "repository_path": "tmp/lcd_mate_routing/power/measure_charger_capacitors.py",
+      "sha256": "11b3cef0de66cc7cf98e7ae92551f56430903def48e35f9a6c3e084ad74ba58c"
+    },
+    {
+      "repository_path": "tmp/lcd_mate_routing/power/package_final_power_review.py",
+      "sha256": "c41dbbcfacd892e37823de70348f281475f12c9457a51e8bed49bef4f9e859fc"
+    }
+  ],
+  "primary_sources": {
+    "converter": "https://www.ti.com/lit/ds/symlink/tps63021.pdf",
+    "charger": "https://www.ti.com/lit/ds/symlink/bq24074.pdf",
+    "protection": "https://www.ti.com/lit/ds/symlink/bq2970.pdf",
+    "mosfets": "https://www.vishay.com/docs/76681/sisa40dn.pdf",
+    "usb": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/pcb-layout-design.html#usb"
+  },
+  "artifacts": [
+    {
+      "path": "board.geometry.json",
+      "sha256": "d8dfc5ab71f6b4f8b247aec887a6c36278fe836b97ea8cb0a691fede1f2a8d00",
+      "bytes": 843323
+    },
+    {
+      "path": "charger_capacitor_paths.json",
+      "sha256": "9b074e6c32892bc1bcbc467844ed320bc5b301874cbbf1ff6201d91fa154caf8",
+      "bytes": 39914
+    },
+    {
+      "path": "ground_islands.json",
+      "sha256": "0caed6869cc8655307d5a996aaa416e0dbb046586654bab46c49883de7c4cd6f",
+      "bytes": 20822
+    },
+    {
+      "path": "ground_return_paths.json",
+      "sha256": "fdb963e9c338dca511bac46ae69f218008122dcd93d99d8ce6d70b03a3b8b1f3",
+      "bytes": 220179
+    },
+    {
+      "path": "negative_copper_measurement.json",
+      "sha256": "ef6049fe9057331a8679aaaed66d0292fefe208306e2b83356fbf92aea65e2dd",
+      "bytes": 11517
+    },
+    {
+      "path": "power_layout_review.json",
+      "sha256": "8eb032350b7885c3b677f9e33ae8abd4357169412878d27b5cead2b020cedefe",
+      "bytes": 23402
+    },
+    {
+      "path": "power_layout_review.md",
+      "sha256": "57819ae1d5b801f6f28085efd14db71b71726f91b2b03eecc33afc4d9e56f4e9",
+      "bytes": 6476
+    },
+    {
+      "path": "power_readback.json",
+      "sha256": "58c232d2b5e8703edd2533e04e65ddd377967be45494afb51f399e3a785db7dc",
+      "bytes": 278574
+    },
+    {
+      "path": "README.md",
+      "sha256": "f933c492171c8d7c0a24aa976e8c0a30fa4f1749b2ce79efd9cbf093c4a1b67b",
+      "bytes": 1016
+    },
+    {
+      "path": "thermal_and_switch_geometry.json",
+      "sha256": "c7e008f4abf849d6cc76356b92252ec483a82dd95e441480c38a339a2daf3218",
+      "bytes": 2048
+    },
+    {
+      "path": "usb_layout_review.json",
+      "sha256": "1611c092bc67ef48116afea6fffe26f40a1c4a77b6c723f899381862147ff3d5",
+      "bytes": 2796
+    },
+    {
+      "path": "usb_layout_review.md",
+      "sha256": "22ee2f20fe2fdec955bd2e6d08695fa32d1a353bbcbf87b1962dc39f0377f64d",
+      "bytes": 1192
+    }
+  ]
+}

@@ -35,6 +35,12 @@ class Simulation {
   static constexpr float kCenter = 119.5f;
   static constexpr float kBoundaryRadius = kCircleRadius - config::kDotRadius;
 
+  // Physical scene state used for a screensaver-to-fluid handoff. Visual shape,
+  // rotation and opacity belong to the controller/renderer, not circle contacts.
+  struct SceneParticle { float x, y, vx, vy, radius; uint8_t color; };
+  static constexpr float kMinSceneRadius = 1.0f;
+  static constexpr float kMaxSceneRadius = config::kDotRadius * config::kMaxPackedScale;
+
   Simulation() { reset(); }
 
   // Match the inverse-area population rule, including its +20% variation.
@@ -73,10 +79,74 @@ class Simulation {
   float sizeScale() const { return scale_; }
   float boundaryRadius() const { return boundaryRadius_; }
   bool packed() const { return packed_; }
+  bool mixedSizes() const { return mixed_; }
+  float particleRadius(size_t index) const { return variableSolver_ ? radii_[index] : radius_; }
+
+  // All-or-nothing adoption: keep the exact incoming centers and velocities.
+  // Effects must already respect each body's physical wall and speed limits;
+  // rejecting invalid state is preferable to a visible projection on pickup.
+  bool adoptScene(const SceneParticle *scene, int count) {
+    if (!scene || count < 1 || count > kMaxParticleCount) return false;
+    float area = 0, smallest = kMaxSceneRadius, largest = 0;
+    bool heterogeneous = false;
+    for (int i = 0; i < count; ++i) {
+      const SceneParticle &p = scene[i];
+      if (!isfinite(p.x) || !isfinite(p.y) || !isfinite(p.vx) || !isfinite(p.vy) ||
+          !isfinite(p.radius) || p.radius < kMinSceneRadius || p.radius > kMaxSceneRadius ||
+          p.color > 7 || fabsf(p.vx) > config::kMaxSpeed || fabsf(p.vy) > config::kMaxSpeed)
+        return false;
+      const float x = p.x - kCenter, y = p.y - kCenter;
+      const float wall = kCircleRadius - p.radius;
+      if (x * x + y * y > wall * wall + 0.01f ||
+          p.vx * p.vx + p.vy * p.vy > config::kMaxSpeed * config::kMaxSpeed + 0.1f)
+        return false;
+      area += p.radius * p.radius;
+      if (p.radius < smallest) smallest = p.radius;
+      if (p.radius > largest) largest = p.radius;
+      if (p.radius != scene[0].radius) heterogeneous = true;
+    }
+    const float rms = heterogeneous ? sqrtf(area / count) : scene[0].radius;
+    configureState(rms / config::kDotRadius, count);
+    // Dividing by the baseline scale and multiplying back can round a radius
+    // by one ULP. An adopted scene owns its exact radii, including uniform ones.
+    radius_ = rms;
+    boundaryRadius_ = kCircleRadius - rms;
+    packed_ = true;
+    mixed_ = heterogeneous;
+    variableSolver_ = heterogeneous || smallest < config::kDotRadius;
+    smallestRadius_ = smallest;
+    mixedCell_ = fmaxf(config::kInteractionRadius, 6.0f * largest);
+    inverseMixedCell_ = 1.0f / mixedCell_;
+    if (variableSolver_) bins_ = static_cast<int>(kDisplaySize / mixedCell_) + 1;
+    pairCount_ = 0;
+    for (int i = 0; i < count; ++i) {
+      const SceneParticle &p = scene[i];
+      particles_[i] = {p.x, p.y, p.vx, p.vy, p.color};
+      radii_[i] = p.radius;
+      masses_[i] = p.radius * p.radius;
+      radiusScales_[i] = p.radius / config::kDotRadius;
+      density_[i] = nearDensity_[i] = 0;
+      predicted_[i] = {p.x, p.y}; delta_[i] = {0, 0};
+      next_[i] = -1;
+      impacts_[i].reset();
+    }
+    return true;
+  }
 
   void reset(uint32_t seed = 1) {
     rng_ = seed ? seed : 1;
-    for (int i = 0; i < activeCount_; ++i) impacts_[i].reset();
+    // Reset means a new uniform population at the current representative size.
+    // Normal configure/reset retains the original integration path exactly.
+    mixed_ = false;
+    variableSolver_ = radius_ < config::kDotRadius;
+    smallestRadius_ = radius_;
+    mixedCell_ = fmaxf(config::kInteractionRadius, 6.0f * radius_);
+    inverseMixedCell_ = 1.0f / mixedCell_;
+    bins_ = static_cast<int>(kDisplaySize / (variableSolver_ ? mixedCell_ : support_)) + 1;
+    for (int i = 0; i < activeCount_; ++i) {
+      impacts_[i].reset();
+      radii_[i] = radius_; masses_[i] = radius_ * radius_; radiusScales_[i] = scale_;
+    }
     if (packed_) {
       // Equal-area sunflower spacing fills the disk without projecting a
       // rectangular lattice onto the rim. Trig runs only on reset/randomize.
@@ -129,8 +199,15 @@ class Simulation {
         jx = nx[direction] * agitation;
         jy = ny[direction] * agitation;
       }
-      addVelocity(particles_[i], dx + jx, dy + jy);
-      if (i + 1 < activeCount_) addVelocity(particles_[i + 1], dx - jx, dy - jy);
+      if (variableSolver_ && i + 1 < activeCount_) {
+        const float inverseMass = 2.0f / (masses_[i] + masses_[i + 1]);
+        const float a = masses_[i + 1] * inverseMass, b = masses_[i] * inverseMass;
+        addVelocity(particles_[i], dx + jx * a, dy + jy * a);
+        addVelocity(particles_[i + 1], dx - jx * b, dy - jy * b);
+      } else {
+        addVelocity(particles_[i], dx + jx, dy + jy);
+        if (i + 1 < activeCount_) addVelocity(particles_[i + 1], dx - jx, dy - jy);
+      }
     }
   }
 
@@ -171,6 +248,7 @@ class Simulation {
     if (seconds > config::kMaxFrameSeconds) seconds = config::kMaxFrameSeconds;
     clampVector(gx, gy, config::kMaxGravity);
     if (gx * gx + gy * gy < config::kGravityDeadzone * config::kGravityDeadzone) gx = gy = 0;
+    if (variableSolver_) { stepMixed(gx, gy, seconds); return; }
     int count = static_cast<int>(ceilf(seconds / config::kMaxSubstepSeconds - 0.00001f));
     if (count < 1) count = 1;
     const float dt = seconds / count;
@@ -202,6 +280,10 @@ class Simulation {
   uint32_t rng_;
   int activeCount_ = kParticleCount, bins_ = kMaxBins;
   bool packed_ = false;
+  bool mixed_ = false, variableSolver_ = false;
+  float radii_[kMaxParticleCount], masses_[kMaxParticleCount], radiusScales_[kMaxParticleCount];
+  float smallestRadius_ = config::kDotRadius;
+  float mixedCell_ = config::kInteractionRadius, inverseMixedCell_ = 1.0f / config::kInteractionRadius;
   float scale_ = 1.0f, radius_ = config::kDotRadius;
   float support_ = config::kInteractionRadius, inverseSupport_ = 1.0f / config::kInteractionRadius;
   float minSeparation_ = config::kMinSeparation, maxRelaxation_ = config::kMaxRelaxation;
@@ -212,6 +294,7 @@ class Simulation {
   float pairDistances_[kMaxPairs];
 
   void configureState(float scale, int count) {
+    mixed_ = variableSolver_ = false;
     activeCount_ = count;
     scale_ = scale;
     radius_ = config::kDotRadius * scale;
@@ -277,6 +360,187 @@ class Simulation {
     if (r2 > boundaryRadius_ * boundaryRadius_) {
       const float scale = boundaryRadius_ / sqrtf(r2);
       p.x = kCenter + x * scale; p.y = kCenter + y * scale;
+    }
+  }
+
+  void projectMixedWall(int i) {
+    Particle &p = particles_[i];
+    const float x = p.x - kCenter, y = p.y - kCenter;
+    const float distance2 = x * x + y * y;
+    const float wall = kCircleRadius - radii_[i];
+    if (distance2 > wall * wall) {
+      const float factor = wall / sqrtf(distance2);
+      p.x = kCenter + x * factor; p.y = kCenter + y * factor;
+    }
+  }
+
+  void findMixedNeighbors() {
+    for (int i = 0; i < bins_ * bins_; ++i) heads_[i] = -1;
+    for (int i = 0; i < activeCount_; ++i) {
+      const int x = static_cast<int>(particles_[i].x * inverseMixedCell_);
+      const int y = static_cast<int>(particles_[i].y * inverseMixedCell_);
+      const int bin = y * bins_ + x;
+      next_[i] = heads_[bin]; heads_[bin] = static_cast<int16_t>(i);
+    }
+    pairCount_ = 0;
+    // Cell width covers 6*rmax, so adjacent cells contain every possible
+    // supported pair. The 15px floor keeps the existing bounded bin storage.
+    for (int i = 0; i < activeCount_; ++i) {
+      const int x = static_cast<int>(particles_[i].x * inverseMixedCell_);
+      const int y = static_cast<int>(particles_[i].y * inverseMixedCell_);
+      const int left = x > 0 ? x - 1 : 0, right = x + 1 < bins_ ? x + 1 : bins_ - 1;
+      const int top = y > 0 ? y - 1 : 0, bottom = y + 1 < bins_ ? y + 1 : bins_ - 1;
+      for (int row = top; row <= bottom; ++row)
+        for (int col = left; col <= right; ++col)
+          for (int j = heads_[row * bins_ + col]; j >= 0; j = next_[j]) {
+            if (j <= i) continue;
+            const float dx = particles_[j].x - particles_[i].x;
+            const float dy = particles_[j].y - particles_[i].y;
+            const float support = 3.0f * (radii_[i] + radii_[j]);
+            if (dx * dx + dy * dy < support * support)
+              pairs_[pairCount_++] = {static_cast<uint8_t>(i), static_cast<uint8_t>(j)};
+          }
+    }
+  }
+
+  void relaxMixed(float dt) {
+    for (int i = 0; i < activeCount_; ++i) {
+      density_[i] = nearDensity_[i] = 0; delta_[i] = {0, 0};
+    }
+    findMixedNeighbors();
+    for (int pair = 0; pair < pairCount_; ++pair) {
+      const int i = pairs_[pair].a, j = pairs_[pair].b;
+      const float x = particles_[j].x - particles_[i].x;
+      const float y = particles_[j].y - particles_[i].y;
+      const float distance = sqrtf(x * x + y * y);
+      pairDistances_[pair] = distance;
+      const float inverseSum = 1.0f / (radii_[i] + radii_[j]);
+      const float q = fmaxf(0.0f, 1.0f - distance * (inverseSum / 3.0f));
+      const float q2 = q * q, q3 = q2 * q;
+      // Neighbor area / squared pair-mean radius. Equal sizes weigh one;
+      // tiny neighbors cannot each masquerade as one large fluid body.
+      const float weight = 4.0f * inverseSum * inverseSum;
+      const float a = masses_[j] * weight, b = masses_[i] * weight;
+      density_[i] += q2 * a; density_[j] += q2 * b;
+      nearDensity_[i] += q3 * a; nearDensity_[j] += q3 * b;
+    }
+    for (int i = 0; i < activeCount_; ++i) {
+      const float pressure = config::kPressure * radiusScales_[i] *
+                             (density_[i] - config::kRestDensity);
+      const float attraction = config::kMaxAttraction * radiusScales_[i];
+      density_[i] = pressure < -attraction ? -attraction : pressure;
+      nearDensity_[i] *= config::kNearPressure * radiusScales_[i];
+    }
+    const float timeScale = 0.5f * dt * dt / config::kRelaxationIterations;
+    for (int pair = 0; pair < pairCount_; ++pair) {
+      const int i = pairs_[pair].a, j = pairs_[pair].b;
+      const float r = pairDistances_[pair];
+      const float sumRadius = radii_[i] + radii_[j];
+      const float q = fmaxf(0.0f, 1.0f - r / (3.0f * sumRadius));
+      float x = particles_[j].x - particles_[i].x;
+      float y = particles_[j].y - particles_[i].y;
+      if (r > 0.0001f) { const float inverseR = 1.0f / r; x *= inverseR; y *= inverseR; }
+      else { x = ((i + j) & 1) ? 1.0f : 0.0f; y = x ? 0.0f : 1.0f; }
+      float displacement = timeScale * ((density_[i] + density_[j]) * q +
+                                      (nearDensity_[i] + nearDensity_[j]) * q * q);
+      const float separation = (0.9f * sumRadius - r) * 0.5f;
+      if (r < 0.9f * sumRadius && displacement < separation) displacement = separation;
+      const float inverseMass = 2.0f / (masses_[i] + masses_[j]);
+      const float a = displacement * masses_[j] * inverseMass;
+      const float b = displacement * masses_[i] * inverseMass;
+      delta_[i].x -= x * a; delta_[i].y -= y * a;
+      delta_[j].x += x * b; delta_[j].y += y * b;
+    }
+    // One shared scale retains mass-weighted symmetry while respecting the
+    // smallest body's correction bound. No pressure pass allocates memory.
+    float largestRelative2 = 1.0f;
+    for (int i = 0; i < activeCount_; ++i) {
+      const float allowed = config::kMaxRelaxation * radiusScales_[i];
+      const float relative2 = (delta_[i].x * delta_[i].x + delta_[i].y * delta_[i].y) /
+                              (allowed * allowed);
+      if (relative2 > largestRelative2) largestRelative2 = relative2;
+    }
+    const float correctionScale = 1.0f / sqrtf(largestRelative2);
+    for (int i = 0; i < activeCount_; ++i) {
+      particles_[i].x += delta_[i].x * correctionScale;
+      particles_[i].y += delta_[i].y * correctionScale;
+      projectMixedWall(i);
+    }
+  }
+
+  void advanceMixed(float gx, float gy, float dt) {
+    const float damping = 1.0f / (1.0f + config::kAirDamping * dt);
+    for (int i = 0; i < activeCount_; ++i) {
+      impacts_[i].advance(dt);
+      Particle &p = particles_[i];
+      p.vx = (p.vx + gx * config::kAcceleration * dt) * damping;
+      p.vy = (p.vy + gy * config::kAcceleration * dt) * damping;
+      limitSpeed(p);
+      p.x += p.vx * dt; p.y += p.vy * dt;
+      predicted_[i] = {p.x, p.y};
+      projectMixedWall(i);
+    }
+    for (int pass = 0; pass < config::kRelaxationIterations; ++pass) relaxMixed(dt);
+    const float inverseDt = 1.0f / dt;
+    for (int i = 0; i < activeCount_; ++i) {
+      Particle &p = particles_[i];
+      float vx = p.vx + (p.x - predicted_[i].x) * inverseDt;
+      float vy = p.vy + (p.y - predicted_[i].y) * inverseDt;
+      const float x = p.x - kCenter, y = p.y - kCenter, r2 = x * x + y * y;
+      const float wall = kCircleRadius - radii_[i];
+      if (r2 >= (wall - 0.01f) * (wall - 0.01f)) {
+        const float inverseRadius = 1.0f / sqrtf(r2);
+        const float nx = x * inverseRadius, ny = y * inverseRadius;
+        const float incoming = p.vx * nx + p.vy * ny;
+        impacts_[i].contact(incoming, nx, ny);
+        const float normal = vx * nx + vy * ny;
+        const float bounce = incoming > config::kWallBounceMinSpeed ?
+                             -config::kWallRestitution * incoming : 0.0f;
+        if (normal > bounce) { vx += (bounce - normal) * nx; vy += (bounce - normal) * ny; }
+        const float radial = vx * nx + vy * ny;
+        vx -= (vx - radial * nx) * config::kWallFriction;
+        vy -= (vy - radial * ny) * config::kWallFriction;
+      } else impacts_[i].leaveWall();
+      p.vx = vx; p.vy = vy; delta_[i] = {0, 0};
+    }
+    findMixedNeighbors();
+    for (int pair = 0; pair < pairCount_; ++pair) {
+      const int i = pairs_[pair].a, j = pairs_[pair].b;
+      const float x = particles_[j].x - particles_[i].x;
+      const float y = particles_[j].y - particles_[i].y;
+      const float q = fmaxf(0.0f, 1.0f - sqrtf(x * x + y * y) /
+                           (3.0f * (radii_[i] + radii_[j])));
+      const float viscosity = config::kViscosity * dt * q * 0.5f;
+      const float amount = viscosity < 0.025f ? viscosity : 0.025f;
+      const float dx = (particles_[j].vx - particles_[i].vx) * amount;
+      const float dy = (particles_[j].vy - particles_[i].vy) * amount;
+      const float inverseMass = 2.0f / (masses_[i] + masses_[j]);
+      const float a = masses_[j] * inverseMass, b = masses_[i] * inverseMass;
+      delta_[i].x += dx * a; delta_[i].y += dy * a;
+      delta_[j].x -= dx * b; delta_[j].y -= dy * b;
+    }
+    for (int i = 0; i < activeCount_; ++i) addVelocity(particles_[i], delta_[i].x, delta_[i].y);
+  }
+
+  void stepMixed(float gx, float gy, float seconds) {
+    // Bound relative closure, not just one body's travel. A small dot anywhere
+    // in the scene must not be crossed by a fast neighbor in a single step.
+    const float travel = 0.9f * smallestRadius_ * config::kMaxSubstepTravelFraction;
+    const float acceleration = sqrtf(gx * gx + gy * gy) * config::kAcceleration;
+    int steps = 0;
+    while (seconds > 0.0000001f && steps++ < 96) {
+      float speed2 = 0;
+      for (int i = 0; i < activeCount_; ++i) {
+        const Particle &p = particles_[i];
+        const float candidate = p.vx * p.vx + p.vy * p.vy;
+        if (candidate > speed2) speed2 = candidate;
+      }
+      float speed = sqrtf(speed2) + acceleration * config::kMaxSubstepSeconds;
+      if (speed > config::kMaxSpeed) speed = config::kMaxSpeed;
+      float dt = seconds < config::kMaxSubstepSeconds ? seconds : config::kMaxSubstepSeconds;
+      if (speed * dt > travel) dt = travel / speed;
+      advanceMixed(gx, gy, dt);
+      seconds -= dt;
     }
   }
 

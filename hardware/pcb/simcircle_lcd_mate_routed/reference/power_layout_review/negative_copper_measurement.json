@@ -1,0 +1,451 @@
+{
+  "source": "../../simcircle_lcd_mate.kicad_pcb",
+  "source_sha256": "4421d687e41116fdd43971fb7f5d8cf55c563bce94a360f695bf3af871f8d024",
+  "geometry_sha256": "d8dfc5ab71f6b4f8b247aec887a6c36278fe836b97ea8cb0a691fede1f2a8d00",
+  "method": "Minimum-resistance path through actual explicit track centreline graph between stated pad centres; all selected native geometries are attached. This is a selected-path DC screen, not a field solver. FET package source fingers and pad spreading are excluded.",
+  "copper_thickness_um": 35.0,
+  "resistivity_ohm_mm2_per_m": 0.0175,
+  "board_thickness_mm": 1.6,
+  "assumed_via_plating_um": 20.0,
+  "sections": [
+    {
+      "net": "CELL_N",
+      "start_mm": [
+        111.6,
+        105.4
+      ],
+      "end_mm": [
+        107.535,
+        108.57
+      ],
+      "segments": [
+        {
+          "geometry_index": 1965,
+          "geometry": {
+            "kind": "track",
+            "net": "CELL_N",
+            "layer": "B.Cu",
+            "start": [
+              111.6,
+              105.4
+            ],
+            "end": [
+              111.6,
+              107.05
+            ],
+            "width": 0.8
+          },
+          "length_mm": 1.6499999999999915,
+          "resistance_milliohm": 1.0312499999999947
+        },
+        {
+          "geometry_index": 1981,
+          "geometry": {
+            "kind": "track",
+            "net": "CELL_N",
+            "layer": "B.Cu",
+            "start": [
+              111.6,
+              107.05
+            ],
+            "end": [
+              107.535,
+              107.05
+            ],
+            "width": 0.8
+          },
+          "length_mm": 4.064999999999998,
+          "resistance_milliohm": 2.5406249999999986
+        },
+        {
+          "geometry_index": 1969,
+          "geometry": {
+            "kind": "track",
+            "net": "CELL_N",
+            "layer": "B.Cu",
+            "start": [
+              107.535,
+              107.05
+            ],
+            "end": [
+              107.535,
+              108.57
+            ],
+            "width": 0.8
+          },
+          "length_mm": 1.519999999999996,
+          "resistance_milliohm": 0.9499999999999975
+        }
+      ],
+      "length_mm": 7.234999999999985,
+      "widths_mm": [
+        0.8
+      ],
+      "resistance_milliohm": 4.521874999999991,
+      "section": "CELL_N battery feed"
+    },
+    {
+      "net": "FET_MID",
+      "start_mm": [
+        105.5425,
+        108.9
+      ],
+      "end_mm": [
+        107.2425,
+        113.1
+      ],
+      "segments": [
+        {
+          "geometry_index": 1121,
+          "geometry": {
+            "kind": "track",
+            "net": "FET_MID",
+            "layer": "B.Cu",
+            "start": [
+              105.5425,
+              108.9
+            ],
+            "end": [
+              105.5425,
+              111.4
+            ],
+            "width": 1.0
+          },
+          "length_mm": 2.5,
+          "resistance_milliohm": 1.25
+        },
+        {
+          "geometry_index": 1122,
+          "geometry": {
+            "kind": "track",
+            "net": "FET_MID",
+            "layer": "B.Cu",
+            "start": [
+              105.5425,
+              111.4
+            ],
+            "end": [
+              107.2425,
+              113.1
+            ],
+            "width": 1.0
+          },
+          "length_mm": 2.4041630560342555,
+          "resistance_milliohm": 1.2020815280171278
+        }
+      ],
+      "length_mm": 4.904163056034255,
+      "widths_mm": [
+        1.0
+      ],
+      "resistance_milliohm": 2.4520815280171275,
+      "section": "FET_MID common drains"
+    },
+    {
+      "net": "SENSE_IN",
+      "start_mm": [
+        109.235,
+        112.77
+      ],
+      "end_mm": [
+        102.175,
+        115.945
+      ],
+      "segments": [
+        {
+          "geometry_index": 1094,
+          "geometry": {
+            "kind": "track",
+            "net": "SENSE_IN",
+            "layer": "B.Cu",
+            "start": [
+              109.235,
+              112.77
+            ],
+            "end": [
+              110.3,
+              112.77
+            ],
+            "width": 0.6
+          },
+          "length_mm": 1.0649999999999977,
+          "resistance_milliohm": 0.8874999999999982
+        },
+        {
+          "geometry_index": 1095,
+          "geometry": {
+            "kind": "track",
+            "net": "SENSE_IN",
+            "layer": "B.Cu",
+            "start": [
+              110.3,
+              112.77
+            ],
+            "end": [
+              110.3,
+              115.0
+            ],
+            "width": 0.6
+          },
+          "length_mm": 2.230000000000004,
+          "resistance_milliohm": 1.8583333333333367
+        },
+        {
+          "geometry_index": 1090,
+          "geometry": {
+            "kind": "track",
+            "net": "SENSE_IN",
+            "layer": "B.Cu",
+            "start": [
+              110.3,
+              115.0
+            ],
+            "end": [
+              106.5,
+              115.0
+            ],
+            "width": 0.6
+          },
+          "length_mm": 3.799999999999997,
+          "resistance_milliohm": 3.1666666666666647
+        },
+        {
+          "geometry_index": 1088,
+          "geometry": {
+            "kind": "track",
+            "net": "SENSE_IN",
+            "layer": "B.Cu",
+            "start": [
+              106.5,
+              115.0
+            ],
+            "end": [
+              106.5,
+              114.8
+            ],
+            "width": 0.6
+          },
+          "length_mm": 0.20000000000000284,
+          "resistance_milliohm": 0.16666666666666904
+        },
+        {
+          "geometry_index": 1092,
+          "geometry": {
+            "kind": "track",
+            "net": "SENSE_IN",
+            "layer": "B.Cu",
+            "start": [
+              106.5,
+              114.8
+            ],
+            "end": [
+              104.4,
+              114.8
+            ],
+            "width": 0.6
+          },
+          "length_mm": 2.0999999999999943,
+          "resistance_milliohm": 1.7499999999999951
+        },
+        {
+          "geometry_index": 1089,
+          "geometry": {
+            "kind": "track",
+            "net": "SENSE_IN",
+            "layer": "B.Cu",
+            "start": [
+              104.4,
+              114.8
+            ],
+            "end": [
+              102.175,
+              115.945
+            ],
+            "width": 0.6
+          },
+          "length_mm": 2.5023289152307755,
+          "resistance_milliohm": 2.085274096025646
+        }
+      ],
+      "length_mm": 11.897328915230771,
+      "widths_mm": [
+        0.6
+      ],
+      "resistance_milliohm": 9.91444076269231,
+      "section": "SENSE_IN source to first shunt"
+    },
+    {
+      "net": "SENSE_MID",
+      "start_mm": [
+        102.175,
+        121.655
+      ],
+      "end_mm": [
+        97.425,
+        121.655
+      ],
+      "segments": [
+        {
+          "geometry_index": 1087,
+          "geometry": {
+            "kind": "track",
+            "net": "SENSE_MID",
+            "layer": "B.Cu",
+            "start": [
+              102.175,
+              121.655
+            ],
+            "end": [
+              97.425,
+              121.655
+            ],
+            "width": 1.2
+          },
+          "length_mm": 4.75,
+          "resistance_milliohm": 1.9791666666666667
+        }
+      ],
+      "length_mm": 4.75,
+      "widths_mm": [
+        1.2
+      ],
+      "resistance_milliohm": 1.9791666666666667,
+      "section": "SENSE_MID between shunts"
+    }
+  ],
+  "R26_ground_network": {
+    "section": "R26 explicit ground tail and three-via network",
+    "start_mm": [
+      97.425,
+      115.945
+    ],
+    "segments": [
+      {
+        "geometry_index": 322,
+        "geometry": {
+          "kind": "track",
+          "net": "GND",
+          "layer": "B.Cu",
+          "start": [
+            97.425,
+            115.945
+          ],
+          "end": [
+            97.425,
+            114.4
+          ],
+          "width": 1.0
+        },
+        "length_mm": 1.5449999999999875,
+        "resistance_milliohm": 0.7724999999999937
+      },
+      {
+        "geometry_index": 314,
+        "geometry": {
+          "kind": "track",
+          "net": "GND",
+          "layer": "B.Cu",
+          "start": [
+            96.6,
+            114.4
+          ],
+          "end": [
+            97.425,
+            114.4
+          ],
+          "width": 1.0
+        },
+        "length_mm": 0.8250000000000028,
+        "resistance_milliohm": 0.4125000000000014
+      },
+      {
+        "geometry_index": 326,
+        "geometry": {
+          "kind": "track",
+          "net": "GND",
+          "layer": "B.Cu",
+          "start": [
+            95.8,
+            114.4
+          ],
+          "end": [
+            96.6,
+            114.4
+          ],
+          "width": 1.0
+        },
+        "length_mm": 0.7999999999999972,
+        "resistance_milliohm": 0.3999999999999986
+      }
+    ],
+    "vias": [
+      {
+        "kind": "via",
+        "net": "GND",
+        "position": [
+          95.8,
+          114.4
+        ],
+        "width": 0.6,
+        "drill": 0.3,
+        "barrel_resistance_milliohm": 1.3926057520540853
+      },
+      {
+        "kind": "via",
+        "net": "GND",
+        "position": [
+          97.425,
+          114.4
+        ],
+        "width": 0.6,
+        "drill": 0.3,
+        "barrel_resistance_milliohm": 1.3926057520540853
+      },
+      {
+        "kind": "via",
+        "net": "GND",
+        "position": [
+          96.6,
+          114.4
+        ],
+        "width": 0.6,
+        "drill": 0.3,
+        "barrel_resistance_milliohm": 1.3926057520540853
+      }
+    ],
+    "resistance_milliohm": 1.4159892188662868,
+    "assumption": "Front via exits equipotential. Actual rear trace resistances included, so equal current sharing is not assumed. Ground spreading and solder excluded.",
+    "excluded_nearby_zone_stitches": [
+      {
+        "position_mm": [
+          95.8,
+          117.4
+        ],
+        "reason": "No explicit track-centerline path from R26; connects through ground pour, outside this explicit-array model"
+      }
+    ]
+  },
+  "total_copper_resistance_milliohm": 20.283553176242382,
+  "load_examples": [
+    {
+      "battery_current_A": 0.2,
+      "copper_drop_mV": 4.056710635248477,
+      "copper_loss_mW": 0.8113421270496954,
+      "copper_plus_66mohm_shunts_drop_mV": 17.256710635248478,
+      "copper_plus_shunts_loss_mW": 3.451342127049696
+    },
+    {
+      "battery_current_A": 0.6,
+      "copper_drop_mV": 12.170131905745428,
+      "copper_loss_mW": 7.302079143447258,
+      "copper_plus_66mohm_shunts_drop_mV": 51.77013190574542,
+      "copper_plus_shunts_loss_mW": 31.062079143447257
+    }
+  ],
+  "limits": [
+    "No ampacity or fault-survival qualification.",
+    "Actual finished copper/plating, temperature and plane spreading require fabrication/prototype verification.",
+    "Excludes FET resistance, pad spreading, solder, cell ESR and positive current path.",
+    "J1-to-Q4 CELL_N feed is outside the protection VSS sense takeoff."
+  ]
+}

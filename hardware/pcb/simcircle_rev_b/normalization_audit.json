@@ -1,0 +1,949 @@
+{
+  "status": "PASS",
+  "input": "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\tmp\\freerouting_trial\\bundle\\routed.kicad_pcb",
+  "output": "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\tmp\\revb_normalized\\simcircle_rev_b.kicad_pcb",
+  "input_sha256": "8bc93305b2012bdf1a92d7f74f2b3ad16033880f0958a14188a8b156b07129e6",
+  "output_sha256": "4b65c248a5db62403b586bdd25541cf76291cb149784e8751d49e59570369571",
+  "design_sha256": "0622f1c06637bc988d977cfeb195174b1db98d1a4f7bf3ec57759e10a3774024",
+  "netlist_sha256": "453f36e962322615b005ddd4347079cd3fb8785a094a5f916ea0b2c40b690e07",
+  "physical_geometry_sha256_before": "cba791da27e7797894f18111b71fb1556b1e322efb0e1c378bd0ef7bbec7ced2",
+  "physical_geometry_sha256_after": "cba791da27e7797894f18111b71fb1556b1e322efb0e1c378bd0ef7bbec7ced2",
+  "geometry_unchanged": true,
+  "source_unchanged": true,
+  "active_net_count": 58,
+  "nc_singleton_net_count": 37,
+  "feature_count_excluded_from_bom_and_positions": 11,
+  "changes": [
+    {
+      "reference": "U1",
+      "field": "Block",
+      "before": null,
+      "after": "MCU"
+    },
+    {
+      "reference": "U1",
+      "field": "Datasheet",
+      "before": "",
+      "after": "https://documentation.espressif.com/esp32-s3_datasheet_en.pdf"
+    },
+    {
+      "reference": "U1",
+      "pin": "1",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U1-LNA_IN-Pad1)"
+    },
+    {
+      "reference": "U1",
+      "pin": "9",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U1-GPIO4-Pad9)"
+    },
+    {
+      "reference": "U1",
+      "pin": "22",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U1-XTAL_32K_N-Pad22)"
+    },
+    {
+      "reference": "U1",
+      "pin": "23",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U1-GPIO17-Pad23)"
+    },
+    {
+      "reference": "U1",
+      "pin": "24",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U1-GPIO18-Pad24)"
+    },
+    {
+      "reference": "U1",
+      "pin": "27",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U1-GPIO21-Pad27)"
+    },
+    {
+      "reference": "U1",
+      "pin": "28",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U1-SPICS1-Pad28)"
+    },
+    {
+      "reference": "U1",
+      "pin": "30",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U1-SPIHD-Pad30)"
+    },
+    {
+      "reference": "U1",
+      "pin": "31",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U1-SPIWP-Pad31)"
+    },
+    {
+      "reference": "U1",
+      "pin": "32",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U1-SPICS0-Pad32)"
+    },
+    {
+      "reference": "U1",
+      "pin": "33",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U1-SPICLK-Pad33)"
+    },
+    {
+      "reference": "U1",
+      "pin": "34",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U1-SPIQ-Pad34)"
+    },
+    {
+      "reference": "U1",
+      "pin": "35",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U1-SPID-Pad35)"
+    },
+    {
+      "reference": "U1",
+      "pin": "36",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U1-SPICLK_N-Pad36)"
+    },
+    {
+      "reference": "U1",
+      "pin": "37",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U1-SPICLK_P-Pad37)"
+    },
+    {
+      "reference": "U1",
+      "pin": "38",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U1-GPIO33-Pad38)"
+    },
+    {
+      "reference": "U1",
+      "pin": "39",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U1-GPIO34-Pad39)"
+    },
+    {
+      "reference": "U1",
+      "pin": "40",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U1-GPIO35-Pad40)"
+    },
+    {
+      "reference": "U1",
+      "pin": "41",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U1-GPIO36-Pad41)"
+    },
+    {
+      "reference": "U1",
+      "pin": "42",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U1-GPIO37-Pad42)"
+    },
+    {
+      "reference": "U1",
+      "pin": "43",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U1-GPIO38-Pad43)"
+    },
+    {
+      "reference": "U1",
+      "pin": "44",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U1-MTCK-Pad44)"
+    },
+    {
+      "reference": "U1",
+      "pin": "45",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U1-MTDO-Pad45)"
+    },
+    {
+      "reference": "U1",
+      "pin": "47",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U1-MTDI-Pad47)"
+    },
+    {
+      "reference": "U1",
+      "pin": "48",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U1-MTMS-Pad48)"
+    },
+    {
+      "reference": "L2",
+      "field": "Block",
+      "before": null,
+      "after": "MCU"
+    },
+    {
+      "reference": "C1",
+      "field": "Block",
+      "before": null,
+      "after": "MCU"
+    },
+    {
+      "reference": "C2",
+      "field": "Block",
+      "before": null,
+      "after": "MCU"
+    },
+    {
+      "reference": "C3",
+      "field": "Block",
+      "before": null,
+      "after": "MCU"
+    },
+    {
+      "reference": "C4",
+      "field": "Block",
+      "before": null,
+      "after": "MCU"
+    },
+    {
+      "reference": "C5",
+      "field": "Block",
+      "before": null,
+      "after": "MCU"
+    },
+    {
+      "reference": "C6",
+      "field": "Block",
+      "before": null,
+      "after": "MCU"
+    },
+    {
+      "reference": "C7",
+      "field": "Block",
+      "before": null,
+      "after": "MCU"
+    },
+    {
+      "reference": "C8",
+      "field": "Block",
+      "before": null,
+      "after": "MCU"
+    },
+    {
+      "reference": "C9",
+      "field": "Block",
+      "before": null,
+      "after": "MCU"
+    },
+    {
+      "reference": "C10",
+      "field": "Block",
+      "before": null,
+      "after": "MCU"
+    },
+    {
+      "reference": "R6",
+      "field": "Block",
+      "before": null,
+      "after": "MCU"
+    },
+    {
+      "reference": "R7",
+      "field": "Block",
+      "before": null,
+      "after": "MCU"
+    },
+    {
+      "reference": "R8",
+      "field": "Block",
+      "before": null,
+      "after": "MCU"
+    },
+    {
+      "reference": "R9",
+      "field": "Block",
+      "before": null,
+      "after": "MCU"
+    },
+    {
+      "reference": "R10",
+      "field": "Block",
+      "before": null,
+      "after": "MCU"
+    },
+    {
+      "reference": "Y1",
+      "field": "Block",
+      "before": null,
+      "after": "MCU"
+    },
+    {
+      "reference": "Y1",
+      "field": "Datasheet",
+      "before": "",
+      "after": "https://ecsxtal.com/store/pdf/ECX-1637B.pdf"
+    },
+    {
+      "reference": "L3",
+      "field": "Block",
+      "before": null,
+      "after": "MCU"
+    },
+    {
+      "reference": "C11",
+      "field": "Block",
+      "before": null,
+      "after": "MCU"
+    },
+    {
+      "reference": "C12",
+      "field": "Block",
+      "before": null,
+      "after": "MCU"
+    },
+    {
+      "reference": "U2",
+      "field": "Block",
+      "before": null,
+      "after": "IMU"
+    },
+    {
+      "reference": "U2",
+      "field": "Datasheet",
+      "before": "",
+      "after": "https://product.tdk.com/system/files/dam/doc/product/sensor/mortion-inertial/imu/data_sheet/ds-000451-icm-42670-p.pdf"
+    },
+    {
+      "reference": "U2",
+      "pin": "2",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U2-RESV-Pad2)"
+    },
+    {
+      "reference": "U2",
+      "pin": "3",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U2-RESV-Pad3)"
+    },
+    {
+      "reference": "U2",
+      "pin": "4",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U2-INT1_{slash}_INT-Pad4)"
+    },
+    {
+      "reference": "U2",
+      "pin": "9",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U2-INT2-Pad9)"
+    },
+    {
+      "reference": "U2",
+      "pin": "10",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U2-RESV-Pad10)"
+    },
+    {
+      "reference": "U2",
+      "pin": "11",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U2-RESV-Pad11)"
+    },
+    {
+      "reference": "C13",
+      "field": "Block",
+      "before": null,
+      "after": "IMU"
+    },
+    {
+      "reference": "C14",
+      "field": "Block",
+      "before": null,
+      "after": "IMU"
+    },
+    {
+      "reference": "C15",
+      "field": "Block",
+      "before": null,
+      "after": "IMU"
+    },
+    {
+      "reference": "R11",
+      "field": "Block",
+      "before": null,
+      "after": "IMU"
+    },
+    {
+      "reference": "R12",
+      "field": "Block",
+      "before": null,
+      "after": "IMU"
+    },
+    {
+      "reference": "U3",
+      "field": "Block",
+      "before": null,
+      "after": "CHARGER"
+    },
+    {
+      "reference": "U3",
+      "field": "Datasheet",
+      "before": "",
+      "after": "https://www.ti.com/lit/ds/symlink/bq24074.pdf"
+    },
+    {
+      "reference": "U3",
+      "pin": "7",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U3-PGOOD_N-Pad7)"
+    },
+    {
+      "reference": "U3",
+      "pin": "15",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U3-ITERM-Pad15)"
+    },
+    {
+      "reference": "C16",
+      "field": "Block",
+      "before": null,
+      "after": "CHARGER"
+    },
+    {
+      "reference": "C17",
+      "field": "Block",
+      "before": null,
+      "after": "CHARGER"
+    },
+    {
+      "reference": "C18",
+      "field": "Block",
+      "before": null,
+      "after": "CHARGER"
+    },
+    {
+      "reference": "R13",
+      "field": "Block",
+      "before": null,
+      "after": "CHARGER"
+    },
+    {
+      "reference": "R14",
+      "field": "Block",
+      "before": null,
+      "after": "CHARGER"
+    },
+    {
+      "reference": "R15",
+      "field": "Block",
+      "before": null,
+      "after": "CHARGER"
+    },
+    {
+      "reference": "R16",
+      "field": "Block",
+      "before": null,
+      "after": "CHARGER"
+    },
+    {
+      "reference": "R17",
+      "field": "Block",
+      "before": null,
+      "after": "CHARGER"
+    },
+    {
+      "reference": "R18",
+      "field": "Block",
+      "before": null,
+      "after": "CHARGER"
+    },
+    {
+      "reference": "D2",
+      "field": "Block",
+      "before": null,
+      "after": "CHARGER"
+    },
+    {
+      "reference": "Q1",
+      "field": "Block",
+      "before": null,
+      "after": "LATCH"
+    },
+    {
+      "reference": "Q1",
+      "field": "Datasheet",
+      "before": "",
+      "after": "https://www.diodes.com/datasheet/download/DMP2035U.pdf"
+    },
+    {
+      "reference": "Q2",
+      "field": "Block",
+      "before": null,
+      "after": "LATCH"
+    },
+    {
+      "reference": "Q2",
+      "field": "Datasheet",
+      "before": "",
+      "after": "https://assets.nexperia.com/documents/data-sheet/MMBT3904.pdf"
+    },
+    {
+      "reference": "Q3",
+      "field": "Block",
+      "before": null,
+      "after": "LATCH"
+    },
+    {
+      "reference": "Q3",
+      "field": "Datasheet",
+      "before": "",
+      "after": "https://assets.nexperia.com/documents/data-sheet/MMBT3904.pdf"
+    },
+    {
+      "reference": "D1",
+      "field": "Block",
+      "before": null,
+      "after": "LATCH"
+    },
+    {
+      "reference": "D1",
+      "field": "Datasheet",
+      "before": "",
+      "after": "https://assets.nexperia.com/documents/data-sheet/BAT54GW.pdf"
+    },
+    {
+      "reference": "R1",
+      "field": "Block",
+      "before": null,
+      "after": "LATCH"
+    },
+    {
+      "reference": "R2",
+      "field": "Block",
+      "before": null,
+      "after": "LATCH"
+    },
+    {
+      "reference": "R3",
+      "field": "Block",
+      "before": null,
+      "after": "LATCH"
+    },
+    {
+      "reference": "R4",
+      "field": "Block",
+      "before": null,
+      "after": "LATCH"
+    },
+    {
+      "reference": "R5",
+      "field": "Block",
+      "before": null,
+      "after": "LATCH"
+    },
+    {
+      "reference": "U4",
+      "field": "Block",
+      "before": null,
+      "after": "REGULATOR"
+    },
+    {
+      "reference": "U4",
+      "field": "Datasheet",
+      "before": "",
+      "after": "https://www.ti.com/lit/ds/symlink/tps63021.pdf"
+    },
+    {
+      "reference": "U4",
+      "pin": "14",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U4-PG-Pad14)"
+    },
+    {
+      "reference": "L1",
+      "field": "Block",
+      "before": null,
+      "after": "REGULATOR"
+    },
+    {
+      "reference": "C19",
+      "field": "Block",
+      "before": null,
+      "after": "REGULATOR"
+    },
+    {
+      "reference": "C20",
+      "field": "Block",
+      "before": null,
+      "after": "REGULATOR"
+    },
+    {
+      "reference": "C21",
+      "field": "Block",
+      "before": null,
+      "after": "REGULATOR"
+    },
+    {
+      "reference": "C22",
+      "field": "Block",
+      "before": null,
+      "after": "REGULATOR"
+    },
+    {
+      "reference": "C23",
+      "field": "Block",
+      "before": null,
+      "after": "REGULATOR"
+    },
+    {
+      "reference": "C24",
+      "field": "Block",
+      "before": null,
+      "after": "REGULATOR"
+    },
+    {
+      "reference": "U6",
+      "field": "Block",
+      "before": null,
+      "after": "PROTECTION"
+    },
+    {
+      "reference": "U6",
+      "pin": "1",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(U6-NC-Pad1)"
+    },
+    {
+      "reference": "Q4",
+      "field": "Block",
+      "before": null,
+      "after": "PROTECTION"
+    },
+    {
+      "reference": "Q5",
+      "field": "Block",
+      "before": null,
+      "after": "PROTECTION"
+    },
+    {
+      "reference": "R19",
+      "field": "Block",
+      "before": null,
+      "after": "PROTECTION"
+    },
+    {
+      "reference": "R20",
+      "field": "Block",
+      "before": null,
+      "after": "PROTECTION"
+    },
+    {
+      "reference": "C25",
+      "field": "Block",
+      "before": null,
+      "after": "PROTECTION"
+    },
+    {
+      "reference": "R25",
+      "field": "Block",
+      "before": null,
+      "after": "PROTECTION"
+    },
+    {
+      "reference": "R26",
+      "field": "Block",
+      "before": null,
+      "after": "PROTECTION"
+    },
+    {
+      "reference": "R27",
+      "field": "Block",
+      "before": null,
+      "after": "PROTECTION"
+    },
+    {
+      "reference": "R28",
+      "field": "Block",
+      "before": null,
+      "after": "PROTECTION"
+    },
+    {
+      "reference": "J2",
+      "field": "Block",
+      "before": null,
+      "after": "USB"
+    },
+    {
+      "reference": "J2",
+      "pin": "A8",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(J2-SBU1-PadA8)"
+    },
+    {
+      "reference": "J2",
+      "pin": "B8",
+      "field": "NC net",
+      "before": "",
+      "after": "unconnected-(J2-SBU2-PadB8)"
+    },
+    {
+      "reference": "U5",
+      "field": "Block",
+      "before": null,
+      "after": "USB"
+    },
+    {
+      "reference": "R21",
+      "field": "Block",
+      "before": null,
+      "after": "USB"
+    },
+    {
+      "reference": "R22",
+      "field": "Block",
+      "before": null,
+      "after": "USB"
+    },
+    {
+      "reference": "R23",
+      "field": "Block",
+      "before": null,
+      "after": "USB"
+    },
+    {
+      "reference": "R24",
+      "field": "Block",
+      "before": null,
+      "after": "USB"
+    },
+    {
+      "reference": "C26",
+      "field": "Block",
+      "before": null,
+      "after": "USB"
+    },
+    {
+      "reference": "J1",
+      "field": "MPN",
+      "before": "CELL + -",
+      "after": ""
+    },
+    {
+      "reference": "J1",
+      "field": "Block",
+      "before": null,
+      "after": "PROTECTION"
+    },
+    {
+      "reference": "J1",
+      "field": "BOM/positions flags",
+      "before": 0,
+      "after": 12
+    },
+    {
+      "reference": "J3",
+      "field": "MPN",
+      "before": "LCD RST CS DC SDA SCL GND VCC",
+      "after": ""
+    },
+    {
+      "reference": "J3",
+      "field": "Block",
+      "before": null,
+      "after": "INTERFACE"
+    },
+    {
+      "reference": "J3",
+      "field": "BOM/positions flags",
+      "before": 0,
+      "after": 12
+    },
+    {
+      "reference": "J4",
+      "field": "MPN",
+      "before": "NTC 103AT-2",
+      "after": ""
+    },
+    {
+      "reference": "J4",
+      "field": "Block",
+      "before": null,
+      "after": "CHARGER"
+    },
+    {
+      "reference": "J4",
+      "field": "BOM/positions flags",
+      "before": 0,
+      "after": 12
+    },
+    {
+      "reference": "J5",
+      "field": "MPN",
+      "before": "REMOTE POWER",
+      "after": ""
+    },
+    {
+      "reference": "J5",
+      "field": "Block",
+      "before": null,
+      "after": "INTERFACE"
+    },
+    {
+      "reference": "J5",
+      "field": "BOM/positions flags",
+      "before": 0,
+      "after": 12
+    },
+    {
+      "reference": "J6",
+      "field": "MPN",
+      "before": "REMOTE GAME1",
+      "after": ""
+    },
+    {
+      "reference": "J6",
+      "field": "Block",
+      "before": null,
+      "after": "INTERFACE"
+    },
+    {
+      "reference": "J6",
+      "field": "BOM/positions flags",
+      "before": 0,
+      "after": 12
+    },
+    {
+      "reference": "J7",
+      "field": "MPN",
+      "before": "REMOTE GAME2",
+      "after": ""
+    },
+    {
+      "reference": "J7",
+      "field": "Block",
+      "before": null,
+      "after": "INTERFACE"
+    },
+    {
+      "reference": "J7",
+      "field": "BOM/positions flags",
+      "before": 0,
+      "after": 12
+    },
+    {
+      "reference": "J8",
+      "field": "MPN",
+      "before": "UART TX RX GND",
+      "after": ""
+    },
+    {
+      "reference": "J8",
+      "field": "Block",
+      "before": null,
+      "after": "INTERFACE"
+    },
+    {
+      "reference": "J8",
+      "field": "BOM/positions flags",
+      "before": 0,
+      "after": 12
+    },
+    {
+      "reference": "S1",
+      "field": "Block",
+      "before": null,
+      "after": "INTERFACE"
+    },
+    {
+      "reference": "S2",
+      "field": "Block",
+      "before": null,
+      "after": "INTERFACE"
+    },
+    {
+      "reference": "H1",
+      "field": "MPN",
+      "before": "M2",
+      "after": ""
+    },
+    {
+      "reference": "H1",
+      "field": "Block",
+      "before": null,
+      "after": "MECHANICAL"
+    },
+    {
+      "reference": "H2",
+      "field": "MPN",
+      "before": "M2",
+      "after": ""
+    },
+    {
+      "reference": "H2",
+      "field": "Block",
+      "before": null,
+      "after": "MECHANICAL"
+    },
+    {
+      "reference": "H3",
+      "field": "MPN",
+      "before": "M2",
+      "after": ""
+    },
+    {
+      "reference": "H3",
+      "field": "Block",
+      "before": null,
+      "after": "MECHANICAL"
+    },
+    {
+      "reference": "H4",
+      "field": "MPN",
+      "before": "M2",
+      "after": ""
+    },
+    {
+      "reference": "H4",
+      "field": "Block",
+      "before": null,
+      "after": "MECHANICAL"
+    }
+  ]
+}

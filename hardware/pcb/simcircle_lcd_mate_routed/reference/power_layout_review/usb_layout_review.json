@@ -1,0 +1,99 @@
+{
+  "source": "../../simcircle_lcd_mate.kicad_pcb",
+  "source_sha256": "4421d687e41116fdd43971fb7f5d8cf55c563bce94a360f695bf3af871f8d024",
+  "geometry_sha256": "d8dfc5ab71f6b4f8b247aec887a6c36278fe836b97ea8cb0a691fede1f2a8d00",
+  "statistics": {
+    "USB_DM": {
+      "length_mm": 9.9402,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 0,
+      "tracks": 11
+    },
+    "USB_DP": {
+      "length_mm": 9.4659,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 1,
+      "tracks": 12
+    },
+    "USB_DM_MCU": {
+      "length_mm": 3.4968,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 0,
+      "tracks": 3
+    },
+    "USB_DP_MCU": {
+      "length_mm": 1.5975,
+      "widths_mm": [
+        0.15
+      ],
+      "vias": 0,
+      "tracks": 2
+    }
+  },
+  "d_plus_trace_length_mm": 11.0634,
+  "d_minus_trace_length_mm": 13.437000000000001,
+  "absolute_trace_length_difference_mm": 2.3736000000000015,
+  "length_method": "Sum of physical trace centerlines only; excludes component internals, pads and via barrel lengths. Does not establish electrical-delay matching.",
+  "front_ground_under_rear_pair": {
+    "trace_footprints": {
+      "requested_area_mm2": 6.220645755784567,
+      "covered_area_mm2": 6.220645755784567,
+      "coverage_percent": 100.0,
+      "missing_area_mm2": 0.0
+    },
+    "trace_plus_0p25mm_margin": {
+      "requested_area_mm2": 14.241823473625548,
+      "covered_area_mm2": 14.232608061616123,
+      "coverage_percent": 99.935293313904,
+      "missing_area_mm2": 0.009215412009443653
+    }
+  },
+  "series_resistors": {
+    "R21": {
+      "position": [
+        98.63,
+        95.7
+      ],
+      "value": "22",
+      "pad_positions": {
+        "1": [
+          98.63,
+          96.525
+        ],
+        "2": [
+          98.63,
+          94.875
+        ]
+      }
+    },
+    "R22": {
+      "position": [
+        100.1,
+        95.7
+      ],
+      "value": "22",
+      "pad_positions": {
+        "1": [
+          100.1,
+          96.525
+        ],
+        "2": [
+          100.1,
+          94.875
+        ]
+      }
+    }
+  },
+  "qualification_limits": [
+    "The final board stackup, dielectric and ground-gap model have not been field-solved or fabrication-quoted for 90 ohm differential impedance.",
+    "Short full-speed USB geometry still needs enumeration/signal-quality/ESD prototype testing; geometry checks are not USB compliance.",
+    "Espressif recommends parallel equal-length routing, a continuous reference layer, and 90 ohm differential impedance +/-10%. The measured pair is not length-matched."
+  ],
+  "primary_reference": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/pcb-layout-design.html#usb"
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "file": "BQ24074_RGT16_APPROX.step",
+    "references": [
+      "U3"
+    ],
+    "bbox_mm": [
+      3,
+      3,
+      1
+    ],
+    "sha256": "afe74dc16e561f7602d539a237ec852b2e5fb0a356f5f0d07f4f24a3b5d5395c",
+    "classification": "Approximate nominal package body only; contacts and tolerance envelope not represented"
+  },
+  {
+    "file": "TPS63021_DSJ14_APPROX.step",
+    "references": [
+      "U4"
+    ],
+    "bbox_mm": [
+      3,
+      4,
+      1
+    ],
+    "sha256": "e5d3a53dccc95cdacb78461c73ddb32ee90b4c503067b9749290a5d13e0bccb3",
+    "classification": "Approximate nominal package body only; contacts and tolerance envelope not represented"
+  },
+  {
+    "file": "BQ29700_DSE6_APPROX.step",
+    "references": [
+      "U6"
+    ],
+    "bbox_mm": [
+      1.5,
+      1.5,
+      0.8
+    ],
+    "sha256": "1f12a9f6e03923620afa833af9cc828dfc8152238d40c948e75c4e0a6f115dce",
+    "classification": "Approximate nominal package body only; contacts and tolerance envelope not represented"
+  },
+  {
+    "file": "XFL4020_APPROX.step",
+    "references": [
+      "L1"
+    ],
+    "bbox_mm": [
+      4,
+      4,
+      2.1
+    ],
+    "sha256": "d9902ad9c6d016b969f42a4da8fab6dc68b87493785a325c57c925fa920c18da",
+    "classification": "Approximate nominal package body only; contacts and tolerance envelope not represented"
+  },
+  {
+    "file": "SiSA40DN_PowerPAK1212_APPROX.step",
+    "references": [
+      "Q4",
+      "Q5"
+    ],
+    "bbox_mm": [
+      3.3,
+      3.3,
+      1.12
+    ],
+    "sha256": "567a1213454485f0b5e350b985b2d565308a0272b16f525efe18c630b49aa028",
+    "classification": "Approximate nominal package body only; contacts and tolerance envelope not represented"
+  },
+  {
+    "file": "WSL2512_33mR_APPROX.step",
+    "references": [
+      "R25",
+      "R26"
+    ],
+    "bbox_mm": [
+      6.35,
+      3.18,
+      0.889
+    ],
+    "sha256": "62ff74322a5db1931d4df0286ca25563fe9126b0752060cc96826d4135fbb03c",
+    "classification": "Approximate nominal package body only; contacts and tolerance envelope not represented"
+  }
+]

@@ -1,0 +1,476 @@
+{
+  "status": "Design research and component choices; prototype requires electrical and thermal verification",
+  "architecture": "Raw CELL_P connects charger BAT and protected positive. Raw CELL_N connects only BQ29700 VSS, its bypass capacitor, Q4 discharge-FET source and its gate bleeder. Q4/Q5 common-drain protection MOSFETs connect CELL_N to SENSE_IN. Two series 33 milliohm shunts connect SENSE_IN through SENSE_MID to system GND. BQ29700 VM senses GND after both shunts. USB VBUS feeds BQ24074 IN; BQ OUT feeds latch Q1 source; Q1 drain SYS_SW feeds TPS63021 VIN and LCD VCC; regulated 3V3 feeds ESP32-S3 and bare IMU.",
+  "charge_with_system_off": "Q1 interrupts only the system branch downstream of BQ OUT. BAT stays connected directly to the charger, allowing charging and termination while system is off. Do not place Q1 between pack and charger BAT.",
+  "battery": {
+    "capacity_mAh": 500,
+    "chemistry": "1S 4.2V-termination LiPo",
+    "charge_nominal_mA": 100.34,
+    "note": "25C is a discharge rating. Charge remains100mA nominal pending pack datasheet. Existing pack protection is not assumed; board adds BQ29700 and two MOSFETs."
+  },
+  "charger": {
+    "mpn": "BQ24074RGTR",
+    "symbol": "Battery_Management:BQ24074RGT",
+    "footprint": "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm",
+    "pins": {
+      "1": "TS",
+      "2": "BAT",
+      "3": "BAT",
+      "4": "CE_N",
+      "5": "EN2",
+      "6": "EN1",
+      "7": "PGOOD_N",
+      "8": "VSS",
+      "9": "CHG_N",
+      "10": "OUT",
+      "11": "OUT",
+      "12": "ILIM",
+      "13": "IN",
+      "14": "TMR",
+      "15": "ITERM",
+      "16": "ISET",
+      "17": "EP_GND"
+    },
+    "connections": {
+      "BAT": "CELL_P; battery charge return flows through protection MOSFETs to CELL_N",
+      "IN": "USB_VBUS",
+      "OUT": "SYS_RAW / Q1 source",
+      "CE_N": "GND",
+      "EN2": "GPIO15 with 100k pulldown; default LOW",
+      "EN1": "GPIO14 with 100k pulldown; default LOW",
+      "VSS": "GND",
+      "EP_GND": "GND with thermal vias",
+      "PGOOD_N": "optional test pad or open-drain status pullup to switched3V3",
+      "CHG_N": "optional LED toUSB_VBUS through resistor or open-drain status",
+      "TMR": "71.5k 0.1% to GND; highest practical valid nominal timer, 9.53 h fast-charge",
+      "ITERM": "NC for default termination",
+      "ILIM": "3.24k1% toGND (required even when USB modes selected)",
+      "ISET": "8.87k0.1% toGND",
+      "TS": "Remote T1/T2 solder pads for10k103AT-2 NTC thermally coupled to pack; T1=TS,T2=systemGND. No fixed10k bypass fitted."
+    },
+    "caps": {
+      "IN": "1uF X7R >=10V local",
+      "BAT": "10uF X5R/X7R >=10V local; choose part retaining>=4.7uF at4.2V",
+      "OUT": "10uF X5R/X7R >=10V local; choose part retaining>=4.7uF at4.4V"
+    },
+    "charge_calc": "ICHG=890/8870=0.100338A nominal; KISET range797..975Aohm means approximately89.85..109.92mA before resistor tolerance.8.87k0.1% stays within8.9k upper resistor limit.",
+    "termination": "ITERM NC: 10% nominal charge current in USB500; 3.3% in USB100. TMR uses 71.5k 0.1%: nominal 57.2 min precharge and 9.53 h fast-charge; approx 7.14 to 11.93 h fast-charge across RTMR and KTMR tolerance. DPPM/thermal regulation proportionally slows the timer.",
+    "usb_logic_EN2_EN1": {
+      "00": "100mA maximum input",
+      "01": "500mA maximum input",
+      "10": "ILIM resistor mode",
+      "11": "standby / suspend"
+    },
+    "usb_policy": "GPIO14 EN1 and GPIO15 EN2 LOW at reset via separate 100k pulldowns. Firmware may choose EN2:EN1=01 (500mA) only after USB configuration permits it, and 11 (standby) for USB suspend. Return to 00 after disconnect/deconfiguration. Require battery attached for initial boot: 100mA USB input cannot guarantee ESP+LCD startup. Charge current automatically reduces with system load. USB-IF compliance is not claimed; descriptors, firmware suspend, inrush and current behavior need validation.",
+    "source": "https://www.ti.com/lit/ds/symlink/bq24074.pdf",
+    "timer_calculation": {
+      "RTMR_kohm": 71.5,
+      "RTMR_tolerance_percent": 0.1,
+      "KTMR_s_per_kohm_min_typ_max": [
+        36,
+        48,
+        60
+      ],
+      "fast_charge_hours_min_typ_max": [
+        7.142849999999999,
+        9.533333333333333,
+        11.928583333333332
+      ],
+      "precharge_minutes_nominal": 57.2,
+      "note": "TI RTMR permitted range 18 to 72 kohm. Nominal 10 h requires 75 kohm and 12 h requires 90 kohm, outside specification. Do not use either."
+    },
+    "ntc_part": "Semitec 103AT-2, 10k at 25 C, mounted thermally to cell pouch, electrically insulated. T1=TS, T2=system GND. Required external part; no fixed bypass resistor populated.",
+    "footprint_verification": "Installed KiCad footprint pad17 EP1.6x1.6 versus TI RGT0016C recommended1.68x1.68; outer lands0.875x0.25 centered1.4375 fromorigin versus TI0.60x0.24 centered1.40. Full lead overlap and >=0.20 mm outer-land-to-EP gap; compatible existing library lands, not claimed identical to TI latest recommendation. Add thermal vias and do not leave EP floating."
+  },
+  "regulator": {
+    "mpn": "TPS63021DSJR",
+    "output_V": 3.3,
+    "pins": {
+      "1": "VINA",
+      "2": "GND",
+      "3": "FB",
+      "4": "VOUT",
+      "5": "VOUT",
+      "6": "L2",
+      "7": "L2",
+      "8": "L1",
+      "9": "L1",
+      "10": "VIN",
+      "11": "VIN",
+      "12": "EN",
+      "13": "PS_SYNC",
+      "14": "PG",
+      "15": "EP_PGND"
+    },
+    "connections": {
+      "VIN": "SYS_SW",
+      "VOUT": "3V3",
+      "FB": "3V3 atoutput capacitors (fixed3.3V version)",
+      "L1": "inductor terminal1",
+      "L2": "inductor terminal2",
+      "VINA": "100nF tocontrolGND only; internally connected toVIN throughfilter resistance",
+      "EN": "VINA",
+      "PS_SYNC": "VINA forforcedPWM; do not float",
+      "GND": "quietground joined toPGND locally nearpin2",
+      "EP_PGND": "powerground",
+      "PG": "NC or100kpullupto3V3 foroptionaltestpad"
+    },
+    "inductor": {
+      "value_uH": 1.5,
+      "mpn": "Coilcraft XFL4020-152MEC",
+      "dcr_typ_mohm": 14.4,
+      "body_mm": [
+        4,
+        4,
+        2.1
+      ],
+      "note": "TI recommended part. Current Coilcraft Doc 745 revised 2026-03-10 specifies saturation points 4.1/4.4/4.6A for 10/20/30% L drop; use these instead of older TI table. Footprint follows recommended lands exactly. Courtyard encloses maximum 4.3 mm body plus 0.25 mm per side.",
+      "saturation_10_20_30pct_A": [
+        4.1,
+        4.4,
+        4.6
+      ],
+      "dcr_max_mohm": 15.8,
+      "footprint": "SimCircle_RevB:XFL4020",
+      "land_pattern": {
+        "pad_size_mm": [
+          0.98,
+          3.4
+        ],
+        "pad_centers_mm": [
+          [
+            -1.185,
+            0
+          ],
+          [
+            1.185,
+            0
+          ]
+        ],
+        "pad_center_pitch_mm": 2.37
+      },
+      "source": "https://www.coilcraft.com/getmedia/50632d43-da1b-4cdb-8ab4-3029cab51df3/xfl4020.pdf"
+    },
+    "caps": {
+      "VIN": "2x10uF X5R/X7R>=10V nearVIN/PGND",
+      "VOUT": "3x22uF X5R/X7R>=10V nearVOUT/PGND; selectparts retainingatleast50%nominalC at3.3V",
+      "VINA": "100nF X7R>=10V, mustnotexceed220nF"
+    },
+    "rating_context": "TI lists2A output forVIN>2.5V andVOUT3.3V; system design target>=0.6A bursts withmargin. This is not a measured board rating. ForcedPWM avoids the up-to5% power-save voltage rise.",
+    "footprint": "SimCircle_RevB:TPS63021DSJ (custom, TIlandpattern4210895-2/E)",
+    "layout": "Keep switch loops small and direct; inductor adjacentL1/L2, input/outputcaps adjacentVIN/VOUT/PGND. Do notroute signal traces between powerpins andcaps. QuietFBreturn avoids L1/L2. Groundplane/thermalvias are essential.",
+    "source": "https://www.ti.com/lit/ds/symlink/tps63021.pdf",
+    "inductor_source": "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xfl/xfl4020/xfl4020-152/"
+  },
+  "latch": {
+    "Q1": {
+      "mpn": "DMP2035U-7",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "pins": {
+        "1": "G",
+        "2": "S",
+        "3": "D"
+      },
+      "connections": {
+        "G": "GATE",
+        "S": "SYS_RAW",
+        "D": "SYS_SW"
+      },
+      "rds_max_mohm_at_Vgs_minus1_8V": 62,
+      "source": "https://www.diodes.com/datasheet/download/DMP2035U.pdf"
+    },
+    "Q2_Q3": {
+      "mpn": "MMBT3904,215",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "pins": {
+        "1": "B",
+        "2": "E",
+        "3": "C"
+      },
+      "note": "Different pin numbering from the original installed EBC TO92 parts.",
+      "source": "https://assets.nexperia.com/documents/data-sheet/MMBT3904.pdf"
+    },
+    "D1": {
+      "mpn": "BAT54GW,115",
+      "footprint": "Diode_SMD:D_SOD-123",
+      "pins": {
+        "1": "K",
+        "2": "A"
+      },
+      "connections": {
+        "K": "GATE",
+        "A": "Q3_BASE"
+      },
+      "source": "https://assets.nexperia.com/documents/data-sheet/BAT54GW.pdf"
+    },
+    "resistors_ohm": {
+      "R1_source_to_gate": 1000,
+      "R2_GPIO6_to_Q2base": 4700,
+      "R3_Q2base_to_GND": 100000,
+      "R4_gate_to_Q2collector": 470,
+      "R5_3V3_to_Q3base": 22000
+    },
+    "gpio": {
+      "GPIO6": "HOLD throughR2 toQ2base",
+      "GPIO5": "Q3collector internalpullup;HIGHpressedLOWreleased"
+    },
+    "power_button": "Normallyopenremote switch fromGATEtoGND; otherbuttonsGPIO10/GPIO11toGND",
+    "AO3401A_rejected_reason": "RetainedR1/R4 divider yields|VGS|approximately1.9V atSYS3.0V, belowAO3401A's2.5V specifiedRDS drive. DMP2035U hasRDS specat1.8V. Do notreduceR4 blindly: divider also establishes releasedbutton sensing voltage.",
+    "operating_limit": "Validate near3.0V input and transientdroop; fullonMOSmargin andsensebehavior belowthishave notbeenestablished. Existingfirmwarestartuphold andminimumkeypressduration stillrequirebenchverification."
+  },
+  "alternative_rejections": {
+    "TPS63031": "Up to600mA output and1Aswitchcurrent leaves inadequate requestedburstmargin.",
+    "TPS63070": "Capable but15pad unusualfootprint andadjustablefeedback make fixed3.3VTPS63021 simpler for1Spower.",
+    "MCP73831": "No integratedsystempowerpath; discretesourceORing addsdesignandterminationhazards comparedBQ24074."
+  },
+  "protection": {
+    "mpn": "BQ29700DSER",
+    "symbol": "Battery_Management:BQ297xy",
+    "footprint": "SimCircle_RevB:BQ29700_DSE",
+    "pins": {
+      "1": "NC",
+      "2": "COUT",
+      "3": "DOUT",
+      "4": "VSS_CELL_N",
+      "5": "BAT_FILTER",
+      "6": "V_MINUS"
+    },
+    "connections": {
+      "1": "NC leave electrically open",
+      "2": "charge MOSFET gate",
+      "3": "discharge MOSFET gate",
+      "4": "CELL_N",
+      "5": "CELL_P through330ohm;100nF frompin5toCELL_N",
+      "6": "systemGND through2.2k"
+    },
+    "mosfets": {
+      "mpn": "SiSA40DN-T1-GE3",
+      "quantity": 2,
+      "footprint": "Package_SO:Vishay_PowerPAK_1212-8_Single",
+      "physical_pins": {
+        "1": "S",
+        "2": "S",
+        "3": "S",
+        "4": "G",
+        "5": "D",
+        "6": "D",
+        "7": "D",
+        "8": "D",
+        "exposed_slug": "D"
+      },
+      "footprint_pins": {
+        "1": "S",
+        "2": "S",
+        "3": "S",
+        "4": "G",
+        "5": "D combined land including package pins5..8 and exposed drain"
+      },
+      "discharge_Q4": {
+        "1": "CELL_N",
+        "2": "CELL_N",
+        "3": "CELL_N",
+        "4": "DOUT",
+        "5": "FET_MID"
+      },
+      "charge_Q5": {
+        "1": "SENSE_IN",
+        "2": "SENSE_IN",
+        "3": "SENSE_IN",
+        "4": "COUT",
+        "5": "FET_MID"
+      },
+      "gate_source_bleeders": [
+        {
+          "value_ohm": 5100000,
+          "tolerance_percent": 1,
+          "nodes": [
+            "DOUT",
+            "CELL_N"
+          ]
+        },
+        {
+          "value_ohm": 5100000,
+          "tolerance_percent": 1,
+          "nodes": [
+            "COUT",
+            "SENSE_IN"
+          ]
+        }
+      ],
+      "Rds_2_5V_25C_mohm": {
+        "typ": 3.2,
+        "max": 4.2
+      },
+      "Rds_4_5V_25C_max_mohm": 1.45,
+      "Qg_4_5V_nC_typ_max": [
+        18.2,
+        27.5
+      ],
+      "pulse_rating_context": "150 A headline applies to100 us. Selection instead compares conservative fault load line against published1 ms SOA, with 66 milliohm series shunts bounding prospective current. Gate discharge time must be measured; protector375 us maximum is detection delay, not total fault duration.",
+      "footprint_verification": "Installed footprint uses combined custom-shaped drain pad5 and three source lands1,2,3 plus gate4. Geometry follows Vishay PowerPAK1212-8 Single drawing/application note826; never assign pads1/2/3 to gate.",
+      "source": "https://www.vishay.com/docs/76681/sisa40dn.pdf",
+      "land_source": "https://www.vishay.com/docs/72597/72597.pdf"
+    },
+    "nominal_thresholds": {
+      "OVP_V": 4.275,
+      "OVP_delay_s": 1.25,
+      "UVP_V": 2.8,
+      "UVP_delay_ms": 144,
+      "OCC_V": -0.1,
+      "OCC_delay_ms": 8,
+      "OCD_V": 0.1,
+      "OCD_delay_ms": 20,
+      "SCD_V": 0.5,
+      "SCD_delay_us": 250,
+      "OVP_recovery_V": 4.175,
+      "UVP_recovery_V": 2.9
+    },
+    "tolerances": "UVP threshold+/-50mV at25C; OVP+/-10mV at25C, +/-20mV0..60C. OCC/OCD+/-15mV across-40..85C. Mostdelaytimes+/-20%;shortdelay+/-50%.",
+    "current_estimate": "Nominal OCD=100mV/(66+2*3.2)mohm=1.38A at2.5V25C. At25C, shunts+1% and two4.2mohm max FETs with85mV threshold give1.13A lower-trip estimate before trace resistance.115mV divided by shunts-1% alone gives1.76A conservative upper-trip bound. FET resistance varies with temperature/gate drive/current; verify startup and peak system current do not nuisance-trip. Charge current100mA is far below OCC.",
+    "verification_required": "Verify actual assembled fault-detection-plus-gate-turnoff timing and hot/cold trip currents using a controlled cell simulator/current-limited setup before connecting the pouch cell. Confirm layout thermal paths and total system startup load. BQ29700 maximum375us short detection is not the total MOSFET switching duration. Manufacturer pulse/SOA comparison is design evidence, not a completed physical short-circuit qualification.",
+    "ground_rule": "No CELL_N to GND pour, USB shield, charger GND, button GND, NTC GND or ESP connection outside the two-MOSFET-plus-two-shunt series path. Avoid bypassing protection with test equipment. SENSE_IN and SENSE_MID also must remain isolated from GND except through their specified shunts.",
+    "source": "https://www.ti.com/lit/ds/symlink/bq2970.pdf",
+    "mosfet_source": "https://www.vishay.com/docs/76681/sisa40dn.pdf",
+    "footprint_verification": "Custom BQ29700_DSE follows TI DSE0006A4220552/B01/2024. Top view1 upper-left,2 middle-left,3 lower-left,4 lower-right,5 middle-right,6 upper-right. Pads1..3 solder-mask-defined,4..6 non-solder-mask-defined, six separate blank paste windows. Blank paste pads require no net assignment.",
+    "shunts": {
+      "mpn": "WSL2512R0330FEA18",
+      "quantity": 2,
+      "value_each_ohm": 0.033,
+      "tolerance_percent": 1,
+      "rating_each_W": 2,
+      "component_TCR_ppm_C": 75,
+      "footprint": "SimCircle_RevB:WSL2512_18_7m_40m",
+      "connections": [
+        [
+          "SENSE_IN",
+          "SENSE_MID"
+        ],
+        [
+          "SENSE_MID",
+          "GND"
+        ]
+      ],
+      "land_mm": {
+        "pad_size": [
+          1.65,
+          3.68
+        ],
+        "pad_centers": [
+          [
+            -2.855,
+            0
+          ],
+          [
+            2.855,
+            0
+          ]
+        ],
+        "inner_gap": 4.06
+      },
+      "source": "https://www.vishay.com/docs/31057/wslhigh.pdf",
+      "calculator_source": "https://www.vishay.com/en/resistors/power-metal-strip-calculator/",
+      "calculator_data_source": "https://www.vishay.com/api/designtools/calculator-power-metal-strip/calculator-pms?type=getPMSValuesRange&model=WSL2512...18&res=0.033",
+      "calculator_method": "Manufacturer calculator compute() uses wire_energy=product_joule*resistance for Range models; temperature energy=(325-(ambient_C-25))/325 * wire_energy. Retrieved product_joule12.55, maximum operating temperature170C, power_rating2W, overload_factor5.",
+      "single_pulse_energy_J_25C": 0.41415,
+      "single_pulse_energy_J_50C": 0.3822923076923077,
+      "short_fault_comparison": {
+        "battery_bound_V": 4.3,
+        "conservative_current_bound_A": 66.2,
+        "per_shunt_Rmax_for_comparison_ohm": 0.0335,
+        "per_shunt_energy_at_375us_J": 0.05505440250000001,
+        "per_shunt_energy_at_1ms_J": 0.14681174000000002,
+        "context": "Bounds include1% shunt tolerance and75 ppm/C temperature drift over-40..85C; ignore all cell/FET/trace resistance for conservative prospective-current bound. Single-event pulse comparison, not repeated auto-retry rating.1 ms is preliminary total-fault-time budget to be verified on assembled board, not a guaranteed IC/FET timing specification."
+      },
+      "procurement_reference": "https://www.digikey.com/en/products/detail/vishay-dale/WSL2512R0330FEA18/2695064"
+    },
+    "first_connection": "BQ29700 may initially remain off after connecting a cell. Apply USB charger power to reset/wake protection; do not permanently bridge CELL_N and GND.",
+    "rejected_mosfet": "PMV16XN SOT23 rejected:27A headline pulse at10us does not establish375us short-circuit SOA. Larger SiSA40DN plus pulse-qualified shunts controls prospective fault current."
+  },
+  "custom_footprints": {
+    "TPS63021DSJ": {
+      "path": "hardware/pcb/simcircle_rev_b/SimCircle_RevB.pretty/TPS63021DSJ.kicad_mod",
+      "sha256": "5c11a7c30fd0f971f6585c84a9d4af7ab8fde13970e95891017452167d0e374d",
+      "parser": "KiCad10.0.6 pcbnew.FootprintLoad passed; all pad nets unassigned",
+      "thermal_pad_metadata": {
+        "count": 15,
+        "number": "15",
+        "property": "pad_prop_heatsink",
+        "geometry_unchanged": true,
+        "component_attribute": "smd",
+        "post_generation_script": "reference/mark_tps_thermal_pads.py",
+        "reason": "Thermal plated holes are heatsinks, not component through-hole leads."
+      },
+      "solid_thermal_connection": {
+        "pad_number": "15",
+        "pad_objects": 24,
+        "zone_connect": 2,
+        "reason": "Exposed-pad copper and thermal holes connect solidly to ground; relief spokes starve the dense thermal array."
+      }
+    },
+    "XFL4020": {
+      "path": "hardware/pcb/simcircle_rev_b/SimCircle_RevB.pretty/XFL4020.kicad_mod",
+      "sha256": "65e33123837a661eb7f2a73c8849c7c731bc32f1c975ef678e432c89e90ef2d9",
+      "parser": "KiCad10.0.6 pcbnew.FootprintLoad passed; all pad nets unassigned"
+    },
+    "BQ29700_DSE": {
+      "path": "hardware/pcb/simcircle_rev_b/SimCircle_RevB.pretty/BQ29700_DSE.kicad_mod",
+      "sha256": "eb676672b801c21c908c8353908054ac9e9bdbdf9721312a76a4e07072ec72d8",
+      "parser": "KiCad10.0.6 pcbnew.FootprintLoad passed; all pad nets unassigned"
+    },
+    "WSL2512_18_7m_40m": {
+      "path": "hardware/pcb/simcircle_rev_b/SimCircle_RevB.pretty/WSL2512_18_7m_40m.kicad_mod",
+      "sha256": "f9768cb06aa5f6a474c70de783d75485c7e224ebe8f5cbd458c6d8e5e67775fb",
+      "parser": "KiCad10.0.6 pcbnew.FootprintLoad passed; all pad nets unassigned"
+    },
+    "BQ24074_VQFN16_EP1.6_VIPPO": {
+      "path": "hardware/pcb/simcircle_rev_b/SimCircle_RevB.pretty/BQ24074_VQFN16_EP1.6_VIPPO.kicad_mod",
+      "sha256": "ba67c29bbf048bb5c01fa99275b9d6eab0eed33fcc3bacf3dda1c1fb10fe1d67",
+      "source": "C:\\Program Files\\KiCad\\10.0\\share\\kicad\\footprints\\Package_DFN_QFN.pretty\\VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm.kicad_mod",
+      "source_sha256": "a185f5df7f5d7833944c0f89a2c17bcd6c1f61412bda8b107da4a79d9198ef48",
+      "primary_source": "https://www.ti.com/lit/ds/symlink/bq24074.pdf",
+      "generator": "reference/build_bq24074_footprint.py",
+      "all_16_signal_lands_and_EP_copper_unchanged": true,
+      "thermal_pads": {
+        "count": 4,
+        "number": "17",
+        "diameter_mm": 0.45,
+        "drill_mm": 0.2,
+        "centers_mm": [
+          [
+            -0.4,
+            -0.4
+          ],
+          [
+            -0.4,
+            0.4
+          ],
+          [
+            0.4,
+            -0.4
+          ],
+          [
+            0.4,
+            0.4
+          ]
+        ],
+        "property": "pad_prop_heatsink",
+        "zone_connect": 2,
+        "fabrication": "filled, copper capped and planarized VIPPO; do not substitute open vias"
+      },
+      "paste": {
+        "original_standard_apertures_preserved": true,
+        "count": 4,
+        "size_mm": [
+          0.64,
+          0.64
+        ],
+        "corner_radius_mm": 0.16,
+        "nominal_rectangular_coverage_percent": 64,
+        "actual_roundrect_coverage_percent": 60.566370614359165,
+        "stencil_mm": 0.1,
+        "assembly_review_required": true
+      },
+      "parser": "KiCad 10.0.6 FootprintLoad; 25 pad objects, no nets, SMD attribute; 4 thermal plated holes"
+    }
+  }
+}

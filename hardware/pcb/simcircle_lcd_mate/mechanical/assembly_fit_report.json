@@ -1,0 +1,74 @@
+{
+  "status": "Nominal assembly model only; no physical mating qualification",
+  "units": "mm",
+  "controller_front_plane_Z": 0,
+  "LCD_underside_plane_Z": 2.5,
+  "PCB_to_PCB_gap_mm": 2.5,
+  "controller_top_offset_from_KiCad_export_mm": -1.5550000000000002,
+  "KiCad_exported_dielectric_thickness_mm": 1.51,
+  "nominal_finished_board_thickness_mm": 1.6,
+  "symmetric_outer_envelope_added_per_face_mm": 0.04500000000000004,
+  "controller_bounds": {
+    "min": [
+      -18.499999999999563,
+      -27.0,
+      -5.090000000000002
+    ],
+    "max": [
+      18.499999999999567,
+      20.95,
+      0.4700000000000002
+    ]
+  },
+  "LCD_bounds": {
+    "min": [
+      -18.5,
+      -27.0,
+      1.5
+    ],
+    "max": [
+      18.5,
+      18.5,
+      5.5
+    ]
+  },
+  "assembly_bounds": {
+    "min": [
+      -18.5,
+      -27.0,
+      -5.090000000000002
+    ],
+    "max": [
+      18.5,
+      20.95,
+      5.5
+    ]
+  },
+  "source_LCD_model_sha256": "5514fc8396dc8440f4fb5cee697f08b7d4dcf66a6a9ba846ba080df26424e5e1",
+  "controller_LCD_intersection_volume_mm3": 0.0,
+  "illustrative_pin_controller_substrate_intersection_mm3": 0.0,
+  "LCD_underside_blocks_clearance_to_main_front_mm": 1.5,
+  "illustrative_pin_section_mm": [
+    0.64,
+    0.64
+  ],
+  "header_pitch_mm": 2.54,
+  "nominal_header_row_center_front_XY_mm": [
+    0,
+    24.75
+  ],
+  "limitations": [
+    "LCD header absolute position, actual pin shape/length, plastic spacer, solder and tolerances unverified.",
+    "LCD source has no drilled seven-pin holes; illustrative pins touch its underside only.",
+    "Some controller packages use approximate body-only STEP substitutes; no pin-level 3D collision qualification.",
+    "CAD adds a symmetric copper/mask envelope to the native dielectric to represent nominal1.6mm finished thickness; final factory stackup/tolerances are not qualified.",
+    "Battery, wires, connector cable-shell mating envelope, enclosure, spacers and fasteners not modeled.",
+    "Two2mm mounting holes mirror the user model; select fastener and clearance dimensions before manufacture."
+  ],
+  "source_board_sha256": "42543d73889a1e4a096dd2b8cadb774e55528e3083d0ce24a382818ea67cc64b",
+  "CAD_files_sha256": {
+    "controller_outline.step": "2bd14e18a3fa6a7c2c8d34711826ec8a7a650694a39eef68010303b212524f7b",
+    "controller_with_components.step": "b0a9e897d60f521aecd4f7aa9908caa0e43d0e0a977a8efb803df1d411d66be2",
+    "simcircle_sandwich.step": "21af18986c468697847a6e523b36d76528e662aebace750a966c5fe83c6dc925"
+  }
+}

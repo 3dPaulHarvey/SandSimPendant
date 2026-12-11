@@ -1,0 +1,44 @@
+{
+  "status": "ROUTED_PROTOTYPE_FILES_COMPLETE; HARDWARE_UNTESTED",
+  "source_board_sha256": "4421d687e41116fdd43971fb7f5d8cf55c563bce94a360f695bf3af871f8d024",
+  "native_checks": {
+    "violations": 0,
+    "unconnected_items": 0,
+    "schematic_parity": 0,
+    "schematic_ERC": 0
+  },
+  "SMT": {
+    "rear": 67,
+    "front": 4,
+    "front_references": [
+      "R3",
+      "R4",
+      "R29",
+      "R30"
+    ]
+  },
+  "Gerber_layers": 9,
+  "drill_operations": 217,
+  "firmware_applications_compiled": [
+    "Gravity_Sand",
+    "MPU_Visualizer"
+  ],
+  "linked_manifests_verified": true,
+  "previews_visually_reviewed": true,
+  "nominal_CAD_intersection_mm3": 0,
+  "limits": [
+    "LCD/header fit and 2.5 mm gap are provisional; hardware is unbuilt.",
+    "100 mA total USB input does not guarantee net charging while operating.",
+    "Ground-return and charger-loop layout compromises require transient, protection-trip and thermal testing.",
+    "USB impedance, assembled memory/runtime behavior and supplier fabrication/assembly process remain unqualified."
+  ],
+  "review_manifests": {
+    "stage_manifest.json": "88c1a190c6547caba3e3011c11e759069f97f2a74f46207a3e19f76780aff76d",
+    "reference/layout_review/layout_review_manifest.json": "ca9ef3a9e18c96e2955769e3b6952081434af46c5276c223f8608ed2a2c2d833",
+    "reference/power_layout_review/review_manifest.json": "d1cbd57ec0d86ab50e1ff7ca1b69b8de4f79e761ce319fab1c40e5aa527d6e63",
+    "fabrication/export_manifest.json": "40b3c6bcd8e194a5b52d940cae716a4eb0976b0abe5de7dd12fcbfb6460aa418",
+    "mechanical/source_manifest.json": "80fb90e2340ea7369207f75010acbac1a8dfd86a4a93612ea5740ea790836ff9",
+    "preview/render_manifest.json": "d42d9e99d7ea2cc0f6d576281c309987dbd23394a9320318f6a9b9c41716e59f",
+    "preview/engineering_preview_manifest.json": "00cf9607c065e16b2a6540b65de427703ce3dcdd1a7576ca4fa5e20b60725937"
+  }
+}

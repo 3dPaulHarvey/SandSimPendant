@@ -1,0 +1,110 @@
+{
+  "status": "Research only; no final panel selection or CAD mutations",
+  "quantity_range": [
+    5,
+    10
+  ],
+  "recommendation": "Use the identified existing module with a removable header/socket and mechanical support for5-10 prototypes; quote factory final assembly. Evaluate raw-panel/ZIF integration for a later single-custom-PCB design.",
+  "architectures": {
+    "A_soldered_module": "Two PCBs joined permanently by aligned pins plus standoffs/enclosure support. Lower connector count and potential height; harder repair. Needs exact module drawing.",
+    "B_socketed_module": "Two PCBs supplied as one assembled unit. Adds connector/height but permits display replacement and easier prototype debugging. Recommended small-batch route.",
+    "C_panel_FPC_ZIF": "One custom rigid motherboard plus LCD/glass/flex assembly with driver already bonded to panel. Needs exact FPC connector, regulated panel supply, backlight current drive and mechanical integration; higher engineering effort."
+  },
+  "critical_electrical": {
+    "workspace_authority": "shared/BoardConfig.h; Gravity_Sand/Gravity_Sand.ino; MPU_Visualizer/MPU_Visualizer.ino",
+    "driver": "Adafruit_GC9A01A,240x240,20MHz default SPI",
+    "gpio": {
+      "CS": 1,
+      "DC": 2,
+      "RESET": 8,
+      "SCK": 7,
+      "MOSI": 9
+    },
+    "existing_J3": {
+      "1": "LCD_RST",
+      "2": "LCD_CS",
+      "3": "LCD_DC",
+      "4": "LCD_MOSI",
+      "5": "LCD_SCK",
+      "6": "GND",
+      "7": "SYS_SW"
+    },
+    "critical_supply_change": "Existing J3.7 SYS_SW can approach4.4V and was selected for the seller-rated3-5V MODULE. It is not a raw-panel power rail.",
+    "memory": "Same240x240 GC9A01 protocol/resolution need not change current memory architecture; existing FH4R2 in-package flash/PSRAM remain. Raw panel does not require another graphics RAM IC.",
+    "backlight_control": "Current module has no separate BL pin or firmware PWM. A raw-panel driver may remain on with the latched supply for equivalent behavior; PWM/enable would require an explicitly assigned GPIO and code change.",
+    "current_budget": "Recheck complete active load/charger power budget; current firmware leaves USB input at100mA and does not negotiate additional current."
+  },
+  "panel_example": {
+    "manufacturer": "EastRising",
+    "part": "ER-TFT1.28-3",
+    "product": "https://www.buydisplay.com/1-28-inch-tft-lcd-display-240x240-round-circle-screen-for-smart-watch",
+    "datasheet": "https://www.buydisplay.com/download/manual/ER-TFT1.28-3_Datasheet.pdf",
+    "verified_pages": [
+      5,
+      6,
+      8,
+      9
+    ],
+    "panel": "240x240 GC9A01 COG, four-wire SPI; folded outline35.59x37.74x1.6mm",
+    "connection": "15-pin plug-in FPC,0.50mm pitch,0.30+/-0.05mm contact thickness; exact ZIF/contact-side and fold selection still required",
+    "pin_map": {
+      "1": "GND",
+      "2": "LEDK",
+      "3": "LEDA",
+      "4": "VDD",
+      "5": "RS/DC",
+      "6": "CS",
+      "7": "SCL",
+      "8": "SDA",
+      "9": "RESET",
+      "10": "CTP_VDD",
+      "11": "GND",
+      "12": "CTP_RST",
+      "13": "CTP_INT",
+      "14": "CTP_SDA",
+      "15": "CTP_SCL"
+    },
+    "supply_v": "Pin table2.8-3.3; characteristics2.5min/2.8typ/3.3max. Do not use4.6V absolute maximum as operating rating.",
+    "backlight": "Datasheet30mA typical/40mA maximum, Vf2.9-3.1V; product page instead calls40mA typical. Resolve vendor discrepancy before current-setting BOM is frozen.",
+    "fit": "Visible circle is not entire panel outline;37.74mm body dimension exceeds36mm. A36mm motherboard does not imply a36mm finished product."
+  },
+  "other_primary_examples": [
+    {
+      "part": "Winstar WF0128BTYAA4DNN0",
+      "url": "https://www.winstar.com.tw/products/tft-lcd/round-tft-lcd-display/1_28-tft-display.html",
+      "facts": "GC9A01 SPI, no control board,35.60x37.74x1.56mm,2.7-3.3V analog supply.18-pin interface differs from EastRising. Full backlight specification needed before selection."
+    }
+  ],
+  "mechanical_identity": {
+    "confirmed_description": "Generic seven-pin 1.28-inch round 240x240 GC9A01 module; seller-rated 3-5V input; two white backlight LEDs",
+    "new_user_dimensions_mm": [
+      45.5,
+      48,
+      11.5
+    ],
+    "previous_repository_dimensions_mm": [
+      38,
+      45.5,
+      3.2
+    ],
+    "conclusion": "Conflicting dimensions are not mechanical proof. Exact brand/part, pin pitch/order/orientation, mounting-hole coordinates, underside clearances and connector-inclusive stack height remain unverified.",
+    "no_led_constraint": "No status or RGB LEDs; required LCD backlight remains.",
+    "owner_purchase_url": "https://www.amazon.com/dp/B0GFDQ7MWW"
+  },
+  "unknowns": [
+    "Purchase ASIN B0GFDQ7MWW now supplied by owner; exact-ASIN mechanical drawing and physical sample geometry remain unverified.",
+    "Resolve new45.5x48x11.5mm versus old38x45.5x3.2mm dimensions; verify connector-inclusive height, mounting holes, row pitch and orientation.",
+    "Raw panel operating-voltage tolerance, I/O levels, power sequence, backlight-current discrepancy, FPC contact side/bend limits and no-touch pin treatment.",
+    "Factory acceptance and price for display attachment, firmware loading, functional test, standoffs/enclosure and wires.",
+    "Current controller is still unrouted; neither a new display interface nor single-face placement is fabrication-ready."
+  ],
+  "cost_and_factory_scope": {
+    "distinction": "Two copper layers and two SMT assembly faces are independent choices. Single-face SMT can still use a two-copper-layer PCB.",
+    "judgment": "One-face SMT generally reduces setup/stencil/reflow handling. Repacking all components onto one face may need more board area; it is not proven for the current36mm circuit.",
+    "primary_example": "https://jlcpcb.com/help/article/pcb-assembly-price",
+    "checked_table": "Standard PCBA setup25.56USD single/51.12double; stencil8.21single/16.42double. These two line items alone differ33.77USD/order, or6.75 at5units/3.38 at10. Not a complete quote; parts, X-ray, VIPPO, THT, display attachment, testing, shipping and taxes remain.",
+    "factory_finished_scope_source": "https://www.pcbway.com/QuickOrderOnline.aspx?issmt=&projectid=18616",
+    "factory_finished_scope": "Factory lists firmware loading, functional test, box-build and cable/wire-harness assembly as additional services outside its displayed online quotation.",
+    "display_integration_manufacturer": "https://www.winstar.com.tw/display-solutions.html"
+  }
+}

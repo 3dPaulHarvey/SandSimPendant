@@ -1,0 +1,1056 @@
+{
+  "status": "PASS",
+  "scope": "Independent placement, mechanical model alignment and electrical preservation only; unrouted sample, not a fabrication or runtime qualification",
+  "issues": [],
+  "warnings": [],
+  "component_count": 82,
+  "SMT_count": 69,
+  "physical_package_count": 70,
+  "active_nets": 56,
+  "NC_nets": 38,
+  "placement_sides": {
+    "F": 2,
+    "B": 80
+  },
+  "track_and_via_count": 0,
+  "outline": {
+    "bounds_mm": [
+      81.50000270042798,
+      81.5,
+      118.49999829957193,
+      127.0
+    ],
+    "area_mm2": 1299.97350978173,
+    "analytic_model_hausdorff_mm": 1.0240881378227979e-05,
+    "analytic_model_symmetric_difference_mm2": 0.0005883138590581561,
+    "entity_counts": {
+      "arc": 2,
+      "line": 3
+    }
+  },
+  "LCD_header": {
+    "pitch_mm": 2.54,
+    "row_source_Z_mm": 24.75,
+    "qualification": "WORKING ASSUMPTION from breadboard pitch and approximate dummy header center; actual mating fit unverified",
+    "pads": [
+      {
+        "pad": 1,
+        "net": "LCD_RST",
+        "position_mm": [
+          92.38,
+          124.75
+        ],
+        "drill_mm": [
+          1.1,
+          1.1
+        ]
+      },
+      {
+        "pad": 2,
+        "net": "LCD_CS",
+        "position_mm": [
+          94.92,
+          124.75
+        ],
+        "drill_mm": [
+          1.1,
+          1.1
+        ]
+      },
+      {
+        "pad": 3,
+        "net": "LCD_DC",
+        "position_mm": [
+          97.46,
+          124.75
+        ],
+        "drill_mm": [
+          1.1,
+          1.1
+        ]
+      },
+      {
+        "pad": 4,
+        "net": "LCD_MOSI",
+        "position_mm": [
+          100.0,
+          124.75
+        ],
+        "drill_mm": [
+          1.1,
+          1.1
+        ]
+      },
+      {
+        "pad": 5,
+        "net": "LCD_SCK",
+        "position_mm": [
+          102.54,
+          124.75
+        ],
+        "drill_mm": [
+          1.1,
+          1.1
+        ]
+      },
+      {
+        "pad": 6,
+        "net": "GND",
+        "position_mm": [
+          105.08,
+          124.75
+        ],
+        "drill_mm": [
+          1.1,
+          1.1
+        ]
+      },
+      {
+        "pad": 7,
+        "net": "SYS_SW",
+        "position_mm": [
+          107.62,
+          124.75
+        ],
+        "drill_mm": [
+          1.1,
+          1.1
+        ]
+      }
+    ]
+  },
+  "mounting_holes": {
+    "diameter_mm": 2.0,
+    "centers_mm": [
+      [
+        90.375,
+        121.15
+      ],
+      [
+        109.625,
+        121.15
+      ]
+    ],
+    "qualification": "Aligned to measured user model, not supplier/tolerance-qualified M2 clearance"
+  },
+  "USB_body_front_overhang_mm": 2.450000000000003,
+  "USB_body_front_view_center_x_mm": 100.0,
+  "USB_mating_cable_fit": "UNVERIFIED",
+  "remote_buttons": {
+    "J5": {
+      "signal_red_pad1": "GATE",
+      "black_pad2": "GND",
+      "pad_positions_mm": [
+        [
+          89.73,
+          109.7
+        ],
+        [
+          92.27,
+          109.7
+        ]
+      ]
+    },
+    "J6": {
+      "signal_red_pad1": "GAME1",
+      "black_pad2": "GND",
+      "pad_positions_mm": [
+        [
+          89.73,
+          112.9
+        ],
+        [
+          92.27,
+          112.9
+        ]
+      ]
+    },
+    "J7": {
+      "signal_red_pad1": "GAME2",
+      "black_pad2": "GND",
+      "pad_positions_mm": [
+        [
+          90.23,
+          116.1
+        ],
+        [
+          92.77,
+          116.1
+        ]
+      ]
+    }
+  },
+  "thermal_vippo_counts": {
+    "U3": 4,
+    "U1": 9,
+    "U4": 15
+  },
+  "same_side_package_pairs": 2415,
+  "hole_projection_pairs": 4852,
+  "native_polygon_error_mm": 0.001,
+  "minimum_edge_clearances": [
+    {
+      "ref": "J2",
+      "pad": "SH",
+      "kind": "copper_F",
+      "clearance_mm": 0.41113552319554814
+    },
+    {
+      "ref": "J2",
+      "pad": "SH",
+      "kind": "copper_B",
+      "clearance_mm": 0.41113552319554814
+    },
+    {
+      "ref": "J2",
+      "pad": "SH",
+      "kind": "copper_F",
+      "clearance_mm": 0.41113652319505806
+    },
+    {
+      "ref": "J2",
+      "pad": "SH",
+      "kind": "copper_B",
+      "clearance_mm": 0.41113652319505806
+    },
+    {
+      "ref": "J4",
+      "pad": "2",
+      "kind": "copper_F",
+      "clearance_mm": 0.4800000000000039
+    },
+    {
+      "ref": "J4",
+      "pad": "2",
+      "kind": "copper_B",
+      "clearance_mm": 0.4800000000000039
+    },
+    {
+      "ref": "J2",
+      "pad": "SH",
+      "kind": "drill",
+      "clearance_mm": 0.5606175666466109
+    },
+    {
+      "ref": "J2",
+      "pad": "SH",
+      "kind": "drill",
+      "clearance_mm": 0.5606185666461223
+    },
+    {
+      "ref": "R14",
+      "pad": "1",
+      "kind": "copper_B",
+      "clearance_mm": 0.577831153974977
+    },
+    {
+      "ref": "J6",
+      "pad": "1",
+      "kind": "copper_F",
+      "clearance_mm": 0.6755507981037876
+    },
+    {
+      "ref": "J6",
+      "pad": "1",
+      "kind": "copper_B",
+      "clearance_mm": 0.6755507981037876
+    },
+    {
+      "ref": "R4",
+      "pad": "1",
+      "kind": "copper_B",
+      "clearance_mm": 0.6891599128713664
+    },
+    {
+      "ref": "J7",
+      "pad": "1",
+      "kind": "copper_F",
+      "clearance_mm": 0.780000000000001
+    },
+    {
+      "ref": "J7",
+      "pad": "1",
+      "kind": "copper_B",
+      "clearance_mm": 0.780000000000001
+    },
+    {
+      "ref": "R13",
+      "pad": "2",
+      "kind": "copper_B",
+      "clearance_mm": 0.8693889311033365
+    },
+    {
+      "ref": "H1",
+      "pad": "",
+      "kind": "drill",
+      "clearance_mm": 0.8749999999999999
+    },
+    {
+      "ref": "H2",
+      "pad": "",
+      "kind": "drill",
+      "clearance_mm": 0.8749999999999999
+    },
+    {
+      "ref": "J4",
+      "pad": "2",
+      "kind": "drill",
+      "clearance_mm": 0.8799999999999953
+    },
+    {
+      "ref": "R12",
+      "pad": "1",
+      "kind": "copper_B",
+      "clearance_mm": 0.9485952101564233
+    },
+    {
+      "ref": "R28",
+      "pad": "1",
+      "kind": "copper_B",
+      "clearance_mm": 1.0438035035816862
+    },
+    {
+      "ref": "R1",
+      "pad": "1",
+      "kind": "copper_B",
+      "clearance_mm": 1.0750000000000028
+    },
+    {
+      "ref": "J7",
+      "pad": "1",
+      "kind": "drill",
+      "clearance_mm": 1.1800000000000068
+    },
+    {
+      "ref": "J3",
+      "pad": "1",
+      "kind": "copper_F",
+      "clearance_mm": 1.2999999999999972
+    },
+    {
+      "ref": "J3",
+      "pad": "1",
+      "kind": "copper_B",
+      "clearance_mm": 1.2999999999999972
+    },
+    {
+      "ref": "J3",
+      "pad": "2",
+      "kind": "copper_F",
+      "clearance_mm": 1.2999999999999972
+    }
+  ],
+  "declared_placement_evidence": {
+    "sha256": "b69852d42ed2f5ebbed6a09f54054c459d534fc5135facea641ecb3a1552c0dd",
+    "quiet_reserves": 10
+  },
+  "quiet_reserve_checks": [
+    {
+      "name": "MCU",
+      "owner": "U1",
+      "opposite_side": "F",
+      "polygon_mm": [
+        [
+          108.43000000000004,
+          102.35000000000001
+        ],
+        [
+          108.43000000000022,
+          95.34999999999998
+        ],
+        [
+          101.42999999999998,
+          95.34999999999998
+        ],
+        [
+          101.4299999999998,
+          102.35000000000001
+        ],
+        [
+          108.43000000000004,
+          102.35000000000001
+        ]
+      ]
+    },
+    {
+      "name": "XTAL",
+      "owner": "U1",
+      "opposite_side": "F",
+      "polygon_mm": [
+        [
+          114.73000000000025,
+          102.65
+        ],
+        [
+          114.73000000000044,
+          95.64999999999998
+        ],
+        [
+          111.53000000000033,
+          95.64999999999998
+        ],
+        [
+          111.53000000000014,
+          102.65
+        ],
+        [
+          114.73000000000025,
+          102.65
+        ]
+      ]
+    },
+    {
+      "name": "XTAL_LEADS",
+      "owner": "U1",
+      "opposite_side": "F",
+      "polygon_mm": [
+        [
+          111.53000000000017,
+          101.25
+        ],
+        [
+          111.53000000000021,
+          99.64999999999999
+        ],
+        [
+          108.4300000000001,
+          99.64999999999999
+        ],
+        [
+          108.43000000000006,
+          101.25
+        ],
+        [
+          111.53000000000017,
+          101.25
+        ]
+      ]
+    },
+    {
+      "name": "IMU",
+      "owner": "U2",
+      "opposite_side": "F",
+      "polygon_mm": [
+        [
+          89.31,
+          95.21499999999999
+        ],
+        [
+          93.50999999999999,
+          95.21499999999999
+        ],
+        [
+          93.50999999999999,
+          91.015
+        ],
+        [
+          89.31,
+          91.015
+        ],
+        [
+          89.31,
+          95.21499999999999
+        ]
+      ]
+    },
+    {
+      "name": "DECLARED MCU opposite ground",
+      "owner": "U1",
+      "opposite_side": "F",
+      "polygon_mm": [
+        [
+          101.42999999999999,
+          95.3500005
+        ],
+        [
+          108.42999999999999,
+          95.3500005
+        ],
+        [
+          108.42999999999999,
+          102.3500005
+        ],
+        [
+          101.42999999999999,
+          102.3500005
+        ],
+        [
+          101.42999999999999,
+          95.3500005
+        ]
+      ]
+    },
+    {
+      "name": "DECLARED clock crystal opposite ground",
+      "owner": "Y1",
+      "opposite_side": "F",
+      "polygon_mm": [
+        [
+          111.52999999999999,
+          95.6500005
+        ],
+        [
+          114.72999999999999,
+          95.6500005
+        ],
+        [
+          114.72999999999999,
+          102.6500005
+        ],
+        [
+          111.52999999999999,
+          102.6500005
+        ],
+        [
+          111.52999999999999,
+          95.6500005
+        ]
+      ]
+    },
+    {
+      "name": "DECLARED clock leads opposite ground",
+      "owner": "L3",
+      "opposite_side": "F",
+      "polygon_mm": [
+        [
+          108.42999999999999,
+          99.6500005
+        ],
+        [
+          111.52999999999999,
+          99.6500005
+        ],
+        [
+          111.52999999999999,
+          101.2500005
+        ],
+        [
+          108.42999999999999,
+          101.2500005
+        ],
+        [
+          108.42999999999999,
+          99.6500005
+        ]
+      ]
+    },
+    {
+      "name": "DECLARED IMU opposite ground",
+      "owner": "U2",
+      "opposite_side": "F",
+      "polygon_mm": [
+        [
+          89.31,
+          91.01499999999999
+        ],
+        [
+          93.50999999999999,
+          91.01499999999999
+        ],
+        [
+          93.50999999999999,
+          95.21499999999999
+        ],
+        [
+          89.31,
+          95.21499999999999
+        ],
+        [
+          89.31,
+          91.01499999999999
+        ]
+      ]
+    },
+    {
+      "name": "DECLARED charger thermal opposite ground",
+      "owner": "U3",
+      "opposite_side": "F",
+      "polygon_mm": [
+        [
+          104.625,
+          108.9875
+        ],
+        [
+          107.72500000000001,
+          108.9875
+        ],
+        [
+          107.72500000000001,
+          112.0875
+        ],
+        [
+          104.625,
+          112.0875
+        ],
+        [
+          104.625,
+          108.9875
+        ]
+      ]
+    },
+    {
+      "name": "DECLARED converter opposite ground",
+      "owner": "U4",
+      "opposite_side": "F",
+      "polygon_mm": [
+        [
+          89.85,
+          97.03
+        ],
+        [
+          92.85,
+          97.03
+        ],
+        [
+          92.85,
+          101.03
+        ],
+        [
+          89.85,
+          101.03
+        ],
+        [
+          89.85,
+          97.03
+        ]
+      ]
+    },
+    {
+      "name": "DECLARED inductor opposite ground",
+      "owner": "L1",
+      "opposite_side": "F",
+      "polygon_mm": [
+        [
+          88.52499999999999,
+          102.305
+        ],
+        [
+          93.375,
+          102.305
+        ],
+        [
+          93.375,
+          107.155
+        ],
+        [
+          88.52499999999999,
+          107.155
+        ],
+        [
+          88.52499999999999,
+          102.305
+        ]
+      ]
+    },
+    {
+      "name": "DECLARED switch-node corridor opposite ground",
+      "owner": "L1",
+      "opposite_side": "F",
+      "polygon_mm": [
+        [
+          88.52499999999999,
+          101.03
+        ],
+        [
+          93.375,
+          101.03
+        ],
+        [
+          93.375,
+          102.305
+        ],
+        [
+          88.52499999999999,
+          102.305
+        ],
+        [
+          88.52499999999999,
+          101.03
+        ]
+      ]
+    },
+    {
+      "name": "DECLARED USB MCU series exit reference",
+      "owner": "U1",
+      "opposite_side": "F",
+      "polygon_mm": [
+        [
+          98.5,
+          95.4
+        ],
+        [
+          102.0,
+          95.4
+        ],
+        [
+          102.0,
+          98.2
+        ],
+        [
+          98.5,
+          98.2
+        ],
+        [
+          98.5,
+          95.4
+        ]
+      ]
+    },
+    {
+      "name": "DECLARED USB main reference corridor",
+      "owner": "U5",
+      "opposite_side": "F",
+      "polygon_mm": [
+        [
+          98.2,
+          88.2
+        ],
+        [
+          101.4,
+          88.2
+        ],
+        [
+          101.4,
+          95.4
+        ],
+        [
+          98.2,
+          95.4
+        ],
+        [
+          98.2,
+          88.2
+        ]
+      ]
+    }
+  ],
+  "clock_transform_residuals_mm": {
+    "Y1": 9.999999832644284e-07,
+    "L3": 9.999998411558408e-07,
+    "C11": 2.278173318171838e-13,
+    "C12": 3.5555547137837504e-13
+  },
+  "capacitor_locality": [
+    {
+      "ref": "C13",
+      "pad": "1",
+      "owner": "U2",
+      "owner_pin": "5",
+      "pad_center_distance_mm": 1.187669408969093,
+      "pad_mm": [
+        90.93,
+        91.014999
+      ],
+      "owner_pad_mm": [
+        90.91,
+        92.2025
+      ],
+      "review_threshold_mm": 2.5
+    },
+    {
+      "ref": "C14",
+      "pad": "1",
+      "owner": "U2",
+      "owner_pin": "8",
+      "pad_center_distance_mm": 1.337836406291882,
+      "pad_mm": [
+        93.91,
+        92.335
+      ],
+      "owner_pad_mm": [
+        92.5725,
+        92.365
+      ],
+      "review_threshold_mm": 2.5
+    },
+    {
+      "ref": "C15",
+      "pad": "1",
+      "owner": "U2",
+      "owner_pin": "8",
+      "pad_center_distance_mm": 1.7455756930024482,
+      "pad_mm": [
+        93.21,
+        90.739999
+      ],
+      "owner_pad_mm": [
+        92.5725,
+        92.365
+      ],
+      "review_threshold_mm": 3.5
+    },
+    {
+      "ref": "C26",
+      "pad": "1",
+      "owner": "U5",
+      "owner_pin": "5",
+      "pad_center_distance_mm": 2.069118169655847,
+      "pad_mm": [
+        97.575,
+        90.1
+      ],
+      "owner_pad_mm": [
+        99.6,
+        89.675
+      ],
+      "review_threshold_mm": 2.5
+    },
+    {
+      "ref": "C25",
+      "pad": "1",
+      "owner": "U6",
+      "owner_pin": "5",
+      "pad_center_distance_mm": 2.056428943581566,
+      "pad_mm": [
+        94.63,
+        107.89
+      ],
+      "owner_pad_mm": [
+        95.71,
+        109.64
+      ],
+      "review_threshold_mm": 3.0
+    },
+    {
+      "ref": "C19",
+      "pad": "1",
+      "owner": "U4",
+      "owner_pin": "13",
+      "pad_center_distance_mm": 2.8524375540929934,
+      "pad_mm": [
+        90.87,
+        95.33
+      ],
+      "owner_pad_mm": [
+        89.95,
+        98.03
+      ],
+      "review_threshold_mm": 3.0
+    },
+    {
+      "ref": "C20",
+      "pad": "1",
+      "owner": "U4",
+      "owner_pin": "10",
+      "pad_center_distance_mm": 2.1965882636488856,
+      "pad_mm": [
+        88.5,
+        101.18
+      ],
+      "owner_pad_mm": [
+        89.95,
+        99.53
+      ],
+      "review_threshold_mm": 4.0
+    },
+    {
+      "ref": "C21",
+      "pad": "1",
+      "owner": "U4",
+      "owner_pin": "11",
+      "pad_center_distance_mm": 1.492824504086139,
+      "pad_mm": [
+        88.475,
+        98.8
+      ],
+      "owner_pad_mm": [
+        89.95,
+        99.03
+      ],
+      "review_threshold_mm": 6.0
+    },
+    {
+      "ref": "C22",
+      "pad": "1",
+      "owner": "U4",
+      "owner_pin": "3",
+      "pad_center_distance_mm": 2.615936734709001,
+      "pad_mm": [
+        94.375,
+        96.48
+      ],
+      "owner_pad_mm": [
+        92.75,
+        98.53
+      ],
+      "review_threshold_mm": 4.0
+    },
+    {
+      "ref": "C23",
+      "pad": "1",
+      "owner": "U4",
+      "owner_pin": "4",
+      "pad_center_distance_mm": 1.6280740155164932,
+      "pad_mm": [
+        94.375,
+        98.93
+      ],
+      "owner_pad_mm": [
+        92.75,
+        99.03
+      ],
+      "review_threshold_mm": 6.0
+    },
+    {
+      "ref": "C24",
+      "pad": "1",
+      "owner": "U4",
+      "owner_pin": "5",
+      "pad_center_distance_mm": 2.4623413654487427,
+      "pad_mm": [
+        94.375,
+        101.38
+      ],
+      "owner_pad_mm": [
+        92.75,
+        99.53
+      ],
+      "review_threshold_mm": 8.0
+    },
+    {
+      "ref": "C16",
+      "pad": "1",
+      "owner": "U3",
+      "owner_pin": "13",
+      "pad_center_distance_mm": 2.254197473603411,
+      "pad_mm": [
+        107.75,
+        107.5375
+      ],
+      "owner_pad_mm": [
+        107.6125,
+        109.7875
+      ],
+      "review_threshold_mm": 3.0
+    },
+    {
+      "ref": "C17",
+      "pad": "1",
+      "owner": "U3",
+      "owner_pin": "2",
+      "pad_center_distance_mm": 1.9663179422463766,
+      "pad_mm": [
+        107.125,
+        113.8125
+      ],
+      "owner_pad_mm": [
+        106.425,
+        111.975
+      ],
+      "review_threshold_mm": 3.0
+    },
+    {
+      "ref": "C18",
+      "pad": "1",
+      "owner": "U3",
+      "owner_pin": "11",
+      "pad_center_distance_mm": 4.113715625805954,
+      "pad_mm": [
+        109.775,
+        111.4875
+      ],
+      "owner_pad_mm": [
+        106.425,
+        109.1
+      ],
+      "review_threshold_mm": 5.0
+    }
+  ],
+  "protection_connection_spans": [
+    {
+      "from": "R27.1",
+      "to": "Q4.4",
+      "straight_line_pad_distance_mm": 3.891040991816972,
+      "from_pad_mm": [
+        107.825,
+        87.9
+      ],
+      "to_pad_mm": [
+        107.735,
+        91.79
+      ]
+    },
+    {
+      "from": "R28.1",
+      "to": "Q5.4",
+      "straight_line_pad_distance_mm": 3.995021902317933,
+      "from_pad_mm": [
+        111.825,
+        87.9
+      ],
+      "to_pad_mm": [
+        112.735,
+        91.79
+      ]
+    },
+    {
+      "from": "J1.2",
+      "to": "Q4.3",
+      "straight_line_pad_distance_mm": 30.918347708116624,
+      "from_pad_mm": [
+        93.8,
+        118.73
+      ],
+      "to_pad_mm": [
+        107.735,
+        91.13
+      ]
+    },
+    {
+      "from": "Q5.1",
+      "to": "R25.1",
+      "straight_line_pad_distance_mm": 33.55022540907885,
+      "from_pad_mm": [
+        112.735,
+        89.81
+      ],
+      "to_pad_mm": [
+        102.175,
+        121.655
+      ]
+    },
+    {
+      "from": "U6.3",
+      "to": "Q4.4",
+      "straight_line_pad_distance_mm": 21.81566237820891,
+      "from_pad_mm": [
+        94.51,
+        109.14
+      ],
+      "to_pad_mm": [
+        107.735,
+        91.79
+      ]
+    },
+    {
+      "from": "U6.2",
+      "to": "Q5.4",
+      "straight_line_pad_distance_mm": 25.51025529076492,
+      "from_pad_mm": [
+        94.51,
+        109.64
+      ],
+      "to_pad_mm": [
+        112.735,
+        91.79
+      ]
+    }
+  ],
+  "protection_routing_review": "The FET pair is separated from the lower shunts/protector. These straight-line spans are unrouted lower bounds, not trace lengths. Wide copper, appropriate Kelvin sensing, voltage-drop/protection-trip analysis and uninterrupted quiet-region ground remain unresolved.",
+  "required_firmware_profile": "SIMCIRCLE_REV_B=1 plus SIMCIRCLE_LCD_MATE=1; compile-only build-lcd-mate-firmware.ps1; U2 rear0 degrees must not use legacy RevB axis defaults.",
+  "remaining_limits": [
+    "No traces or functional routing evaluated; preserve continuous front GND in listed quiet regions.",
+    "LCD module pin pitch/center/housing/mating lengths require real fit check; source pins are dummy bars.",
+    "2.5 mm conceptual PCB spacing clears modeled 1 mm underside components but actual solder/header/standoffs/tolerances are unverified.",
+    "USB cable housing and enclosure access require physical mating test.",
+    "69 rear-side SMT assembly and U2 B0 orientation are layout contracts; sensor axes and all code require assembled runtime validation."
+  ],
+  "candidate": "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\tmp\\simcircle_mating_board\\placement_candidate.kicad_pcb",
+  "candidate_sha256": "d400bb3ed62f07bb1b65f1f857e0865bd06262cc2330a14d21f36ca4e19da640",
+  "reference_sha256": "c697f27501a79390b0c4373d6a9db45127eda500a04fa2bbb0dc07cc3bebe2bc",
+  "rev_b_sha256": "0b51455e61cf20b844c95769e68569cb6ed84d064eb294f1e7841f56c2ebbba6",
+  "sources_unchanged": true,
+  "validator_sha256": "ad99d1bcca83c1c31263df82ae0c3ac69e76c46ed7c3725e47a8a0f6c82c85a5",
+  "native_geometry_sha256": "53b1ca3dd4534b46d3489f0f6c2c5a520a83084b28d1b82667f7598b9339fb9b",
+  "mechanical_contract_sha256": "49729525fa1c1971fd8e7d017e42f0a93d221e1069f96ec56e4399d2d5b3a1fc"
+}

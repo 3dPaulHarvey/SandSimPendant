@@ -12,8 +12,13 @@
 #include <stdarg.h>
 #include "../shared/BoardConfig.h"
 #include "../shared/ButtonInput.h"
-#include "../shared/MPU6050Motion.h"
+#include "../shared/BoardMotion.h"
 #include "../shared/TiltRgbLed.h"
+#if defined(SIMCIRCLE_REV_B) && SIMCIRCLE_REV_B
+#include "../shared/RevBPower.h"
+#include "../shared/PowerHoldStartup.h"
+RevBPower boardPower;
+#endif
 
 constexpr uint16_t BLACK = 0, WHITE = 0xFFFF, DIM = 0x2945;
 constexpr uint16_t CYAN = 0x07FF, GOLD = 0xFEA0, GREEN = 0x07E0, RED = 0xF800;
@@ -24,7 +29,7 @@ Adafruit_GC9A01A tft(&SPI, hardware::kLcdDC, hardware::kLcdCS, hardware::kLcdRes
 GFXcanvas16 scope(SCOPE_W, SCOPE_H);
 GFXcanvas16 numbers(184, 42);
 input::ButtonInput calibrateButton, modeButton;
-motion::MPU6050Motion imu(Wire, hardware::kImuCompatibilityId);
+motion::BoardMotion imu(Wire, hardware::kImuCompatibilityId);
 motion::TiltRgbLed tiltRgbLed;
 motion::StationaryCalibrator calibrator(400);
 Preferences mountSettings;
@@ -93,7 +98,7 @@ const char *calibrationError(motion::CalibrationError error) {
     case CalibrationError::GyroMoving: return "MPU rotated: try again";
     case CalibrationError::GyroTooFast: return "Rotation too large";
     case CalibrationError::GravityMagnitude: return "Need stationary 1g";
-    case CalibrationError::NotFlat: return "Place flat, CHIP UP";
+    case CalibrationError::NotFlat: return hardware::kImuCalibrationFaceDown ? "Place flat, DISPLAY UP" : "Place flat, CHIP UP";
     default: return "Calibration failed";
   }
 }
@@ -109,13 +114,16 @@ void startCalibration() {
     failCalibration("Cancelled");
     return;
   }
-  if (!readingFresh()) { logMessage("CAL: waiting for live GY-521 readings.\n"); return; }
+  if (!readingFresh()) { logMessage("CAL: waiting for live %s readings.\n", motion::kBoardImuName); return; }
   previousMode = imu.mode;
   if (!imu.setMode(motion::Fast)) { logMessage("CAL: MPU configuration failed.\n"); return; }
   calibrator.reset();
   calStage = CalStage::Countdown;
   calStageMs = millis();
-  logMessage("CAL starts in 3s. MPU FLAT, COMPONENT SIDE UP. Do not move it.\n");
+  if (hardware::kImuCalibrationFaceDown)
+    logMessage("CAL starts in 3s. DISPLAY UP, rear IMU down. Keep flat and still.\n");
+  else
+    logMessage("CAL starts in 3s. MPU FLAT, COMPONENT SIDE UP. Do not move it.\n");
 }
 void serviceMotion() {
   bool fresh = imu.update();
@@ -134,7 +142,7 @@ void serviceMotion() {
     if (!calibrator.add(imu.rawAccel, imu.rawGyro)) {
       failCalibration("Invalid sensor reading");
     } else if (calibrator.ready()) {
-      motion::CalibrationResult result = calibrator.finish();
+      motion::CalibrationResult result = calibrator.finishFlat(hardware::kImuCalibrationFaceDown);
       if (!result.ok()) {
         failCalibration(calibrationError(result.error));
       } else if (!imu.saveCalibration(result.calibration)) {
@@ -147,9 +155,10 @@ void serviceMotion() {
           (unsigned long)result.sampleCount,
           result.calibration.accelBias.x, result.calibration.accelBias.y, result.calibration.accelBias.z,
           result.calibration.gyroBias.x, result.calibration.gyroBias.y, result.calibration.gyroBias.z);
-        logMessage("CAL noise accelStd=(%.5f,%.5f,%.5f)g gyroStd=(%.3f,%.3f,%.3f)dps; expected flat accel=(0,0,+1)g.\n",
+        logMessage("CAL noise accelStd=(%.5f,%.5f,%.5f)g gyroStd=(%.3f,%.3f,%.3f)dps; expected flat accel=(0,0,%s1)g.\n",
           result.accelStd.x, result.accelStd.y, result.accelStd.z,
-          result.gyroStd.x, result.gyroStd.y, result.gyroStd.z);
+          result.gyroStd.x, result.gyroStd.y, result.gyroStd.z,
+          hardware::kImuCalibrationFaceDown ? "-" : "+");
       }
     }
   }
@@ -203,7 +212,7 @@ void drawFrame() {
   scope.fillScreen(BLACK);
   constexpr int cx = SCOPE_W / 2, cy = 51, radius = 46;
   if (calibrationActive()) {
-    centerText(scope, cx, 18, "GY-521 FLAT / CHIP UP", WHITE);
+    centerText(scope, cx, 18, hardware::kImuCalibrationFaceDown ? "FLAT / DISPLAY UP" : "IMU FLAT / CHIP UP", WHITE);
     if (calStage == CalStage::Countdown) {
       snprintf(line, sizeof(line), "STARTING IN %lu", (unsigned long)(3 - min((uint32_t)3, (millis() - calStageMs) / 1000)));
       centerText(scope, cx, 43, line, GOLD);
@@ -217,10 +226,10 @@ void drawFrame() {
   } else if (calStage == CalStage::Success || calStage == CalStage::Failed) {
     centerText(scope, cx, 27, calStage == CalStage::Success ? "CAL SAVED" : "TRY AGAIN",
                calStage == CalStage::Success ? GREEN : RED, 2);
-    centerText(scope, cx, 54, calStage == CalStage::Success ? "Now tilt the GY-521" : calError, WHITE);
+    centerText(scope, cx, 54, calStage == CalStage::Success ? "Now tilt the IMU" : calError, WHITE);
     centerText(scope, cx, 76, calStage == CalStage::Success ? "Shared with sand" : "Old offsets kept", DIM);
   } else if (!readingFresh()) {
-    centerText(scope, cx, 20, imu.online ? "WAITING" : imu.identity ? "IMU REJECTED" : "NO GY-521", RED, 2);
+    centerText(scope, cx, 20, imu.online ? "WAITING" : imu.identity ? "IMU REJECTED" : "NO IMU", RED, 2);
     snprintf(line, sizeof(line), "SDA GPIO%d / SCL GPIO%d", hardware::kI2cSda, hardware::kI2cScl);
     centerText(scope, cx, 49, line, WHITE);
     centerText(scope, cx, 67, "VCC 3V3 / GND to GND", WHITE);
@@ -294,9 +303,13 @@ void showInfo() {
   }
 }
 void showHelp() {
-  logMessage("IMU TEST: c/B1=flat chip-up calibration (3s + 400 fresh samples); q=cancel; m/B2=FAST/RAW.\n");
+  logMessage("IMU TEST: c/B1=flat %s calibration (3s + 400 fresh samples); q=cancel; m/B2=FAST/RAW.\n",
+    hardware::kImuCalibrationFaceDown ? "display-up" : "chip-up");
   logMessage("s=swap XY; x/y=reverse screen axis (saved/shared with sand); z=clear calibration; i=status; ?=help.\n");
-  logMessage("Cyan ring/vector=acceleration; gold bubble=filtered output. Flat chip-up: A~(0,0,+1)g.\n");
+  if (hardware::kImuCalibrationFaceDown)
+    logMessage("Cyan ring/vector=acceleration; gold bubble=filtered output. Flat display-up: A~(0,0,-1)g.\n");
+  else
+    logMessage("Cyan ring/vector=acceleration; gold bubble=filtered output. Flat chip-up: A~(0,0,+1)g.\n");
   logMessage("b=I2C scan/identity at 100/400kHz; 1=use 100kHz; 4=use 400kHz. Scans briefly pause drawing.\n");
   logMessage("d=read configuration and raw sensor registers without accepting an unknown chip ID.\n");
 }
@@ -321,11 +334,20 @@ void dumpSensorRegisters() {
     Wire.beginTransmission(address);
     if (Wire.endTransmission(true) != 0) continue;
     dumpRegisterBlock(address, 0x75, 1);
+#if defined(SIMCIRCLE_REV_B) && SIMCIRCLE_REV_B
+    dumpRegisterBlock(address, 0x1F, 6);
+    dumpRegisterBlock(address, 0x35, 2);
+#else
     dumpRegisterBlock(address, 0x19, 4);
     dumpRegisterBlock(address, 0x37, 4);
     dumpRegisterBlock(address, 0x6A, 3);
+#endif
     for (int sample = 0; sample < 10; ++sample) {
+#if defined(SIMCIRCLE_REV_B) && SIMCIRCLE_REV_B
+      dumpRegisterBlock(address, 0x09, 14);
+#else
       dumpRegisterBlock(address, 0x3B, 14);
+#endif
       for (int tick = 0; tick < 50; ++tick) { pumpLogs(); delay(1); }
     }
   }
@@ -382,7 +404,7 @@ void diagnoseI2c() {
       if (ackStatus == 0) {
         probeRegister(address, 0x75, false);
         probeRegister(address, 0x75, true);
-        probeRegister(address, 0x6B, false);
+        probeRegister(address, motion::kBoardImuPowerRegister, false);
       }
       pumpLogs();
     }
@@ -427,6 +449,9 @@ void handleControls() {
   }
 }
 void setup() {
+#if defined(SIMCIRCLE_REV_B) && SIMCIRCLE_REV_B
+  boardPower.begin(); // First setup action; CORE hook held power before constructors.
+#endif
   Serial.begin(115200);
   Serial.setTxTimeoutMs(1);
   tiltRgbLed.begin();
@@ -443,16 +468,39 @@ void setup() {
   tft.setRotation(0);
   tft.setTextWrap(false);
   const uint16_t colors[] = {RED, GREEN, 0x001F};
-  for (uint16_t color : colors) { tft.fillScreen(color); delay(300); }
+  for (uint16_t color : colors) {
+    tft.fillScreen(color);
+#if defined(SIMCIRCLE_REV_B) && SIMCIRCLE_REV_B
+    const uint32_t began = millis();
+    while (static_cast<uint32_t>(millis() - began) < 300) {
+      if (!boardPower.update()) return;
+      delay(1);
+    }
+#else
+    delay(300);
+#endif
+  }
   tft.fillScreen(BLACK);
   tft.drawCircle(119, 119, 118, DIM);
   centerText(tft, 120, 14, "IMU TEST", WHITE, 2);
   centerText(tft, 120, 212, "B1:CAL  B2:MODE", WHITE);
   if (!scope.getBuffer() || !numbers.getBuffer()) {
     centerText(tft, 120, 108, "NO DRAW BUFFER", RED);
+#if defined(SIMCIRCLE_REV_B) && SIMCIRCLE_REV_B
+    uint32_t lastFatalLog = millis() - 1000;
+    while (true) {
+      if (!boardPower.update()) return;
+      if (static_cast<uint32_t>(millis() - lastFatalLog) >= 1000) {
+        if (Serial) Serial.println("IMU_DIAG FATAL: no draw buffer");
+        lastFatalLog = millis();
+      }
+      delay(1);
+    }
+#else
     while (true) { if (Serial) Serial.println("IMU_DIAG FATAL: no draw buffer"); delay(1000); }
+#endif
   }
-  mountReady = mountSettings.begin("gravity-sand", false);
+  mountReady = mountSettings.begin(hardware::kMountPreferencesNamespace, false);
   if (mountReady) {
     swapAxes = mountSettings.getBool("swap", hardware::kImuSwapAxes);
     invertX = mountSettings.getBool("flipX", hardware::kImuFlipX);
@@ -460,6 +508,11 @@ void setup() {
   }
   imu.setMapping(swapAxes, invertX, invertY);
   imu.begin();
+#if defined(SIMCIRCLE_REV_B) && SIMCIRCLE_REV_B
+  logMessage("POWER RevB GPIO5 sense/GPIO6 HOLD; fresh power press/release=OFF; USB host defers OFF; no timer. early=%d ctor_hold=%d\n",
+             powerhold::earlyStartupAsserted(), powerhold::heldAtConstructorCheckpoint());
+  if (!boardPower.update()) return;
+#endif
   previousOnline = imu.online;
   logMessage("DISPLAY: GC9A01 color sequence sent; SPI=%luHz. Visual confirmation required.\n", (unsigned long)hardware::kLcdSpiHz);
   showHelp();
@@ -468,6 +521,14 @@ void setup() {
   lastSampleCount = imu.samples;
 }
 void loop() {
+#if defined(SIMCIRCLE_REV_B) && SIMCIRCLE_REV_B
+  if (!boardPower.update()) {
+    // If power persists briefly, stop all new display/sensor work after cutoff.
+    pumpLogs();
+    delay(1);
+    return;
+  }
+#endif
   serviceMotion();
   updateCalibration();
   handleControls();

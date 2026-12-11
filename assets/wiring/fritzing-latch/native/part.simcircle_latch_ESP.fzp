@@ -1,0 +1,193 @@
+<?xml version='1.0' encoding='utf-8'?>
+<module moduleId="SimCircleLatch_ESP_20261204_v1" fritzingVersion="1.0.3">
+  <version>1</version>
+  <author>SimCircle / Codex</author>
+  <title>ESP32-S3 Super Mini</title>
+  <label>ESP</label>
+  <date>2026-12-04</date>
+  <description>Original connection-layout part for the LP0701 latch. Breadboard view only; no manufacturing PCB footprint or simulation model.</description>
+  <properties>
+    <property name="family">SimCircle latch esp32</property>
+    <property name="part number">ESP32-S3 Super Mini</property>
+  </properties>
+  <views>
+    <iconView>
+      <layers image="icon/simcircle_latch_ESP.svg">
+        <layer layerId="icon" />
+      </layers>
+    </iconView>
+    <breadboardView>
+      <layers image="breadboard/simcircle_latch_ESP.svg">
+        <layer layerId="breadboard" />
+      </layers>
+    </breadboardView>
+  </views>
+  <connectors>
+    <connector id="connector_TX" name="TX" type="male">
+      <description>TX</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector_TX" terminalId="terminal_TX" />
+        </breadboardView>
+      </views>
+    </connector>
+    <connector id="connector_RX" name="RX" type="male">
+      <description>RX</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector_RX" terminalId="terminal_RX" />
+        </breadboardView>
+      </views>
+    </connector>
+    <connector id="connector_GPIO1" name="GPIO1" type="male">
+      <description>GPIO1</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector_GPIO1" terminalId="terminal_GPIO1" />
+        </breadboardView>
+      </views>
+    </connector>
+    <connector id="connector_GPIO2" name="GPIO2" type="male">
+      <description>GPIO2</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector_GPIO2" terminalId="terminal_GPIO2" />
+        </breadboardView>
+      </views>
+    </connector>
+    <connector id="connector_GPIO3" name="GPIO3" type="male">
+      <description>GPIO3</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector_GPIO3" terminalId="terminal_GPIO3" />
+        </breadboardView>
+      </views>
+    </connector>
+    <connector id="connector_GPIO4" name="GPIO4" type="male">
+      <description>GPIO4</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector_GPIO4" terminalId="terminal_GPIO4" />
+        </breadboardView>
+      </views>
+    </connector>
+    <connector id="connector_GPIO5" name="GPIO5" type="male">
+      <description>GPIO5</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector_GPIO5" terminalId="terminal_GPIO5" />
+        </breadboardView>
+      </views>
+    </connector>
+    <connector id="connector_GPIO6" name="GPIO6" type="male">
+      <description>GPIO6</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector_GPIO6" terminalId="terminal_GPIO6" />
+        </breadboardView>
+      </views>
+    </connector>
+    <connector id="connector_GPIO7" name="GPIO7" type="male">
+      <description>GPIO7</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector_GPIO7" terminalId="terminal_GPIO7" />
+        </breadboardView>
+      </views>
+    </connector>
+    <connector id="connector_5V" name="5V" type="male">
+      <description>5V</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector_5V" terminalId="terminal_5V" />
+        </breadboardView>
+      </views>
+    </connector>
+    <connector id="connector_GND" name="GND" type="male">
+      <description>GND</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector_GND" terminalId="terminal_GND" />
+        </breadboardView>
+      </views>
+    </connector>
+    <connector id="connector_3V3" name="3V3" type="male">
+      <description>3V3</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector_3V3" terminalId="terminal_3V3" />
+        </breadboardView>
+      </views>
+    </connector>
+    <connector id="connector_GPIO13" name="GPIO13" type="male">
+      <description>GPIO13</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector_GPIO13" terminalId="terminal_GPIO13" />
+        </breadboardView>
+      </views>
+    </connector>
+    <connector id="connector_GPIO12" name="GPIO12" type="male">
+      <description>GPIO12</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector_GPIO12" terminalId="terminal_GPIO12" />
+        </breadboardView>
+      </views>
+    </connector>
+    <connector id="connector_GPIO11" name="GPIO11" type="male">
+      <description>GPIO11</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector_GPIO11" terminalId="terminal_GPIO11" />
+        </breadboardView>
+      </views>
+    </connector>
+    <connector id="connector_GPIO10" name="GPIO10" type="male">
+      <description>GPIO10</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector_GPIO10" terminalId="terminal_GPIO10" />
+        </breadboardView>
+      </views>
+    </connector>
+    <connector id="connector_GPIO9" name="GPIO9" type="male">
+      <description>GPIO9</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector_GPIO9" terminalId="terminal_GPIO9" />
+        </breadboardView>
+      </views>
+    </connector>
+    <connector id="connector_GPIO8" name="GPIO8" type="male">
+      <description>GPIO8</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector_GPIO8" terminalId="terminal_GPIO8" />
+        </breadboardView>
+      </views>
+    </connector>
+    <connector id="connector_BPLUS" name="B+ (rear)" type="male">
+      <description>B+ (rear)</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector_BPLUS" terminalId="terminal_BPLUS" />
+        </breadboardView>
+      </views>
+    </connector>
+    <connector id="connector_BMINUS" name="B- (rear)" type="male">
+      <description>B- (rear)</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector_BMINUS" terminalId="terminal_BMINUS" />
+        </breadboardView>
+      </views>
+    </connector>
+  </connectors>
+  <buses>
+    <bus id="bus_0">
+      <nodeMember connectorId="connector_GND" />
+      <nodeMember connectorId="connector_BMINUS" />
+    </bus>
+  </buses>
+</module>

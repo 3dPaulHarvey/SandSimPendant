@@ -1,0 +1,26 @@
+[
+  {
+    "path": "shared/BoardConfig.h",
+    "added_lines": 25,
+    "removed_lines": 3,
+    "sha256": "c68dc249ecec01d53d466b73da19a69b50127b84df592beb121d635a37f8960d"
+  },
+  {
+    "path": "shared/ICM42670Motion.h",
+    "added_lines": 7,
+    "removed_lines": 1,
+    "sha256": "9330c6307ebc99e1630ed3869edebbd74ad10da8674d9f38a2a027cdfa887cf9"
+  },
+  {
+    "path": "Gravity_Sand/Gravity_Sand.ino",
+    "added_lines": 1,
+    "removed_lines": 1,
+    "sha256": "80825dfabf380c41d40bff4ec1fdd0e948dfb4f56b6ba73ab08d26467fde438d"
+  },
+  {
+    "path": "MPU_Visualizer/MPU_Visualizer.ino",
+    "added_lines": 17,
+    "removed_lines": 9,
+    "sha256": "f08a40db8b0b5dfde30d4421d62f9e7fe3482ebb1c7137bd95ba9c113acfc794"
+  }
+]

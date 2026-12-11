@@ -1,0 +1,90 @@
+{
+  "status": "PLACEMENT FEASIBILITY PASS; UNROUTED SAMPLE",
+  "candidate": "tmp/revc36_feasibility/placement_candidate.kicad_pcb",
+  "candidate_sha256": "8ef3df66a5b1e31ec03ed83f2e27e4c15af8ac0ddc8b6f70b40f6bbbd4a34a8e",
+  "rev_b_preserved": true,
+  "diameter_mm": 36,
+  "copper_layers": 2,
+  "thickness_mm": 1.6,
+  "electrical_references": 81,
+  "side_counts": {
+    "F": 49,
+    "B": 32
+  },
+  "omitted_mechanical_only_refs": [
+    "H1",
+    "H2",
+    "H3",
+    "H4"
+  ],
+  "area_mm2": {
+    "disk_each_face": 1017.8760197630929,
+    "front_courtyards": 542.5799,
+    "back_courtyards": 332.3242,
+    "electrical_courtyards_total": 874.9041,
+    "original_all85_courtyards": 972.9141
+  },
+  "packing_assessment": "The unchanged electrical footprints fit geometrically on both faces. One-face placement would consume about86% of disk area in courtyards before curved-edge and routing losses; two-sided placement is practical for this sample.",
+  "placement_checks": "All81 packed; no internal circle/courtyard/opposite-through-hole/declared-ground-reserve violations. Independent native-pad and shape checks in tmp/revc36_models/placement_audit.json are the authority for the current hash.",
+  "critical_cluster_notes": [
+    "U1,Y1,L3,C11,C12,L2,C3,C5,C7,C8,C9 retain the recorded90-degree affine source transform; C4 moved only0.05/0.03mm for courtyard spacing.",
+    "U2 remains on top at0degrees; C13,C14,C15 are explicitly next to their intended IMU supply pins.",
+    "U5 is top180degrees; local C26 is1.6mm straight pad distance from U5.VBUS.",
+    "Charger and converter active parts are bottom; local IC/inductor opposite-layer ground reserves are kept clear of active pads.",
+    "Q4/Q5,R25/R26,U6,C25,R19/R20,R27/R28 remain bottom with local protection parts; actual current-path and thermal-copper routing remain to be engineered.",
+    "RESET and BOOT are both top; the previous USB-shell courtyard-overlap placement was eliminated."
+  ],
+  "remaining_work": [
+    "Route the new placement, then validate ground returns, power-loop widths/lengths, USB return continuity, thermal copper and complete native DRC/connectivity.",
+    "Check USB cable/overmold access. All of J2 body fits the disk, but current PCB extends1.635mm beyond its marked nominal PCB-edge plane at the circle center.",
+    "Confirm enclosure supports and front/back component height. Original four mounting holes are omitted; no new attachment method is certified.",
+    "Review manufacturing and assembly process for both-side SMT and filled/capped thermal holes before any fabrication release."
+  ],
+  "not_a_fabrication_release": true,
+  "files": [
+    "inspect_board.py",
+    "variants.py",
+    "variants.json",
+    "pack.py",
+    "placements.json",
+    "make_candidate.py",
+    "placement_candidate.kicad_pcb",
+    "placement_sample.png",
+    "placement_sample.svg"
+  ],
+  "placement_anchor_convention": "placements.x/y are courtyard centers. placements.origin gives actual footprint origin; add82mm to both coordinates for native board position. Circle center is native100,100.",
+  "source_affine_transform": {
+    "rotation_deg": 90,
+    "source_origin_native_mm": [
+      132,
+      129
+    ],
+    "destination_origin_native_mm": [
+      102.3,
+      100.1
+    ],
+    "matrix": [
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "references": [
+      "U1",
+      "Y1",
+      "L3",
+      "C11",
+      "C12",
+      "L2",
+      "C3",
+      "C5",
+      "C7",
+      "C8",
+      "C9"
+    ]
+  }
+}

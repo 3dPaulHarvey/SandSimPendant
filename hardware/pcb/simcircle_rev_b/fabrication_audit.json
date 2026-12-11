@@ -1,0 +1,242 @@
+{
+  "board": "simcircle_rev_b.kicad_pcb",
+  "board_sha256": "0b51455e61cf20b844c95769e68569cb6ed84d064eb294f1e7841f56c2ebbba6",
+  "checked_at_utc": "2026-12-09T11:54:01.300167+00:00",
+  "kicad_version": "10.0.6",
+  "scope": "Saved-board comparison of drill hits, X2 layer functions, outline geometry and IPC nodes",
+  "drills": [
+    {
+      "file": "simcircle_rev_b-NPTH.drl",
+      "function": "NonPlated,1,2,NPTH",
+      "tools_mm": {
+        "1": 0.65,
+        "2": 2.2
+      },
+      "holes_and_slots": 6,
+      "slots": 0
+    },
+    {
+      "file": "simcircle_rev_b-PTH.drl",
+      "function": "Plated,1,2,PTH",
+      "tools_mm": {
+        "1": 0.2,
+        "2": 0.2,
+        "3": 0.3,
+        "4": 0.3,
+        "5": 0.6,
+        "6": 1.1
+      },
+      "holes_and_slots": 178,
+      "slots": 4
+    }
+  ],
+  "drill_counts": {
+    "expected": 184,
+    "exported": 184,
+    "plated": 178,
+    "nonplated": 6,
+    "slots": 4
+  },
+  "gerber_layers": {
+    "Copper,L2,Bot": [
+      "simcircle_rev_b-B_Cu.gbl"
+    ],
+    "Soldermask,Bot": [
+      "simcircle_rev_b-B_Mask.gbs"
+    ],
+    "Paste,Bot": [
+      "simcircle_rev_b-B_Paste.gbp"
+    ],
+    "Legend,Bot": [
+      "simcircle_rev_b-B_Silkscreen.gbo"
+    ],
+    "Profile,NP": [
+      "simcircle_rev_b-Edge_Cuts.gm1"
+    ],
+    "Copper,L1,Top": [
+      "simcircle_rev_b-F_Cu.gtl"
+    ],
+    "Soldermask,Top": [
+      "simcircle_rev_b-F_Mask.gts"
+    ],
+    "Paste,Top": [
+      "simcircle_rev_b-F_Paste.gtp"
+    ],
+    "Legend,Top": [
+      "simcircle_rev_b-F_Silkscreen.gto"
+    ]
+  },
+  "outline": {
+    "dimensions_mm": [
+      65.0,
+      50.0
+    ],
+    "segments": 4,
+    "closed": true
+  },
+  "ipc": {
+    "file": "simcircle_rev_b.d356",
+    "expected_records": 473,
+    "exported_records": 473,
+    "coordinate_resolution_mm": 0.00254,
+    "non_copper_pads_excluded": 38,
+    "nname_aliases": {
+      "M0000": "unconnected-(J2-SBU1-PadA8)",
+      "M0001": "unconnected-(J2-SBU2-PadB8)",
+      "M0002": "unconnected-(U1-GPIO17-Pad23)",
+      "M0003": "unconnected-(U1-GPIO18-Pad24)",
+      "M0004": "unconnected-(U1-GPIO21-Pad27)",
+      "M0005": "unconnected-(U1-GPIO33-Pad38)",
+      "M0006": "unconnected-(U1-GPIO34-Pad39)",
+      "M0007": "unconnected-(U1-GPIO35-Pad40)",
+      "M0008": "unconnected-(U1-GPIO36-Pad41)",
+      "M0009": "unconnected-(U1-GPIO37-Pad42)",
+      "M000A": "unconnected-(U1-GPIO38-Pad43)",
+      "M000B": "unconnected-(U1-GPIO4-Pad9)",
+      "M000C": "unconnected-(U1-LNA_IN-Pad1)",
+      "M000D": "unconnected-(U1-MTCK-Pad44)",
+      "M000E": "unconnected-(U1-MTDI-Pad47)",
+      "M000F": "unconnected-(U1-MTDO-Pad45)",
+      "M000G": "unconnected-(U1-MTMS-Pad48)",
+      "M000H": "unconnected-(U1-SPICLK-Pad33)",
+      "M000I": "unconnected-(U1-SPICLK_N-Pad36)",
+      "M000J": "unconnected-(U1-SPICLK_P-Pad37)",
+      "M000K": "unconnected-(U1-SPICS0-Pad32)",
+      "M000L": "unconnected-(U1-SPICS1-Pad28)",
+      "M000M": "unconnected-(U1-SPID-Pad35)",
+      "M000N": "unconnected-(U1-SPIHD-Pad30)",
+      "M000O": "unconnected-(U1-SPIQ-Pad34)",
+      "M000P": "unconnected-(U1-SPIWP-Pad31)",
+      "M000Q": "unconnected-(U1-XTAL_32K_N-Pad22)",
+      "M000R": "unconnected-(U2-INT1_{slash}_INT-Pad4)",
+      "M000S": "unconnected-(U2-INT2-Pad9)",
+      "M000T": "unconnected-(U2-RESV-Pad10)",
+      "M000U": "unconnected-(U2-RESV-Pad11)",
+      "M000V": "unconnected-(U2-RESV-Pad2)",
+      "M000W": "unconnected-(U2-RESV-Pad3)",
+      "M000X": "unconnected-(U3-ITERM-Pad15)",
+      "M000Y": "unconnected-(U3-PGOOD_N-Pad7)",
+      "M000Z": "unconnected-(U4-PG-Pad14)",
+      "M0010": "unconnected-(U6-NC-Pad1)"
+    },
+    "nname_alias_count": 37,
+    "singleton_nc_net_count": 37,
+    "net_record_counts": {
+      "3V3": 30,
+      "BAT_POS": 6,
+      "BAT_TS": 3,
+      "BOOT": 10,
+      "CC1": 2,
+      "CC2": 4,
+      "CELL_N": 7,
+      "CHG_LED": 2,
+      "CHG_N": 4,
+      "EN": 9,
+      "FET_COUT": 5,
+      "FET_DOUT": 3,
+      "FET_MID": 2,
+      "GAME1": 3,
+      "GAME2": 3,
+      "GATE": 6,
+      "GND": 167,
+      "HOLD": 4,
+      "ILIM": 2,
+      "IMU_SCL": 5,
+      "IMU_SDA": 6,
+      "ISET": 2,
+      "LCD_CS": 4,
+      "LCD_DC": 4,
+      "LCD_MOSI": 6,
+      "LCD_RST": 6,
+      "LCD_SCK": 4,
+      "N/C": 6,
+      "PROT_VDD": 3,
+      "PROT_VM": 4,
+      "Q2_BASE": 3,
+      "Q2_COL": 2,
+      "Q3_BASE": 3,
+      "RF_3V3": 4,
+      "SENSE": 4,
+      "SENSE_IN": 5,
+      "SENSE_MID": 2,
+      "STRAP3": 2,
+      "STRAP45": 4,
+      "STRAP46": 4,
+      "SW_L1": 3,
+      "SW_L2": 3,
+      "SYS_RAW": 5,
+      "SYS_SW": 8,
+      "TMR": 2,
+      "UART_RX": 4,
+      "UART_TX": 3,
+      "USB_DM": 5,
+      "USB_DM_MCU": 2,
+      "USB_DP": 5,
+      "USB_DP_MCU": 2,
+      "USB_EN1": 7,
+      "USB_EN2": 5,
+      "VBUS": 12,
+      "VDD_SPI": 3,
+      "VINA": 4,
+      "XTAL_LOAD": 3,
+      "XTAL_N": 3,
+      "XTAL_P": 2,
+      "unconnected-(J2-SBU1-PadA8)": 1,
+      "unconnected-(J2-SBU2-PadB8)": 1,
+      "unconnected-(U1-GPIO17-Pad23)": 1,
+      "unconnected-(U1-GPIO18-Pad24)": 1,
+      "unconnected-(U1-GPIO21-Pad27)": 1,
+      "unconnected-(U1-GPIO33-Pad38)": 1,
+      "unconnected-(U1-GPIO34-Pad39)": 1,
+      "unconnected-(U1-GPIO35-Pad40)": 1,
+      "unconnected-(U1-GPIO36-Pad41)": 1,
+      "unconnected-(U1-GPIO37-Pad42)": 1,
+      "unconnected-(U1-GPIO38-Pad43)": 1,
+      "unconnected-(U1-GPIO4-Pad9)": 1,
+      "unconnected-(U1-LNA_IN-Pad1)": 1,
+      "unconnected-(U1-MTCK-Pad44)": 1,
+      "unconnected-(U1-MTDI-Pad47)": 1,
+      "unconnected-(U1-MTDO-Pad45)": 1,
+      "unconnected-(U1-MTMS-Pad48)": 1,
+      "unconnected-(U1-SPICLK-Pad33)": 1,
+      "unconnected-(U1-SPICLK_N-Pad36)": 1,
+      "unconnected-(U1-SPICLK_P-Pad37)": 1,
+      "unconnected-(U1-SPICS0-Pad32)": 1,
+      "unconnected-(U1-SPICS1-Pad28)": 1,
+      "unconnected-(U1-SPID-Pad35)": 1,
+      "unconnected-(U1-SPIHD-Pad30)": 1,
+      "unconnected-(U1-SPIQ-Pad34)": 1,
+      "unconnected-(U1-SPIWP-Pad31)": 1,
+      "unconnected-(U1-XTAL_32K_N-Pad22)": 1,
+      "unconnected-(U2-INT1_{slash}_INT-Pad4)": 1,
+      "unconnected-(U2-INT2-Pad9)": 1,
+      "unconnected-(U2-RESV-Pad10)": 1,
+      "unconnected-(U2-RESV-Pad11)": 1,
+      "unconnected-(U2-RESV-Pad2)": 1,
+      "unconnected-(U2-RESV-Pad3)": 1,
+      "unconnected-(U3-ITERM-Pad15)": 1,
+      "unconnected-(U3-PGOOD_N-Pad7)": 1,
+      "unconnected-(U4-PG-Pad14)": 1,
+      "unconnected-(U6-NC-Pad1)": 1
+    }
+  },
+  "export_sha256": {
+    "simcircle_rev_b-B_Cu.gbl": "85b537ddfecac6431af8417864f9a38cc4f16d85df161ddec4c981b1e9cc01dc",
+    "simcircle_rev_b-B_Mask.gbs": "20b556eab3178cb0ff8ab618cde97c446377e0a4457f1ca2bb6c760d83be4e2f",
+    "simcircle_rev_b-B_Paste.gbp": "cc02de5761c8a0b566ea3bcc06c82055527335b49124f4a81c4d6cd96fa53461",
+    "simcircle_rev_b-B_Silkscreen.gbo": "6c4fe75fbb3611584a38a084e31e5b55207352e95a775dffa4232deddd6df233",
+    "simcircle_rev_b-Edge_Cuts.gm1": "2d565a65d6f59aea4bebe9522d1ae9487aec139f82660f61ed363e32cf3d6dd9",
+    "simcircle_rev_b-F_Cu.gtl": "519d4a6b3e67fe72b828bbb0f1b9d263cd1e250e57946350e89efab97428574f",
+    "simcircle_rev_b-F_Mask.gts": "0f6f5a3d5564d772eae2508d07e568e501a75a4cb978b1e9fafbf02774b7e8e3",
+    "simcircle_rev_b-F_Paste.gtp": "17a1f111322e6c70be882e41c5bfa81ea87e62c405091fa3a5bf8c693f23487f",
+    "simcircle_rev_b-F_Silkscreen.gto": "29ef9f80b1cf1f69b4a6a93112f7d7a02d1df0af58f925936e302e56cebf0b10",
+    "simcircle_rev_b-job.gbrjob": "29bdfd53bd2823bf70ec05d49d183f31f62b4230c8f1faf0f20af17e4f224b77",
+    "simcircle_rev_b-NPTH-drl_map.svg": "30f2cde4c5a804a659a13305e88dcf8cbc6d1734b575540229f0fe316d4c3e19",
+    "simcircle_rev_b-NPTH.drl": "e481e360372c14c8fbf2c6addaecaa5b24cd96ba05d8ad0340a1076f8e82228b",
+    "simcircle_rev_b-PTH-drl_map.svg": "b7e46ca07771728030d82df6c32eb9777fe58c96575257d63be6dde556c55ddc",
+    "simcircle_rev_b-PTH.drl": "a65ff8e1517202e712f1d22a036999028f03e021bf9ea2d9f384cfd3fc2a1903",
+    "simcircle_rev_b.d356": "b5c978c5cddc3689d2f23c739beb8c58f8b5c5b4d70fd35a55236da17e0e659b"
+  },
+  "errors": [],
+  "passed": true
+}

@@ -1,0 +1,150 @@
+GPIO6 HOLD / GPIO5 BUTTON — proposed diode-free latch
+Date: 2026-11-28
+Generated with the built-in image_gen tool. No firmware implementation or upload.
+Artifact: momentary-power-latch-gpio6-hold-no-diodes.png
+Status: netlist and displayed wiring checked; DC estimates only, not bench-tested.
+
+EXACT NETLIST
+BAT_POS: 1S LiPo +, Q1 source, R1 upper end.
+BOARD_BPLUS: Q1 drain, ESP32-S3 Super Mini rear B+.
+GATE: Q1 gate, R1 lower end, S1 upper contact, R4 first end, Q3 gate.
+COLLECTOR: R4 second end, Q2 collector.
+BASE: Q2 base, R2 transistor end, R3 upper end.
+HOLD: GPIO6, R2 other end.
+SENSE: GPIO5, Q3 drain.
+GND: LiPo -, ESP B-/GND, Q2 emitter, R3 lower end, Q3 source, S1 lower contact.
+R1 47k; R2 100k; R3 100k; R4 22k. Use 1/8 W (0.125 W), 1% resistors.
+Q1 DMP2035U P-channel MOSFET.
+Q2 MMBT3904 NPN.
+Q3 DMN1019USN low-threshold N-channel MOSFET.
+S1 ordinary SPST normally-open momentary.
+Terminal letters identify functions, not physical package positions: use manufacturer pinouts.
+No external diodes, capacitor, or GPIO5 pull-up resistor.
+
+OPERATION / FIRMWARE REQUIREMENTS
+GPIO6 is OUTPUT HIGH to keep Q2 on and power held on. It is LOW for cutoff.
+GPIO5 is INPUT_PULLUP. In the running state, LOW means released; HIGH means pressed.
+Hold S1 until firmware asserts GPIO6 HIGH early in startup.
+Ignore this initial held press until a stable release; then arm press/release shutdown.
+Debounce the switch; lower GPIO6 after the next recognized press/release or X-minute timeout.
+Button held closed overrides battery cutoff until released.
+GPIO6 drives the NPN, not the P-MOSFET gate directly. Do not tie GPIO6 to 3V3.
+C1 is omitted: insertion of the battery may produce unwanted power-up.
+USB powers the board independently. Keep GPIO6 HIGH while USB is present for onboard charging;
+defer cutoff until USB is absent. Verify USB detection on this actual board before implementation.
+The Nologo reference shows an existing 100k/100k VBUS divider to GPIO3 and a battery-to-VBUS
+diode. A digital HIGH on the 5V header alone does not indicate USB presence. GPIO3 is a strapping
+pin; if this reference matches, use it read-only for ADC sensing without added pulls.
+
+WHY R4 / Q3
+In the original sketch Q2 holds the same node that the button grounds near 0 V, making a second
+press indistinguishable. R4 leaves a small gate voltage while latched. Q3 detects the additional
+drop to 0 V when the button is pressed, and buffers the battery-level node from the MCU.
+Q3 must be the low-threshold type specified, not a generic 2N7002 substitute.
+R3 is a base-to-ground pull-down for a defined off state while the MCU is unpowered/reset;
+it is not an emitter series resistor. R1 provides the P-MOSFET turn-off pull-up.
+R2 limits NPN base current. None of these four resistors should be omitted in this version.
+
+RESISTOR POWER CHECK
+The owner's 1/8 W resistors require no resistance changes. Rating: 125 mW each.
+Conservative bound assuming the entire 4.2 V battery voltage across each resistor
+individually, with resistance at the -1% tolerance limit; P = V^2/R:
+R1 47k: 0.379 mW; R2 100k: 0.178 mW; R3 100k: 0.178 mW; R4 22k: 0.810 mW.
+These are deliberately loose bounds, not normal simultaneous operating powers.
+The largest bound is under 0.65% of a 125 mW rating. No wiring/image change needed.
+
+DC ESTIMATES (nominal resistors; assume Q2 VCE = 0 to 0.2 V)
+VGATE = (VBAT*22k + VCE*47k)/(47k+22k).
+VBAT 3.0 V: VGATE 0.957-1.093 V; |Q1 VGS| 1.907-2.043 V.
+VBAT 3.3 V: VGATE 1.052-1.188 V; |Q1 VGS| 2.112-2.248 V.
+VBAT 3.7 V: VGATE 1.180-1.316 V; |Q1 VGS| 2.384-2.520 V.
+VBAT 4.2 V: VGATE 1.339-1.475 V; |Q1 VGS| 2.725-2.861 V.
+Q3 VGS(th) maximum 0.8 V at ID=250 uA, 25 C; GPIO internal pull-up nominal 45k gives
+about 73 uA at 3.3 V when pulled low. Threshold is not a full-on RDS(on) specification.
+The Q3 1.2 V RDS(on) rating does not establish the worst-case behavior at the smallest
+calculated gate voltage. Temperature, leakage, resistor tolerance, MCU input thresholds,
+and startup behavior still require validation. The calculation down to a 3.0 V cell is
+not a claim that this board's regulator keeps the ESP in specification at that voltage.
+Q1 has an RDS(on) specification at VGS=-1.8 V.
+At a nominal 0.7 V NPN base voltage, base current is
+(3.3-0.7)/100k - 0.7/100k = 19 uA.
+
+BENCH VALIDATION STILL REQUIRED
+1. Verify physical part pinouts and the actual board's battery/charger topology.
+2. Test insertion/startup and how long S1 must remain held before firmware latches power.
+3. Measure GPIO5 released LOW and pressed HIGH at low/full battery under real load and temperature.
+4. Test button and timer shutdown, reset/brownout behavior, leakage, and held-button behavior.
+5. Verify USB charging with Q1 held on and correct USB presence detection.
+Do not rely on the P-MOSFET body diode as the intended charging path with the latch off.
+
+PRIMARY SOURCES
+https://www.diodes.com/part/view/DMP2035U
+https://www.diodes.com/datasheet/download/DMN1019USN.pdf
+https://assets.nexperia.com/documents/data-sheet/MMBT3904.pdf
+https://docs.espressif.com/projects/arduino-esp32/en/latest/api/gpio.html
+https://www.nologo.tech/assets/img/esp32/esp32s3supermini/1.png
+
+INITIAL GENERATION PROMPT
+Use case: scientific-educational / corrected circuit diagram.
+Use the user's latest HAND-DRAWN black-line sketch as the layout reference (battery left, P-MOS above NPN, ESP right, SPST button to ground). Ignore any incorrect colored draft wiring in other reference images. Produce a NEW readable wiring diagram for the following exact diode-free circuit. All transistor devices should be explicit lettered TERMINAL BLOCKS, with NO invented internal diode/schematic symbols or physical pin numbering.
+
+Title: "GPIO6 HOLDS POWER • GPIO5 READS THE BUTTON"
+Subtitle: "One SPST momentary switch • No BAT54C • 1S LiPo"
+White background, large readable labels, thin colored wires, junction dots only for real connections. Generous layout, no callouts obscuring wires. Engineering accuracy is paramount. Keep it as simple and readable as possible.
+
+EXACT CIRCUIT NETLIST:
+BAT_POS: battery positive (3.7 V nominal / 4.2 V full), Q1 SOURCE, R1 upper end.
+Q1 = DMP2035U P-channel MOSFET.
+Q1 DRAIN goes to ESP32-S3 Super Mini rear B+.
+Q1 GATE is node named "GATE".
+R1 =47 kΩ from BAT_POS to GATE.
+S1 =ordinary SPST normally-open momentary switch, connects GATE DIRECTLY to GND when pressed. Only one pole, only one switch.
+
+Q2 =MMBT3904 NPN transistor, below Q1.
+R4 =22 kΩ from GATE to Q2 COLLECTOR C. This resistor is IN SERIES between Q1gate and Q2collector; unlike the user's first sketch they are NOT directly shorted together.
+Q2 EMITTER E DIRECTLY to GND, no resistor in its emitter.
+ESP GPIO6 → R2 100 kΩ → Q2 BASE B.
+R3 =100 kΩ from Q2 BASE B (after R2, on transistor side) to GND.
+GPIO6 label: "HOLD output: HIGH = ON / LOW = OFF".
+
+Q3 =DMN1019USN low-threshold N-channel MOSFET. This is a small added sensing transistor.
+Q3 GATE G connects to same GATE node as Q1gate and S1 upper contact.
+Q3 SOURCE S goes DIRECTLY to GND.
+Q3 DRAIN D connects ONLY to ESP GPIO5. GPIO5 is INPUT_PULLUP (internal pull-up). No external 3V3 wire or pull-up resistor.
+GPIO5 label: "BUTTON input (INPUT_PULLUP)" and "Released = LOW / Pressed = HIGH".
+Use a local matching "GATE" net label at Q3 G if a long wire would clutter. Label matching GATE tags as the same electrical net. Do NOT connect Q3 drain or GPIO5 to GATE.
+Q3 separates battery-level gate voltage from the GPIO input. Only Q3 gate may see battery-level voltage; its drain is the 3.3V input node.
+
+COMMON GND:
+Battery negative, ESP B-/GND, Q2 E, R3 lower end, Q3 S, S1 lower contact all common. Use shared ground symbols if needed to avoid crossings, clearly explained as common GND.
+
+TOTAL PARTS:
+Q1 P-MOS, Q2 NPN, Q3 N-MOS; R1 47k, R2 100k, R3 100k, R4 22k; one SPST button. NO diodes, NO C1, NO other capacitor, NO external 3V3 pull-up.
+C1 intentionally omitted; mention startup state must be checked.
+
+EXPLANATORY LABELS:
+Next to R4: "Creates a distinct button-sense voltage".
+Next to Q3: "Added sensing MOSFET — use this low-threshold type".
+Small operating explanation:
+"GPIO6 HIGH: Q2 holds GATE around 1.0–1.5 V; Q1 conducts; GPIO5 reads LOW."
+"Button pressed: GATE goes to 0 V; Q1 stays on; GPIO5 reads HIGH."
+"Firmware lowers GPIO6 after a new press/release or after X minutes."
+"Hold button until firmware asserts GPIO6 at startup; ignore that first press."
+"USB charging: keep GPIO6 HIGH; defer shutdown while USB is present."
+"Factory GPIO3 USB sensing still needs confirmation on this board."
+"No C1: battery connection may cause unintended startup."
+"Proposed circuit: voltage estimates only; verify low-battery sensing and startup on hardware."
+
+Important physical diagram checks:
+R3 MUST connect to BASE side of R2, not GPIO side.
+S1 MUST connect to GATE, not an unlabeled side of Q2.
+R4 MUST be between GATE and Q2 C.
+Q3 G connects to GATE; Q3 D connects GPIO5; Q3 S goesGND.
+GPIO6 is outputHIGH to turnON viaQ2; do not label GPIO6LOW as holdON.
+Power layout must retain user's battery+→Q1S, Q1D→ESP B+; negativecommon.
+Terminal block labels accurately identify C/B/E and S/G/D and are not physical package pad diagrams.
+Return one complete clean accurate diagram.
+
+CORRECTION PROMPT
+Correct ONLY two clarity errors in this circuit image. (1) Q3's G terminal currently has a floating green stub. It MUST be electrically connected by a visible continuous GREEN wire to the existing green GATE net (Q1 gate / R1 bottom / R4 left / S1 upper contact). Add a junction dot on the vertical green wire ABOVE S1's upper contact, around x398 y520 in the 1536x1024 reference, run a short branch right to x430, then down to Q3 G-terminal height around y613, then right into the Q3 G pin. Keep this branch clear of the open switch and do not connect it to ground or Q3 S. That makes Q3 G connected to the gate node, not floating. (2) Remove the green 'Added sensing MOSFET — use this low-threshold type' callout and its arrow because it obscures the Q2 emitter wire. Restore Q2 emitter's continuous blue wire straight down to the ground junction underneath. Q3's name DMN1019USN already identifies the required type. Preserve ALL other labels, component values, wire connections, layout, and explanatory notes exactly. Do NOT change any other circuit connections. Output complete corrected image.
+

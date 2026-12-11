@@ -1,0 +1,6 @@
+UNROUTED PLACEMENT SAMPLE - NO GERBERS
+
+201 unconnected items remain. Do not order as a working PCB.
+Two copper layers;69SMT plus USB on rear. Header position and2.5mm gap provisional.
+Retain28 filled, planarized, copper-capped thermal holes; vendor process review required.
+Complete routing, current/Kelvin/ground review, physical mating checks and prototype tests before release.
