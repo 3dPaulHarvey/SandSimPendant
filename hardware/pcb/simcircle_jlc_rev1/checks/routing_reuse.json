@@ -1,0 +1,457 @@
+{
+  "original_segments": 1874,
+  "preserved_segments": 1123,
+  "original_length_mm": 1096.3305885491561,
+  "preserved_length_mm": 576.0229440299482,
+  "by_net": {
+    "3V3": {
+      "original_segments": 318,
+      "preserved_segments": 226,
+      "original_mm": 163.8292,
+      "preserved_mm": 102.8202
+    },
+    "BAT_POS": {
+      "original_segments": 50,
+      "preserved_segments": 44,
+      "original_mm": 40.5434,
+      "preserved_mm": 27.9915
+    },
+    "BAT_TS": {
+      "original_segments": 12,
+      "preserved_segments": 0,
+      "original_mm": 4.2838,
+      "preserved_mm": 0
+    },
+    "BOOT": {
+      "original_segments": 32,
+      "preserved_segments": 32,
+      "original_mm": 8.7439,
+      "preserved_mm": 8.7439
+    },
+    "CC1": {
+      "original_segments": 10,
+      "preserved_segments": 0,
+      "original_mm": 11.6592,
+      "preserved_mm": 0
+    },
+    "CC2": {
+      "original_segments": 11,
+      "preserved_segments": 0,
+      "original_mm": 7.53,
+      "preserved_mm": 0
+    },
+    "CELL_N": {
+      "original_segments": 24,
+      "preserved_segments": 0,
+      "original_mm": 24.4997,
+      "preserved_mm": 0
+    },
+    "EN": {
+      "original_segments": 72,
+      "preserved_segments": 72,
+      "original_mm": 21.618,
+      "preserved_mm": 21.618
+    },
+    "FET_COUT": {
+      "original_segments": 22,
+      "preserved_segments": 0,
+      "original_mm": 32.2504,
+      "preserved_mm": 0
+    },
+    "FET_DOUT": {
+      "original_segments": 16,
+      "preserved_segments": 0,
+      "original_mm": 43.1616,
+      "preserved_mm": 0
+    },
+    "FET_MID": {
+      "original_segments": 2,
+      "preserved_segments": 0,
+      "original_mm": 4.9042,
+      "preserved_mm": 0
+    },
+    "GAME1": {
+      "original_segments": 21,
+      "preserved_segments": 14,
+      "original_mm": 5.9922,
+      "preserved_mm": 3.8558
+    },
+    "GAME1_BUTTON": {
+      "original_segments": 42,
+      "preserved_segments": 0,
+      "original_mm": 15.3518,
+      "preserved_mm": 0
+    },
+    "GAME2": {
+      "original_segments": 13,
+      "preserved_segments": 12,
+      "original_mm": 3.5278,
+      "preserved_mm": 2.7778
+    },
+    "GAME2_BUTTON": {
+      "original_segments": 50,
+      "preserved_segments": 0,
+      "original_mm": 17.4186,
+      "preserved_mm": 0
+    },
+    "GATE": {
+      "original_segments": 53,
+      "preserved_segments": 0,
+      "original_mm": 46.3846,
+      "preserved_mm": 0
+    },
+    "GND": {
+      "original_segments": 78,
+      "preserved_segments": 51,
+      "original_mm": 48.4558,
+      "preserved_mm": 24.7819
+    },
+    "HOLD": {
+      "original_segments": 21,
+      "preserved_segments": 21,
+      "original_mm": 13.4746,
+      "preserved_mm": 13.4746
+    },
+    "ILIM": {
+      "original_segments": 18,
+      "preserved_segments": 0,
+      "original_mm": 11.0707,
+      "preserved_mm": 0
+    },
+    "IMU_SCL": {
+      "original_segments": 83,
+      "preserved_segments": 83,
+      "original_mm": 29.4734,
+      "preserved_mm": 29.4734
+    },
+    "IMU_SDA": {
+      "original_segments": 70,
+      "preserved_segments": 70,
+      "original_mm": 30.2424,
+      "preserved_mm": 30.2424
+    },
+    "ISET": {
+      "original_segments": 7,
+      "preserved_segments": 0,
+      "original_mm": 1.9189,
+      "preserved_mm": 0
+    },
+    "LCD_CS": {
+      "original_segments": 89,
+      "preserved_segments": 89,
+      "original_mm": 44.902,
+      "preserved_mm": 44.902
+    },
+    "LCD_DC": {
+      "original_segments": 27,
+      "preserved_segments": 26,
+      "original_mm": 46.3156,
+      "preserved_mm": 38.7906
+    },
+    "LCD_MOSI": {
+      "original_segments": 14,
+      "preserved_segments": 6,
+      "original_mm": 30.4559,
+      "preserved_mm": 10.3276
+    },
+    "LCD_RST": {
+      "original_segments": 131,
+      "preserved_segments": 131,
+      "original_mm": 40.075,
+      "preserved_mm": 40.075
+    },
+    "LCD_SCK": {
+      "original_segments": 13,
+      "preserved_segments": 13,
+      "original_mm": 27.0121,
+      "preserved_mm": 27.0121
+    },
+    "PROT_VDD": {
+      "original_segments": 15,
+      "preserved_segments": 15,
+      "original_mm": 6.1663,
+      "preserved_mm": 6.1663
+    },
+    "PROT_VM": {
+      "original_segments": 11,
+      "preserved_segments": 0,
+      "original_mm": 3.5192,
+      "preserved_mm": 0
+    },
+    "Q2_BASE": {
+      "original_segments": 25,
+      "preserved_segments": 0,
+      "original_mm": 5.0368,
+      "preserved_mm": 0
+    },
+    "Q2_COL": {
+      "original_segments": 4,
+      "preserved_segments": 0,
+      "original_mm": 4.2621,
+      "preserved_mm": 0
+    },
+    "Q3_BASE": {
+      "original_segments": 13,
+      "preserved_segments": 13,
+      "original_mm": 18.9125,
+      "preserved_mm": 18.9125
+    },
+    "RF_3V3": {
+      "original_segments": 14,
+      "preserved_segments": 14,
+      "original_mm": 3.5485,
+      "preserved_mm": 3.5485
+    },
+    "SENSE": {
+      "original_segments": 11,
+      "preserved_segments": 11,
+      "original_mm": 10.6603,
+      "preserved_mm": 10.6603
+    },
+    "SENSE_IN": {
+      "original_segments": 9,
+      "preserved_segments": 0,
+      "original_mm": 14.2173,
+      "preserved_mm": 0
+    },
+    "SENSE_MID": {
+      "original_segments": 1,
+      "preserved_segments": 0,
+      "original_mm": 4.75,
+      "preserved_mm": 0
+    },
+    "STRAP3": {
+      "original_segments": 6,
+      "preserved_segments": 6,
+      "original_mm": 4.6246,
+      "preserved_mm": 4.6246
+    },
+    "STRAP45": {
+      "original_segments": 6,
+      "preserved_segments": 6,
+      "original_mm": 1.6494,
+      "preserved_mm": 1.6494
+    },
+    "STRAP46": {
+      "original_segments": 6,
+      "preserved_segments": 6,
+      "original_mm": 2.7736,
+      "preserved_mm": 2.7736
+    },
+    "SW_L1": {
+      "original_segments": 4,
+      "preserved_segments": 0,
+      "original_mm": 4.7766,
+      "preserved_mm": 0
+    },
+    "SW_L2": {
+      "original_segments": 4,
+      "preserved_segments": 0,
+      "original_mm": 4.9547,
+      "preserved_mm": 0
+    },
+    "SYS_RAW": {
+      "original_segments": 88,
+      "preserved_segments": 57,
+      "original_mm": 57.6468,
+      "preserved_mm": 41.4576
+    },
+    "SYS_SW": {
+      "original_segments": 36,
+      "preserved_segments": 15,
+      "original_mm": 40.7177,
+      "preserved_mm": 20.6786
+    },
+    "TMR": {
+      "original_segments": 9,
+      "preserved_segments": 0,
+      "original_mm": 5.7946,
+      "preserved_mm": 0
+    },
+    "UART_RX": {
+      "original_segments": 28,
+      "preserved_segments": 28,
+      "original_mm": 6.3255,
+      "preserved_mm": 6.3255
+    },
+    "UART_TX": {
+      "original_segments": 9,
+      "preserved_segments": 9,
+      "original_mm": 4.9909,
+      "preserved_mm": 4.9909
+    },
+    "USB_DM": {
+      "original_segments": 11,
+      "preserved_segments": 1,
+      "original_mm": 9.9402,
+      "preserved_mm": 1.0889
+    },
+    "USB_DM_MCU": {
+      "original_segments": 3,
+      "preserved_segments": 3,
+      "original_mm": 3.4968,
+      "preserved_mm": 3.4968
+    },
+    "USB_DP": {
+      "original_segments": 12,
+      "preserved_segments": 1,
+      "original_mm": 9.4659,
+      "preserved_mm": 0.4243
+    },
+    "USB_DP_MCU": {
+      "original_segments": 2,
+      "preserved_segments": 2,
+      "original_mm": 1.5975,
+      "preserved_mm": 1.5975
+    },
+    "USB_EN1": {
+      "original_segments": 32,
+      "preserved_segments": 2,
+      "original_mm": 10.0702,
+      "preserved_mm": 0.8691
+    },
+    "USB_EN2": {
+      "original_segments": 78,
+      "preserved_segments": 3,
+      "original_mm": 20.3337,
+      "preserved_mm": 0.9497
+    },
+    "VBUS": {
+      "original_segments": 93,
+      "preserved_segments": 3,
+      "original_mm": 34.1906,
+      "preserved_mm": 1.1339
+    },
+    "VDD_SPI": {
+      "original_segments": 8,
+      "preserved_segments": 8,
+      "original_mm": 4.3464,
+      "preserved_mm": 4.3464
+    },
+    "VINA": {
+      "original_segments": 7,
+      "preserved_segments": 0,
+      "original_mm": 9.0253,
+      "preserved_mm": 0
+    },
+    "XTAL_LOAD": {
+      "original_segments": 6,
+      "preserved_segments": 6,
+      "original_mm": 3.5128,
+      "preserved_mm": 3.5128
+    },
+    "XTAL_N": {
+      "original_segments": 22,
+      "preserved_segments": 22,
+      "original_mm": 8.4641,
+      "preserved_mm": 8.4641
+    },
+    "XTAL_P": {
+      "original_segments": 2,
+      "preserved_segments": 2,
+      "original_mm": 1.465,
+      "preserved_mm": 1.465
+    }
+  },
+  "interfaces": [
+    {
+      "ref": "J1",
+      "position_mm": [
+        109.06,
+        105.4
+      ],
+      "angle": 0.0,
+      "preserved": true
+    },
+    {
+      "ref": "J3",
+      "position_mm": [
+        92.38,
+        124.75
+      ],
+      "angle": 0.0,
+      "preserved": true
+    },
+    {
+      "ref": "J5",
+      "position_mm": [
+        89.73,
+        109.7
+      ],
+      "angle": 0.0,
+      "preserved": true
+    },
+    {
+      "ref": "J6",
+      "position_mm": [
+        89.73,
+        112.9
+      ],
+      "angle": 0.0,
+      "preserved": true
+    },
+    {
+      "ref": "J7",
+      "position_mm": [
+        90.23,
+        116.1
+      ],
+      "angle": 0.0,
+      "preserved": true
+    },
+    {
+      "ref": "H1",
+      "position_mm": [
+        90.375,
+        121.15
+      ],
+      "angle": 0.0,
+      "preserved": true
+    },
+    {
+      "ref": "H2",
+      "position_mm": [
+        109.625,
+        121.15
+      ],
+      "angle": 0.0,
+      "preserved": true
+    },
+    {
+      "ref": "U1",
+      "position_mm": [
+        104.93,
+        98.85
+      ],
+      "angle": 90.0,
+      "preserved": true
+    },
+    {
+      "ref": "U2",
+      "position_mm": [
+        91.41,
+        93.115
+      ],
+      "angle": 0.0,
+      "preserved": true
+    },
+    {
+      "ref": "J2",
+      "position_mm": [
+        100.0,
+        84.85
+      ],
+      "angle": 0.0,
+      "preserved": false,
+      "reason": "All-SMT USB4110 replaces USB4085 to meet JLC component-PTH rules",
+      "nominal_metal_overhang_mm": 0.325
+    }
+  ],
+  "measured_outline_unchanged": true,
+  "interface_pad_geometry_unchanged": true,
+  "copper_layers": 2,
+  "thickness_mm": 1.6,
+  "assembly_count": 72,
+  "assembly_side": "Bottom",
+  "front_fitted": []
+}

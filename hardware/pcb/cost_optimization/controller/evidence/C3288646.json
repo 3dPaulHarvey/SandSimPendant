@@ -1,0 +1,75 @@
+{
+  "code": "C3288646",
+  "url": "https://jlcpcb.com/partdetail/C3288646",
+  "retrieved_utc": "2026-12-11T02:03:21.671475+00:00",
+  "html_sha256": "cb4ef35a7d915c73e9405b63282ea5060542cf197b01cb218277580bb1ce9539",
+  "mpn": "ICM-42670-P",
+  "manufacturer": "TDK InvenSense",
+  "description": "-40℃~+85℃ 1.71V~3.6V 16bit 2.25KB 3.5uA IMU (accelerometer + gyroscope) Motion event detection SPI、I2C、I3C X,Y,Z X,Y,Z ±16g ±2000dps LGA-14(2.5x3) Accelerometers ROHS",
+  "package": "LGA-14(2.5x3)",
+  "library_type": "expand",
+  "preferred_flag": "$undefined",
+  "assembly_flag": false,
+  "assembly_mode": "smtWeld",
+  "datasheet_url": "",
+  "attributes": {
+    "Operating Temperature": "-40℃~+85℃",
+    "Gyroscope Measurement Range (MAX)": "±2000dps",
+    "Output Bits": "16bit",
+    "Standby Current": "3.5uA",
+    "Sensor Type": "IMU (accelerometer + gyroscope)",
+    "Voltage - Supply": "1.71V~3.6V",
+    "Acceleration Measurement Range (MAX)": "±16g",
+    "Cache Size": "2.25KB",
+    "Features": "Motion event detection",
+    "Gyroscope Sensing Axis": "X,Y,Z",
+    "Accelerometer Sensing Axis": "X,Y,Z",
+    "Interface": "SPI、I2C、I3C"
+  },
+  "price_tiers_usd": [
+    {
+      "minimum_quantity": 1,
+      "maximum_quantity": 9,
+      "unit_price": 1.8896
+    },
+    {
+      "minimum_quantity": 10,
+      "maximum_quantity": 29,
+      "unit_price": 1.6558
+    },
+    {
+      "minimum_quantity": 30,
+      "maximum_quantity": 99,
+      "unit_price": 1.4908
+    },
+    {
+      "minimum_quantity": 100,
+      "maximum_quantity": 499,
+      "unit_price": 1.3404
+    },
+    {
+      "minimum_quantity": 500,
+      "maximum_quantity": 999,
+      "unit_price": 1.2717
+    },
+    {
+      "minimum_quantity": 1000,
+      "maximum_quantity": -1,
+      "unit_price": 1.2423
+    }
+  ],
+  "stock": {
+    "isBuyComponent": "1",
+    "allowPostFlag": true,
+    "miniNumLimit": "$undefined",
+    "preMinPurchaseNum": 5,
+    "encapsulationNumber": 5000,
+    "canPresaleNumber": 8504,
+    "overseasStockCount": 9044,
+    "initialPrice": 1.8896,
+    "lossNumber": 0,
+    "largeUsageLossRatio": 0.002,
+    "leastPatchNumber": 0,
+    "noBuyReason": null
+  }
+}

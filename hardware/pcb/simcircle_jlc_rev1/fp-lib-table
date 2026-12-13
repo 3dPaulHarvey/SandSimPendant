@@ -1,0 +1,5 @@
+(fp_lib_table
+ (version 7)
+ (lib (name "SimCircle_RevB")(type "KiCad")(uri "${KIPRJMOD}/SimCircle_RevB.pretty")(options "")(descr "Source-reviewed integrated board footprints"))
+ (lib (name "SimCircle_JLC")(type "KiCad")(uri "${KIPRJMOD}/SimCircle_JLC.pretty")(options "")(descr "Manufacturer drawing reviewed JLC parts"))
+)

@@ -1,0 +1,3321 @@
+{
+  "unique_codes": 41,
+  "fitted_references": 72,
+  "errors": [],
+  "identity_mismatches": [],
+  "stock_shortfall_at_50_usage": [],
+  "note": "Read-only public catalog snapshot. No stock reserved, BOM/PCBA order acceptance not established. Allow for order-specific loss and minimum purchase quantities.",
+  "parts": {
+    "C25744": {
+      "refs": [
+        "R7",
+        "R8",
+        "R9",
+        "R10"
+      ],
+      "mpn": "0402WGF1002TCE",
+      "footprints": [
+        "Resistor_SMD:R_0402_1005Metric"
+      ],
+      "catalog": {
+        "code": "C25744",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C25744",
+        "part_page": "https://jlcpcb.com/partdetail/C25744",
+        "fetched_at_utc": "2026-12-11T05:55:33.430029+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:33 GMT",
+        "response_sha256": "234b52ccadce15071c1793f765d9ecc96d7b14f8271a800f4a2a3a5b5b19dc44",
+        "info": {
+          "componentModelEn": "0402WGF1002TCE",
+          "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+          "componentSpecificationEn": "0402",
+          "componentLibraryType": "base",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 10000,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 32230948,
+          "overseasStockCount": 32230948,
+          "canPresaleNumber": 26353223,
+          "initialPrice": 0.0009,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf",
+          "lossNumber": 15,
+          "largeUsageLossRatio": 0.005,
+          "leastPatchNumber": 20
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 999,
+            "unit_usd": 0.0009
+          },
+          {
+            "min_qty": 1000,
+            "max_qty": 2999,
+            "unit_usd": 0.0007
+          },
+          {
+            "min_qty": 3000,
+            "max_qty": 9999,
+            "unit_usd": 0.0006
+          },
+          {
+            "min_qty": 10000,
+            "max_qty": 49999,
+            "unit_usd": 0.0005
+          },
+          {
+            "min_qty": 50000,
+            "max_qty": 50199,
+            "unit_usd": 0.0005
+          },
+          {
+            "min_qty": 50200,
+            "max_qty": -1,
+            "unit_usd": 0.0005
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.0009,
+          "10": 0.0009,
+          "25": 0.0009,
+          "50": 0.0009
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 200,
+      "reported_stock_covers_50_usage": true
+    },
+    "C25741": {
+      "refs": [
+        "R16",
+        "R17",
+        "R3"
+      ],
+      "mpn": "0402WGF1003TCE",
+      "footprints": [
+        "Resistor_SMD:R_0402_1005Metric"
+      ],
+      "catalog": {
+        "code": "C25741",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C25741",
+        "part_page": "https://jlcpcb.com/partdetail/C25741",
+        "fetched_at_utc": "2026-12-11T05:55:33.901820+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:33 GMT",
+        "response_sha256": "474020bcdd1cdfb4110b39adcc46dc09aaea937f494bd4614c58dec90cf939a5",
+        "info": {
+          "componentModelEn": "0402WGF1003TCE",
+          "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+          "componentSpecificationEn": "0402",
+          "componentLibraryType": "base",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 10000,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 14597657,
+          "overseasStockCount": 14597657,
+          "canPresaleNumber": 12519360,
+          "initialPrice": 0.0009,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0402WGF1003TCE_C25741.pdf",
+          "lossNumber": 12,
+          "largeUsageLossRatio": 0.004,
+          "leastPatchNumber": 20
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 999,
+            "unit_usd": 0.0009
+          },
+          {
+            "min_qty": 1000,
+            "max_qty": 2999,
+            "unit_usd": 0.0007
+          },
+          {
+            "min_qty": 3000,
+            "max_qty": 9999,
+            "unit_usd": 0.0006
+          },
+          {
+            "min_qty": 10000,
+            "max_qty": 49999,
+            "unit_usd": 0.0006
+          },
+          {
+            "min_qty": 50000,
+            "max_qty": 50199,
+            "unit_usd": 0.0005
+          },
+          {
+            "min_qty": 50200,
+            "max_qty": -1,
+            "unit_usd": 0.0005
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.0009,
+          "10": 0.0009,
+          "25": 0.0009,
+          "50": 0.0009
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 150,
+      "reported_stock_covers_50_usage": true
+    },
+    "C25900": {
+      "refs": [
+        "R2"
+      ],
+      "mpn": "0402WGF4701TCE",
+      "footprints": [
+        "Resistor_SMD:R_0402_1005Metric"
+      ],
+      "catalog": {
+        "code": "C25900",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C25900",
+        "part_page": "https://jlcpcb.com/partdetail/C25900",
+        "fetched_at_utc": "2026-12-11T05:55:33.449983+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:33 GMT",
+        "response_sha256": "23484d4e798aff049cb8870171118ce373acb457d38a49dc5caf5c8686e30ed5",
+        "info": {
+          "componentModelEn": "0402WGF4701TCE",
+          "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+          "componentSpecificationEn": "0402",
+          "componentLibraryType": "base",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 10000,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 12361232,
+          "overseasStockCount": 12361232,
+          "canPresaleNumber": 10213892,
+          "initialPrice": 0.0012,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF4701TCE_C25900.pdf",
+          "lossNumber": 10,
+          "largeUsageLossRatio": 0.004,
+          "leastPatchNumber": 20
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 999,
+            "unit_usd": 0.0012
+          },
+          {
+            "min_qty": 1000,
+            "max_qty": 2999,
+            "unit_usd": 0.0009
+          },
+          {
+            "min_qty": 3000,
+            "max_qty": 9999,
+            "unit_usd": 0.0008
+          },
+          {
+            "min_qty": 10000,
+            "max_qty": 49999,
+            "unit_usd": 0.0007
+          },
+          {
+            "min_qty": 50000,
+            "max_qty": 50199,
+            "unit_usd": 0.0006
+          },
+          {
+            "min_qty": 50200,
+            "max_qty": -1,
+            "unit_usd": 0.0006
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.0012,
+          "10": 0.0012,
+          "25": 0.0012,
+          "50": 0.0012
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 50,
+      "reported_stock_covers_50_usage": true
+    },
+    "C25905": {
+      "refs": [
+        "R23",
+        "R24"
+      ],
+      "mpn": "0402WGF5101TCE",
+      "footprints": [
+        "Resistor_SMD:R_0402_1005Metric"
+      ],
+      "catalog": {
+        "code": "C25905",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C25905",
+        "part_page": "https://jlcpcb.com/partdetail/C25905",
+        "fetched_at_utc": "2026-12-11T06:41:16.329089+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 06:41:16 GMT",
+        "response_sha256": "b506f373caa621fee1d0e76ecc79a580241dc0cabe060e7ca227fc474e0a6da1",
+        "info": {
+          "componentModelEn": "0402WGF5101TCE",
+          "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+          "componentSpecificationEn": "0402",
+          "componentLibraryType": "base",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 10000,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 5661179,
+          "overseasStockCount": 5661179,
+          "canPresaleNumber": 4835804,
+          "initialPrice": 0.0008,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF5101TCE_C25905.pdf",
+          "lossNumber": 15,
+          "largeUsageLossRatio": 0.004,
+          "leastPatchNumber": 20
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 999,
+            "unit_usd": 0.0008
+          },
+          {
+            "min_qty": 1000,
+            "max_qty": 2999,
+            "unit_usd": 0.0006
+          },
+          {
+            "min_qty": 3000,
+            "max_qty": 9999,
+            "unit_usd": 0.0005
+          },
+          {
+            "min_qty": 10000,
+            "max_qty": 49999,
+            "unit_usd": 0.0005
+          },
+          {
+            "min_qty": 50000,
+            "max_qty": 50199,
+            "unit_usd": 0.0004
+          },
+          {
+            "min_qty": 50200,
+            "max_qty": -1,
+            "unit_usd": 0.0004
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.0008,
+          "10": 0.0008,
+          "25": 0.0008,
+          "50": 0.0008
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 100,
+      "reported_stock_covers_50_usage": true
+    },
+    "C21189": {
+      "refs": [
+        "R29",
+        "R30"
+      ],
+      "mpn": "0603WAF0000T5E",
+      "footprints": [
+        "Resistor_SMD:R_0603_1608Metric"
+      ],
+      "catalog": {
+        "code": "C21189",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C21189",
+        "part_page": "https://jlcpcb.com/partdetail/C21189",
+        "fetched_at_utc": "2026-12-11T05:55:33.567786+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:33 GMT",
+        "response_sha256": "8f5d9101fdee3551615cb6a3dc781cf2f6831ae3b4003c98c95db72d4fd272bf",
+        "info": {
+          "componentModelEn": "0603WAF0000T5E",
+          "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+          "componentSpecificationEn": "0603",
+          "componentLibraryType": "base",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 5000,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 13553932,
+          "overseasStockCount": 13553932,
+          "canPresaleNumber": 11244125,
+          "initialPrice": 0.002,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0603WAF0000T5E_C21189.pdf",
+          "lossNumber": 10,
+          "largeUsageLossRatio": 0.004,
+          "leastPatchNumber": 20
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 999,
+            "unit_usd": 0.002
+          },
+          {
+            "min_qty": 1000,
+            "max_qty": 4999,
+            "unit_usd": 0.0015
+          },
+          {
+            "min_qty": 5000,
+            "max_qty": 9999,
+            "unit_usd": 0.0013
+          },
+          {
+            "min_qty": 10000,
+            "max_qty": 49999,
+            "unit_usd": 0.0011
+          },
+          {
+            "min_qty": 50000,
+            "max_qty": 50199,
+            "unit_usd": 0.001
+          },
+          {
+            "min_qty": 50200,
+            "max_qty": -1,
+            "unit_usd": 0.001
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.002,
+          "10": 0.002,
+          "25": 0.002,
+          "50": 0.002
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 100,
+      "reported_stock_covers_50_usage": true
+    },
+    "C21190": {
+      "refs": [
+        "R1"
+      ],
+      "mpn": "0603WAF1001T5E",
+      "footprints": [
+        "Resistor_SMD:R_0603_1608Metric"
+      ],
+      "catalog": {
+        "code": "C21190",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C21190",
+        "part_page": "https://jlcpcb.com/partdetail/C21190",
+        "fetched_at_utc": "2026-12-11T05:55:34.032763+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:34 GMT",
+        "response_sha256": "ba89bd70058d24ca89db22b45369725069cc48cc98ca72a72be83a8aab601e63",
+        "info": {
+          "componentModelEn": "0603WAF1001T5E",
+          "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+          "componentSpecificationEn": "0603",
+          "componentLibraryType": "base",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 5000,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 36078860,
+          "overseasStockCount": 36078860,
+          "canPresaleNumber": 29632142,
+          "initialPrice": 0.0015,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF1001T5E_C21190.pdf",
+          "lossNumber": 10,
+          "largeUsageLossRatio": 0.004,
+          "leastPatchNumber": 20
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 999,
+            "unit_usd": 0.0015
+          },
+          {
+            "min_qty": 1000,
+            "max_qty": 4999,
+            "unit_usd": 0.0012
+          },
+          {
+            "min_qty": 5000,
+            "max_qty": 9999,
+            "unit_usd": 0.001
+          },
+          {
+            "min_qty": 10000,
+            "max_qty": 49999,
+            "unit_usd": 0.0008
+          },
+          {
+            "min_qty": 50000,
+            "max_qty": 50199,
+            "unit_usd": 0.0007
+          },
+          {
+            "min_qty": 50200,
+            "max_qty": -1,
+            "unit_usd": 0.0007
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.0015,
+          "10": 0.0015,
+          "25": 0.0015,
+          "50": 0.0015
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 50,
+      "reported_stock_covers_50_usage": true
+    },
+    "C25804": {
+      "refs": [
+        "R6",
+        "R32"
+      ],
+      "mpn": "0603WAF1002T5E",
+      "footprints": [
+        "Resistor_SMD:R_0603_1608Metric"
+      ],
+      "catalog": {
+        "code": "C25804",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C25804",
+        "part_page": "https://jlcpcb.com/partdetail/C25804",
+        "fetched_at_utc": "2026-12-11T05:55:34.460887+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:34 GMT",
+        "response_sha256": "34d25e949d1b50eaea19f6609b09210c56da103bafadfce382f381160bcfbc99",
+        "info": {
+          "componentModelEn": "0603WAF1002T5E",
+          "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+          "componentSpecificationEn": "0603",
+          "componentLibraryType": "base",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 5000,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 46986078,
+          "overseasStockCount": 46986078,
+          "canPresaleNumber": 36673982,
+          "initialPrice": 0.0017,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf",
+          "lossNumber": 10,
+          "largeUsageLossRatio": 0.004,
+          "leastPatchNumber": 20
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 999,
+            "unit_usd": 0.0017
+          },
+          {
+            "min_qty": 1000,
+            "max_qty": 4999,
+            "unit_usd": 0.0013
+          },
+          {
+            "min_qty": 5000,
+            "max_qty": 9999,
+            "unit_usd": 0.0012
+          },
+          {
+            "min_qty": 10000,
+            "max_qty": 49999,
+            "unit_usd": 0.0011
+          },
+          {
+            "min_qty": 50000,
+            "max_qty": 50199,
+            "unit_usd": 0.001
+          },
+          {
+            "min_qty": 50200,
+            "max_qty": -1,
+            "unit_usd": 0.001
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.0017,
+          "10": 0.0017,
+          "25": 0.0017,
+          "50": 0.0017
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 100,
+      "reported_stock_covers_50_usage": true
+    },
+    "C4190": {
+      "refs": [
+        "R20"
+      ],
+      "mpn": "0603WAF2201T5E",
+      "footprints": [
+        "Resistor_SMD:R_0603_1608Metric"
+      ],
+      "catalog": {
+        "code": "C4190",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C4190",
+        "part_page": "https://jlcpcb.com/partdetail/C4190",
+        "fetched_at_utc": "2026-12-11T05:55:34.150020+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:34 GMT",
+        "response_sha256": "bf9d81a96312b079cc5e51766ef47610778cda8c0bd57b62bbf94b8f93a1633a",
+        "info": {
+          "componentModelEn": "0603WAF2201T5E",
+          "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+          "componentSpecificationEn": "0603",
+          "componentLibraryType": "base",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 5000,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 4578015,
+          "overseasStockCount": 4578015,
+          "canPresaleNumber": 3913223,
+          "initialPrice": 0.0015,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010230_UNI-ROYAL-Uniroyal-Elec-0603WAF2201T5E_C4190.pdf",
+          "lossNumber": 10,
+          "largeUsageLossRatio": 0.004,
+          "leastPatchNumber": 20
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 999,
+            "unit_usd": 0.0015
+          },
+          {
+            "min_qty": 1000,
+            "max_qty": 4999,
+            "unit_usd": 0.0012
+          },
+          {
+            "min_qty": 5000,
+            "max_qty": 9999,
+            "unit_usd": 0.001
+          },
+          {
+            "min_qty": 10000,
+            "max_qty": 49999,
+            "unit_usd": 0.0009
+          },
+          {
+            "min_qty": 50000,
+            "max_qty": 50199,
+            "unit_usd": 0.0008
+          },
+          {
+            "min_qty": 50200,
+            "max_qty": -1,
+            "unit_usd": 0.0008
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.0015,
+          "10": 0.0015,
+          "25": 0.0015,
+          "50": 0.0015
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 50,
+      "reported_stock_covers_50_usage": true
+    },
+    "C31850": {
+      "refs": [
+        "R5"
+      ],
+      "mpn": "0603WAF2202T5E",
+      "footprints": [
+        "Resistor_SMD:R_0603_1608Metric"
+      ],
+      "catalog": {
+        "code": "C31850",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C31850",
+        "part_page": "https://jlcpcb.com/partdetail/C31850",
+        "fetched_at_utc": "2026-12-11T05:55:34.415446+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:34 GMT",
+        "response_sha256": "97569bb98f1daabcd218c019a8522c3b29a788a2a77cf234b392e8104693fa4b",
+        "info": {
+          "componentModelEn": "0603WAF2202T5E",
+          "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+          "componentSpecificationEn": "0603",
+          "componentLibraryType": "base",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 4297,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 1614328,
+          "overseasStockCount": 1614328,
+          "canPresaleNumber": 1279180,
+          "initialPrice": 0.0027,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010030_UNI-ROYAL-Uniroyal-Elec-0603WAF2202T5E_C31850.pdf",
+          "lossNumber": 10,
+          "largeUsageLossRatio": 0.004,
+          "leastPatchNumber": 20
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 999,
+            "unit_usd": 0.0027
+          },
+          {
+            "min_qty": 1000,
+            "max_qty": 4999,
+            "unit_usd": 0.0021
+          },
+          {
+            "min_qty": 5000,
+            "max_qty": 9999,
+            "unit_usd": 0.0017
+          },
+          {
+            "min_qty": 10000,
+            "max_qty": 49999,
+            "unit_usd": 0.0015
+          },
+          {
+            "min_qty": 50000,
+            "max_qty": 50199,
+            "unit_usd": 0.0013
+          },
+          {
+            "min_qty": 50200,
+            "max_qty": -1,
+            "unit_usd": 0.0013
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.0027,
+          "10": 0.0027,
+          "25": 0.0027,
+          "50": 0.0027
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 50,
+      "reported_stock_covers_50_usage": true
+    },
+    "C23345": {
+      "refs": [
+        "R21",
+        "R22"
+      ],
+      "mpn": "0603WAF220JT5E",
+      "footprints": [
+        "Resistor_SMD:R_0603_1608Metric"
+      ],
+      "catalog": {
+        "code": "C23345",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C23345",
+        "part_page": "https://jlcpcb.com/partdetail/C23345",
+        "fetched_at_utc": "2026-12-11T05:55:34.613868+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:34 GMT",
+        "response_sha256": "de51e446d56fa9977de329e79ecd2956d04294ed591b7b53ff08b1862a179ae5",
+        "info": {
+          "componentModelEn": "0603WAF220JT5E",
+          "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+          "componentSpecificationEn": "0603",
+          "componentLibraryType": "base",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 5000,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 6014200,
+          "overseasStockCount": 6014200,
+          "canPresaleNumber": 5097937,
+          "initialPrice": 0.0014,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0603WAF220JT5E_C23345.pdf",
+          "lossNumber": 15,
+          "largeUsageLossRatio": 0.004,
+          "leastPatchNumber": 20
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 999,
+            "unit_usd": 0.0014
+          },
+          {
+            "min_qty": 1000,
+            "max_qty": 4999,
+            "unit_usd": 0.0011
+          },
+          {
+            "min_qty": 5000,
+            "max_qty": 9999,
+            "unit_usd": 0.0009
+          },
+          {
+            "min_qty": 10000,
+            "max_qty": 49999,
+            "unit_usd": 0.0008
+          },
+          {
+            "min_qty": 50000,
+            "max_qty": 50199,
+            "unit_usd": 0.0007
+          },
+          {
+            "min_qty": 50200,
+            "max_qty": -1,
+            "unit_usd": 0.0007
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.0014,
+          "10": 0.0014,
+          "25": 0.0014,
+          "50": 0.0014
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 100,
+      "reported_stock_covers_50_usage": true
+    },
+    "C22994": {
+      "refs": [
+        "R14"
+      ],
+      "mpn": "0603WAF3241T5E",
+      "footprints": [
+        "Resistor_SMD:R_0603_1608Metric"
+      ],
+      "catalog": {
+        "code": "C22994",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C22994",
+        "part_page": "https://jlcpcb.com/partdetail/C22994",
+        "fetched_at_utc": "2026-12-11T05:55:34.641421+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:34 GMT",
+        "response_sha256": "ec1053ac13bf25a069218b66c8c968f510db50cf48ca12d113dbf8f2c8487723",
+        "info": {
+          "componentModelEn": "0603WAF3241T5E",
+          "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+          "componentSpecificationEn": "0603",
+          "componentLibraryType": "expand",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 5000,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 528780,
+          "overseasStockCount": 528780,
+          "canPresaleNumber": 490169,
+          "initialPrice": 0.0016,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF3241T5E_C22994.pdf",
+          "lossNumber": 10,
+          "largeUsageLossRatio": 0.004,
+          "leastPatchNumber": 20
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 999,
+            "unit_usd": 0.0016
+          },
+          {
+            "min_qty": 1000,
+            "max_qty": 4999,
+            "unit_usd": 0.0013
+          },
+          {
+            "min_qty": 5000,
+            "max_qty": 9999,
+            "unit_usd": 0.0011
+          },
+          {
+            "min_qty": 10000,
+            "max_qty": 49999,
+            "unit_usd": 0.001
+          },
+          {
+            "min_qty": 50000,
+            "max_qty": 50199,
+            "unit_usd": 0.0009
+          },
+          {
+            "min_qty": 50200,
+            "max_qty": -1,
+            "unit_usd": 0.0009
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.0016,
+          "10": 0.0016,
+          "25": 0.0016,
+          "50": 0.0016
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 50,
+      "reported_stock_covers_50_usage": true
+    },
+    "C23138": {
+      "refs": [
+        "R19"
+      ],
+      "mpn": "0603WAF3300T5E",
+      "footprints": [
+        "Resistor_SMD:R_0603_1608Metric"
+      ],
+      "catalog": {
+        "code": "C23138",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C23138",
+        "part_page": "https://jlcpcb.com/partdetail/C23138",
+        "fetched_at_utc": "2026-12-11T05:55:34.971966+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:34 GMT",
+        "response_sha256": "fffcd66e89086ebd61a9f5896544f8ee661829bc36e77f3b4821adbda718ab92",
+        "info": {
+          "componentModelEn": "0603WAF3300T5E",
+          "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+          "componentSpecificationEn": "0603",
+          "componentLibraryType": "base",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 5000,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 2247775,
+          "overseasStockCount": 2247775,
+          "canPresaleNumber": 1635397,
+          "initialPrice": 0.0014,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF3300T5E_C23138.pdf",
+          "lossNumber": 10,
+          "largeUsageLossRatio": 0.004,
+          "leastPatchNumber": 20
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 999,
+            "unit_usd": 0.0014
+          },
+          {
+            "min_qty": 1000,
+            "max_qty": 4999,
+            "unit_usd": 0.0011
+          },
+          {
+            "min_qty": 5000,
+            "max_qty": 9999,
+            "unit_usd": 0.0009
+          },
+          {
+            "min_qty": 10000,
+            "max_qty": 49999,
+            "unit_usd": 0.0008
+          },
+          {
+            "min_qty": 50000,
+            "max_qty": 50199,
+            "unit_usd": 0.0007
+          },
+          {
+            "min_qty": 50200,
+            "max_qty": -1,
+            "unit_usd": 0.0007
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.0014,
+          "10": 0.0014,
+          "25": 0.0014,
+          "50": 0.0014
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 50,
+      "reported_stock_covers_50_usage": true
+    },
+    "C23179": {
+      "refs": [
+        "R4"
+      ],
+      "mpn": "0603WAF4700T5E",
+      "footprints": [
+        "Resistor_SMD:R_0603_1608Metric"
+      ],
+      "catalog": {
+        "code": "C23179",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C23179",
+        "part_page": "https://jlcpcb.com/partdetail/C23179",
+        "fetched_at_utc": "2026-12-11T05:55:35.034418+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:35 GMT",
+        "response_sha256": "c6928bb310a716eabda89b22e8ccb91fc42db7923d7e338d4dffc2fe0536af13",
+        "info": {
+          "componentModelEn": "0603WAF4700T5E",
+          "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+          "componentSpecificationEn": "0603",
+          "componentLibraryType": "base",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 5000,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 4636858,
+          "overseasStockCount": 4636858,
+          "canPresaleNumber": 3955036,
+          "initialPrice": 0.002,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF4700T5E_C23179.pdf",
+          "lossNumber": 10,
+          "largeUsageLossRatio": 0.004,
+          "leastPatchNumber": 20
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 999,
+            "unit_usd": 0.002
+          },
+          {
+            "min_qty": 1000,
+            "max_qty": 4999,
+            "unit_usd": 0.0016
+          },
+          {
+            "min_qty": 5000,
+            "max_qty": 9999,
+            "unit_usd": 0.0013
+          },
+          {
+            "min_qty": 10000,
+            "max_qty": 49999,
+            "unit_usd": 0.0011
+          },
+          {
+            "min_qty": 50000,
+            "max_qty": 50199,
+            "unit_usd": 0.0009
+          },
+          {
+            "min_qty": 50200,
+            "max_qty": -1,
+            "unit_usd": 0.0009
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.002,
+          "10": 0.002,
+          "25": 0.002,
+          "50": 0.002
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 50,
+      "reported_stock_covers_50_usage": true
+    },
+    "C23162": {
+      "refs": [
+        "R11",
+        "R12"
+      ],
+      "mpn": "0603WAF4701T5E",
+      "footprints": [
+        "Resistor_SMD:R_0603_1608Metric"
+      ],
+      "catalog": {
+        "code": "C23162",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C23162",
+        "part_page": "https://jlcpcb.com/partdetail/C23162",
+        "fetched_at_utc": "2026-12-11T05:55:35.196268+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:35 GMT",
+        "response_sha256": "e4601f0022e483f4944565a8e040b37fb0ae39fa4bc0786033cf559d93e415c2",
+        "info": {
+          "componentModelEn": "0603WAF4701T5E",
+          "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+          "componentSpecificationEn": "0603",
+          "componentLibraryType": "base",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 5000,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 19007710,
+          "overseasStockCount": 19007710,
+          "canPresaleNumber": 15732571,
+          "initialPrice": 0.0016,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF4701T5E_C23162.pdf",
+          "lossNumber": 10,
+          "largeUsageLossRatio": 0.004,
+          "leastPatchNumber": 20
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 999,
+            "unit_usd": 0.0016
+          },
+          {
+            "min_qty": 1000,
+            "max_qty": 4999,
+            "unit_usd": 0.0013
+          },
+          {
+            "min_qty": 5000,
+            "max_qty": 9999,
+            "unit_usd": 0.0011
+          },
+          {
+            "min_qty": 10000,
+            "max_qty": 49999,
+            "unit_usd": 0.0009
+          },
+          {
+            "min_qty": 50000,
+            "max_qty": 50199,
+            "unit_usd": 0.0009
+          },
+          {
+            "min_qty": 50200,
+            "max_qty": -1,
+            "unit_usd": 0.0009
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.0016,
+          "10": 0.0016,
+          "25": 0.0016,
+          "50": 0.0016
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 100,
+      "reported_stock_covers_50_usage": true
+    },
+    "C13320": {
+      "refs": [
+        "R27",
+        "R28"
+      ],
+      "mpn": "0603WAF5104T5E",
+      "footprints": [
+        "Resistor_SMD:R_0603_1608Metric"
+      ],
+      "catalog": {
+        "code": "C13320",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C13320",
+        "part_page": "https://jlcpcb.com/partdetail/C13320",
+        "fetched_at_utc": "2026-12-11T05:55:35.479624+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:35 GMT",
+        "response_sha256": "3c24d06f0043554786b0f7d33fcf0bf8057bff70412be77d832aac6b9a51fdc2",
+        "info": {
+          "componentModelEn": "0603WAF5104T5E",
+          "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+          "componentSpecificationEn": "0603",
+          "componentLibraryType": "expand",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 5000,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 842397,
+          "overseasStockCount": 842397,
+          "canPresaleNumber": 804684,
+          "initialPrice": 0.0018,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0603WAF5104T5E_C13320.pdf",
+          "lossNumber": 10,
+          "largeUsageLossRatio": 0.004,
+          "leastPatchNumber": 20
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 999,
+            "unit_usd": 0.0018
+          },
+          {
+            "min_qty": 1000,
+            "max_qty": 4999,
+            "unit_usd": 0.0013
+          },
+          {
+            "min_qty": 5000,
+            "max_qty": 9999,
+            "unit_usd": 0.0011
+          },
+          {
+            "min_qty": 10000,
+            "max_qty": 49999,
+            "unit_usd": 0.001
+          },
+          {
+            "min_qty": 50000,
+            "max_qty": 50199,
+            "unit_usd": 0.0009
+          },
+          {
+            "min_qty": 50200,
+            "max_qty": -1,
+            "unit_usd": 0.0009
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.0018,
+          "10": 0.0018,
+          "25": 0.0018,
+          "50": 0.0018
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 100,
+      "reported_stock_covers_50_usage": true
+    },
+    "C23206": {
+      "refs": [
+        "R31"
+      ],
+      "mpn": "0603WAF5602T5E",
+      "footprints": [
+        "Resistor_SMD:R_0603_1608Metric"
+      ],
+      "catalog": {
+        "code": "C23206",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C23206",
+        "part_page": "https://jlcpcb.com/partdetail/C23206",
+        "fetched_at_utc": "2026-12-11T05:55:35.664726+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:35 GMT",
+        "response_sha256": "11d94ec29753335cb4953c0fb5cbdcaf8adccf09527e7442209ba6a73eb033df",
+        "info": {
+          "componentModelEn": "0603WAF5602T5E",
+          "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+          "componentSpecificationEn": "0603",
+          "componentLibraryType": "base",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 5000,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 584145,
+          "overseasStockCount": 584145,
+          "canPresaleNumber": 494014,
+          "initialPrice": 0.0016,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF5602T5E_C23206.pdf",
+          "lossNumber": 10,
+          "largeUsageLossRatio": 0.004,
+          "leastPatchNumber": 20
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 999,
+            "unit_usd": 0.0016
+          },
+          {
+            "min_qty": 1000,
+            "max_qty": 4999,
+            "unit_usd": 0.0013
+          },
+          {
+            "min_qty": 5000,
+            "max_qty": 9999,
+            "unit_usd": 0.0011
+          },
+          {
+            "min_qty": 10000,
+            "max_qty": 49999,
+            "unit_usd": 0.0009
+          },
+          {
+            "min_qty": 50000,
+            "max_qty": 50199,
+            "unit_usd": 0.0008
+          },
+          {
+            "min_qty": 50200,
+            "max_qty": -1,
+            "unit_usd": 0.0008
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.0016,
+          "10": 0.0016,
+          "25": 0.0016,
+          "50": 0.0016
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 50,
+      "reported_stock_covers_50_usage": true
+    },
+    "C648973": {
+      "refs": [
+        "Y1"
+      ],
+      "mpn": "7D040000I01",
+      "footprints": [
+        "Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm"
+      ],
+      "catalog": {
+        "code": "C648973",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C648973",
+        "part_page": "https://jlcpcb.com/partdetail/C648973",
+        "fetched_at_utc": "2026-12-11T05:55:35.642232+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:35 GMT",
+        "response_sha256": "911bc1d4d6ccbd0c1826b7b7dc335a89afdb0e1012dc8928413db178eadef17d",
+        "info": {
+          "componentModelEn": "7D040000I01",
+          "componentBrandEn": "HD",
+          "componentSpecificationEn": "SMD2016-4P",
+          "componentLibraryType": "expand",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 92,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 7081,
+          "overseasStockCount": 7081,
+          "canPresaleNumber": 6872,
+          "initialPrice": 0.1249,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2202231530_HD-7D040000I01_C648973.pdf",
+          "lossNumber": 2,
+          "largeUsageLossRatio": 0.004,
+          "leastPatchNumber": 5
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 49,
+            "unit_usd": 0.1249
+          },
+          {
+            "min_qty": 50,
+            "max_qty": 149,
+            "unit_usd": 0.0991
+          },
+          {
+            "min_qty": 150,
+            "max_qty": 499,
+            "unit_usd": 0.086
+          },
+          {
+            "min_qty": 500,
+            "max_qty": 2999,
+            "unit_usd": 0.0764
+          },
+          {
+            "min_qty": 3000,
+            "max_qty": 5999,
+            "unit_usd": 0.0677
+          },
+          {
+            "min_qty": 6000,
+            "max_qty": -1,
+            "unit_usd": 0.064
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.1249,
+          "10": 0.1249,
+          "25": 0.1249,
+          "50": 0.0991
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 50,
+      "reported_stock_covers_50_usage": true
+    },
+    "C7502705": {
+      "refs": [
+        "D1"
+      ],
+      "mpn": "BAT54W",
+      "footprints": [
+        "Diode_SMD:D_SOD-123"
+      ],
+      "catalog": {
+        "code": "C7502705",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C7502705",
+        "part_page": "https://jlcpcb.com/partdetail/C7502705",
+        "fetched_at_utc": "2026-12-11T05:55:35.695210+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:35 GMT",
+        "response_sha256": "df8c069ae4ef269057a8314cb0ca44ddbc3dd24efe13fc7038035a8cb47bf557",
+        "info": {
+          "componentModelEn": "BAT54W",
+          "componentBrandEn": "hongjiacheng",
+          "componentSpecificationEn": "SOD-123",
+          "componentLibraryType": "expand",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 1220,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 98464,
+          "overseasStockCount": 98464,
+          "canPresaleNumber": 96204,
+          "initialPrice": 0.0082,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308281443_hongjiacheng-BAT54W_C7502705.pdf",
+          "lossNumber": 4,
+          "largeUsageLossRatio": 0.004,
+          "leastPatchNumber": 15
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 499,
+            "unit_usd": 0.0082
+          },
+          {
+            "min_qty": 500,
+            "max_qty": 2999,
+            "unit_usd": 0.0074
+          },
+          {
+            "min_qty": 3000,
+            "max_qty": 5999,
+            "unit_usd": 0.0066
+          },
+          {
+            "min_qty": 6000,
+            "max_qty": 23999,
+            "unit_usd": 0.0064
+          },
+          {
+            "min_qty": 24000,
+            "max_qty": 50999,
+            "unit_usd": 0.0061
+          },
+          {
+            "min_qty": 51000,
+            "max_qty": -1,
+            "unit_usd": 0.006
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.0082,
+          "10": 0.0082,
+          "25": 0.0082,
+          "50": 0.0082
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 50,
+      "reported_stock_covers_50_usage": true
+    },
+    "C54313": {
+      "refs": [
+        "U3"
+      ],
+      "mpn": "BQ24074RGTR",
+      "footprints": [
+        "SimCircle_JLC:BQ24074_RGT16_TentedThermal"
+      ],
+      "catalog": {
+        "code": "C54313",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C54313",
+        "part_page": "https://jlcpcb.com/partdetail/C54313",
+        "fetched_at_utc": "2026-12-11T05:55:36.012837+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:36 GMT",
+        "response_sha256": "d253ea3f9d65084bb626bc2efc8ef60a3cb612e1ad170bdd403ab97cfa6badbf",
+        "info": {
+          "componentModelEn": "BQ24074RGTR",
+          "componentBrandEn": "Texas Instruments",
+          "componentSpecificationEn": "QFN-16-EP(3x3)",
+          "componentLibraryType": "expand",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 5,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 6336,
+          "overseasStockCount": 6336,
+          "canPresaleNumber": 6117,
+          "initialPrice": 2.1642,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "https://www.ti.com/cn/lit/ds/symlink/bq24074.pdf",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1809192125_Texas-Instruments-BQ24074RGTR_C54313.pdf",
+          "lossNumber": 0,
+          "largeUsageLossRatio": 0.002,
+          "leastPatchNumber": 0
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 9,
+            "unit_usd": 2.1642
+          },
+          {
+            "min_qty": 10,
+            "max_qty": 29,
+            "unit_usd": 1.8863
+          },
+          {
+            "min_qty": 30,
+            "max_qty": 99,
+            "unit_usd": 1.7131
+          },
+          {
+            "min_qty": 100,
+            "max_qty": 499,
+            "unit_usd": 1.5333
+          },
+          {
+            "min_qty": 500,
+            "max_qty": 999,
+            "unit_usd": 1.3208
+          },
+          {
+            "min_qty": 1000,
+            "max_qty": -1,
+            "unit_usd": 1.2848
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 2.1642,
+          "10": 1.8863,
+          "25": 1.8863,
+          "50": 1.7131
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 50,
+      "reported_stock_covers_50_usage": true
+    },
+    "C183096": {
+      "refs": [
+        "U6"
+      ],
+      "mpn": "BQ29700DSER",
+      "footprints": [
+        "SimCircle_RevB:BQ29700_DSE"
+      ],
+      "catalog": {
+        "code": "C183096",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C183096",
+        "part_page": "https://jlcpcb.com/partdetail/C183096",
+        "fetched_at_utc": "2026-12-11T05:55:36.057725+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:36 GMT",
+        "response_sha256": "66b762863da4ab57caf53902cf4bbecc23d6935490094682e4d3b2795355029e",
+        "info": {
+          "componentModelEn": "BQ29700DSER",
+          "componentBrandEn": "Texas Instruments",
+          "componentSpecificationEn": "WSON-6(1.5x1.5)",
+          "componentLibraryType": "expand",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 21,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 493,
+          "overseasStockCount": 493,
+          "canPresaleNumber": 353,
+          "initialPrice": 0.5427,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "https://www.ti.com/cn/lit/gpn/bq2970",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1810291820_Texas-Instruments-BQ29700DSER_C183096.pdf",
+          "lossNumber": 0,
+          "largeUsageLossRatio": 0.002,
+          "leastPatchNumber": 5
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 9,
+            "unit_usd": 0.5427
+          },
+          {
+            "min_qty": 10,
+            "max_qty": 29,
+            "unit_usd": 0.4348
+          },
+          {
+            "min_qty": 30,
+            "max_qty": 99,
+            "unit_usd": 0.3891
+          },
+          {
+            "min_qty": 100,
+            "max_qty": 499,
+            "unit_usd": 0.3319
+          },
+          {
+            "min_qty": 500,
+            "max_qty": 999,
+            "unit_usd": 0.3057
+          },
+          {
+            "min_qty": 1000,
+            "max_qty": -1,
+            "unit_usd": 0.291
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.5427,
+          "10": 0.4348,
+          "25": 0.4348,
+          "50": 0.3891
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 50,
+      "reported_stock_covers_50_usage": true
+    },
+    "C15195": {
+      "refs": [
+        "C5",
+        "C13"
+      ],
+      "mpn": "CL05B103KB5NNNC",
+      "footprints": [
+        "Capacitor_SMD:C_0402_1005Metric"
+      ],
+      "catalog": {
+        "code": "C15195",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C15195",
+        "part_page": "https://jlcpcb.com/partdetail/C15195",
+        "fetched_at_utc": "2026-12-11T05:55:36.340424+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:36 GMT",
+        "response_sha256": "9a693967655f99e502713e10ffc48e5d011a4693d17f527c9c1df0ddf76fc35b",
+        "info": {
+          "componentModelEn": "CL05B103KB5NNNC",
+          "componentBrandEn": "Samsung Electro-Mechanics",
+          "componentSpecificationEn": "0402",
+          "componentLibraryType": "base",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 3471,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 5107596,
+          "overseasStockCount": 5107596,
+          "canPresaleNumber": 3856182,
+          "initialPrice": 0.0038,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B103KB5NNNC_C15195.pdf",
+          "lossNumber": 15,
+          "largeUsageLossRatio": 0.004,
+          "leastPatchNumber": 20
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 999,
+            "unit_usd": 0.0038
+          },
+          {
+            "min_qty": 1000,
+            "max_qty": 2999,
+            "unit_usd": 0.003
+          },
+          {
+            "min_qty": 3000,
+            "max_qty": 9999,
+            "unit_usd": 0.0026
+          },
+          {
+            "min_qty": 10000,
+            "max_qty": 49999,
+            "unit_usd": 0.0024
+          },
+          {
+            "min_qty": 50000,
+            "max_qty": 50199,
+            "unit_usd": 0.0023
+          },
+          {
+            "min_qty": 50200,
+            "max_qty": -1,
+            "unit_usd": 0.0023
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.0038,
+          "10": 0.0038,
+          "25": 0.0038,
+          "50": 0.0038
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 100,
+      "reported_stock_covers_50_usage": true
+    },
+    "C1525": {
+      "refs": [
+        "C3",
+        "C6",
+        "C7",
+        "C8",
+        "C14",
+        "C25",
+        "C26"
+      ],
+      "mpn": "CL05B104KO5NNNC",
+      "footprints": [
+        "Capacitor_SMD:C_0402_1005Metric"
+      ],
+      "catalog": {
+        "code": "C1525",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C1525",
+        "part_page": "https://jlcpcb.com/partdetail/C1525",
+        "fetched_at_utc": "2026-12-11T05:55:36.557029+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:36 GMT",
+        "response_sha256": "75ce6bee54e09baa11c55e14dd3158b59400695385c5c7a169321e425bd0587a",
+        "info": {
+          "componentModelEn": "CL05B104KO5NNNC",
+          "componentBrandEn": "Samsung Electro-Mechanics",
+          "componentSpecificationEn": "0402",
+          "componentLibraryType": "base",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 6941,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 37207910,
+          "overseasStockCount": 37207910,
+          "canPresaleNumber": 29012689,
+          "initialPrice": 0.0021,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KO5NNNC_C1525.pdf",
+          "lossNumber": 15,
+          "largeUsageLossRatio": 0.005,
+          "leastPatchNumber": 20
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 999,
+            "unit_usd": 0.0021
+          },
+          {
+            "min_qty": 1000,
+            "max_qty": 2999,
+            "unit_usd": 0.0016
+          },
+          {
+            "min_qty": 3000,
+            "max_qty": 9999,
+            "unit_usd": 0.0013
+          },
+          {
+            "min_qty": 10000,
+            "max_qty": 49999,
+            "unit_usd": 0.0012
+          },
+          {
+            "min_qty": 50000,
+            "max_qty": 50199,
+            "unit_usd": 0.0011
+          },
+          {
+            "min_qty": 50200,
+            "max_qty": -1,
+            "unit_usd": 0.0011
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.0021,
+          "10": 0.0021,
+          "25": 0.0021,
+          "50": 0.0021
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 350,
+      "reported_stock_covers_50_usage": true
+    },
+    "C59782": {
+      "refs": [
+        "C2",
+        "C4",
+        "C9",
+        "C10",
+        "C16"
+      ],
+      "mpn": "CL10B105KO8NNNC",
+      "footprints": [
+        "Capacitor_SMD:C_0603_1608Metric"
+      ],
+      "catalog": {
+        "code": "C59782",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C59782",
+        "part_page": "https://jlcpcb.com/partdetail/C59782",
+        "fetched_at_utc": "2026-12-11T05:55:36.591512+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:36 GMT",
+        "response_sha256": "5a6598a7d6a977c32d122dada009dcd605f20c381c730f8604fda3aeeceaaeb3",
+        "info": {
+          "componentModelEn": "CL10B105KO8NNNC",
+          "componentBrandEn": "Samsung Electro-Mechanics",
+          "componentSpecificationEn": "0603",
+          "componentLibraryType": "expand",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 2314,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 1216410,
+          "overseasStockCount": 1216410,
+          "canPresaleNumber": 1181704,
+          "initialPrice": 0.0068,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10B105KO8NNNC_C59782.pdf",
+          "lossNumber": 14,
+          "largeUsageLossRatio": 0.004,
+          "leastPatchNumber": 20
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 99,
+            "unit_usd": 0.0068
+          },
+          {
+            "min_qty": 100,
+            "max_qty": 299,
+            "unit_usd": 0.0052
+          },
+          {
+            "min_qty": 300,
+            "max_qty": 999,
+            "unit_usd": 0.0044
+          },
+          {
+            "min_qty": 1000,
+            "max_qty": 3999,
+            "unit_usd": 0.0039
+          },
+          {
+            "min_qty": 4000,
+            "max_qty": 7999,
+            "unit_usd": 0.0036
+          },
+          {
+            "min_qty": 8000,
+            "max_qty": -1,
+            "unit_usd": 0.0035
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.0068,
+          "10": 0.0068,
+          "25": 0.0068,
+          "50": 0.0068
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 250,
+      "reported_stock_covers_50_usage": true
+    },
+    "C100082": {
+      "refs": [
+        "C15"
+      ],
+      "mpn": "CL10B225KP8NNNC",
+      "footprints": [
+        "Capacitor_SMD:C_0603_1608Metric"
+      ],
+      "catalog": {
+        "code": "C100082",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C100082",
+        "part_page": "https://jlcpcb.com/partdetail/C100082",
+        "fetched_at_utc": "2026-12-11T05:55:36.719250+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:36 GMT",
+        "response_sha256": "3ad74c8edd2f8c4c1fc2b0e607a1aedc5ab3214bbc91afb3588569bb75cf5962",
+        "info": {
+          "componentModelEn": "CL10B225KP8NNNC",
+          "componentBrandEn": "Samsung Electro-Mechanics",
+          "componentSpecificationEn": "0603",
+          "componentLibraryType": "expand",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 386,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 24307,
+          "overseasStockCount": 24307,
+          "canPresaleNumber": 10532,
+          "initialPrice": 0.0305,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10B225KP8NNNC_C100082.pdf",
+          "lossNumber": 8,
+          "largeUsageLossRatio": 0.004,
+          "leastPatchNumber": 20
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 199,
+            "unit_usd": 0.0305
+          },
+          {
+            "min_qty": 200,
+            "max_qty": 599,
+            "unit_usd": 0.0234
+          },
+          {
+            "min_qty": 600,
+            "max_qty": 3999,
+            "unit_usd": 0.0195
+          },
+          {
+            "min_qty": 4000,
+            "max_qty": 7999,
+            "unit_usd": 0.017
+          },
+          {
+            "min_qty": 8000,
+            "max_qty": 19999,
+            "unit_usd": 0.015
+          },
+          {
+            "min_qty": 20000,
+            "max_qty": -1,
+            "unit_usd": 0.0139
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.0305,
+          "10": 0.0305,
+          "25": 0.0305,
+          "50": 0.0305
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 50,
+      "reported_stock_covers_50_usage": true
+    },
+    "C12891": {
+      "refs": [
+        "C22",
+        "C23"
+      ],
+      "mpn": "CL31A226KAHNNNE",
+      "footprints": [
+        "Capacitor_SMD:C_1206_3216Metric"
+      ],
+      "catalog": {
+        "code": "C12891",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C12891",
+        "part_page": "https://jlcpcb.com/partdetail/C12891",
+        "fetched_at_utc": "2026-12-11T05:55:36.875589+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:36 GMT",
+        "response_sha256": "8cc6dc05a10c846d14cedbdec5f05e12b034e7fe04b8be4abec5cd204b73849f",
+        "info": {
+          "componentModelEn": "CL31A226KAHNNNE",
+          "componentBrandEn": "Samsung Electro-Mechanics",
+          "componentSpecificationEn": "1206",
+          "componentLibraryType": "base",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 123,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 2924067,
+          "overseasStockCount": 2924067,
+          "canPresaleNumber": 2527905,
+          "initialPrice": 0.0738,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL31A226KAHNNNE_C12891.pdf",
+          "lossNumber": 4,
+          "largeUsageLossRatio": 0.004,
+          "leastPatchNumber": 5
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 199,
+            "unit_usd": 0.0738
+          },
+          {
+            "min_qty": 200,
+            "max_qty": 599,
+            "unit_usd": 0.0587
+          },
+          {
+            "min_qty": 600,
+            "max_qty": 1999,
+            "unit_usd": 0.051
+          },
+          {
+            "min_qty": 2000,
+            "max_qty": 9999,
+            "unit_usd": 0.0447
+          },
+          {
+            "min_qty": 10000,
+            "max_qty": 19999,
+            "unit_usd": 0.0425
+          },
+          {
+            "min_qty": 20000,
+            "max_qty": -1,
+            "unit_usd": 0.0409
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.0738,
+          "10": 0.0738,
+          "25": 0.0738,
+          "50": 0.0738
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 100,
+      "reported_stock_covers_50_usage": true
+    },
+    "C187839": {
+      "refs": [
+        "Q4",
+        "Q5"
+      ],
+      "mpn": "CSD13202Q2",
+      "footprints": [
+        "SimCircle_JLC:CSD13202Q2_2x2"
+      ],
+      "catalog": {
+        "code": "C187839",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C187839",
+        "part_page": "https://jlcpcb.com/partdetail/C187839",
+        "fetched_at_utc": "2026-12-11T05:55:36.996666+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:36 GMT",
+        "response_sha256": "42c5cdc7f0fa983eedbf950f6f71c4bfa2f233d361fe4172f35fce8fa5ce5825",
+        "info": {
+          "componentModelEn": "CSD13202Q2",
+          "componentBrandEn": "Texas Instruments",
+          "componentSpecificationEn": "SON-8(2x2)",
+          "componentLibraryType": "expand",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 41,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 1017,
+          "overseasStockCount": 1017,
+          "canPresaleNumber": 1012,
+          "initialPrice": 0.2215,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "https://www.ti.com/cn/lit/gpn/csd13202q2",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410010331_Texas-Instruments-CSD13202Q2_C187839.pdf",
+          "lossNumber": 0,
+          "largeUsageLossRatio": 0.002,
+          "leastPatchNumber": 0
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 49,
+            "unit_usd": 0.2215
+          },
+          {
+            "min_qty": 50,
+            "max_qty": 149,
+            "unit_usd": 0.1743
+          },
+          {
+            "min_qty": 150,
+            "max_qty": 499,
+            "unit_usd": 0.1463
+          },
+          {
+            "min_qty": 500,
+            "max_qty": 2999,
+            "unit_usd": 0.1212
+          },
+          {
+            "min_qty": 3000,
+            "max_qty": 5999,
+            "unit_usd": 0.1099
+          },
+          {
+            "min_qty": 6000,
+            "max_qty": -1,
+            "unit_usd": 0.1032
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.2215,
+          "10": 0.2215,
+          "25": 0.2215,
+          "50": 0.1743
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 100,
+      "reported_stock_covers_50_usage": true
+    },
+    "C668312": {
+      "refs": [
+        "L1"
+      ],
+      "mpn": "DFE201612E-R47M=P2",
+      "footprints": [
+        "SimCircle_JLC:Murata_DFE201612E"
+      ],
+      "catalog": {
+        "code": "C668312",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C668312",
+        "part_page": "https://jlcpcb.com/partdetail/C668312",
+        "fetched_at_utc": "2026-12-11T05:55:37.082391+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:37 GMT",
+        "response_sha256": "a4164038b4746c261011999cc09acb8e4c8689fd1bc9f7c56c7999d26fbdb817",
+        "info": {
+          "componentModelEn": "DFE201612E-R47M=P2",
+          "componentBrandEn": "Murata Electronics",
+          "componentSpecificationEn": "0806",
+          "componentLibraryType": "expand",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 59,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 20621,
+          "overseasStockCount": 20621,
+          "canPresaleNumber": 20577,
+          "initialPrice": 0.181,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2207041845_Murata-Electronics-DFE201612E-R47M-P2_C668312.pdf",
+          "lossNumber": 2,
+          "largeUsageLossRatio": 0.002,
+          "leastPatchNumber": 5
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 49,
+            "unit_usd": 0.181
+          },
+          {
+            "min_qty": 50,
+            "max_qty": 149,
+            "unit_usd": 0.1548
+          },
+          {
+            "min_qty": 150,
+            "max_qty": 499,
+            "unit_usd": 0.1416
+          },
+          {
+            "min_qty": 500,
+            "max_qty": 2999,
+            "unit_usd": 0.1318
+          },
+          {
+            "min_qty": 3000,
+            "max_qty": 5999,
+            "unit_usd": 0.1239
+          },
+          {
+            "min_qty": 6000,
+            "max_qty": -1,
+            "unit_usd": 0.12
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.181,
+          "10": 0.181,
+          "25": 0.181,
+          "50": 0.1548
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 50,
+      "reported_stock_covers_50_usage": true
+    },
+    "C110499": {
+      "refs": [
+        "Q1"
+      ],
+      "mpn": "DMP2035U-7",
+      "footprints": [
+        "Package_TO_SOT_SMD:SOT-23"
+      ],
+      "catalog": {
+        "code": "C110499",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C110499",
+        "part_page": "https://jlcpcb.com/partdetail/C110499",
+        "fetched_at_utc": "2026-12-11T05:55:37.249802+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:37 GMT",
+        "response_sha256": "735707174b8a113223e1fafefee9210b2fa8624b6d0b56cf84cf87aa89d26652",
+        "info": {
+          "componentModelEn": "DMP2035U-7",
+          "componentBrandEn": "Diodes Incorporated",
+          "componentSpecificationEn": "SOT-23",
+          "componentLibraryType": "expand",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 86,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 193206,
+          "overseasStockCount": 193206,
+          "canPresaleNumber": 192733,
+          "initialPrice": 0.1311,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1809191928_Diodes-Incorporated-DMP2035U-7_C110499.pdf",
+          "lossNumber": 4,
+          "largeUsageLossRatio": 0.004,
+          "leastPatchNumber": 5
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 49,
+            "unit_usd": 0.1311
+          },
+          {
+            "min_qty": 50,
+            "max_qty": 149,
+            "unit_usd": 0.1053
+          },
+          {
+            "min_qty": 150,
+            "max_qty": 499,
+            "unit_usd": 0.0924
+          },
+          {
+            "min_qty": 500,
+            "max_qty": 2999,
+            "unit_usd": 0.0826
+          },
+          {
+            "min_qty": 3000,
+            "max_qty": 5999,
+            "unit_usd": 0.0654
+          },
+          {
+            "min_qty": 6000,
+            "max_qty": -1,
+            "unit_usd": 0.0615
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.1311,
+          "10": 0.1311,
+          "25": 0.1311,
+          "50": 0.1053
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 50,
+      "reported_stock_covers_50_usage": true
+    },
+    "C3013940": {
+      "refs": [
+        "U1"
+      ],
+      "mpn": "ESP32-S3FH4R2",
+      "footprints": [
+        "SimCircle_JLC:ESP32S3_QFN56_7x7_TentedThermal"
+      ],
+      "catalog": {
+        "code": "C3013940",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C3013940",
+        "part_page": "https://jlcpcb.com/partdetail/C3013940",
+        "fetched_at_utc": "2026-12-11T05:55:37.362756+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:37 GMT",
+        "response_sha256": "8bf391b0fb67d232b9e41a46d6444e6f1caf535ac09bdb8b568d9e651df24e0a",
+        "info": {
+          "componentModelEn": "ESP32-S3FH4R2",
+          "componentBrandEn": "Espressif Systems",
+          "componentSpecificationEn": "QFN-56(7x7)",
+          "componentLibraryType": "expand",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 3,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 5749,
+          "overseasStockCount": 5749,
+          "canPresaleNumber": 5182,
+          "initialPrice": 3.4735,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410301608_Espressif-Systems-ESP32-S3FH4R2_C3013940.pdf",
+          "lossNumber": 0,
+          "largeUsageLossRatio": 0.002,
+          "leastPatchNumber": 0
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 9,
+            "unit_usd": 3.4735
+          },
+          {
+            "min_qty": 10,
+            "max_qty": 29,
+            "unit_usd": 3.037
+          },
+          {
+            "min_qty": 30,
+            "max_qty": 99,
+            "unit_usd": 2.8164
+          },
+          {
+            "min_qty": 100,
+            "max_qty": 499,
+            "unit_usd": 2.5189
+          },
+          {
+            "min_qty": 500,
+            "max_qty": 999,
+            "unit_usd": 2.4126
+          },
+          {
+            "min_qty": 1000,
+            "max_qty": -1,
+            "unit_usd": 2.3669
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 3.4735,
+          "10": 3.037,
+          "25": 3.037,
+          "50": 2.8164
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 50,
+      "reported_stock_covers_50_usage": true
+    },
+    "C85936": {
+      "refs": [
+        "C11",
+        "C12"
+      ],
+      "mpn": "GRM1555C1H160JA01D",
+      "footprints": [
+        "Capacitor_SMD:C_0402_1005Metric"
+      ],
+      "catalog": {
+        "code": "C85936",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C85936",
+        "part_page": "https://jlcpcb.com/partdetail/C85936",
+        "fetched_at_utc": "2026-12-11T05:55:37.390728+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:37 GMT",
+        "response_sha256": "4f9737c182c17cb64895a05ac9e2bf4cc9fe450470c3fb1089b50e61c40bffb1",
+        "info": {
+          "componentModelEn": "GRM1555C1H160JA01D",
+          "componentBrandEn": "Murata Electronics",
+          "componentSpecificationEn": "0402",
+          "componentLibraryType": "expand",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 728,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 19756,
+          "overseasStockCount": 19756,
+          "canPresaleNumber": 19393,
+          "initialPrice": 0.0155,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Murata-Electronics-GRM1555C1H160JA01D_C85936.pdf",
+          "lossNumber": 10,
+          "largeUsageLossRatio": 0.004,
+          "leastPatchNumber": 20
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 499,
+            "unit_usd": 0.0155
+          },
+          {
+            "min_qty": 500,
+            "max_qty": 1499,
+            "unit_usd": 0.0124
+          },
+          {
+            "min_qty": 1500,
+            "max_qty": 9999,
+            "unit_usd": 0.0106
+          },
+          {
+            "min_qty": 10000,
+            "max_qty": 19999,
+            "unit_usd": 0.0091
+          },
+          {
+            "min_qty": 20000,
+            "max_qty": 49999,
+            "unit_usd": 0.0082
+          },
+          {
+            "min_qty": 50000,
+            "max_qty": -1,
+            "unit_usd": 0.0077
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.0155,
+          "10": 0.0155,
+          "25": 0.0155,
+          "50": 0.0155
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 100,
+      "reported_stock_covers_50_usage": true
+    },
+    "C86038": {
+      "refs": [
+        "C1",
+        "C17",
+        "C18",
+        "C20",
+        "C21"
+      ],
+      "mpn": "GRM21BR71A106KE51L",
+      "footprints": [
+        "Capacitor_SMD:C_0805_2012Metric"
+      ],
+      "catalog": {
+        "code": "C86038",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C86038",
+        "part_page": "https://jlcpcb.com/partdetail/C86038",
+        "fetched_at_utc": "2026-12-11T05:55:37.549624+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:37 GMT",
+        "response_sha256": "bffa430f3342d6ad9ac2c55cd324c4862ebd5c89fab028fee05741bea8ea7e3e",
+        "info": {
+          "componentModelEn": "GRM21BR71A106KE51L",
+          "componentBrandEn": "Murata Electronics",
+          "componentSpecificationEn": "0805",
+          "componentLibraryType": "expand",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 124,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 29995,
+          "overseasStockCount": 29995,
+          "canPresaleNumber": 24452,
+          "initialPrice": 0.0878,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410010301_Murata-Electronics-GRM21BR71A106KE51L_C86038.pdf",
+          "lossNumber": 8,
+          "largeUsageLossRatio": 0.004,
+          "leastPatchNumber": 20
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 99,
+            "unit_usd": 0.0878
+          },
+          {
+            "min_qty": 100,
+            "max_qty": 299,
+            "unit_usd": 0.073
+          },
+          {
+            "min_qty": 300,
+            "max_qty": 2999,
+            "unit_usd": 0.0654
+          },
+          {
+            "min_qty": 3000,
+            "max_qty": 5999,
+            "unit_usd": 0.0599
+          },
+          {
+            "min_qty": 6000,
+            "max_qty": 8999,
+            "unit_usd": 0.0555
+          },
+          {
+            "min_qty": 9000,
+            "max_qty": -1,
+            "unit_usd": 0.0532
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.0878,
+          "10": 0.0878,
+          "25": 0.0878,
+          "50": 0.0878
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 250,
+      "reported_stock_covers_50_usage": true
+    },
+    "C2985715": {
+      "refs": [
+        "R25",
+        "R26"
+      ],
+      "mpn": "HoLLR2512-3W-15mR-1%",
+      "footprints": [
+        "SimCircle_JLC:HoLLR2512_3W"
+      ],
+      "catalog": {
+        "code": "C2985715",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2985715",
+        "part_page": "https://jlcpcb.com/partdetail/C2985715",
+        "fetched_at_utc": "2026-12-11T05:55:37.751608+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:37 GMT",
+        "response_sha256": "af0eed7dc32ba9d25217f206a46b3ba202bd30a34a30cb90c17bfdd04b24c727",
+        "info": {
+          "componentModelEn": "HoLLR2512-3W-15mR-1%",
+          "componentBrandEn": "Milliohm",
+          "componentSpecificationEn": "2512",
+          "componentLibraryType": "expand",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 148,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 56645,
+          "overseasStockCount": 56645,
+          "canPresaleNumber": 55915,
+          "initialPrice": 0.0738,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2204251600_Milliohm-HoLLR2512-3W-15mR-1-_C2985715.pdf",
+          "lossNumber": 4,
+          "largeUsageLossRatio": 0.004,
+          "leastPatchNumber": 5
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 99,
+            "unit_usd": 0.0738
+          },
+          {
+            "min_qty": 100,
+            "max_qty": 299,
+            "unit_usd": 0.0612
+          },
+          {
+            "min_qty": 300,
+            "max_qty": 999,
+            "unit_usd": 0.055
+          },
+          {
+            "min_qty": 1000,
+            "max_qty": 3999,
+            "unit_usd": 0.0502
+          },
+          {
+            "min_qty": 4000,
+            "max_qty": 7999,
+            "unit_usd": 0.0381
+          },
+          {
+            "min_qty": 8000,
+            "max_qty": -1,
+            "unit_usd": 0.0363
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.0738,
+          "10": 0.0738,
+          "25": 0.0738,
+          "50": 0.0738
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 100,
+      "reported_stock_covers_50_usage": true
+    },
+    "C3288646": {
+      "refs": [
+        "U2"
+      ],
+      "mpn": "ICM-42670-P",
+      "footprints": [
+        "SimCircle_RevB:ICM42670P"
+      ],
+      "catalog": {
+        "code": "C3288646",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C3288646",
+        "part_page": "https://jlcpcb.com/partdetail/C3288646",
+        "fetched_at_utc": "2026-12-11T05:55:37.862002+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:37 GMT",
+        "response_sha256": "ecf793a8b30546a5d23d37b8a3029fa772d43e4909e7fd89a3099284de23b5b3",
+        "info": {
+          "componentModelEn": "ICM-42670-P",
+          "componentBrandEn": "TDK InvenSense",
+          "componentSpecificationEn": "LGA-14(2.5x3)",
+          "componentLibraryType": "expand",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 5,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 8949,
+          "overseasStockCount": 8949,
+          "canPresaleNumber": 8409,
+          "initialPrice": 1.8896,
+          "xrayFlag": true,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "",
+          "lossNumber": 0,
+          "largeUsageLossRatio": 0.002,
+          "leastPatchNumber": 0
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 9,
+            "unit_usd": 1.8896
+          },
+          {
+            "min_qty": 10,
+            "max_qty": 29,
+            "unit_usd": 1.6558
+          },
+          {
+            "min_qty": 30,
+            "max_qty": 99,
+            "unit_usd": 1.4908
+          },
+          {
+            "min_qty": 100,
+            "max_qty": 499,
+            "unit_usd": 1.3404
+          },
+          {
+            "min_qty": 500,
+            "max_qty": 999,
+            "unit_usd": 1.2717
+          },
+          {
+            "min_qty": 1000,
+            "max_qty": -1,
+            "unit_usd": 1.2423
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 1.8896,
+          "10": 1.6558,
+          "25": 1.6558,
+          "50": 1.4908
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 50,
+      "reported_stock_covers_50_usage": true
+    },
+    "C18216": {
+      "refs": [
+        "L2"
+      ],
+      "mpn": "LQG15HS2N0S02D",
+      "footprints": [
+        "Inductor_SMD:L_0402_1005Metric"
+      ],
+      "catalog": {
+        "code": "C18216",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C18216",
+        "part_page": "https://jlcpcb.com/partdetail/C18216",
+        "fetched_at_utc": "2026-12-11T05:55:37.808652+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:37 GMT",
+        "response_sha256": "f4b26ae8092a83102ced7e38204590f63fd024aef679e94f0dcec4d21a63aa5c",
+        "info": {
+          "componentModelEn": "LQG15HS2N0S02D",
+          "componentBrandEn": "Murata Electronics",
+          "componentSpecificationEn": "0402",
+          "componentLibraryType": "expand",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 414,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 89301,
+          "overseasStockCount": 89301,
+          "canPresaleNumber": 87086,
+          "initialPrice": 0.0218,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Murata-Electronics-LQG15HS2N0S02D_C18216.pdf",
+          "lossNumber": 12,
+          "largeUsageLossRatio": 0.004,
+          "leastPatchNumber": 20
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 499,
+            "unit_usd": 0.0218
+          },
+          {
+            "min_qty": 500,
+            "max_qty": 1499,
+            "unit_usd": 0.0177
+          },
+          {
+            "min_qty": 1500,
+            "max_qty": 9999,
+            "unit_usd": 0.0155
+          },
+          {
+            "min_qty": 10000,
+            "max_qty": 19999,
+            "unit_usd": 0.0142
+          },
+          {
+            "min_qty": 20000,
+            "max_qty": 49999,
+            "unit_usd": 0.013
+          },
+          {
+            "min_qty": 50000,
+            "max_qty": -1,
+            "unit_usd": 0.0124
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.0218,
+          "10": 0.0218,
+          "25": 0.0218,
+          "50": 0.0218
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 50,
+      "reported_stock_covers_50_usage": true
+    },
+    "C20526": {
+      "refs": [
+        "Q2",
+        "Q3"
+      ],
+      "mpn": "MMBT3904(RANGE:100-300)",
+      "footprints": [
+        "Package_TO_SOT_SMD:SOT-23"
+      ],
+      "catalog": {
+        "code": "C20526",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C20526",
+        "part_page": "https://jlcpcb.com/partdetail/C20526",
+        "fetched_at_utc": "2026-12-11T05:56:29.292308+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:56:29 GMT",
+        "response_sha256": "2914475c7e5c054cf613288103f47ee9c94436d5ac55dd1afa3298f1c8a2c117",
+        "info": {
+          "componentModelEn": "MMBT3904(RANGE:100-300)",
+          "componentBrandEn": "Jiangsu Changjing Electronics Technology Co., Ltd.",
+          "componentSpecificationEn": "SOT-23",
+          "componentLibraryType": "base",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 1143,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 3556738,
+          "overseasStockCount": 3556738,
+          "canPresaleNumber": 3429792,
+          "initialPrice": 0.0103,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2207041900_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--MMBT3904-RANGE-100-300_C20526.pdf",
+          "lossNumber": 5,
+          "largeUsageLossRatio": 0.004,
+          "leastPatchNumber": 10
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 499,
+            "unit_usd": 0.0103
+          },
+          {
+            "min_qty": 500,
+            "max_qty": 2999,
+            "unit_usd": 0.0079
+          },
+          {
+            "min_qty": 3000,
+            "max_qty": 5999,
+            "unit_usd": 0.0069
+          },
+          {
+            "min_qty": 6000,
+            "max_qty": 23999,
+            "unit_usd": 0.0061
+          },
+          {
+            "min_qty": 24000,
+            "max_qty": 50999,
+            "unit_usd": 0.0058
+          },
+          {
+            "min_qty": 51000,
+            "max_qty": -1,
+            "unit_usd": 0.0055
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.0103,
+          "10": 0.0103,
+          "25": 0.0103,
+          "50": 0.0103
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 100,
+      "reported_stock_covers_50_usage": true
+    },
+    "C141682": {
+      "refs": [
+        "R13"
+      ],
+      "mpn": "RC0603FR-078K66L",
+      "footprints": [
+        "Resistor_SMD:R_0603_1608Metric"
+      ],
+      "catalog": {
+        "code": "C141682",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C141682",
+        "part_page": "https://jlcpcb.com/partdetail/C141682",
+        "fetched_at_utc": "2026-12-11T05:55:38.168267+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:38 GMT",
+        "response_sha256": "0f8be00738ceb24522c599b066321b3c39c0ae57f0c5424a950179665b80c4a4",
+        "info": {
+          "componentModelEn": "RC0603FR-078K66L",
+          "componentBrandEn": "YAGEO",
+          "componentSpecificationEn": "0603",
+          "componentLibraryType": "expand",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 5000,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 23678,
+          "overseasStockCount": 23678,
+          "canPresaleNumber": 23664,
+          "initialPrice": 0.0019,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC0603FR-078K66L_C141682.pdf",
+          "lossNumber": 10,
+          "largeUsageLossRatio": 0.004,
+          "leastPatchNumber": 20
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 999,
+            "unit_usd": 0.0019
+          },
+          {
+            "min_qty": 1000,
+            "max_qty": 4999,
+            "unit_usd": 0.0015
+          },
+          {
+            "min_qty": 5000,
+            "max_qty": 9999,
+            "unit_usd": 0.0012
+          },
+          {
+            "min_qty": 10000,
+            "max_qty": 49999,
+            "unit_usd": 0.0011
+          },
+          {
+            "min_qty": 50000,
+            "max_qty": 50199,
+            "unit_usd": 0.001
+          },
+          {
+            "min_qty": 50200,
+            "max_qty": -1,
+            "unit_usd": 0.001
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.0019,
+          "10": 0.0019,
+          "25": 0.0019,
+          "50": 0.0019
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 50,
+      "reported_stock_covers_50_usage": true
+    },
+    "C852906": {
+      "refs": [
+        "R15"
+      ],
+      "mpn": "RT0402BRD0771K5L",
+      "footprints": [
+        "Resistor_SMD:R_0402_1005Metric"
+      ],
+      "catalog": {
+        "code": "C852906",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C852906",
+        "part_page": "https://jlcpcb.com/partdetail/C852906",
+        "fetched_at_utc": "2026-12-11T07:01:40.856003+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 07:01:40 GMT",
+        "response_sha256": "7480571178e312252c260f82f1e57ef6d7ca1ca5fe71e6caded7f0da61815af0",
+        "info": {
+          "componentModelEn": "RT0402BRD0771K5L",
+          "componentBrandEn": "YAGEO",
+          "componentSpecificationEn": "0402",
+          "componentLibraryType": "expand",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 370,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 1306,
+          "overseasStockCount": 1306,
+          "canPresaleNumber": 1115,
+          "initialPrice": 0.0244,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210181700_YAGEO-RT0402BRD0771K5L_C852906.pdf",
+          "lossNumber": 8,
+          "largeUsageLossRatio": 0.004,
+          "leastPatchNumber": 20
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 499,
+            "unit_usd": 0.0244
+          },
+          {
+            "min_qty": 500,
+            "max_qty": 1499,
+            "unit_usd": 0.0203
+          },
+          {
+            "min_qty": 1500,
+            "max_qty": 9999,
+            "unit_usd": 0.0182
+          },
+          {
+            "min_qty": 10000,
+            "max_qty": 19999,
+            "unit_usd": 0.0169
+          },
+          {
+            "min_qty": 20000,
+            "max_qty": 49999,
+            "unit_usd": 0.0157
+          },
+          {
+            "min_qty": 50000,
+            "max_qty": -1,
+            "unit_usd": 0.0151
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.0244,
+          "10": 0.0244,
+          "25": 0.0244,
+          "50": 0.0244
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 50,
+      "reported_stock_covers_50_usage": true
+    },
+    "C330863": {
+      "refs": [
+        "L3"
+      ],
+      "mpn": "SCW1005C24NJST",
+      "footprints": [
+        "Inductor_SMD:L_0402_1005Metric"
+      ],
+      "catalog": {
+        "code": "C330863",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C330863",
+        "part_page": "https://jlcpcb.com/partdetail/C330863",
+        "fetched_at_utc": "2026-12-11T05:55:38.346660+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:38 GMT",
+        "response_sha256": "6fed6e90775156c46be2153c902379ec27d59c34f78924d34bac4ef2d1f0c920",
+        "info": {
+          "componentModelEn": "SCW1005C24NJST",
+          "componentBrandEn": "Sunltech Tech",
+          "componentSpecificationEn": "0402",
+          "componentLibraryType": "expand",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 251,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 6694,
+          "overseasStockCount": 6694,
+          "canPresaleNumber": 6556,
+          "initialPrice": 0.045,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Sunltech-Tech-SCW1005C24NJST_C330863.pdf",
+          "lossNumber": 4,
+          "largeUsageLossRatio": 0.004,
+          "leastPatchNumber": 5
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 99,
+            "unit_usd": 0.045
+          },
+          {
+            "min_qty": 100,
+            "max_qty": 299,
+            "unit_usd": 0.036
+          },
+          {
+            "min_qty": 300,
+            "max_qty": 999,
+            "unit_usd": 0.0314
+          },
+          {
+            "min_qty": 1000,
+            "max_qty": 4999,
+            "unit_usd": 0.028
+          },
+          {
+            "min_qty": 5000,
+            "max_qty": 9999,
+            "unit_usd": 0.0254
+          },
+          {
+            "min_qty": 10000,
+            "max_qty": -1,
+            "unit_usd": 0.0239
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.045,
+          "10": 0.045,
+          "25": 0.045,
+          "50": 0.045
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 50,
+      "reported_stock_covers_50_usage": true
+    },
+    "C2845237": {
+      "refs": [
+        "U4"
+      ],
+      "mpn": "TPS63802DLAR",
+      "footprints": [
+        "SimCircle_JLC:TPS63802_DLA10"
+      ],
+      "catalog": {
+        "code": "C2845237",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2845237",
+        "part_page": "https://jlcpcb.com/partdetail/C2845237",
+        "fetched_at_utc": "2026-12-11T05:55:38.558722+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:38 GMT",
+        "response_sha256": "906b22f2108425c840c74444334ee0d0d08ef1ea626255346359f8b5fde8dc1d",
+        "info": {
+          "componentModelEn": "TPS63802DLAR",
+          "componentBrandEn": "Texas Instruments",
+          "componentSpecificationEn": "VSON-10(2x3)",
+          "componentLibraryType": "expand",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 12,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 29062,
+          "overseasStockCount": 29062,
+          "canPresaleNumber": 28648,
+          "initialPrice": 0.9579,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "https://www.ti.com/cn/lit/gpn/tps63802",
+          "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302220830_Texas-Instruments-TPS63802DLAR_C2845237.pdf",
+          "lossNumber": 0,
+          "largeUsageLossRatio": 0.002,
+          "leastPatchNumber": 0
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 9,
+            "unit_usd": 0.9579
+          },
+          {
+            "min_qty": 10,
+            "max_qty": 29,
+            "unit_usd": 0.8092
+          },
+          {
+            "min_qty": 30,
+            "max_qty": 99,
+            "unit_usd": 0.7029
+          },
+          {
+            "min_qty": 100,
+            "max_qty": 499,
+            "unit_usd": 0.6163
+          },
+          {
+            "min_qty": 500,
+            "max_qty": 999,
+            "unit_usd": 0.5885
+          },
+          {
+            "min_qty": 1000,
+            "max_qty": -1,
+            "unit_usd": 0.5721
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.9579,
+          "10": 0.8092,
+          "25": 0.8092,
+          "50": 0.7029
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 50,
+      "reported_stock_covers_50_usage": true
+    },
+    "C5143397": {
+      "refs": [
+        "J2"
+      ],
+      "mpn": "USB4110-GF-A",
+      "footprints": [
+        "SimCircle_JLC:USB_C_GCT_USB4110_JLC_NPTH020"
+      ],
+      "catalog": {
+        "code": "C5143397",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C5143397",
+        "part_page": "https://jlcpcb.com/partdetail/C5143397",
+        "fetched_at_utc": "2026-12-11T06:22:01.404385+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 06:22:01 GMT",
+        "response_sha256": "a7b963e05269ecdce48bf827e5637b3efdf0e74bab363985c6ab53de8c24e1e0",
+        "info": {
+          "componentModelEn": "USB4110-GF-A",
+          "componentBrandEn": "Global Connector Technology",
+          "componentSpecificationEn": "SMD",
+          "componentLibraryType": "expand",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 7,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 14531,
+          "overseasStockCount": 14531,
+          "canPresaleNumber": 13046,
+          "initialPrice": 1.3861,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121848_Global-Connector-Technology-USB4110-GF-A_C5143397.pdf",
+          "lossNumber": 0,
+          "largeUsageLossRatio": 0.002,
+          "leastPatchNumber": 0
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 9,
+            "unit_usd": 1.3861
+          },
+          {
+            "min_qty": 10,
+            "max_qty": 29,
+            "unit_usd": 1.1246
+          },
+          {
+            "min_qty": 30,
+            "max_qty": 99,
+            "unit_usd": 0.9808
+          },
+          {
+            "min_qty": 100,
+            "max_qty": 499,
+            "unit_usd": 0.8173
+          },
+          {
+            "min_qty": 500,
+            "max_qty": 1199,
+            "unit_usd": 0.8173
+          },
+          {
+            "min_qty": 1200,
+            "max_qty": -1,
+            "unit_usd": 0.8173
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 1.3861,
+          "10": 1.1246,
+          "25": 1.1246,
+          "50": 0.9808
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 50,
+      "reported_stock_covers_50_usage": true
+    },
+    "C15999": {
+      "refs": [
+        "U5"
+      ],
+      "mpn": "USBLC6-2P6",
+      "footprints": [
+        "Package_TO_SOT_SMD:SOT-666"
+      ],
+      "catalog": {
+        "code": "C15999",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C15999",
+        "part_page": "https://jlcpcb.com/partdetail/C15999",
+        "fetched_at_utc": "2026-12-11T05:55:38.755748+00:00",
+        "server_http_date": "Fri, 11 Dec 2026 05:55:38 GMT",
+        "response_sha256": "80c7d747af55197c5958eef6771afbf6dbb22756d7f39fde9c50fed006799be8",
+        "info": {
+          "componentModelEn": "USBLC6-2P6",
+          "componentBrandEn": "STMicroelectronics",
+          "componentSpecificationEn": "SOT-666-6",
+          "componentLibraryType": "expand",
+          "assemblyMode": "smtWeld",
+          "preMinPurchaseNum": 33,
+          "minPurchaseNum": 1,
+          "miniNumLimit": null,
+          "stockCount": 46644,
+          "overseasStockCount": 46644,
+          "canPresaleNumber": 45598,
+          "initialPrice": 0.281,
+          "xrayFlag": false,
+          "fixtureFlag": false,
+          "dataManualOfficialLink": "",
+          "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1809192323_STMicroelectronics-USBLC6-2P6_C15999.pdf",
+          "lossNumber": 1,
+          "largeUsageLossRatio": 0.002,
+          "leastPatchNumber": 5
+        },
+        "price_tiers": [
+          {
+            "min_qty": 1,
+            "max_qty": 49,
+            "unit_usd": 0.281
+          },
+          {
+            "min_qty": 50,
+            "max_qty": 149,
+            "unit_usd": 0.2094
+          },
+          {
+            "min_qty": 150,
+            "max_qty": 499,
+            "unit_usd": 0.1745
+          },
+          {
+            "min_qty": 500,
+            "max_qty": 2999,
+            "unit_usd": 0.1432
+          },
+          {
+            "min_qty": 3000,
+            "max_qty": 5999,
+            "unit_usd": 0.1279
+          },
+          {
+            "min_qty": 6000,
+            "max_qty": -1,
+            "unit_usd": 0.1226
+          }
+        ],
+        "prices_at_quantity": {
+          "5": 0.281,
+          "10": 0.281,
+          "25": 0.281,
+          "50": 0.2094
+        },
+        "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+      },
+      "mpn_matches": true,
+      "qty_for_50_boards": 50,
+      "reported_stock_covers_50_usage": true
+    }
+  }
+}

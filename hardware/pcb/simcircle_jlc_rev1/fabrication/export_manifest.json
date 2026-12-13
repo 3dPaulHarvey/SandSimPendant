@@ -1,0 +1,298 @@
+{
+  "status": "ROUTED ENGINEERING PROTOTYPE; vendor DFM and physical qualification pending",
+  "board_sha256": "11023303943d5fde38ba463a6ef055ecb54f5f6834578beebf9ce03849100948",
+  "schematic_sha256": "636b73a45a4a914b81b18b550c1665313bbfd015c6db077d1e9c192849966516",
+  "native_checks": {
+    "violations": 0,
+    "unconnected_items": 0,
+    "schematic_parity": 0
+  },
+  "erc_findings": 0,
+  "gerbers": [
+    {
+      "file": "simcircle_jlc_rev1-F_Cu.gbr",
+      "function": "Copper,L1,Top",
+      "sha256": "2ddb98e74848b97ea8d7873e71cabfe84f537abddb0b7f6921007ed9a54ee63e"
+    },
+    {
+      "file": "simcircle_jlc_rev1-B_Cu.gbr",
+      "function": "Copper,L2,Bot",
+      "sha256": "815ca9e60f45b5f3f5955d626e1d288530a4fe746ee288ef189cf4704b2d13ee"
+    },
+    {
+      "file": "simcircle_jlc_rev1-F_Mask.gbr",
+      "function": "Soldermask,Top",
+      "sha256": "f6694b544b10ae89dcbd006ebb58974e2d5771e14eff2b7e30ebadb45302a728"
+    },
+    {
+      "file": "simcircle_jlc_rev1-B_Mask.gbr",
+      "function": "Soldermask,Bot",
+      "sha256": "3527d993be77262d5a323b1bfdb842049b681b43e4bcc9308eb970191d055256"
+    },
+    {
+      "file": "simcircle_jlc_rev1-F_Paste.gbr",
+      "function": "Paste,Top",
+      "sha256": "ffbe4a8319e3264421797ea962ec31bf4c79620febdfc75130c536402eaf2f01"
+    },
+    {
+      "file": "simcircle_jlc_rev1-B_Paste.gbr",
+      "function": "Paste,Bot",
+      "sha256": "86274c2ba2fc846baf0b10a8c0d8ccb12daf2603a46524912897a883608e871f"
+    },
+    {
+      "file": "simcircle_jlc_rev1-F_Silkscreen.gbr",
+      "function": "Legend,Top",
+      "sha256": "35f74b6b27db636c1ee6c3c8667de9789b71826e7b4b3e131e50044558c88835"
+    },
+    {
+      "file": "simcircle_jlc_rev1-B_Silkscreen.gbr",
+      "function": "Legend,Bot",
+      "sha256": "4b7aced4bab412b87591e0bc773803fee23b756452f08fef5aa9c6e0a66992bd"
+    },
+    {
+      "file": "simcircle_jlc_rev1-Edge_Cuts.gbr",
+      "function": "Profile,NP",
+      "sha256": "58262b4d1f29d6b96de7ee9bf25711ee9f00dca3b19759a22c36e07dd656e640"
+    }
+  ],
+  "drills": {
+    "status": "PASS",
+    "unique_native_operations": 204,
+    "exported_operations": 204,
+    "counts": {
+      "PTH_round": 200,
+      "NPTH_round": 4
+    },
+    "maximum_coordinate_rounding_mm": 0.0005000000000006111,
+    "all_diameters_plating_centers_and_slot_endpoints_match": true
+  },
+  "gerber_drill_origin": {
+    "status": "PASS",
+    "coordinate_precision_mm": 1e-06,
+    "layers": [
+      {
+        "layer": "F_Cu",
+        "matched_plated_land_centers": [
+          {
+            "pad": "J6.1",
+            "position_mm": [
+              8.23,
+              -31.4
+            ]
+          },
+          {
+            "pad": "J6.2",
+            "position_mm": [
+              10.77,
+              -31.4
+            ]
+          },
+          {
+            "pad": "J1.1",
+            "position_mm": [
+              27.56,
+              -23.9
+            ]
+          },
+          {
+            "pad": "J1.2",
+            "position_mm": [
+              30.1,
+              -23.9
+            ]
+          },
+          {
+            "pad": "J7.1",
+            "position_mm": [
+              8.73,
+              -34.6
+            ]
+          },
+          {
+            "pad": "J7.2",
+            "position_mm": [
+              11.27,
+              -34.6
+            ]
+          },
+          {
+            "pad": "J3.1",
+            "position_mm": [
+              10.88,
+              -43.25
+            ]
+          },
+          {
+            "pad": "J3.2",
+            "position_mm": [
+              13.42,
+              -43.25
+            ]
+          },
+          {
+            "pad": "J3.3",
+            "position_mm": [
+              15.96,
+              -43.25
+            ]
+          },
+          {
+            "pad": "J3.4",
+            "position_mm": [
+              18.5,
+              -43.25
+            ]
+          },
+          {
+            "pad": "J3.5",
+            "position_mm": [
+              21.04,
+              -43.25
+            ]
+          },
+          {
+            "pad": "J3.6",
+            "position_mm": [
+              23.58,
+              -43.25
+            ]
+          },
+          {
+            "pad": "J3.7",
+            "position_mm": [
+              26.12,
+              -43.25
+            ]
+          },
+          {
+            "pad": "J5.1",
+            "position_mm": [
+              8.23,
+              -28.2
+            ]
+          },
+          {
+            "pad": "J5.2",
+            "position_mm": [
+              10.77,
+              -28.2
+            ]
+          }
+        ]
+      },
+      {
+        "layer": "B_Cu",
+        "matched_plated_land_centers": [
+          {
+            "pad": "J6.1",
+            "position_mm": [
+              8.23,
+              -31.4
+            ]
+          },
+          {
+            "pad": "J6.2",
+            "position_mm": [
+              10.77,
+              -31.4
+            ]
+          },
+          {
+            "pad": "J1.1",
+            "position_mm": [
+              27.56,
+              -23.9
+            ]
+          },
+          {
+            "pad": "J1.2",
+            "position_mm": [
+              30.1,
+              -23.9
+            ]
+          },
+          {
+            "pad": "J7.1",
+            "position_mm": [
+              8.73,
+              -34.6
+            ]
+          },
+          {
+            "pad": "J7.2",
+            "position_mm": [
+              11.27,
+              -34.6
+            ]
+          },
+          {
+            "pad": "J3.1",
+            "position_mm": [
+              10.88,
+              -43.25
+            ]
+          },
+          {
+            "pad": "J3.2",
+            "position_mm": [
+              13.42,
+              -43.25
+            ]
+          },
+          {
+            "pad": "J3.3",
+            "position_mm": [
+              15.96,
+              -43.25
+            ]
+          },
+          {
+            "pad": "J3.4",
+            "position_mm": [
+              18.5,
+              -43.25
+            ]
+          },
+          {
+            "pad": "J3.5",
+            "position_mm": [
+              21.04,
+              -43.25
+            ]
+          },
+          {
+            "pad": "J3.6",
+            "position_mm": [
+              23.58,
+              -43.25
+            ]
+          },
+          {
+            "pad": "J3.7",
+            "position_mm": [
+              26.12,
+              -43.25
+            ]
+          },
+          {
+            "pad": "J5.1",
+            "position_mm": [
+              8.23,
+              -28.2
+            ]
+          },
+          {
+            "pad": "J5.2",
+            "position_mm": [
+              10.77,
+              -28.2
+            ]
+          }
+        ]
+      }
+    ],
+    "scope": "Export origin/mirror/units check from plated land centers, not a complete Gerber-to-PCB copper comparison"
+  },
+  "assembly_references": 72,
+  "ordered_or_uploaded": false
+}

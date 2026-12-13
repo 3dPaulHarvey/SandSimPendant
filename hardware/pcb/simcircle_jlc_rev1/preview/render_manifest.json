@@ -1,0 +1,12 @@
+{
+  "source_board_sha256": "11023303943d5fde38ba463a6ef055ecb54f5f6834578beebf9ce03849100948",
+  "source_unchanged": true,
+  "component_geometry": "Native placed footprints; replacement bodies are dimensioned approximations",
+  "LCD": "Measured user body with inferred 0.64mm pins; provisional 2.5mm gap; real mating not verified",
+  "images": {
+    "front.png": "1d77a9800c9bdaa5ff93953b5c36aa72da5409721c9654adabe3d52e3199724f",
+    "rear.png": "a506042f33a393f738c34a73e3dbeeee025fa14f726bc272d50d9e9db46e7645",
+    "sandwich.png": "b17988483419d5883043c402bf34ab4155d55ff75063d12a68155c75d399ecb1",
+    "sandwich_side.png": "51981b7b6c9fca7859855033c274cdae19f649d9194bd97b2a46a01f41f0d9b7"
+  }
+}

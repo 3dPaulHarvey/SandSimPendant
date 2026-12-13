@@ -1,0 +1,68 @@
+{
+  "code": "C183096",
+  "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C183096",
+  "part_page": "https://jlcpcb.com/partdetail/C183096",
+  "fetched_at_utc": "2026-12-11T05:55:36.057725+00:00",
+  "server_http_date": "Fri, 11 Dec 2026 05:55:36 GMT",
+  "response_sha256": "66b762863da4ab57caf53902cf4bbecc23d6935490094682e4d3b2795355029e",
+  "info": {
+    "componentModelEn": "BQ29700DSER",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "WSON-6(1.5x1.5)",
+    "componentLibraryType": "expand",
+    "assemblyMode": "smtWeld",
+    "preMinPurchaseNum": 21,
+    "minPurchaseNum": 1,
+    "miniNumLimit": null,
+    "stockCount": 493,
+    "overseasStockCount": 493,
+    "canPresaleNumber": 353,
+    "initialPrice": 0.5427,
+    "xrayFlag": false,
+    "fixtureFlag": false,
+    "dataManualOfficialLink": "https://www.ti.com/cn/lit/gpn/bq2970",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1810291820_Texas-Instruments-BQ29700DSER_C183096.pdf",
+    "lossNumber": 0,
+    "largeUsageLossRatio": 0.002,
+    "leastPatchNumber": 5
+  },
+  "price_tiers": [
+    {
+      "min_qty": 1,
+      "max_qty": 9,
+      "unit_usd": 0.5427
+    },
+    {
+      "min_qty": 10,
+      "max_qty": 29,
+      "unit_usd": 0.4348
+    },
+    {
+      "min_qty": 30,
+      "max_qty": 99,
+      "unit_usd": 0.3891
+    },
+    {
+      "min_qty": 100,
+      "max_qty": 499,
+      "unit_usd": 0.3319
+    },
+    {
+      "min_qty": 500,
+      "max_qty": 999,
+      "unit_usd": 0.3057
+    },
+    {
+      "min_qty": 1000,
+      "max_qty": -1,
+      "unit_usd": 0.291
+    }
+  ],
+  "prices_at_quantity": {
+    "5": 0.5427,
+    "10": 0.4348,
+    "25": 0.4348,
+    "50": 0.3891
+  },
+  "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+}

@@ -1,0 +1,4 @@
+#VRML V2.0 utf8
+# Approximate body only: nominal XY, maximum height; not manufacturer enclosure CAD.
+Transform { translation 0.0 0.0 0.19685039370078738 children [Shape { appearance Appearance { material Material { diffuseColor .10 .11 .12 } } geometry Box { size 0.7874015748031495 1.1811023622047243 0.39370078740157477 } }] }
+Transform { translation -0.2755905511811023 0.47244094488188976 0.39409448818897636 children [Shape { appearance Appearance { material Material { diffuseColor .65 .65 .6 } } geometry Box { size 0.07086614173228346 0.07086614173228346 0.0007874015748031496 } }] }

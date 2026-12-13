@@ -1,0 +1,302 @@
+{
+  "purpose": "Native KiCad visual preview only; no fabrication footprint or PCB changes. Manufacturer mechanical qualification not implied.",
+  "units": "VRML coordinate unit = 2.54 mm",
+  "assets": [
+    {
+      "references": [
+        "U3"
+      ],
+      "part": "BQ24074RGTR",
+      "file": "BQ24074_RGT16_APPROX.wrl",
+      "classification": "approximate_package_body_nominal_xy_maximum_z",
+      "nominal_xy_mm": [
+        3,
+        3
+      ],
+      "maximum_package_envelope_mm": [
+        3.1,
+        3.1,
+        1
+      ],
+      "rendered_max_z_mm": 1,
+      "offset_mm": [
+        0,
+        0,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "source": "https://www.ti.com/lit/ds/symlink/bq24074.pdf",
+      "pdf_page_1_based": 52,
+      "notes": "RGT0016C outline. Approximate terminals and pin-1 marker, not full thermal-pad geometry.",
+      "sha256": "0f7246862c733e2e08de30b66c2c9243327b8dee7875ffb04db111097e8e1237",
+      "verified_vertex_bbox_mm": {
+        "min": [
+          -1.5,
+          -1.5,
+          0.0
+        ],
+        "max": [
+          1.5,
+          1.5,
+          0.999999999
+        ]
+      }
+    },
+    {
+      "references": [
+        "U4"
+      ],
+      "part": "TPS63021DSJR",
+      "file": "TPS63021_DSJ14_APPROX.wrl",
+      "classification": "approximate_package_body_nominal_xy_maximum_z",
+      "nominal_xy_mm": [
+        3,
+        4
+      ],
+      "maximum_package_envelope_mm": [
+        3.15,
+        4.15,
+        1
+      ],
+      "rendered_max_z_mm": 1,
+      "offset_mm": [
+        0,
+        0,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "source": "https://www.ti.com/lit/ds/symlink/tps63021.pdf",
+      "pdf_page_1_based": 31,
+      "notes": "DSJ outline 4208212-3/C. Local footprint body X=3/Y=4; 14 leads on left/right. Thermal pad omitted.",
+      "sha256": "c6bf304c188a5b14011c27c09917d8ea6bcd5a91ae7a52239402b7ed198e4143",
+      "verified_vertex_bbox_mm": {
+        "min": [
+          -1.5,
+          -2.000000001,
+          0.0
+        ],
+        "max": [
+          1.5,
+          2.000000001,
+          0.999999999
+        ]
+      }
+    },
+    {
+      "references": [
+        "U6"
+      ],
+      "part": "BQ29700DSER",
+      "file": "BQ29700_DSE6_APPROX.wrl",
+      "classification": "approximate_package_body_nominal_xy_maximum_z",
+      "nominal_xy_mm": [
+        1.5,
+        1.5
+      ],
+      "maximum_package_envelope_mm": [
+        1.55,
+        1.55,
+        0.8
+      ],
+      "rendered_max_z_mm": 0.8,
+      "offset_mm": [
+        0,
+        0,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "source": "https://www.ti.com/lit/ds/symlink/bq2970.pdf",
+      "pdf_page_1_based": 32,
+      "notes": "DSE0006A 4220552/B. 0.80 mm maximum, not headline 0.75 mm nominal. Terminal profile approximated.",
+      "sha256": "039a0256f1065653ffb221c12b19e807436ffacecf0cc705a8ebe564f7ddeca5",
+      "verified_vertex_bbox_mm": {
+        "min": [
+          -0.750000001,
+          -0.750000001,
+          0.0
+        ],
+        "max": [
+          0.750000001,
+          0.750000001,
+          0.8
+        ]
+      }
+    },
+    {
+      "references": [
+        "L1"
+      ],
+      "part": "XFL4020-152MEC",
+      "file": "XFL4020_APPROX.wrl",
+      "classification": "approximate_package_body_nominal_xy_maximum_z",
+      "nominal_xy_mm": [
+        4,
+        4
+      ],
+      "maximum_package_envelope_mm": [
+        4.3,
+        4.3,
+        2.1
+      ],
+      "rendered_max_z_mm": 2.1,
+      "offset_mm": [
+        0,
+        0,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "source": "https://www.coilcraft.com/getmedia/50632d43-da1b-4cdb-8ab4-3029cab51df3/xfl4020.pdf",
+      "pdf_page_1_based": 3,
+      "notes": "Document 745-3 rev 2026-03-10. 2.10 mm maximum; selected E termination is standard tin-silver over copper. Optional T/S termination mounted-height note is not applicable. Approximate sharp corners/terminals; winding/detailed molding omitted.",
+      "sha256": "f5c96b7f66a5fe5db61e2bcc49f952751f3902f0c461345ecb316aa641ed5602",
+      "verified_vertex_bbox_mm": {
+        "min": [
+          -2.000000001,
+          -2.000000001,
+          0.0
+        ],
+        "max": [
+          2.000000001,
+          2.000000001,
+          2.100000001
+        ]
+      }
+    },
+    {
+      "references": [
+        "Q4",
+        "Q5"
+      ],
+      "part": "SiSA40DN-T1-GE3",
+      "file": "SiSA40DN_PowerPAK1212_APPROX.wrl",
+      "classification": "approximate_package_body_nominal_xy_maximum_z",
+      "nominal_xy_mm": [
+        3.3,
+        3.3
+      ],
+      "maximum_package_envelope_mm": [
+        3.4,
+        3.4,
+        1.12
+      ],
+      "rendered_max_z_mm": 1.12,
+      "offset_mm": [
+        0,
+        0,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "source": "https://www.vishay.com/docs/76681/sisa40dn.pdf",
+      "pdf_page_1_based": 7,
+      "notes": "PowerPAK1212-8 drawing 5882. Nominal mold 3.05x3.05; nominal outer lead span 3.3. H=1.12 maximum. Simplified terminals, no exact underside drain shape; not substitutable for actual package CAD.",
+      "sha256": "9797a12cde3e7fd14fd6f7b14bad59c96350f397e37e52b57327b86e9c7239ba",
+      "verified_vertex_bbox_mm": {
+        "min": [
+          -1.649999999,
+          -1.649999999,
+          0.0
+        ],
+        "max": [
+          1.649999999,
+          1.649999999,
+          1.12
+        ]
+      }
+    },
+    {
+      "references": [
+        "R25",
+        "R26"
+      ],
+      "part": "WSL2512R0330FEA18",
+      "file": "WSL2512_33mR_APPROX.wrl",
+      "classification": "approximate_package_body_nominal_xy_maximum_z",
+      "nominal_xy_mm": [
+        6.35,
+        3.18
+      ],
+      "maximum_package_envelope_mm": [
+        6.604,
+        3.434,
+        0.889
+      ],
+      "rendered_max_z_mm": 0.889,
+      "offset_mm": [
+        0,
+        0,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "source": "https://www.vishay.com/docs/31057/wslhigh.pdf",
+      "pdf_page_1_based": 2,
+      "notes": "WSL2512...18 7-40 milliohm row. Nominal body 6.35x3.18, H=0.635+0.254=0.889 mm maximum; nominal termination length 0.762. The actual resistor is a flat metal-strip construction, not thick ceramic.",
+      "sha256": "24d66d2036ab386caf658d6ceba2a36b0c9c6a2285288c92cca23303d59ad45f",
+      "verified_vertex_bbox_mm": {
+        "min": [
+          -3.175,
+          -1.59,
+          0.0
+        ],
+        "max": [
+          3.175,
+          1.59,
+          0.889
+        ]
+      }
+    }
+  ]
+}

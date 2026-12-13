@@ -1,0 +1,1836 @@
+{
+  "status": "READ-ONLY ROUTING REUSE INVENTORY; no newly validated route or manufacturing release",
+  "source_sha256": "4421d687e41116fdd43971fb7f5d8cf55c563bce94a360f695bf3af871f8d024",
+  "source_files": {
+    "simcircle_lcd_mate_routed\\simcircle_lcd_mate.kicad_pcb": "4421d687e41116fdd43971fb7f5d8cf55c563bce94a360f695bf3af871f8d024",
+    "simcircle_lcd_mate_routed\\design.json": "3828d5d2d990a10b4fc2e81d335eaa85f109e64ec1f7a467f6063834a78a2019",
+    "cost_optimization\\candidate_bom.json": "49cfae8722d724ba353aadd4bc57b4e826c2594002e88886c38e5e286de44a2a"
+  },
+  "counts": {
+    "footprints": 84,
+    "segments": 1874,
+    "arcs": 0,
+    "vias": 152,
+    "zones": 24,
+    "trace_length_mm": 1096.3306,
+    "routed_net_count": 58
+  },
+  "net_metrics": {
+    "3V3": {
+      "segments": 318,
+      "arcs": 0,
+      "vias": 10,
+      "trace_length_mm": 163.8292,
+      "layers": {
+        "F.Cu": 31,
+        "B.Cu": 287
+      }
+    },
+    "BAT_POS": {
+      "segments": 50,
+      "arcs": 0,
+      "vias": 2,
+      "trace_length_mm": 40.5434,
+      "layers": {
+        "F.Cu": 9,
+        "B.Cu": 41
+      }
+    },
+    "BAT_TS": {
+      "segments": 12,
+      "arcs": 0,
+      "vias": 2,
+      "trace_length_mm": 4.2838,
+      "layers": {
+        "F.Cu": 3,
+        "B.Cu": 9
+      }
+    },
+    "BOOT": {
+      "segments": 32,
+      "arcs": 0,
+      "vias": 3,
+      "trace_length_mm": 8.7439,
+      "layers": {
+        "F.Cu": 26,
+        "B.Cu": 6
+      }
+    },
+    "CC1": {
+      "segments": 10,
+      "arcs": 0,
+      "vias": 2,
+      "trace_length_mm": 11.6592,
+      "layers": {
+        "F.Cu": 2,
+        "B.Cu": 8
+      }
+    },
+    "CC2": {
+      "segments": 11,
+      "arcs": 0,
+      "vias": 2,
+      "trace_length_mm": 7.53,
+      "layers": {
+        "F.Cu": 4,
+        "B.Cu": 7
+      }
+    },
+    "CELL_N": {
+      "segments": 24,
+      "arcs": 0,
+      "vias": 2,
+      "trace_length_mm": 24.4997,
+      "layers": {
+        "F.Cu": 2,
+        "B.Cu": 22
+      }
+    },
+    "EN": {
+      "segments": 72,
+      "arcs": 0,
+      "vias": 2,
+      "trace_length_mm": 21.618,
+      "layers": {
+        "F.Cu": 40,
+        "B.Cu": 32
+      }
+    },
+    "FET_COUT": {
+      "segments": 22,
+      "arcs": 0,
+      "vias": 2,
+      "trace_length_mm": 32.2504,
+      "layers": {
+        "F.Cu": 5,
+        "B.Cu": 17
+      }
+    },
+    "FET_DOUT": {
+      "segments": 16,
+      "arcs": 0,
+      "vias": 2,
+      "trace_length_mm": 43.1616,
+      "layers": {
+        "F.Cu": 9,
+        "B.Cu": 7
+      }
+    },
+    "FET_MID": {
+      "segments": 2,
+      "arcs": 0,
+      "vias": 0,
+      "trace_length_mm": 4.9042,
+      "layers": {
+        "B.Cu": 2
+      }
+    },
+    "GAME1": {
+      "segments": 21,
+      "arcs": 0,
+      "vias": 1,
+      "trace_length_mm": 5.9922,
+      "layers": {
+        "F.Cu": 18,
+        "B.Cu": 3
+      }
+    },
+    "GAME1_BUTTON": {
+      "segments": 42,
+      "arcs": 0,
+      "vias": 2,
+      "trace_length_mm": 15.3518,
+      "layers": {
+        "F.Cu": 13,
+        "B.Cu": 29
+      }
+    },
+    "GAME2": {
+      "segments": 13,
+      "arcs": 0,
+      "vias": 1,
+      "trace_length_mm": 3.5278,
+      "layers": {
+        "F.Cu": 1,
+        "B.Cu": 12
+      }
+    },
+    "GAME2_BUTTON": {
+      "segments": 50,
+      "arcs": 0,
+      "vias": 1,
+      "trace_length_mm": 17.4186,
+      "layers": {
+        "F.Cu": 32,
+        "B.Cu": 18
+      }
+    },
+    "GATE": {
+      "segments": 53,
+      "arcs": 0,
+      "vias": 1,
+      "trace_length_mm": 46.3846,
+      "layers": {
+        "F.Cu": 2,
+        "B.Cu": 51
+      }
+    },
+    "GND": {
+      "segments": 78,
+      "arcs": 0,
+      "vias": 47,
+      "trace_length_mm": 48.4558,
+      "layers": {
+        "F.Cu": 2,
+        "B.Cu": 76
+      }
+    },
+    "HOLD": {
+      "segments": 21,
+      "arcs": 0,
+      "vias": 2,
+      "trace_length_mm": 13.4746,
+      "layers": {
+        "F.Cu": 10,
+        "B.Cu": 11
+      }
+    },
+    "ILIM": {
+      "segments": 18,
+      "arcs": 0,
+      "vias": 4,
+      "trace_length_mm": 11.0707,
+      "layers": {
+        "F.Cu": 5,
+        "B.Cu": 13
+      }
+    },
+    "IMU_SCL": {
+      "segments": 83,
+      "arcs": 0,
+      "vias": 4,
+      "trace_length_mm": 29.4734,
+      "layers": {
+        "F.Cu": 9,
+        "B.Cu": 74
+      }
+    },
+    "IMU_SDA": {
+      "segments": 70,
+      "arcs": 0,
+      "vias": 6,
+      "trace_length_mm": 30.2424,
+      "layers": {
+        "F.Cu": 10,
+        "B.Cu": 60
+      }
+    },
+    "ISET": {
+      "segments": 7,
+      "arcs": 0,
+      "vias": 0,
+      "trace_length_mm": 1.9189,
+      "layers": {
+        "B.Cu": 7
+      }
+    },
+    "LCD_CS": {
+      "segments": 89,
+      "arcs": 0,
+      "vias": 6,
+      "trace_length_mm": 44.902,
+      "layers": {
+        "F.Cu": 23,
+        "B.Cu": 66
+      }
+    },
+    "LCD_DC": {
+      "segments": 27,
+      "arcs": 0,
+      "vias": 3,
+      "trace_length_mm": 46.3156,
+      "layers": {
+        "F.Cu": 20,
+        "B.Cu": 7
+      }
+    },
+    "LCD_MOSI": {
+      "segments": 14,
+      "arcs": 0,
+      "vias": 4,
+      "trace_length_mm": 30.4559,
+      "layers": {
+        "F.Cu": 7,
+        "B.Cu": 7
+      }
+    },
+    "LCD_RST": {
+      "segments": 131,
+      "arcs": 0,
+      "vias": 5,
+      "trace_length_mm": 40.075,
+      "layers": {
+        "F.Cu": 81,
+        "B.Cu": 50
+      }
+    },
+    "LCD_SCK": {
+      "segments": 13,
+      "arcs": 0,
+      "vias": 1,
+      "trace_length_mm": 27.0121,
+      "layers": {
+        "F.Cu": 10,
+        "B.Cu": 3
+      }
+    },
+    "PROT_VDD": {
+      "segments": 15,
+      "arcs": 0,
+      "vias": 2,
+      "trace_length_mm": 6.1663,
+      "layers": {
+        "F.Cu": 2,
+        "B.Cu": 13
+      }
+    },
+    "PROT_VM": {
+      "segments": 11,
+      "arcs": 0,
+      "vias": 0,
+      "trace_length_mm": 3.5192,
+      "layers": {
+        "B.Cu": 11
+      }
+    },
+    "Q2_BASE": {
+      "segments": 25,
+      "arcs": 0,
+      "vias": 1,
+      "trace_length_mm": 5.0368,
+      "layers": {
+        "F.Cu": 2,
+        "B.Cu": 23
+      }
+    },
+    "Q2_COL": {
+      "segments": 4,
+      "arcs": 0,
+      "vias": 1,
+      "trace_length_mm": 4.2621,
+      "layers": {
+        "F.Cu": 2,
+        "B.Cu": 2
+      }
+    },
+    "Q3_BASE": {
+      "segments": 13,
+      "arcs": 0,
+      "vias": 3,
+      "trace_length_mm": 18.9125,
+      "layers": {
+        "F.Cu": 7,
+        "B.Cu": 6
+      }
+    },
+    "RF_3V3": {
+      "segments": 14,
+      "arcs": 0,
+      "vias": 0,
+      "trace_length_mm": 3.5485,
+      "layers": {
+        "B.Cu": 14
+      }
+    },
+    "SENSE": {
+      "segments": 11,
+      "arcs": 0,
+      "vias": 2,
+      "trace_length_mm": 10.6603,
+      "layers": {
+        "F.Cu": 6,
+        "B.Cu": 5
+      }
+    },
+    "SENSE_IN": {
+      "segments": 9,
+      "arcs": 0,
+      "vias": 0,
+      "trace_length_mm": 14.2173,
+      "layers": {
+        "B.Cu": 9
+      }
+    },
+    "SENSE_MID": {
+      "segments": 1,
+      "arcs": 0,
+      "vias": 0,
+      "trace_length_mm": 4.75,
+      "layers": {
+        "B.Cu": 1
+      }
+    },
+    "STRAP3": {
+      "segments": 6,
+      "arcs": 0,
+      "vias": 2,
+      "trace_length_mm": 4.6246,
+      "layers": {
+        "F.Cu": 2,
+        "B.Cu": 4
+      }
+    },
+    "STRAP45": {
+      "segments": 6,
+      "arcs": 0,
+      "vias": 0,
+      "trace_length_mm": 1.6494,
+      "layers": {
+        "B.Cu": 6
+      }
+    },
+    "STRAP46": {
+      "segments": 6,
+      "arcs": 0,
+      "vias": 0,
+      "trace_length_mm": 2.7736,
+      "layers": {
+        "B.Cu": 6
+      }
+    },
+    "SW_L1": {
+      "segments": 4,
+      "arcs": 0,
+      "vias": 0,
+      "trace_length_mm": 4.7766,
+      "layers": {
+        "B.Cu": 4
+      }
+    },
+    "SW_L2": {
+      "segments": 4,
+      "arcs": 0,
+      "vias": 0,
+      "trace_length_mm": 4.9547,
+      "layers": {
+        "B.Cu": 4
+      }
+    },
+    "SYS_RAW": {
+      "segments": 88,
+      "arcs": 0,
+      "vias": 2,
+      "trace_length_mm": 57.6468,
+      "layers": {
+        "F.Cu": 53,
+        "B.Cu": 35
+      }
+    },
+    "SYS_SW": {
+      "segments": 36,
+      "arcs": 0,
+      "vias": 4,
+      "trace_length_mm": 40.7177,
+      "layers": {
+        "F.Cu": 2,
+        "B.Cu": 34
+      }
+    },
+    "TMR": {
+      "segments": 9,
+      "arcs": 0,
+      "vias": 2,
+      "trace_length_mm": 5.7946,
+      "layers": {
+        "F.Cu": 1,
+        "B.Cu": 8
+      }
+    },
+    "UART_RX": {
+      "segments": 28,
+      "arcs": 0,
+      "vias": 2,
+      "trace_length_mm": 6.3255,
+      "layers": {
+        "F.Cu": 10,
+        "B.Cu": 18
+      }
+    },
+    "UART_TX": {
+      "segments": 9,
+      "arcs": 0,
+      "vias": 2,
+      "trace_length_mm": 4.9909,
+      "layers": {
+        "F.Cu": 3,
+        "B.Cu": 6
+      }
+    },
+    "USB_DM": {
+      "segments": 11,
+      "arcs": 0,
+      "vias": 0,
+      "trace_length_mm": 9.9402,
+      "layers": {
+        "B.Cu": 11
+      }
+    },
+    "USB_DM_MCU": {
+      "segments": 3,
+      "arcs": 0,
+      "vias": 0,
+      "trace_length_mm": 3.4968,
+      "layers": {
+        "B.Cu": 3
+      }
+    },
+    "USB_DP": {
+      "segments": 12,
+      "arcs": 0,
+      "vias": 1,
+      "trace_length_mm": 9.4659,
+      "layers": {
+        "F.Cu": 5,
+        "B.Cu": 7
+      }
+    },
+    "USB_DP_MCU": {
+      "segments": 2,
+      "arcs": 0,
+      "vias": 0,
+      "trace_length_mm": 1.5975,
+      "layers": {
+        "B.Cu": 2
+      }
+    },
+    "USB_EN1": {
+      "segments": 32,
+      "arcs": 0,
+      "vias": 2,
+      "trace_length_mm": 10.0702,
+      "layers": {
+        "F.Cu": 23,
+        "B.Cu": 9
+      }
+    },
+    "USB_EN2": {
+      "segments": 78,
+      "arcs": 0,
+      "vias": 3,
+      "trace_length_mm": 20.3337,
+      "layers": {
+        "F.Cu": 60,
+        "B.Cu": 18
+      }
+    },
+    "VBUS": {
+      "segments": 93,
+      "arcs": 0,
+      "vias": 6,
+      "trace_length_mm": 34.1906,
+      "layers": {
+        "F.Cu": 41,
+        "B.Cu": 52
+      }
+    },
+    "VDD_SPI": {
+      "segments": 8,
+      "arcs": 0,
+      "vias": 0,
+      "trace_length_mm": 4.3464,
+      "layers": {
+        "B.Cu": 8
+      }
+    },
+    "VINA": {
+      "segments": 7,
+      "arcs": 0,
+      "vias": 0,
+      "trace_length_mm": 9.0253,
+      "layers": {
+        "B.Cu": 7
+      }
+    },
+    "XTAL_LOAD": {
+      "segments": 6,
+      "arcs": 0,
+      "vias": 0,
+      "trace_length_mm": 3.5128,
+      "layers": {
+        "B.Cu": 6
+      }
+    },
+    "XTAL_N": {
+      "segments": 22,
+      "arcs": 0,
+      "vias": 0,
+      "trace_length_mm": 8.4641,
+      "layers": {
+        "B.Cu": 22
+      }
+    },
+    "XTAL_P": {
+      "segments": 2,
+      "arcs": 0,
+      "vias": 0,
+      "trace_length_mm": 1.465,
+      "layers": {
+        "B.Cu": 2
+      }
+    }
+  },
+  "priority_groups": {
+    "lcd_signals_priority_preserve": {
+      "nets": [
+        "LCD_RST",
+        "LCD_CS",
+        "LCD_DC",
+        "LCD_MOSI",
+        "LCD_SCK"
+      ],
+      "segments": 274,
+      "arcs": 0,
+      "vias": 19,
+      "trace_length_mm": 188.7606,
+      "interpretation": "Inventory of existing nets, not a guaranteed retained-route percentage."
+    },
+    "imu_i2c_priority_preserve": {
+      "nets": [
+        "IMU_SDA",
+        "IMU_SCL"
+      ],
+      "segments": 153,
+      "arcs": 0,
+      "vias": 10,
+      "trace_length_mm": 59.7159,
+      "interpretation": "Inventory of existing nets, not a guaranteed retained-route percentage."
+    },
+    "mcu_support_candidates": {
+      "nets": [
+        "BOOT",
+        "EN",
+        "STRAP3",
+        "STRAP45",
+        "STRAP46",
+        "UART_TX",
+        "UART_RX",
+        "VDD_SPI",
+        "XTAL_N",
+        "XTAL_P",
+        "RF_3V3"
+      ],
+      "segments": 205,
+      "arcs": 0,
+      "vias": 11,
+      "trace_length_mm": 68.5499,
+      "interpretation": "Inventory of existing nets, not a guaranteed retained-route percentage."
+    },
+    "usb_local_revision": {
+      "nets": [
+        "USB_DP",
+        "USB_DM",
+        "USB_DP_MCU",
+        "USB_DM_MCU",
+        "CC1",
+        "CC2"
+      ],
+      "segments": 49,
+      "arcs": 0,
+      "vias": 5,
+      "trace_length_mm": 43.6895,
+      "interpretation": "Inventory of existing nets, not a guaranteed retained-route percentage."
+    },
+    "remote_buttons_and_latch_review": {
+      "nets": [
+        "GAME1",
+        "GAME1_BUTTON",
+        "GAME2",
+        "GAME2_BUTTON",
+        "GATE",
+        "Q2_COL",
+        "Q2_BASE",
+        "HOLD",
+        "SENSE"
+      ],
+      "segments": 240,
+      "arcs": 0,
+      "vias": 12,
+      "trace_length_mm": 122.1087,
+      "interpretation": "Inventory of existing nets, not a guaranteed retained-route percentage."
+    }
+  },
+  "candidate_comparison": {
+    "candidate_fitted_refs": 72,
+    "exact_mpn_retained": [
+      "C1",
+      "C11",
+      "C12",
+      "C17",
+      "C18",
+      "C20",
+      "C21",
+      "L2",
+      "Q1",
+      "R15",
+      "U1",
+      "U2",
+      "U3",
+      "U6"
+    ],
+    "same_package_parametric_refs": [
+      "C10",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C2",
+      "C25",
+      "C26",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "D1",
+      "Q2",
+      "Q3",
+      "R1",
+      "R10",
+      "R11",
+      "R12",
+      "R14",
+      "R16",
+      "R17",
+      "R19",
+      "R2",
+      "R20",
+      "R21",
+      "R22",
+      "R23",
+      "R24",
+      "R27",
+      "R28",
+      "R29",
+      "R3",
+      "R30",
+      "R4",
+      "R5",
+      "R6",
+      "R7",
+      "R8",
+      "R9"
+    ],
+    "same_package_needing_side_change": [
+      "R29",
+      "R3",
+      "R30",
+      "R4"
+    ],
+    "known_new_footprint_refs": [
+      "U4",
+      "L1",
+      "Q4",
+      "Q5",
+      "U5",
+      "J2"
+    ],
+    "conditional_other_refs": [
+      "C22",
+      "C23",
+      "R13",
+      "R25",
+      "R26",
+      "Y1",
+      "L3"
+    ],
+    "new_refs": [
+      "R31",
+      "R32"
+    ],
+    "old_fitted_removed": [
+      "C19",
+      "C24"
+    ],
+    "original_refs_absent_from_purchasing_bom": [
+      "C19",
+      "C24",
+      "H1",
+      "H2",
+      "J1",
+      "J3",
+      "J4",
+      "J5",
+      "J6",
+      "J7",
+      "J8",
+      "TP1",
+      "TP2",
+      "TP3"
+    ]
+  },
+  "footprints": [
+    {
+      "ref": "R4",
+      "library_id": "Resistor_SMD:R_0603_1608Metric",
+      "layer": "F.Cu",
+      "at": [
+        "94.9",
+        "106.3",
+        "90"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "R30",
+      "library_id": "Resistor_SMD:R_0603_1608Metric",
+      "layer": "F.Cu",
+      "at": [
+        "100",
+        "104.45",
+        "-90"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "R29",
+      "library_id": "Resistor_SMD:R_0603_1608Metric",
+      "layer": "F.Cu",
+      "at": [
+        "96.55",
+        "104.45",
+        "-90"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "R3",
+      "library_id": "Resistor_SMD:R_0402_1005Metric",
+      "layer": "F.Cu",
+      "at": [
+        "98.275",
+        "105.5"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "H1",
+      "library_id": "MountingHole:MountingHole_2mm",
+      "layer": "F.Cu",
+      "at": [
+        "90.375",
+        "121.15"
+      ],
+      "pad_counts": {
+        "np_thru_hole": 1
+      }
+    },
+    {
+      "ref": "H2",
+      "library_id": "MountingHole:MountingHole_2mm",
+      "layer": "F.Cu",
+      "at": [
+        "109.625",
+        "121.15"
+      ],
+      "pad_counts": {
+        "np_thru_hole": 1
+      }
+    },
+    {
+      "ref": "C26",
+      "library_id": "Capacitor_SMD:C_0603_1608Metric",
+      "layer": "B.Cu",
+      "at": [
+        "96.8",
+        "90.1",
+        "180"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "C13",
+      "library_id": "Capacitor_SMD:C_0402_1005Metric",
+      "layer": "B.Cu",
+      "at": [
+        "91.41",
+        "91.014999"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "U3",
+      "library_id": "SimCircle_RevB:BQ24074_VQFN16_EP1.6_VIPPO",
+      "layer": "B.Cu",
+      "at": [
+        "107.3",
+        "90.55",
+        "90"
+      ],
+      "pad_counts": {
+        "smd": 21,
+        "thru_hole": 4
+      }
+    },
+    {
+      "ref": "L1",
+      "library_id": "SimCircle_RevB:XFL4020",
+      "layer": "B.Cu",
+      "at": [
+        "90.95",
+        "104.73",
+        "180"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "R26",
+      "library_id": "SimCircle_RevB:WSL2512_18_7m_40m",
+      "layer": "B.Cu",
+      "at": [
+        "97.425",
+        "118.8",
+        "90"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "Q5",
+      "library_id": "Package_SO:Vishay_PowerPAK_1212-8_Single",
+      "layer": "B.Cu",
+      "at": [
+        "107.8",
+        "113.1",
+        "180"
+      ],
+      "pad_counts": {
+        "smd": 5
+      }
+    },
+    {
+      "ref": "R5",
+      "library_id": "Resistor_SMD:R_0603_1608Metric",
+      "layer": "B.Cu",
+      "at": [
+        "105.2",
+        "116.6",
+        "90"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "C24",
+      "library_id": "Capacitor_SMD:C_1206_3216Metric",
+      "layer": "B.Cu",
+      "at": [
+        "95.85",
+        "101.38"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "R21",
+      "library_id": "Resistor_SMD:R_0603_1608Metric",
+      "layer": "B.Cu",
+      "at": [
+        "98.63",
+        "95.7",
+        "90"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "Q3",
+      "library_id": "Package_TO_SOT_SMD:SOT-23",
+      "layer": "B.Cu",
+      "at": [
+        "101",
+        "109"
+      ],
+      "pad_counts": {
+        "smd": 3
+      }
+    },
+    {
+      "ref": "C20",
+      "library_id": "Capacitor_SMD:C_0805_2012Metric",
+      "layer": "B.Cu",
+      "at": [
+        "87.55",
+        "101.18",
+        "180"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "R1",
+      "library_id": "Resistor_SMD:R_0603_1608Metric",
+      "layer": "B.Cu",
+      "at": [
+        "90.8",
+        "118.2"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "C4",
+      "library_id": "Capacitor_SMD:C_0603_1608Metric",
+      "layer": "B.Cu",
+      "at": [
+        "110.68",
+        "103.08"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "R19",
+      "library_id": "Resistor_SMD:R_0603_1608Metric",
+      "layer": "B.Cu",
+      "at": [
+        "97.46",
+        "109.99",
+        "90"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "R22",
+      "library_id": "Resistor_SMD:R_0603_1608Metric",
+      "layer": "B.Cu",
+      "at": [
+        "100.1",
+        "95.7",
+        "90"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "R12",
+      "library_id": "Resistor_SMD:R_0603_1608Metric",
+      "layer": "B.Cu",
+      "at": [
+        "87.91",
+        "88.914999"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "C16",
+      "library_id": "Capacitor_SMD:C_0603_1608Metric",
+      "layer": "B.Cu",
+      "at": [
+        "111.1",
+        "88.6",
+        "180"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "J6",
+      "library_id": "SimCircle_RevB:WirePads_1x2_P2.54",
+      "layer": "B.Cu",
+      "at": [
+        "89.73",
+        "112.9"
+      ],
+      "pad_counts": {
+        "thru_hole": 2
+      }
+    },
+    {
+      "ref": "C8",
+      "library_id": "Capacitor_SMD:C_0402_1005Metric",
+      "layer": "B.Cu",
+      "at": [
+        "102.330001",
+        "93.65",
+        "90"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "C15",
+      "library_id": "Capacitor_SMD:C_0603_1608Metric",
+      "layer": "B.Cu",
+      "at": [
+        "93.21",
+        "89.964999",
+        "90"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "C2",
+      "library_id": "Capacitor_SMD:C_0603_1608Metric",
+      "layer": "B.Cu",
+      "at": [
+        "100.8",
+        "104.55",
+        "90"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "U1",
+      "library_id": "SimCircle_RevB:ESP32-S3FH4R2_QFN56_7x7_EP5.7_VIPPO",
+      "layer": "B.Cu",
+      "at": [
+        "104.93",
+        "98.85",
+        "90"
+      ],
+      "pad_counts": {
+        "smd": 74,
+        "thru_hole": 9
+      }
+    },
+    {
+      "ref": "C18",
+      "library_id": "Capacitor_SMD:C_0805_2012Metric",
+      "layer": "B.Cu",
+      "at": [
+        "107.3",
+        "86.8",
+        "180"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "TP2",
+      "library_id": "SimCircle_RevB:BOOT_ProbePad_D0.8mm",
+      "layer": "B.Cu",
+      "at": [
+        "108.45",
+        "103.35"
+      ],
+      "pad_counts": {
+        "smd": 1
+      }
+    },
+    {
+      "ref": "C5",
+      "library_id": "Capacitor_SMD:C_0402_1005Metric",
+      "layer": "B.Cu",
+      "at": [
+        "110.43",
+        "101.75"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "C23",
+      "library_id": "Capacitor_SMD:C_1206_3216Metric",
+      "layer": "B.Cu",
+      "at": [
+        "95.85",
+        "98.93"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "J2",
+      "library_id": "Connector_USB:USB_C_Receptacle_GCT_USB4085",
+      "layer": "B.Cu",
+      "at": [
+        "97.025",
+        "87.66"
+      ],
+      "pad_counts": {
+        "thru_hole": 20
+      }
+    },
+    {
+      "ref": "C7",
+      "library_id": "Capacitor_SMD:C_0402_1005Metric",
+      "layer": "B.Cu",
+      "at": [
+        "110.43",
+        "96.650001"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "R17",
+      "library_id": "Resistor_SMD:R_0402_1005Metric",
+      "layer": "B.Cu",
+      "at": [
+        "107.3",
+        "84.9"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "J1",
+      "library_id": "SimCircle_RevB:WirePads_1x2_P2.54",
+      "layer": "B.Cu",
+      "at": [
+        "109.06",
+        "105.4"
+      ],
+      "pad_counts": {
+        "thru_hole": 2
+      }
+    },
+    {
+      "ref": "U2",
+      "library_id": "SimCircle_RevB:ICM42670P",
+      "layer": "B.Cu",
+      "at": [
+        "91.41",
+        "93.115"
+      ],
+      "pad_counts": {
+        "smd": 14
+      }
+    },
+    {
+      "ref": "R6",
+      "library_id": "Resistor_SMD:R_0603_1608Metric",
+      "layer": "B.Cu",
+      "at": [
+        "113.8",
+        "107.8",
+        "-90"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "C9",
+      "library_id": "Capacitor_SMD:C_0603_1608Metric",
+      "layer": "B.Cu",
+      "at": [
+        "102.180001",
+        "91.449999"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "R20",
+      "library_id": "Resistor_SMD:R_0603_1608Metric",
+      "layer": "B.Cu",
+      "at": [
+        "98.21",
+        "113.09",
+        "90"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "U4",
+      "library_id": "SimCircle_RevB:TPS63021DSJ",
+      "layer": "B.Cu",
+      "at": [
+        "91.35",
+        "99.03",
+        "180"
+      ],
+      "pad_counts": {
+        "smd": 35,
+        "thru_hole": 15
+      }
+    },
+    {
+      "ref": "R13",
+      "library_id": "Resistor_SMD:R_0603_1608Metric",
+      "layer": "B.Cu",
+      "at": [
+        "110.3",
+        "91.25",
+        "90"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "C10",
+      "library_id": "Capacitor_SMD:C_0603_1608Metric",
+      "layer": "B.Cu",
+      "at": [
+        "114.5",
+        "104.8"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "J7",
+      "library_id": "SimCircle_RevB:WirePads_1x2_P2.54",
+      "layer": "B.Cu",
+      "at": [
+        "90.23",
+        "116.1"
+      ],
+      "pad_counts": {
+        "thru_hole": 2
+      }
+    },
+    {
+      "ref": "Y1",
+      "library_id": "Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm",
+      "layer": "B.Cu",
+      "at": [
+        "113.13",
+        "99.449999",
+        "90"
+      ],
+      "pad_counts": {
+        "smd": 4
+      }
+    },
+    {
+      "ref": "L3",
+      "library_id": "Inductor_SMD:L_0402_1005Metric",
+      "layer": "B.Cu",
+      "at": [
+        "110.330001",
+        "100.650001"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "R8",
+      "library_id": "Resistor_SMD:R_0402_1005Metric",
+      "layer": "B.Cu",
+      "at": [
+        "102.5",
+        "105.75",
+        "180"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "R10",
+      "library_id": "Resistor_SMD:R_0402_1005Metric",
+      "layer": "B.Cu",
+      "at": [
+        "110.85",
+        "98.6",
+        "90"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "R27",
+      "library_id": "Resistor_SMD:R_0603_1608Metric",
+      "layer": "B.Cu",
+      "at": [
+        "109.95",
+        "108.2"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "Q2",
+      "library_id": "Package_TO_SOT_SMD:SOT-23",
+      "layer": "B.Cu",
+      "at": [
+        "97.8",
+        "105.4"
+      ],
+      "pad_counts": {
+        "smd": 3
+      }
+    },
+    {
+      "ref": "J3",
+      "library_id": "SimCircle_RevB:WirePads_1x7_P2.54",
+      "layer": "B.Cu",
+      "at": [
+        "92.38",
+        "124.75"
+      ],
+      "pad_counts": {
+        "thru_hole": 7
+      }
+    },
+    {
+      "ref": "C14",
+      "library_id": "Capacitor_SMD:C_0402_1005Metric",
+      "layer": "B.Cu",
+      "at": [
+        "93.91",
+        "92.815",
+        "-90"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "C17",
+      "library_id": "Capacitor_SMD:C_0805_2012Metric",
+      "layer": "B.Cu",
+      "at": [
+        "112.2",
+        "91.15",
+        "90"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "TP3",
+      "library_id": "TestPoint:TestPoint_Pad_D1.0mm",
+      "layer": "B.Cu",
+      "at": [
+        "110",
+        "117.8"
+      ],
+      "pad_counts": {
+        "smd": 1
+      }
+    },
+    {
+      "ref": "C12",
+      "library_id": "Capacitor_SMD:C_0402_1005Metric",
+      "layer": "B.Cu",
+      "at": [
+        "113.13",
+        "96.75"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "C3",
+      "library_id": "Capacitor_SMD:C_0402_1005Metric",
+      "layer": "B.Cu",
+      "at": [
+        "105.330001",
+        "104.35",
+        "180"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "TP1",
+      "library_id": "TestPoint:TestPoint_Pad_D1.0mm",
+      "layer": "B.Cu",
+      "at": [
+        "113.4",
+        "110.4"
+      ],
+      "pad_counts": {
+        "smd": 1
+      }
+    },
+    {
+      "ref": "R9",
+      "library_id": "Resistor_SMD:R_0402_1005Metric",
+      "layer": "B.Cu",
+      "at": [
+        "109.85",
+        "98.6",
+        "90"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "Q4",
+      "library_id": "Package_SO:Vishay_PowerPAK_1212-8_Single",
+      "layer": "B.Cu",
+      "at": [
+        "106.1",
+        "108.9",
+        "180"
+      ],
+      "pad_counts": {
+        "smd": 5
+      }
+    },
+    {
+      "ref": "R25",
+      "library_id": "SimCircle_RevB:WSL2512_18_7m_40m",
+      "layer": "B.Cu",
+      "at": [
+        "102.175",
+        "118.8",
+        "-90"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "U6",
+      "library_id": "SimCircle_RevB:BQ29700_DSE",
+      "layer": "B.Cu",
+      "at": [
+        "95.11",
+        "109.64"
+      ],
+      "pad_counts": {
+        "smd": 12
+      }
+    },
+    {
+      "ref": "C6",
+      "library_id": "Capacitor_SMD:C_0402_1005Metric",
+      "layer": "B.Cu",
+      "at": [
+        "100.029999",
+        "99.45",
+        "90"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "R11",
+      "library_id": "Resistor_SMD:R_0603_1608Metric",
+      "layer": "B.Cu",
+      "at": [
+        "87.91",
+        "91.414999",
+        "-90"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "R23",
+      "library_id": "Resistor_SMD:R_0603_1608Metric",
+      "layer": "B.Cu",
+      "at": [
+        "91.4",
+        "88.8",
+        "90"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "R2",
+      "library_id": "Resistor_SMD:R_0402_1005Metric",
+      "layer": "B.Cu",
+      "at": [
+        "95.2",
+        "103.8",
+        "-90"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "C19",
+      "library_id": "Capacitor_SMD:C_0402_1005Metric",
+      "layer": "B.Cu",
+      "at": [
+        "91.35",
+        "96.08"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "R28",
+      "library_id": "Resistor_SMD:R_0603_1608Metric",
+      "layer": "B.Cu",
+      "at": [
+        "108.4",
+        "116"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "C1",
+      "library_id": "Capacitor_SMD:C_0805_2012Metric",
+      "layer": "B.Cu",
+      "at": [
+        "96.6",
+        "92.4"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "J5",
+      "library_id": "SimCircle_RevB:WirePads_1x2_P2.54",
+      "layer": "B.Cu",
+      "at": [
+        "89.73",
+        "109.7"
+      ],
+      "pad_counts": {
+        "thru_hole": 2
+      }
+    },
+    {
+      "ref": "L2",
+      "library_id": "Inductor_SMD:L_0402_1005Metric",
+      "layer": "B.Cu",
+      "at": [
+        "107.13",
+        "104.35",
+        "90"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "C25",
+      "library_id": "Capacitor_SMD:C_0402_1005Metric",
+      "layer": "B.Cu",
+      "at": [
+        "95.11",
+        "107.89"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "R16",
+      "library_id": "Resistor_SMD:R_0402_1005Metric",
+      "layer": "B.Cu",
+      "at": [
+        "104.25",
+        "91.75",
+        "-90"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "D1",
+      "library_id": "Diode_SMD:D_SOD-123",
+      "layer": "B.Cu",
+      "at": [
+        "105.6",
+        "120.8",
+        "90"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "R14",
+      "library_id": "Resistor_SMD:R_0603_1608Metric",
+      "layer": "B.Cu",
+      "at": [
+        "110.6",
+        "87"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "C21",
+      "library_id": "Capacitor_SMD:C_0805_2012Metric",
+      "layer": "B.Cu",
+      "at": [
+        "87.525",
+        "98.8",
+        "180"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "Q1",
+      "library_id": "Package_TO_SOT_SMD:SOT-23",
+      "layer": "B.Cu",
+      "at": [
+        "101.2",
+        "113"
+      ],
+      "pad_counts": {
+        "smd": 3
+      }
+    },
+    {
+      "ref": "J4",
+      "library_id": "SimCircle_RevB:NTC_WirePads_1x2_P1.50_SMD",
+      "layer": "B.Cu",
+      "at": [
+        "106.1",
+        "93.7",
+        "180"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "J8",
+      "library_id": "SimCircle_RevB:UART_ProbePads_1x3_P1.27_SMD",
+      "layer": "B.Cu",
+      "at": [
+        "111.6",
+        "95.4"
+      ],
+      "pad_counts": {
+        "smd": 3
+      }
+    },
+    {
+      "ref": "R7",
+      "library_id": "Resistor_SMD:R_0402_1005Metric",
+      "layer": "B.Cu",
+      "at": [
+        "105.1",
+        "105.75"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "R24",
+      "library_id": "Resistor_SMD:R_0603_1608Metric",
+      "layer": "B.Cu",
+      "at": [
+        "102.4",
+        "89.8"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "U5",
+      "library_id": "Package_TO_SOT_SMD:SOT-666",
+      "layer": "B.Cu",
+      "at": [
+        "99.6",
+        "90.6",
+        "-90"
+      ],
+      "pad_counts": {
+        "smd": 6
+      }
+    },
+    {
+      "ref": "R15",
+      "library_id": "Resistor_SMD:R_0603_1608Metric",
+      "layer": "B.Cu",
+      "at": [
+        "110.2",
+        "94.4",
+        "90"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "C11",
+      "library_id": "Capacitor_SMD:C_0402_1005Metric",
+      "layer": "B.Cu",
+      "at": [
+        "113.13",
+        "101.650001"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    },
+    {
+      "ref": "C22",
+      "library_id": "Capacitor_SMD:C_1206_3216Metric",
+      "layer": "B.Cu",
+      "at": [
+        "95.6",
+        "96.48"
+      ],
+      "pad_counts": {
+        "smd": 2
+      }
+    }
+  ],
+  "limitations": [
+    "Trace lengths exclude pads, via barrels and zone spreading.",
+    "Groups are net-based inventory and can overlap affected physical areas.",
+    "Retained MPN does not imply unchanged thermal pad or placement.",
+    "Same nominal package still needs actual land-pattern/pin-map confirmation.",
+    "No useful final retained-copper percentage exists before revised placement and routing."
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "code": "C187839",
+  "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C187839",
+  "part_page": "https://jlcpcb.com/partdetail/C187839",
+  "fetched_at_utc": "2026-12-11T02:14:53.179689+00:00",
+  "server_http_date": "Fri, 11 Dec 2026 02:14:54 GMT",
+  "response_sha256": "4166c4c3759aaec0ee78e30d1eb5f74cc9dc1cf46afe5db8f582b8ac0fe48336",
+  "info": {
+    "componentModelEn": "CSD13202Q2",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SON-8(2x2)",
+    "componentLibraryType": "expand",
+    "assemblyMode": "smtWeld",
+    "preMinPurchaseNum": 41,
+    "minPurchaseNum": 1,
+    "miniNumLimit": null,
+    "stockCount": 1017,
+    "overseasStockCount": 1017,
+    "canPresaleNumber": 1012,
+    "initialPrice": 0.2215,
+    "xrayFlag": false,
+    "fixtureFlag": false,
+    "dataManualOfficialLink": "https://www.ti.com/cn/lit/gpn/csd13202q2",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410010331_Texas-Instruments-CSD13202Q2_C187839.pdf",
+    "lossNumber": 0,
+    "largeUsageLossRatio": 0.002,
+    "leastPatchNumber": 0
+  },
+  "price_tiers": [
+    {
+      "min_qty": 1,
+      "max_qty": 49,
+      "unit_usd": 0.2215
+    },
+    {
+      "min_qty": 50,
+      "max_qty": 149,
+      "unit_usd": 0.1743
+    },
+    {
+      "min_qty": 150,
+      "max_qty": 499,
+      "unit_usd": 0.1463
+    },
+    {
+      "min_qty": 500,
+      "max_qty": 2999,
+      "unit_usd": 0.1212
+    },
+    {
+      "min_qty": 3000,
+      "max_qty": 5999,
+      "unit_usd": 0.1099
+    },
+    {
+      "min_qty": 6000,
+      "max_qty": -1,
+      "unit_usd": 0.1032
+    }
+  ],
+  "prices_at_quantity": {
+    "5": 0.2215,
+    "10": 0.2215,
+    "25": 0.2215,
+    "50": 0.1743
+  },
+  "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+}

@@ -1,0 +1,362 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-12T19:11:47",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "schematic_parity": [],
+    "source": "simcircle_jlc_rev1.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Clearance violation ( clearance 0.1270 mm; actual 0.1230 mm)",
+            "items": [
+                {
+                    "description": "Track [LCD_DC] on F.Cu, length 6.8580 mm",
+                    "pos": {
+                        "x": 102.158,
+                        "y": 111.113
+                    },
+                    "uuid": "4614b7bd-c35d-42ac-b8c5-90d896bf4e91"
+                },
+                {
+                    "description": "Via [LCD_CS] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 101.725,
+                        "y": 106.425
+                    },
+                    "uuid": "8ca9bbfe-5791-4f22-895f-59ef10c7c813"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1270 mm; actual 0.1256 mm)",
+            "items": [
+                {
+                    "description": "Track [HOLD] on F.Cu, length 0.4668 mm",
+                    "pos": {
+                        "x": 103.45,
+                        "y": 102.8839
+                    },
+                    "uuid": "6e165168-e693-441a-8c02-9df10e318722"
+                },
+                {
+                    "description": "Via [LCD_DC] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.0,
+                        "y": 103.05
+                    },
+                    "uuid": "d83e5484-821c-48d5-af72-3e127d0fbf0a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1270 mm; actual 0.1263 mm)",
+            "items": [
+                {
+                    "description": "Via [IMU_SCL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 96.175,
+                        "y": 95.575
+                    },
+                    "uuid": "449c720e-b9c3-4be1-990e-a16fc00eb837"
+                },
+                {
+                    "description": "Via [IMU_SDA] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 95.85,
+                        "y": 95.075
+                    },
+                    "uuid": "989c94f7-d3d2-4135-869d-966b616fa274"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1270 mm; actual 0.1263 mm)",
+            "items": [
+                {
+                    "description": "Via [IMU_SCL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 96.175,
+                        "y": 95.575
+                    },
+                    "uuid": "449c720e-b9c3-4be1-990e-a16fc00eb837"
+                },
+                {
+                    "description": "Via [IMU_SDA] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 95.85,
+                        "y": 95.075
+                    },
+                    "uuid": "989c94f7-d3d2-4135-869d-966b616fa274"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1270 mm; actual 0.1188 mm)",
+            "items": [
+                {
+                    "description": "Track [SENSE] on F.Cu, length 1.6532 mm",
+                    "pos": {
+                        "x": 105.6788,
+                        "y": 103.2933
+                    },
+                    "uuid": "64ac7051-19be-411b-8e83-20dfe82b07f3"
+                },
+                {
+                    "description": "Via [LCD_SCK] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.25,
+                        "y": 103.65
+                    },
+                    "uuid": "b92371c7-d69e-4fef-8d8b-2d6f13710e34"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1270 mm; actual 0.1230 mm)",
+            "items": [
+                {
+                    "description": "Via [Q3_BASE] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.47,
+                        "y": 120.452
+                    },
+                    "uuid": "c8edfc7e-ab91-424b-a922-6028275e8b38"
+                },
+                {
+                    "description": "Via [FET_DOUT] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.9,
+                        "y": 120.95
+                    },
+                    "uuid": "e0bb5a55-898d-4101-8cb5-4eaf8d54058d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1270 mm; actual 0.1200 mm)",
+            "items": [
+                {
+                    "description": "Via [Q3_BASE] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.163,
+                        "y": 109.754
+                    },
+                    "uuid": "b019cec4-9be4-4d44-b9d9-eb849357dbe1"
+                },
+                {
+                    "description": "Track [LCD_SCK] on F.Cu, length 3.9560 mm",
+                    "pos": {
+                        "x": 102.733,
+                        "y": 111.454
+                    },
+                    "uuid": "e1a4e542-6ffc-4053-90b9-d8e3ffe45333"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1270 mm; actual 0.1193 mm)",
+            "items": [
+                {
+                    "description": "Via [LCD_DC] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 104.278,
+                        "y": 113.18
+                    },
+                    "uuid": "a819e174-0d96-4736-a710-c321e9bf7985"
+                },
+                {
+                    "description": "Track [Q3_BASE] on F.Cu, length 4.4333 mm",
+                    "pos": {
+                        "x": 103.1699,
+                        "y": 112.7002
+                    },
+                    "uuid": "d33143d1-fe5a-4096-84e9-870ce6e1bb5e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1270 mm; actual 0.1230 mm)",
+            "items": [
+                {
+                    "description": "Via [Q3_BASE] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.47,
+                        "y": 120.452
+                    },
+                    "uuid": "c8edfc7e-ab91-424b-a922-6028275e8b38"
+                },
+                {
+                    "description": "Via [FET_DOUT] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.9,
+                        "y": 120.95
+                    },
+                    "uuid": "e0bb5a55-898d-4101-8cb5-4eaf8d54058d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1270 mm; actual 0.1212 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 98.98,
+                        "y": 111.01
+                    },
+                    "uuid": "25f6d08a-481f-4120-81b3-f704877f79ee"
+                },
+                {
+                    "description": "Via [FET_DOUT] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 98.6,
+                        "y": 110.475
+                    },
+                    "uuid": "e32bbafe-f21d-4300-8365-71208dd90e10"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1270 mm; actual 0.1246 mm)",
+            "items": [
+                {
+                    "description": "Track [HOLD] on F.Cu, length 1.6552 mm",
+                    "pos": {
+                        "x": 99.3353,
+                        "y": 102.9874
+                    },
+                    "uuid": "0f34a3a2-3a28-4670-b85f-f7439bf6142f"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 97.9922,
+                        "y": 103.7159
+                    },
+                    "uuid": "281ec9d5-381c-4112-b98c-290ede66f781"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1270 mm; actual 0.1251 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 97.9922,
+                        "y": 103.7159
+                    },
+                    "uuid": "281ec9d5-381c-4112-b98c-290ede66f781"
+                },
+                {
+                    "description": "Via [HOLD] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 97.4,
+                        "y": 103.775
+                    },
+                    "uuid": "50712f54-4fae-4ba1-a50d-da792fed4b8c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1270 mm; actual 0.1200 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 98.98,
+                        "y": 111.01
+                    },
+                    "uuid": "25f6d08a-481f-4120-81b3-f704877f79ee"
+                },
+                {
+                    "description": "Track [FET_DOUT] on B.Cu, length 0.3250 mm",
+                    "pos": {
+                        "x": 98.55,
+                        "y": 110.85
+                    },
+                    "uuid": "47834d27-51a9-4efc-b636-8950e25cc5c0"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1270 mm; actual 0.1251 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 97.9922,
+                        "y": 103.7159
+                    },
+                    "uuid": "281ec9d5-381c-4112-b98c-290ede66f781"
+                },
+                {
+                    "description": "Via [HOLD] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 97.4,
+                        "y": 103.775
+                    },
+                    "uuid": "50712f54-4fae-4ba1-a50d-da792fed4b8c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1270 mm; actual 0.1212 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 98.98,
+                        "y": 111.01
+                    },
+                    "uuid": "25f6d08a-481f-4120-81b3-f704877f79ee"
+                },
+                {
+                    "description": "Via [FET_DOUT] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 98.6,
+                        "y": 110.475
+                    },
+                    "uuid": "e32bbafe-f21d-4300-8365-71208dd90e10"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

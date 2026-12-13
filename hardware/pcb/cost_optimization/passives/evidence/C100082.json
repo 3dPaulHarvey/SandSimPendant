@@ -1,0 +1,67 @@
+{
+  "code": "C100082",
+  "url": "https://jlcpcb.com/partdetail/C100082",
+  "retrieved_utc": "2026-12-11T02:06:04.145188+00:00",
+  "html_sha256": "fc3fa86d07885b69f5545c16e330dca1b8d0079b6c326e74cf3cab36d4242cae",
+  "mpn": "CL10B225KP8NNNC",
+  "manufacturer": "Samsung Electro-Mechanics",
+  "description": "10V 2.2uF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+  "package": "0603",
+  "library_type": "expand",
+  "preferred_flag": "$undefined",
+  "assembly_flag": false,
+  "assembly_mode": "smtWeld",
+  "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10B225KP8NNNC_C100082.pdf",
+  "attributes": {
+    "Voltage Rating": "10V",
+    "Tolerance": "±10%",
+    "Capacitance": "2.2uF",
+    "Temperature Coefficient": "X7R"
+  },
+  "price_tiers_usd": [
+    {
+      "minimum_quantity": 1,
+      "maximum_quantity": 199,
+      "unit_price": 0.0305
+    },
+    {
+      "minimum_quantity": 200,
+      "maximum_quantity": 599,
+      "unit_price": 0.0234
+    },
+    {
+      "minimum_quantity": 600,
+      "maximum_quantity": 3999,
+      "unit_price": 0.0195
+    },
+    {
+      "minimum_quantity": 4000,
+      "maximum_quantity": 7999,
+      "unit_price": 0.017
+    },
+    {
+      "minimum_quantity": 8000,
+      "maximum_quantity": 19999,
+      "unit_price": 0.015
+    },
+    {
+      "minimum_quantity": 20000,
+      "maximum_quantity": -1,
+      "unit_price": 0.0139
+    }
+  ],
+  "stock": {
+    "isBuyComponent": "1",
+    "allowPostFlag": true,
+    "miniNumLimit": "$undefined",
+    "preMinPurchaseNum": 386,
+    "encapsulationNumber": 4000,
+    "canPresaleNumber": 10572,
+    "overseasStockCount": 24347,
+    "initialPrice": 0.0305,
+    "lossNumber": 8,
+    "largeUsageLossRatio": 0.004,
+    "leastPatchNumber": 20,
+    "noBuyReason": null
+  }
+}

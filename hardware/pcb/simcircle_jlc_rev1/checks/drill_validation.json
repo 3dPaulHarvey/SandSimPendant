@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "unique_native_operations": 204,
+  "exported_operations": 204,
+  "counts": {
+    "PTH_round": 200,
+    "NPTH_round": 4
+  },
+  "maximum_coordinate_rounding_mm": 0.0005000000000006111,
+  "all_diameters_plating_centers_and_slot_endpoints_match": true
+}

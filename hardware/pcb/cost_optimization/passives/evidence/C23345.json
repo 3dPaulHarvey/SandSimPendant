@@ -1,0 +1,70 @@
+{
+  "code": "C23345",
+  "url": "https://jlcpcb.com/partdetail/C23345",
+  "retrieved_utc": "2026-12-11T02:04:08.820301+00:00",
+  "html_sha256": "d6518417525c33885639485bdbad587974974478a53bd7395e68b65b2239411b",
+  "mpn": "0603WAF220JT5E",
+  "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+  "description": "-55℃~+155℃ 100mW 22Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+  "package": "0603",
+  "library_type": "base",
+  "preferred_flag": "$undefined",
+  "assembly_flag": false,
+  "assembly_mode": "smtWeld",
+  "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0603WAF220JT5E_C23345.pdf",
+  "attributes": {
+    "Resistance": "22Ω",
+    "Operating Temperature": "-55℃~+155℃",
+    "Power(Watts)": "100mW",
+    "Type": "Thick Film Resistor",
+    "Voltage-Supply(Max)": "75V",
+    "Tolerance": "±1%",
+    "Temperature Coefficient": "±100ppm/℃"
+  },
+  "price_tiers_usd": [
+    {
+      "minimum_quantity": 1,
+      "maximum_quantity": 999,
+      "unit_price": 0.0014
+    },
+    {
+      "minimum_quantity": 1000,
+      "maximum_quantity": 4999,
+      "unit_price": 0.0011
+    },
+    {
+      "minimum_quantity": 5000,
+      "maximum_quantity": 9999,
+      "unit_price": 0.0009
+    },
+    {
+      "minimum_quantity": 10000,
+      "maximum_quantity": 49999,
+      "unit_price": 0.0008
+    },
+    {
+      "minimum_quantity": 50000,
+      "maximum_quantity": 50199,
+      "unit_price": 0.0007
+    },
+    {
+      "minimum_quantity": 50200,
+      "maximum_quantity": -1,
+      "unit_price": 0.0007
+    }
+  ],
+  "stock": {
+    "isBuyComponent": "1",
+    "allowPostFlag": true,
+    "miniNumLimit": "$undefined",
+    "preMinPurchaseNum": 5000,
+    "encapsulationNumber": 5000,
+    "canPresaleNumber": 5119898,
+    "overseasStockCount": 6036161,
+    "initialPrice": 0.0014,
+    "lossNumber": 15,
+    "largeUsageLossRatio": 0.004,
+    "leastPatchNumber": 20,
+    "noBuyReason": null
+  }
+}

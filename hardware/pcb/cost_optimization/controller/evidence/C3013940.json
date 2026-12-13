@@ -1,0 +1,74 @@
+{
+  "code": "C3013940",
+  "url": "https://jlcpcb.com/partdetail/C3013940",
+  "retrieved_utc": "2026-12-11T02:03:19.976727+00:00",
+  "html_sha256": "87fc68b3e5fe87eb881a36776a9aedc0f4fa1263f308538909c7804e43e8b68a",
+  "mpn": "ESP32-S3FH4R2",
+  "manufacturer": "Espressif Systems",
+  "description": "-104.5dBm -40℃~+85℃ 2.4GHz 21dBm 340mA 3V~3.6V 88mA Bluetooth5.0 LX7 Chip UART、SDIO、SPI、I2C、JTAG QFN-56(7x7) WiFi Modules ROHS",
+  "package": "QFN-56(7x7)",
+  "library_type": "expand",
+  "preferred_flag": "$undefined",
+  "assembly_flag": false,
+  "assembly_mode": "smtWeld",
+  "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410301608_Espressif-Systems-ESP32-S3FH4R2_C3013940.pdf",
+  "attributes": {
+    "Operating Temperature": "-40℃~+85℃",
+    "Sensitivity": "-104.5dBm",
+    "Output Power": "21dBm",
+    "Voltage - Supply": "3V~3.6V",
+    "Frequency": "2.4GHz",
+    "Features": "Integrated Bluetooth function、Support USB interface",
+    "Utilized IC / Part": "LX7 Chip",
+    "Interface Type": "UART、SDIO、SPI、I2C、JTAG",
+    "Receive  Current": "88mA",
+    "Send  Current": "340mA",
+    "Wireless Standard": "Bluetooth5.0"
+  },
+  "price_tiers_usd": [
+    {
+      "minimum_quantity": 1,
+      "maximum_quantity": 9,
+      "unit_price": 3.4735
+    },
+    {
+      "minimum_quantity": 10,
+      "maximum_quantity": 29,
+      "unit_price": 3.037
+    },
+    {
+      "minimum_quantity": 30,
+      "maximum_quantity": 99,
+      "unit_price": 2.8164
+    },
+    {
+      "minimum_quantity": 100,
+      "maximum_quantity": 499,
+      "unit_price": 2.5189
+    },
+    {
+      "minimum_quantity": 500,
+      "maximum_quantity": 999,
+      "unit_price": 2.4126
+    },
+    {
+      "minimum_quantity": 1000,
+      "maximum_quantity": -1,
+      "unit_price": 2.3669
+    }
+  ],
+  "stock": {
+    "isBuyComponent": "1",
+    "allowPostFlag": true,
+    "miniNumLimit": "$undefined",
+    "preMinPurchaseNum": 3,
+    "encapsulationNumber": 2000,
+    "canPresaleNumber": 5187,
+    "overseasStockCount": 5754,
+    "initialPrice": 3.4735,
+    "lossNumber": 0,
+    "largeUsageLossRatio": 0.002,
+    "leastPatchNumber": 0,
+    "noBuyReason": null
+  }
+}

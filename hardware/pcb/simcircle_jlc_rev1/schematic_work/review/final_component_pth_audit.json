@@ -1,0 +1,432 @@
+{
+  "board": "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\hardware\\pcb\\simcircle_jlc_rev1\\simcircle_jlc_rev1.kicad_pcb",
+  "sha256": "11023303943d5fde38ba463a6ef055ecb54f5f6834578beebf9ce03849100948",
+  "rule_mm": 0.28,
+  "scope": "All component/wire PTH holes versus unrelated-net pads, straight/arc tracks, routing vias, and actual filled zones on F.Cu and B.Cu. Thermal holes are excluded from component PTH rules. Same-net copper is excluded.",
+  "native_copper_shape_count": 2534,
+  "checked_holes": [
+    {
+      "ref": "J6",
+      "pad": "1",
+      "net": "GAME1_BUTTON",
+      "position_mm": [
+        89.73,
+        112.9
+      ],
+      "drill_mm": [
+        1.1,
+        1.1
+      ],
+      "annular_ring_mm": 0.4,
+      "finding_count": 0
+    },
+    {
+      "ref": "J6",
+      "pad": "2",
+      "net": "GND",
+      "position_mm": [
+        92.27,
+        112.9
+      ],
+      "drill_mm": [
+        1.1,
+        1.1
+      ],
+      "annular_ring_mm": 0.4,
+      "finding_count": 0
+    },
+    {
+      "ref": "J1",
+      "pad": "1",
+      "net": "BAT_POS",
+      "position_mm": [
+        109.06,
+        105.4
+      ],
+      "drill_mm": [
+        1.1,
+        1.1
+      ],
+      "annular_ring_mm": 0.4,
+      "finding_count": 0
+    },
+    {
+      "ref": "J1",
+      "pad": "2",
+      "net": "CELL_N",
+      "position_mm": [
+        111.6,
+        105.4
+      ],
+      "drill_mm": [
+        1.1,
+        1.1
+      ],
+      "annular_ring_mm": 0.4,
+      "finding_count": 0
+    },
+    {
+      "ref": "J7",
+      "pad": "1",
+      "net": "GAME2_BUTTON",
+      "position_mm": [
+        90.23,
+        116.1
+      ],
+      "drill_mm": [
+        1.1,
+        1.1
+      ],
+      "annular_ring_mm": 0.4,
+      "finding_count": 0
+    },
+    {
+      "ref": "J7",
+      "pad": "2",
+      "net": "GND",
+      "position_mm": [
+        92.77,
+        116.1
+      ],
+      "drill_mm": [
+        1.1,
+        1.1
+      ],
+      "annular_ring_mm": 0.4,
+      "finding_count": 0
+    },
+    {
+      "ref": "J3",
+      "pad": "1",
+      "net": "LCD_RST",
+      "position_mm": [
+        92.38,
+        124.75
+      ],
+      "drill_mm": [
+        1.1,
+        1.1
+      ],
+      "annular_ring_mm": 0.4,
+      "finding_count": 0
+    },
+    {
+      "ref": "J3",
+      "pad": "2",
+      "net": "LCD_CS",
+      "position_mm": [
+        94.92,
+        124.75
+      ],
+      "drill_mm": [
+        1.1,
+        1.1
+      ],
+      "annular_ring_mm": 0.4,
+      "finding_count": 0
+    },
+    {
+      "ref": "J3",
+      "pad": "3",
+      "net": "LCD_DC",
+      "position_mm": [
+        97.46,
+        124.75
+      ],
+      "drill_mm": [
+        1.1,
+        1.1
+      ],
+      "annular_ring_mm": 0.4,
+      "finding_count": 0
+    },
+    {
+      "ref": "J3",
+      "pad": "4",
+      "net": "LCD_MOSI",
+      "position_mm": [
+        100.0,
+        124.75
+      ],
+      "drill_mm": [
+        1.1,
+        1.1
+      ],
+      "annular_ring_mm": 0.4,
+      "finding_count": 0
+    },
+    {
+      "ref": "J3",
+      "pad": "5",
+      "net": "LCD_SCK",
+      "position_mm": [
+        102.54,
+        124.75
+      ],
+      "drill_mm": [
+        1.1,
+        1.1
+      ],
+      "annular_ring_mm": 0.4,
+      "finding_count": 0
+    },
+    {
+      "ref": "J3",
+      "pad": "6",
+      "net": "GND",
+      "position_mm": [
+        105.08,
+        124.75
+      ],
+      "drill_mm": [
+        1.1,
+        1.1
+      ],
+      "annular_ring_mm": 0.4,
+      "finding_count": 0
+    },
+    {
+      "ref": "J3",
+      "pad": "7",
+      "net": "SYS_SW",
+      "position_mm": [
+        107.62,
+        124.75
+      ],
+      "drill_mm": [
+        1.1,
+        1.1
+      ],
+      "annular_ring_mm": 0.4,
+      "finding_count": 0
+    },
+    {
+      "ref": "J5",
+      "pad": "1",
+      "net": "GATE",
+      "position_mm": [
+        89.73,
+        109.7
+      ],
+      "drill_mm": [
+        1.1,
+        1.1
+      ],
+      "annular_ring_mm": 0.4,
+      "finding_count": 0
+    },
+    {
+      "ref": "J5",
+      "pad": "2",
+      "net": "GND",
+      "position_mm": [
+        92.27,
+        109.7
+      ],
+      "drill_mm": [
+        1.1,
+        1.1
+      ],
+      "annular_ring_mm": 0.4,
+      "finding_count": 0
+    }
+  ],
+  "findings": [],
+  "excluded_thermal_holes": [
+    {
+      "ref": "U1",
+      "pad": "57",
+      "net": "GND",
+      "position_mm": [
+        103.43,
+        100.35
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "reason": "Thermal via; separate via rule applies."
+    },
+    {
+      "ref": "U1",
+      "pad": "57",
+      "net": "GND",
+      "position_mm": [
+        104.93,
+        100.35
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "reason": "Thermal via; separate via rule applies."
+    },
+    {
+      "ref": "U1",
+      "pad": "57",
+      "net": "GND",
+      "position_mm": [
+        106.43,
+        100.35
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "reason": "Thermal via; separate via rule applies."
+    },
+    {
+      "ref": "U1",
+      "pad": "57",
+      "net": "GND",
+      "position_mm": [
+        103.43,
+        98.85
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "reason": "Thermal via; separate via rule applies."
+    },
+    {
+      "ref": "U1",
+      "pad": "57",
+      "net": "GND",
+      "position_mm": [
+        104.93,
+        98.85
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "reason": "Thermal via; separate via rule applies."
+    },
+    {
+      "ref": "U1",
+      "pad": "57",
+      "net": "GND",
+      "position_mm": [
+        106.43,
+        98.85
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "reason": "Thermal via; separate via rule applies."
+    },
+    {
+      "ref": "U1",
+      "pad": "57",
+      "net": "GND",
+      "position_mm": [
+        103.43,
+        97.35
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "reason": "Thermal via; separate via rule applies."
+    },
+    {
+      "ref": "U1",
+      "pad": "57",
+      "net": "GND",
+      "position_mm": [
+        104.93,
+        97.35
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "reason": "Thermal via; separate via rule applies."
+    },
+    {
+      "ref": "U1",
+      "pad": "57",
+      "net": "GND",
+      "position_mm": [
+        106.43,
+        97.35
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "reason": "Thermal via; separate via rule applies."
+    },
+    {
+      "ref": "U3",
+      "pad": "17",
+      "net": "GND",
+      "position_mm": [
+        108.5,
+        90.95
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "reason": "Thermal via; separate via rule applies."
+    },
+    {
+      "ref": "U3",
+      "pad": "17",
+      "net": "GND",
+      "position_mm": [
+        109.3,
+        90.95
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "reason": "Thermal via; separate via rule applies."
+    },
+    {
+      "ref": "U3",
+      "pad": "17",
+      "net": "GND",
+      "position_mm": [
+        108.5,
+        90.15
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "reason": "Thermal via; separate via rule applies."
+    },
+    {
+      "ref": "U3",
+      "pad": "17",
+      "net": "GND",
+      "position_mm": [
+        109.3,
+        90.15
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "reason": "Thermal via; separate via rule applies."
+    }
+  ]
+}

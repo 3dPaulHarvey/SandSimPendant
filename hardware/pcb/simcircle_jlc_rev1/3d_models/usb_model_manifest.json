@@ -1,0 +1,12 @@
+{
+  "model": "USB4110_APPROX.wrl",
+  "approximate": true,
+  "body_mm": [
+    8.94,
+    7.35,
+    3.26
+  ],
+  "overall_tab_width_mm": 11.3,
+  "native_footprint_mouth_y_mm": 3.675,
+  "limitations": "Envelope illustration only. Interior and shell details are not manufacturer CAD; cable/enclosure fit unverified."
+}

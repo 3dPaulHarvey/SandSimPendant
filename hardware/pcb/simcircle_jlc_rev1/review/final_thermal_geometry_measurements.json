@@ -1,0 +1,40 @@
+{
+  "U1": {
+    "holes": 9,
+    "drill_diameters": [
+      0.3
+    ],
+    "annular_rings_mm": [
+      0.15
+    ],
+    "mask_open_area_mm2": 31.049999999999944,
+    "paste_area_mm2": 18.835600000000277,
+    "paste_percentage": 57.97353031702147,
+    "minimum_mask_over_drill_margin_mm": 0.04999999999998864,
+    "minimum_paste_to_drill_clearance_mm": 0.16112698372205922,
+    "minimum_paste_aperture_width_mm": 1.06,
+    "mask_aperture_expansions_mm": [
+      0.0
+    ],
+    "mask_over_drill_if_plus_0p05_mask_expansion_mm": -8.520961713998076e-15
+  },
+  "U3": {
+    "holes": 4,
+    "drill_diameters": [
+      0.3
+    ],
+    "annular_rings_mm": [
+      0.15
+    ],
+    "mask_open_area_mm2": 1.9199999999999182,
+    "paste_area_mm2": 1.3680000000000558,
+    "paste_percentage": 53.43750000000217,
+    "minimum_mask_over_drill_margin_mm": 0.04999999999998864,
+    "minimum_paste_to_drill_clearance_mm": 0.05999999999999375,
+    "minimum_paste_aperture_width_mm": 0.18,
+    "mask_aperture_expansions_mm": [
+      0.0
+    ],
+    "mask_over_drill_if_plus_0p05_mask_expansion_mm": -8.520961713998076e-15
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "code": "C5184243",
+  "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C5184243",
+  "part_page": "https://jlcpcb.com/partdetail/C5184243",
+  "fetched_at_utc": "2026-12-11T06:25:53.437708+00:00",
+  "server_http_date": "Fri, 11 Dec 2026 06:25:53 GMT",
+  "response_sha256": "2fdf1b2228ecbf9cec5bb1d0fa7b564bcdc1318b2c2bc589b04c3fe6cff51c0f",
+  "info": {
+    "componentModelEn": "USB4105-GF-A-120",
+    "componentBrandEn": "Global Connector Technology",
+    "componentSpecificationEn": "SMD",
+    "componentLibraryType": "expand",
+    "assemblyMode": "smtWeld",
+    "preMinPurchaseNum": 8,
+    "minPurchaseNum": 8,
+    "miniNumLimit": null,
+    "stockCount": 876,
+    "overseasStockCount": 876,
+    "canPresaleNumber": 0,
+    "initialPrice": 1.1508,
+    "xrayFlag": false,
+    "fixtureFlag": false,
+    "dataManualOfficialLink": "",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304251414_Global-Connector-Technology-USB4105-GF-A-120_C5184243.pdf",
+    "lossNumber": 0,
+    "largeUsageLossRatio": 0.002,
+    "leastPatchNumber": 0
+  },
+  "price_tiers": [
+    {
+      "min_qty": 1,
+      "max_qty": 9,
+      "unit_usd": 1.1508
+    },
+    {
+      "min_qty": 10,
+      "max_qty": 29,
+      "unit_usd": 0.9301
+    },
+    {
+      "min_qty": 30,
+      "max_qty": 99,
+      "unit_usd": 0.8092
+    },
+    {
+      "min_qty": 100,
+      "max_qty": 499,
+      "unit_usd": 0.6735
+    },
+    {
+      "min_qty": 500,
+      "max_qty": 999,
+      "unit_usd": 0.6735
+    },
+    {
+      "min_qty": 1000,
+      "max_qty": -1,
+      "unit_usd": 0.6735
+    }
+  ],
+  "prices_at_quantity": {
+    "5": 1.1508,
+    "10": 0.9301,
+    "25": 0.9301,
+    "50": 0.8092
+  },
+  "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+}

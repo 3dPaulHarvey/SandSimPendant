@@ -1,0 +1,68 @@
+{
+  "code": "C13320",
+  "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C13320",
+  "part_page": "https://jlcpcb.com/partdetail/C13320",
+  "fetched_at_utc": "2026-12-11T05:55:35.479624+00:00",
+  "server_http_date": "Fri, 11 Dec 2026 05:55:35 GMT",
+  "response_sha256": "3c24d06f0043554786b0f7d33fcf0bf8057bff70412be77d832aac6b9a51fdc2",
+  "info": {
+    "componentModelEn": "0603WAF5104T5E",
+    "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+    "componentSpecificationEn": "0603",
+    "componentLibraryType": "expand",
+    "assemblyMode": "smtWeld",
+    "preMinPurchaseNum": 5000,
+    "minPurchaseNum": 1,
+    "miniNumLimit": null,
+    "stockCount": 842397,
+    "overseasStockCount": 842397,
+    "canPresaleNumber": 804684,
+    "initialPrice": 0.0018,
+    "xrayFlag": false,
+    "fixtureFlag": false,
+    "dataManualOfficialLink": "",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0603WAF5104T5E_C13320.pdf",
+    "lossNumber": 10,
+    "largeUsageLossRatio": 0.004,
+    "leastPatchNumber": 20
+  },
+  "price_tiers": [
+    {
+      "min_qty": 1,
+      "max_qty": 999,
+      "unit_usd": 0.0018
+    },
+    {
+      "min_qty": 1000,
+      "max_qty": 4999,
+      "unit_usd": 0.0013
+    },
+    {
+      "min_qty": 5000,
+      "max_qty": 9999,
+      "unit_usd": 0.0011
+    },
+    {
+      "min_qty": 10000,
+      "max_qty": 49999,
+      "unit_usd": 0.001
+    },
+    {
+      "min_qty": 50000,
+      "max_qty": 50199,
+      "unit_usd": 0.0009
+    },
+    {
+      "min_qty": 50200,
+      "max_qty": -1,
+      "unit_usd": 0.0009
+    }
+  ],
+  "prices_at_quantity": {
+    "5": 0.0018,
+    "10": 0.0018,
+    "25": 0.0018,
+    "50": 0.0018
+  },
+  "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+}

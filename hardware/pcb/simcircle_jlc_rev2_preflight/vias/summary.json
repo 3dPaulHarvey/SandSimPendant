@@ -1,0 +1,175 @@
+{
+  "source_sha256": "11023303943d5fde38ba463a6ef055ecb54f5f6834578beebf9ce03849100948",
+  "scope": "JLC-01 only. Temporary via size and ring-rule studies. Original connector, charger, IMU and thermal holes. Not a new PCB release.",
+  "cases": [
+    {
+      "case": "control",
+      "rerouted_segments": 0,
+      "refill_zones": true,
+      "drill_mm": 0.2,
+      "changed_via_count_by_new_pad_mm": {},
+      "min_via_ring_rule_mm": 0.125,
+      "violations": 0,
+      "types": {},
+      "unconnected": 0,
+      "parity": 0,
+      "version": "10.0.6"
+    },
+    {
+      "case": "uniform_045_original_rules",
+      "rerouted_segments": 0,
+      "refill_zones": true,
+      "drill_mm": 0.3,
+      "changed_via_count_by_new_pad_mm": {
+        "0.45": 88
+      },
+      "min_via_ring_rule_mm": 0.125,
+      "violations": 88,
+      "types": {
+        "annular_width": 88
+      },
+      "unconnected": 0,
+      "parity": 0,
+      "version": "10.0.6"
+    },
+    {
+      "case": "uniform_045",
+      "rerouted_segments": 0,
+      "refill_zones": true,
+      "drill_mm": 0.3,
+      "changed_via_count_by_new_pad_mm": {
+        "0.45": 88
+      },
+      "min_via_ring_rule_mm": 0.075,
+      "violations": 0,
+      "types": {},
+      "unconnected": 0,
+      "parity": 0,
+      "version": "10.0.6"
+    },
+    {
+      "case": "uniform_046",
+      "rerouted_segments": 0,
+      "refill_zones": true,
+      "drill_mm": 0.3,
+      "changed_via_count_by_new_pad_mm": {
+        "0.46": 88
+      },
+      "min_via_ring_rule_mm": 0.08,
+      "violations": 6,
+      "types": {
+        "clearance": 6
+      },
+      "unconnected": 0,
+      "parity": 0,
+      "version": "10.0.6"
+    },
+    {
+      "case": "uniform_047",
+      "rerouted_segments": 0,
+      "refill_zones": true,
+      "drill_mm": 0.3,
+      "changed_via_count_by_new_pad_mm": {
+        "0.47": 88
+      },
+      "min_via_ring_rule_mm": 0.085,
+      "violations": 15,
+      "types": {
+        "clearance": 15
+      },
+      "unconnected": 0,
+      "parity": 0,
+      "version": "10.0.6"
+    },
+    {
+      "case": "ring_preserved",
+      "rerouted_segments": 0,
+      "refill_zones": true,
+      "drill_mm": 0.3,
+      "changed_via_count_by_new_pad_mm": {
+        "0.55": 88
+      },
+      "min_via_ring_rule_mm": 0.125,
+      "violations": 351,
+      "types": {
+        "clearance": 338,
+        "hole_clearance": 12,
+        "copper_edge_clearance": 1
+      },
+      "unconnected": 0,
+      "parity": 0,
+      "version": "10.0.6"
+    },
+    {
+      "case": "uniform_050",
+      "rerouted_segments": 0,
+      "refill_zones": true,
+      "drill_mm": 0.3,
+      "changed_via_count_by_new_pad_mm": {
+        "0.5": 88
+      },
+      "min_via_ring_rule_mm": 0.1,
+      "violations": 259,
+      "types": {
+        "clearance": 255,
+        "hole_clearance": 4
+      },
+      "unconnected": 0,
+      "parity": 0,
+      "version": "10.0.6"
+    },
+    {
+      "case": "uniform_049",
+      "rerouted_segments": 0,
+      "refill_zones": true,
+      "drill_mm": 0.3,
+      "changed_via_count_by_new_pad_mm": {
+        "0.49": 88
+      },
+      "min_via_ring_rule_mm": 0.095,
+      "violations": 143,
+      "types": {
+        "clearance": 143
+      },
+      "unconnected": 0,
+      "parity": 0,
+      "version": "10.0.6"
+    },
+    {
+      "case": "mixed_050_048",
+      "rerouted_segments": 0,
+      "refill_zones": true,
+      "drill_mm": 0.3,
+      "changed_via_count_by_new_pad_mm": {
+        "0.5": 84,
+        "0.48": 4
+      },
+      "min_via_ring_rule_mm": 0.09,
+      "violations": 253,
+      "types": {
+        "clearance": 253
+      },
+      "unconnected": 0,
+      "parity": 0,
+      "version": "10.0.6"
+    },
+    {
+      "case": "mixed_050_049",
+      "rerouted_segments": 0,
+      "refill_zones": true,
+      "drill_mm": 0.3,
+      "changed_via_count_by_new_pad_mm": {
+        "0.5": 84,
+        "0.49": 4
+      },
+      "min_via_ring_rule_mm": 0.095,
+      "violations": 254,
+      "types": {
+        "clearance": 254
+      },
+      "unconnected": 0,
+      "parity": 0,
+      "version": "10.0.6"
+    }
+  ]
+}

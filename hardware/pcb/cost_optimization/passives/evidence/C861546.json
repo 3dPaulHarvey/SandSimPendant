@@ -1,0 +1,70 @@
+{
+  "code": "C861546",
+  "url": "https://jlcpcb.com/partdetail/C861546",
+  "retrieved_utc": "2026-12-11T02:04:12.881256+00:00",
+  "html_sha256": "156d883cc0063f65cdd2339f65dc3835fb6fec3f697853379428c8442ed1ab0e",
+  "mpn": "RT0603BRD0771K5L",
+  "manufacturer": "YAGEO",
+  "description": "-55℃~+155℃ 100mW 71.5kΩ 75V Thin Film Resistor ±0.1% ±25ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+  "package": "0603",
+  "library_type": "expand",
+  "preferred_flag": "$undefined",
+  "assembly_flag": false,
+  "assembly_mode": "smtWeld",
+  "datasheet_url": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210190000_YAGEO-RT0603BRD0771K5L_C861546.pdf",
+  "attributes": {
+    "Resistance": "71.5kΩ",
+    "Operating Temperature": "-55℃~+155℃",
+    "Power(Watts)": "100mW",
+    "Type": "Thin Film Resistor",
+    "Voltage-Supply(Max)": "75V",
+    "Tolerance": "±0.1%",
+    "Temperature Coefficient": "±25ppm/℃"
+  },
+  "price_tiers_usd": [
+    {
+      "minimum_quantity": 1,
+      "maximum_quantity": 99,
+      "unit_price": 0.0607
+    },
+    {
+      "minimum_quantity": 100,
+      "maximum_quantity": 299,
+      "unit_price": 0.0475
+    },
+    {
+      "minimum_quantity": 300,
+      "maximum_quantity": 999,
+      "unit_price": 0.0408
+    },
+    {
+      "minimum_quantity": 1000,
+      "maximum_quantity": 4999,
+      "unit_price": 0.0357
+    },
+    {
+      "minimum_quantity": 5000,
+      "maximum_quantity": 9999,
+      "unit_price": 0.0318
+    },
+    {
+      "minimum_quantity": 10000,
+      "maximum_quantity": -1,
+      "unit_price": 0.0296
+    }
+  ],
+  "stock": {
+    "isBuyComponent": "1",
+    "allowPostFlag": true,
+    "miniNumLimit": "$undefined",
+    "preMinPurchaseNum": 190,
+    "encapsulationNumber": 5000,
+    "canPresaleNumber": 4068,
+    "overseasStockCount": 4135,
+    "initialPrice": 0.0607,
+    "lossNumber": 8,
+    "largeUsageLossRatio": 0.004,
+    "leastPatchNumber": 20,
+    "noBuyReason": null
+  }
+}

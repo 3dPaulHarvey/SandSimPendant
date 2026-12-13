@@ -1,0 +1,67 @@
+{
+  "code": "C59782",
+  "url": "https://jlcpcb.com/partdetail/C59782",
+  "retrieved_utc": "2026-12-11T02:05:40.135739+00:00",
+  "html_sha256": "dfb83a0ce1d7e7a26c1b098c0681bc066eacc96df0dc13753434779e3df7ef7d",
+  "mpn": "CL10B105KO8NNNC",
+  "manufacturer": "Samsung Electro-Mechanics",
+  "description": "16V 1uF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+  "package": "0603",
+  "library_type": "expand",
+  "preferred_flag": "$undefined",
+  "assembly_flag": false,
+  "assembly_mode": "smtWeld",
+  "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10B105KO8NNNC_C59782.pdf",
+  "attributes": {
+    "Voltage Rating": "16V",
+    "Tolerance": "±10%",
+    "Capacitance": "1uF",
+    "Temperature Coefficient": "X7R"
+  },
+  "price_tiers_usd": [
+    {
+      "minimum_quantity": 1,
+      "maximum_quantity": 99,
+      "unit_price": 0.0068
+    },
+    {
+      "minimum_quantity": 100,
+      "maximum_quantity": 299,
+      "unit_price": 0.0052
+    },
+    {
+      "minimum_quantity": 300,
+      "maximum_quantity": 999,
+      "unit_price": 0.0044
+    },
+    {
+      "minimum_quantity": 1000,
+      "maximum_quantity": 3999,
+      "unit_price": 0.0039
+    },
+    {
+      "minimum_quantity": 4000,
+      "maximum_quantity": 7999,
+      "unit_price": 0.0036
+    },
+    {
+      "minimum_quantity": 8000,
+      "maximum_quantity": -1,
+      "unit_price": 0.0035
+    }
+  ],
+  "stock": {
+    "isBuyComponent": "1",
+    "allowPostFlag": true,
+    "miniNumLimit": "$undefined",
+    "preMinPurchaseNum": 2314,
+    "encapsulationNumber": 4000,
+    "canPresaleNumber": 1181752,
+    "overseasStockCount": 1216458,
+    "initialPrice": 0.0068,
+    "lossNumber": 14,
+    "largeUsageLossRatio": 0.004,
+    "leastPatchNumber": 20,
+    "noBuyReason": null
+  }
+}

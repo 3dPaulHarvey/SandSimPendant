@@ -1,0 +1,68 @@
+{
+  "code": "C110499",
+  "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C110499",
+  "part_page": "https://jlcpcb.com/partdetail/C110499",
+  "fetched_at_utc": "2026-12-11T02:07:09.052336+00:00",
+  "server_http_date": "Fri, 11 Dec 2026 02:07:10 GMT",
+  "response_sha256": "13d5c2e4a22cdcccc8725834d9f7affa902a6ee713cca87e2cd1c2984272e315",
+  "info": {
+    "componentModelEn": "DMP2035U-7",
+    "componentBrandEn": "Diodes Incorporated",
+    "componentSpecificationEn": "SOT-23",
+    "componentLibraryType": "expand",
+    "assemblyMode": "smtWeld",
+    "preMinPurchaseNum": 86,
+    "minPurchaseNum": 1,
+    "miniNumLimit": null,
+    "stockCount": 193228,
+    "overseasStockCount": 193228,
+    "canPresaleNumber": 192755,
+    "initialPrice": 0.1311,
+    "xrayFlag": false,
+    "fixtureFlag": false,
+    "dataManualOfficialLink": "",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1809191928_Diodes-Incorporated-DMP2035U-7_C110499.pdf",
+    "lossNumber": 4,
+    "largeUsageLossRatio": 0.004,
+    "leastPatchNumber": 5
+  },
+  "price_tiers": [
+    {
+      "min_qty": 1,
+      "max_qty": 49,
+      "unit_usd": 0.1311
+    },
+    {
+      "min_qty": 50,
+      "max_qty": 149,
+      "unit_usd": 0.1053
+    },
+    {
+      "min_qty": 150,
+      "max_qty": 499,
+      "unit_usd": 0.0924
+    },
+    {
+      "min_qty": 500,
+      "max_qty": 2999,
+      "unit_usd": 0.0826
+    },
+    {
+      "min_qty": 3000,
+      "max_qty": 5999,
+      "unit_usd": 0.0654
+    },
+    {
+      "min_qty": 6000,
+      "max_qty": -1,
+      "unit_usd": 0.0615
+    }
+  ],
+  "prices_at_quantity": {
+    "5": 0.1311,
+    "10": 0.1311,
+    "25": 0.1311,
+    "50": 0.1053
+  },
+  "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+}

@@ -1,0 +1,68 @@
+{
+  "code": "C3288646",
+  "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C3288646",
+  "part_page": "https://jlcpcb.com/partdetail/C3288646",
+  "fetched_at_utc": "2026-12-11T05:55:37.862002+00:00",
+  "server_http_date": "Fri, 11 Dec 2026 05:55:37 GMT",
+  "response_sha256": "ecf793a8b30546a5d23d37b8a3029fa772d43e4909e7fd89a3099284de23b5b3",
+  "info": {
+    "componentModelEn": "ICM-42670-P",
+    "componentBrandEn": "TDK InvenSense",
+    "componentSpecificationEn": "LGA-14(2.5x3)",
+    "componentLibraryType": "expand",
+    "assemblyMode": "smtWeld",
+    "preMinPurchaseNum": 5,
+    "minPurchaseNum": 1,
+    "miniNumLimit": null,
+    "stockCount": 8949,
+    "overseasStockCount": 8949,
+    "canPresaleNumber": 8409,
+    "initialPrice": 1.8896,
+    "xrayFlag": true,
+    "fixtureFlag": false,
+    "dataManualOfficialLink": "",
+    "dataManualUrl": "",
+    "lossNumber": 0,
+    "largeUsageLossRatio": 0.002,
+    "leastPatchNumber": 0
+  },
+  "price_tiers": [
+    {
+      "min_qty": 1,
+      "max_qty": 9,
+      "unit_usd": 1.8896
+    },
+    {
+      "min_qty": 10,
+      "max_qty": 29,
+      "unit_usd": 1.6558
+    },
+    {
+      "min_qty": 30,
+      "max_qty": 99,
+      "unit_usd": 1.4908
+    },
+    {
+      "min_qty": 100,
+      "max_qty": 499,
+      "unit_usd": 1.3404
+    },
+    {
+      "min_qty": 500,
+      "max_qty": 999,
+      "unit_usd": 1.2717
+    },
+    {
+      "min_qty": 1000,
+      "max_qty": -1,
+      "unit_usd": 1.2423
+    }
+  ],
+  "prices_at_quantity": {
+    "5": 1.8896,
+    "10": 1.6558,
+    "25": 1.6558,
+    "50": 1.4908
+  },
+  "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+}

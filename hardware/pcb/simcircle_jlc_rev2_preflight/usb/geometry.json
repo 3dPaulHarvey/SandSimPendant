@@ -1,0 +1,1027 @@
+{
+  "input_sha256": "11023303943d5fde38ba463a6ef055ecb54f5f6834578beebf9ce03849100948",
+  "assumptions": "Screen of candidate geometry against frozen native copper on both layers. Includes stale ground pours. No refill, KiCad DRC, courtyard qualification or manufacturing approval. Dimensions in mm. dx and dy measured from old locators.",
+  "cases": {
+    "original": {
+      "dx": 0,
+      "dy": 0,
+      "length": 1.1,
+      "small_via_diameter": 0.45,
+      "baseline": true,
+      "nearest_mm": {
+        "edge": [
+          0.49815,
+          "frontL"
+        ],
+        "land-to-land": [
+          0.2,
+          "A5 vs B7"
+        ],
+        "other pad": [
+          0.74976,
+          "A9/B4 vs CC2 pad R24"
+        ],
+        "trace": [
+          0.145,
+          "rearR vs USB_EN2 trace"
+        ],
+        "via": [
+          0.15,
+          "rearR vs SYS_RAW via"
+        ],
+        "existing pour": [
+          0.1275,
+          "B8 vs GND existing pour"
+        ],
+        "peg to fixed copper": [
+          0.2215,
+          "F.Cu trace 3V3"
+        ],
+        "peg to pour": [
+          0.2005,
+          "F.Cu existing pour GND"
+        ],
+        "peg to hole": [
+          1.23003,
+          "POINT (103.3 85.8)"
+        ]
+      },
+      "conflicts": {},
+      "contacts": {
+        "A1/B12": [
+          "existing pour"
+        ],
+        "A4/B9": [
+          "trace"
+        ],
+        "B8": [],
+        "A5": [
+          "trace"
+        ],
+        "B7": [
+          "trace"
+        ],
+        "A6": [
+          "trace"
+        ],
+        "A7": [
+          "trace"
+        ],
+        "B6": [
+          "trace"
+        ],
+        "A8": [],
+        "B5": [
+          "trace"
+        ],
+        "A9/B4": [
+          "trace"
+        ],
+        "A12/B1": [
+          "trace"
+        ],
+        "frontL": [
+          "existing pour"
+        ],
+        "rearL": [
+          "existing pour"
+        ],
+        "frontR": [
+          "existing pour"
+        ],
+        "rearR": [
+          "existing pour"
+        ]
+      },
+      "lost_prior_track_contacts": {},
+      "shell_area_inside_old_lands_pct": {
+        "frontL": 100.0,
+        "rearL": 100.0,
+        "frontR": 100.0,
+        "rearR": 100.0
+      },
+      "mouth_overhang_mm": 0.325
+    },
+    "existing_peg_location": {
+      "dx": 0,
+      "dy": 0,
+      "length": 1.1,
+      "small_via_diameter": 0.45,
+      "baseline": false,
+      "nearest_mm": {
+        "edge": [
+          0.66913,
+          "frontL"
+        ],
+        "land-to-land": [
+          0.2,
+          "A5 vs B7"
+        ],
+        "other pad": [
+          0.70103,
+          "A9/B4 vs CC2 pad R24"
+        ],
+        "trace": [
+          0.225,
+          "A12/B1 vs USB_EN2 trace"
+        ],
+        "via": [
+          0.28,
+          "rearR vs SYS_RAW via"
+        ],
+        "existing pour": [
+          0.0775,
+          "A8 vs GND existing pour"
+        ],
+        "peg to fixed copper": [
+          0.2215,
+          "F.Cu trace 3V3"
+        ],
+        "peg to pour": [
+          0.2005,
+          "F.Cu existing pour GND"
+        ],
+        "peg to hole": [
+          1.23003,
+          "POINT (103.3 85.8)"
+        ]
+      },
+      "conflicts": {
+        "existing pour": [
+          [
+            0.09215,
+            "A4/B9 vs GND existing pour"
+          ],
+          [
+            0.0775,
+            "B8 vs GND existing pour"
+          ],
+          [
+            0.12353,
+            "B6 vs GND existing pour"
+          ],
+          [
+            0.0775,
+            "A8 vs GND existing pour"
+          ],
+          [
+            0.12454,
+            "B5 vs GND existing pour"
+          ],
+          [
+            0.0775,
+            "A9/B4 vs GND existing pour"
+          ]
+        ]
+      },
+      "contacts": {
+        "A1/B12": [
+          "existing pour"
+        ],
+        "A4/B9": [
+          "trace"
+        ],
+        "B8": [],
+        "A5": [
+          "trace"
+        ],
+        "B7": [
+          "trace"
+        ],
+        "A6": [
+          "trace"
+        ],
+        "A7": [
+          "trace"
+        ],
+        "B6": [
+          "trace"
+        ],
+        "A8": [],
+        "B5": [
+          "trace"
+        ],
+        "A9/B4": [
+          "trace"
+        ],
+        "A12/B1": [
+          "trace"
+        ],
+        "frontL": [
+          "existing pour"
+        ],
+        "rearL": [
+          "existing pour"
+        ],
+        "frontR": [
+          "existing pour"
+        ],
+        "rearR": [
+          "existing pour"
+        ]
+      },
+      "lost_prior_track_contacts": {},
+      "shell_area_inside_old_lands_pct": {
+        "frontL": 100.0,
+        "rearL": 100.0,
+        "frontR": 100.0,
+        "rearR": 100.0
+      },
+      "mouth_overhang_mm": 0.295
+    },
+    "forward_50um": {
+      "dx": 0,
+      "dy": -0.05,
+      "length": 1.1,
+      "small_via_diameter": 0.45,
+      "baseline": false,
+      "nearest_mm": {
+        "edge": [
+          0.62198,
+          "frontL"
+        ],
+        "land-to-land": [
+          0.2,
+          "A5 vs B7"
+        ],
+        "other pad": [
+          0.74976,
+          "A9/B4 vs CC2 pad R24"
+        ],
+        "trace": [
+          0.21315,
+          "B5 vs VBUS trace"
+        ],
+        "via": [
+          0.28,
+          "rearR vs SYS_RAW via"
+        ],
+        "existing pour": [
+          0.1275,
+          "B8 vs GND existing pour"
+        ],
+        "peg to fixed copper": [
+          0.25686,
+          "F.Cu trace 3V3"
+        ],
+        "peg to pour": [
+          0.1505,
+          "B.Cu existing pour GND"
+        ],
+        "peg to hole": [
+          1.18154,
+          "POINT (103.3 85.8)"
+        ]
+      },
+      "conflicts": {
+        "peg to pour": [
+          [
+            0.1505,
+            "F.Cu existing pour GND"
+          ],
+          [
+            0.1505,
+            "B.Cu existing pour GND"
+          ],
+          [
+            0.1505,
+            "F.Cu existing pour GND"
+          ],
+          [
+            0.1505,
+            "B.Cu existing pour GND"
+          ]
+        ]
+      },
+      "contacts": {
+        "A1/B12": [
+          "existing pour"
+        ],
+        "A4/B9": [
+          "trace"
+        ],
+        "B8": [],
+        "A5": [
+          "trace"
+        ],
+        "B7": [
+          "trace"
+        ],
+        "A6": [
+          "trace"
+        ],
+        "A7": [
+          "trace"
+        ],
+        "B6": [
+          "trace"
+        ],
+        "A8": [],
+        "B5": [
+          "trace"
+        ],
+        "A9/B4": [
+          "trace"
+        ],
+        "A12/B1": [
+          "trace"
+        ],
+        "frontL": [
+          "existing pour"
+        ],
+        "rearL": [
+          "existing pour"
+        ],
+        "frontR": [
+          "existing pour"
+        ],
+        "rearR": [
+          "existing pour"
+        ]
+      },
+      "lost_prior_track_contacts": {},
+      "shell_area_inside_old_lands_pct": {
+        "frontL": 100.0,
+        "rearL": 100.0,
+        "frontR": 100.0,
+        "rearR": 100.0
+      },
+      "mouth_overhang_mm": 0.345
+    },
+    "forward_50um_larger_vias": {
+      "dx": 0,
+      "dy": -0.05,
+      "length": 1.1,
+      "small_via_diameter": 0.5,
+      "baseline": false,
+      "nearest_mm": {
+        "edge": [
+          0.62198,
+          "frontL"
+        ],
+        "land-to-land": [
+          0.2,
+          "A5 vs B7"
+        ],
+        "other pad": [
+          0.74976,
+          "A9/B4 vs CC2 pad R24"
+        ],
+        "trace": [
+          0.21315,
+          "B5 vs VBUS trace"
+        ],
+        "via": [
+          0.28,
+          "rearR vs SYS_RAW via"
+        ],
+        "existing pour": [
+          0.1275,
+          "B8 vs GND existing pour"
+        ],
+        "peg to fixed copper": [
+          0.25686,
+          "F.Cu trace 3V3"
+        ],
+        "peg to pour": [
+          0.1505,
+          "B.Cu existing pour GND"
+        ],
+        "peg to hole": [
+          1.18154,
+          "POINT (103.3 85.8)"
+        ]
+      },
+      "conflicts": {
+        "peg to pour": [
+          [
+            0.1505,
+            "F.Cu existing pour GND"
+          ],
+          [
+            0.1505,
+            "B.Cu existing pour GND"
+          ],
+          [
+            0.1505,
+            "F.Cu existing pour GND"
+          ],
+          [
+            0.1505,
+            "B.Cu existing pour GND"
+          ]
+        ]
+      },
+      "contacts": {
+        "A1/B12": [
+          "existing pour"
+        ],
+        "A4/B9": [
+          "trace"
+        ],
+        "B8": [],
+        "A5": [
+          "trace"
+        ],
+        "B7": [
+          "trace"
+        ],
+        "A6": [
+          "trace"
+        ],
+        "A7": [
+          "trace"
+        ],
+        "B6": [
+          "trace"
+        ],
+        "A8": [],
+        "B5": [
+          "trace"
+        ],
+        "A9/B4": [
+          "trace"
+        ],
+        "A12/B1": [
+          "trace"
+        ],
+        "frontL": [
+          "existing pour"
+        ],
+        "rearL": [
+          "existing pour"
+        ],
+        "frontR": [
+          "existing pour"
+        ],
+        "rearR": [
+          "existing pour"
+        ]
+      },
+      "lost_prior_track_contacts": {},
+      "shell_area_inside_old_lands_pct": {
+        "frontL": 100.0,
+        "rearL": 100.0,
+        "frontR": 100.0,
+        "rearR": 100.0
+      },
+      "mouth_overhang_mm": 0.345
+    },
+    "forward_50um_1p15_signal": {
+      "dx": 0,
+      "dy": -0.05,
+      "length": 1.15,
+      "small_via_diameter": 0.45,
+      "baseline": false,
+      "nearest_mm": {
+        "edge": [
+          0.62198,
+          "frontL"
+        ],
+        "land-to-land": [
+          0.2,
+          "A5 vs B7"
+        ],
+        "other pad": [
+          0.74976,
+          "A9/B4 vs CC2 pad R24"
+        ],
+        "trace": [
+          0.1778,
+          "B5 vs VBUS trace"
+        ],
+        "via": [
+          0.28,
+          "rearR vs SYS_RAW via"
+        ],
+        "existing pour": [
+          0.1275,
+          "B8 vs GND existing pour"
+        ],
+        "peg to fixed copper": [
+          0.24305,
+          "B.Cu J2 A1/B12 GND"
+        ],
+        "peg to pour": [
+          0.1505,
+          "B.Cu existing pour GND"
+        ],
+        "peg to hole": [
+          1.18154,
+          "POINT (103.3 85.8)"
+        ]
+      },
+      "conflicts": {
+        "peg to pour": [
+          [
+            0.1505,
+            "F.Cu existing pour GND"
+          ],
+          [
+            0.1505,
+            "B.Cu existing pour GND"
+          ],
+          [
+            0.1505,
+            "F.Cu existing pour GND"
+          ],
+          [
+            0.1505,
+            "B.Cu existing pour GND"
+          ]
+        ]
+      },
+      "contacts": {
+        "A1/B12": [
+          "existing pour"
+        ],
+        "A4/B9": [
+          "trace"
+        ],
+        "B8": [],
+        "A5": [
+          "trace"
+        ],
+        "B7": [
+          "trace"
+        ],
+        "A6": [
+          "trace"
+        ],
+        "A7": [
+          "trace"
+        ],
+        "B6": [
+          "trace"
+        ],
+        "A8": [],
+        "B5": [
+          "trace"
+        ],
+        "A9/B4": [
+          "trace"
+        ],
+        "A12/B1": [
+          "trace"
+        ],
+        "frontL": [
+          "existing pour"
+        ],
+        "rearL": [
+          "existing pour"
+        ],
+        "frontR": [
+          "existing pour"
+        ],
+        "rearR": [
+          "existing pour"
+        ]
+      },
+      "lost_prior_track_contacts": {},
+      "shell_area_inside_old_lands_pct": {
+        "frontL": 100.0,
+        "rearL": 100.0,
+        "frontR": 100.0,
+        "rearR": 100.0
+      },
+      "mouth_overhang_mm": 0.345
+    },
+    "forward_50um_1p20_signal": {
+      "dx": 0,
+      "dy": -0.05,
+      "length": 1.2,
+      "small_via_diameter": 0.45,
+      "baseline": false,
+      "nearest_mm": {
+        "edge": [
+          0.62198,
+          "frontL"
+        ],
+        "land-to-land": [
+          0.2,
+          "A5 vs B7"
+        ],
+        "other pad": [
+          0.74976,
+          "A9/B4 vs CC2 pad R24"
+        ],
+        "trace": [
+          0.14244,
+          "B5 vs VBUS trace"
+        ],
+        "via": [
+          0.28,
+          "rearR vs SYS_RAW via"
+        ],
+        "existing pour": [
+          0.1275,
+          "B8 vs GND existing pour"
+        ],
+        "peg to fixed copper": [
+          0.1944,
+          "B.Cu J2 A1/B12 GND"
+        ],
+        "peg to pour": [
+          0.1505,
+          "B.Cu existing pour GND"
+        ],
+        "peg to hole": [
+          1.18154,
+          "POINT (103.3 85.8)"
+        ]
+      },
+      "conflicts": {
+        "peg to pour": [
+          [
+            0.1505,
+            "F.Cu existing pour GND"
+          ],
+          [
+            0.1505,
+            "B.Cu existing pour GND"
+          ],
+          [
+            0.1505,
+            "F.Cu existing pour GND"
+          ],
+          [
+            0.1505,
+            "B.Cu existing pour GND"
+          ]
+        ],
+        "peg to fixed copper": [
+          [
+            0.1944,
+            "B.Cu J2 A1/B12 GND"
+          ],
+          [
+            0.1944,
+            "B.Cu J2 A12/B1 GND"
+          ]
+        ]
+      },
+      "contacts": {
+        "A1/B12": [
+          "existing pour"
+        ],
+        "A4/B9": [
+          "trace"
+        ],
+        "B8": [],
+        "A5": [
+          "trace"
+        ],
+        "B7": [
+          "trace"
+        ],
+        "A6": [
+          "trace"
+        ],
+        "A7": [
+          "trace"
+        ],
+        "B6": [
+          "trace"
+        ],
+        "A8": [],
+        "B5": [
+          "trace"
+        ],
+        "A9/B4": [
+          "trace"
+        ],
+        "A12/B1": [
+          "trace"
+        ],
+        "frontL": [
+          "existing pour"
+        ],
+        "rearL": [
+          "existing pour"
+        ],
+        "frontR": [
+          "existing pour"
+        ],
+        "rearR": [
+          "existing pour"
+        ]
+      },
+      "lost_prior_track_contacts": {},
+      "shell_area_inside_old_lands_pct": {
+        "frontL": 100.0,
+        "rearL": 100.0,
+        "frontR": 100.0,
+        "rearR": 100.0
+      },
+      "mouth_overhang_mm": 0.345
+    },
+    "left_100um": {
+      "dx": -0.1,
+      "dy": -0.05,
+      "length": 1.1,
+      "small_via_diameter": 0.45,
+      "baseline": false,
+      "nearest_mm": {
+        "edge": [
+          0.58852,
+          "frontL"
+        ],
+        "land-to-land": [
+          0.2,
+          "A5 vs B7"
+        ],
+        "other pad": [
+          0.73271,
+          "A9/B4 vs CC2 pad R24"
+        ],
+        "trace": [
+          0.14244,
+          "B8 vs VBUS trace"
+        ],
+        "via": [
+          0.38,
+          "rearR vs SYS_RAW via"
+        ],
+        "existing pour": [
+          0.07619,
+          "B8 vs GND existing pour"
+        ],
+        "peg to fixed copper": [
+          0.1965,
+          "B.Cu trace VBUS"
+        ],
+        "peg to pour": [
+          0.0889,
+          "B.Cu existing pour GND"
+        ],
+        "peg to hole": [
+          1.20908,
+          "POINT (103.3 85.8)"
+        ]
+      },
+      "conflicts": {
+        "existing pour": [
+          [
+            0.09868,
+            "A4/B9 vs GND existing pour"
+          ],
+          [
+            0.07619,
+            "B8 vs GND existing pour"
+          ],
+          [
+            0.12394,
+            "A5 vs GND existing pour"
+          ],
+          [
+            0.09154,
+            "A8 vs GND existing pour"
+          ],
+          [
+            0.10781,
+            "B5 vs GND existing pour"
+          ],
+          [
+            0.10563,
+            "A9/B4 vs GND existing pour"
+          ]
+        ],
+        "peg to pour": [
+          [
+            0.0889,
+            "F.Cu existing pour GND"
+          ],
+          [
+            0.0889,
+            "B.Cu existing pour GND"
+          ],
+          [
+            0.0889,
+            "F.Cu existing pour GND"
+          ],
+          [
+            0.08929,
+            "B.Cu existing pour GND"
+          ]
+        ],
+        "peg to fixed copper": [
+          [
+            0.1965,
+            "B.Cu trace VBUS"
+          ]
+        ]
+      },
+      "contacts": {
+        "A1/B12": [
+          "existing pour"
+        ],
+        "A4/B9": [
+          "trace"
+        ],
+        "B8": [],
+        "A5": [
+          "trace"
+        ],
+        "B7": [
+          "trace"
+        ],
+        "A6": [
+          "trace"
+        ],
+        "A7": [
+          "trace"
+        ],
+        "B6": [
+          "trace"
+        ],
+        "A8": [],
+        "B5": [
+          "trace"
+        ],
+        "A9/B4": [
+          "trace"
+        ],
+        "A12/B1": [
+          "trace"
+        ],
+        "frontL": [
+          "existing pour"
+        ],
+        "rearL": [
+          "existing pour"
+        ],
+        "frontR": [
+          "existing pour"
+        ],
+        "rearR": [
+          "existing pour"
+        ]
+      },
+      "lost_prior_track_contacts": {},
+      "shell_area_inside_old_lands_pct": {
+        "frontL": 100.0,
+        "rearL": 100.0,
+        "frontR": 100.0,
+        "rearR": 100.0
+      },
+      "mouth_overhang_mm": 0.345
+    },
+    "right_100um": {
+      "dx": 0.1,
+      "dy": -0.05,
+      "length": 1.1,
+      "small_via_diameter": 0.45,
+      "baseline": false,
+      "nearest_mm": {
+        "edge": [
+          0.58852,
+          "frontR"
+        ],
+        "land-to-land": [
+          0.2,
+          "A5 vs B7"
+        ],
+        "other pad": [
+          0.73271,
+          "A9/B4 vs GND pad R24"
+        ],
+        "trace": [
+          0.125,
+          "A12/B1 vs USB_EN2 trace"
+        ],
+        "via": [
+          0.18,
+          "rearR vs SYS_RAW via"
+        ],
+        "existing pour": [
+          0.08073,
+          "A4/B9 vs GND existing pour"
+        ],
+        "peg to fixed copper": [
+          0.18614,
+          "F.Cu trace 3V3"
+        ],
+        "peg to pour": [
+          0.0889,
+          "B.Cu existing pour GND"
+        ],
+        "peg to hole": [
+          1.15966,
+          "POINT (103.3 85.8)"
+        ]
+      },
+      "conflicts": {
+        "existing pour": [
+          [
+            0.08073,
+            "A4/B9 vs GND existing pour"
+          ],
+          [
+            0.10183,
+            "B8 vs GND existing pour"
+          ],
+          [
+            0.11103,
+            "B6 vs GND existing pour"
+          ],
+          [
+            0.09493,
+            "A8 vs GND existing pour"
+          ],
+          [
+            0.08937,
+            "A9/B4 vs GND existing pour"
+          ]
+        ],
+        "trace": [
+          [
+            0.125,
+            "A12/B1 vs USB_EN2 trace"
+          ]
+        ],
+        "peg to fixed copper": [
+          [
+            0.18614,
+            "F.Cu trace 3V3"
+          ],
+          [
+            0.1965,
+            "B.Cu trace VBUS"
+          ]
+        ],
+        "peg to pour": [
+          [
+            0.0889,
+            "F.Cu existing pour GND"
+          ],
+          [
+            0.08929,
+            "B.Cu existing pour GND"
+          ],
+          [
+            0.0889,
+            "F.Cu existing pour GND"
+          ],
+          [
+            0.0889,
+            "B.Cu existing pour GND"
+          ]
+        ]
+      },
+      "contacts": {
+        "A1/B12": [
+          "existing pour"
+        ],
+        "A4/B9": [
+          "trace"
+        ],
+        "B8": [],
+        "A5": [
+          "trace"
+        ],
+        "B7": [
+          "trace"
+        ],
+        "A6": [
+          "trace"
+        ],
+        "A7": [
+          "trace"
+        ],
+        "B6": [
+          "trace"
+        ],
+        "A8": [],
+        "B5": [
+          "trace"
+        ],
+        "A9/B4": [
+          "trace"
+        ],
+        "A12/B1": [
+          "trace"
+        ],
+        "frontL": [
+          "existing pour"
+        ],
+        "rearL": [
+          "existing pour"
+        ],
+        "frontR": [
+          "existing pour"
+        ],
+        "rearR": [
+          "existing pour"
+        ]
+      },
+      "lost_prior_track_contacts": {},
+      "shell_area_inside_old_lands_pct": {
+        "frontL": 100.0,
+        "rearL": 100.0,
+        "frontR": 100.0,
+        "rearR": 100.0
+      },
+      "mouth_overhang_mm": 0.345
+    }
+  }
+}

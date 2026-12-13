@@ -1,0 +1,68 @@
+{
+  "code": "C85936",
+  "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C85936",
+  "part_page": "https://jlcpcb.com/partdetail/C85936",
+  "fetched_at_utc": "2026-12-11T05:55:37.390728+00:00",
+  "server_http_date": "Fri, 11 Dec 2026 05:55:37 GMT",
+  "response_sha256": "4f9737c182c17cb64895a05ac9e2bf4cc9fe450470c3fb1089b50e61c40bffb1",
+  "info": {
+    "componentModelEn": "GRM1555C1H160JA01D",
+    "componentBrandEn": "Murata Electronics",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "assemblyMode": "smtWeld",
+    "preMinPurchaseNum": 728,
+    "minPurchaseNum": 1,
+    "miniNumLimit": null,
+    "stockCount": 19756,
+    "overseasStockCount": 19756,
+    "canPresaleNumber": 19393,
+    "initialPrice": 0.0155,
+    "xrayFlag": false,
+    "fixtureFlag": false,
+    "dataManualOfficialLink": "",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Murata-Electronics-GRM1555C1H160JA01D_C85936.pdf",
+    "lossNumber": 10,
+    "largeUsageLossRatio": 0.004,
+    "leastPatchNumber": 20
+  },
+  "price_tiers": [
+    {
+      "min_qty": 1,
+      "max_qty": 499,
+      "unit_usd": 0.0155
+    },
+    {
+      "min_qty": 500,
+      "max_qty": 1499,
+      "unit_usd": 0.0124
+    },
+    {
+      "min_qty": 1500,
+      "max_qty": 9999,
+      "unit_usd": 0.0106
+    },
+    {
+      "min_qty": 10000,
+      "max_qty": 19999,
+      "unit_usd": 0.0091
+    },
+    {
+      "min_qty": 20000,
+      "max_qty": 49999,
+      "unit_usd": 0.0082
+    },
+    {
+      "min_qty": 50000,
+      "max_qty": -1,
+      "unit_usd": 0.0077
+    }
+  ],
+  "prices_at_quantity": {
+    "5": 0.0155,
+    "10": 0.0155,
+    "25": 0.0155,
+    "50": 0.0155
+  },
+  "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+}

@@ -1,0 +1,601 @@
+{
+  "status": "PASS",
+  "source": "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\hardware\\pcb\\simcircle_jlc_rev1\\simcircle_jlc_rev1.kicad_pcb",
+  "sha256": "11023303943d5fde38ba463a6ef055ecb54f5f6834578beebf9ce03849100948",
+  "checks": [
+    {
+      "check": "all current main copper exactly matches independently checked integrated probe",
+      "pass": true
+    },
+    {
+      "check": "J2 intended footprint and placement retained",
+      "pass": true
+    },
+    {
+      "check": "J2 exact pad geometry and pin nets retained",
+      "pass": true
+    },
+    {
+      "check": "U5 intended footprint and placement retained",
+      "pass": true
+    },
+    {
+      "check": "U5 exact pad geometry and pin nets retained",
+      "pass": true
+    },
+    {
+      "check": "C26 intended footprint and placement retained",
+      "pass": true
+    },
+    {
+      "check": "C26 exact pad geometry and pin nets retained",
+      "pass": true
+    },
+    {
+      "check": "R23 intended footprint and placement retained",
+      "pass": true
+    },
+    {
+      "check": "R23 exact pad geometry and pin nets retained",
+      "pass": true
+    },
+    {
+      "check": "R24 intended footprint and placement retained",
+      "pass": true
+    },
+    {
+      "check": "R24 exact pad geometry and pin nets retained",
+      "pass": true
+    },
+    {
+      "check": "C13 intended footprint and placement retained",
+      "pass": true
+    },
+    {
+      "check": "C13 exact pad geometry and pin nets retained",
+      "pass": true
+    },
+    {
+      "check": "C15 intended footprint and placement retained",
+      "pass": true
+    },
+    {
+      "check": "C15 exact pad geometry and pin nets retained",
+      "pass": true
+    },
+    {
+      "check": "U3 intended footprint and placement retained",
+      "pass": true
+    },
+    {
+      "check": "U3 exact pad geometry and pin nets retained",
+      "pass": true
+    },
+    {
+      "check": "C16 intended footprint and placement retained",
+      "pass": true
+    },
+    {
+      "check": "C16 exact pad geometry and pin nets retained",
+      "pass": true
+    },
+    {
+      "check": "C17 intended footprint and placement retained",
+      "pass": true
+    },
+    {
+      "check": "C17 exact pad geometry and pin nets retained",
+      "pass": true
+    },
+    {
+      "check": "C18 intended footprint and placement retained",
+      "pass": true
+    },
+    {
+      "check": "C18 exact pad geometry and pin nets retained",
+      "pass": true
+    },
+    {
+      "check": "R13 intended footprint and placement retained",
+      "pass": true
+    },
+    {
+      "check": "R13 exact pad geometry and pin nets retained",
+      "pass": true
+    },
+    {
+      "check": "R15 intended footprint and placement retained",
+      "pass": true
+    },
+    {
+      "check": "R15 exact pad geometry and pin nets retained",
+      "pass": true
+    },
+    {
+      "check": "R17 intended footprint and placement retained",
+      "pass": true
+    },
+    {
+      "check": "R17 exact pad geometry and pin nets retained",
+      "pass": true
+    },
+    {
+      "check": "U4 intended footprint and placement retained",
+      "pass": true
+    },
+    {
+      "check": "U4 exact pad geometry and pin nets retained",
+      "pass": true
+    },
+    {
+      "check": "L1 intended footprint and placement retained",
+      "pass": true
+    },
+    {
+      "check": "L1 exact pad geometry and pin nets retained",
+      "pass": true
+    },
+    {
+      "check": "C20 intended footprint and placement retained",
+      "pass": true
+    },
+    {
+      "check": "C20 exact pad geometry and pin nets retained",
+      "pass": true
+    },
+    {
+      "check": "C21 intended footprint and placement retained",
+      "pass": true
+    },
+    {
+      "check": "C21 exact pad geometry and pin nets retained",
+      "pass": true
+    },
+    {
+      "check": "C22 intended footprint and placement retained",
+      "pass": true
+    },
+    {
+      "check": "C22 exact pad geometry and pin nets retained",
+      "pass": true
+    },
+    {
+      "check": "C23 intended footprint and placement retained",
+      "pass": true
+    },
+    {
+      "check": "C23 exact pad geometry and pin nets retained",
+      "pass": true
+    },
+    {
+      "check": "R31 intended footprint and placement retained",
+      "pass": true
+    },
+    {
+      "check": "R31 exact pad geometry and pin nets retained",
+      "pass": true
+    },
+    {
+      "check": "R32 intended footprint and placement retained",
+      "pass": true
+    },
+    {
+      "check": "R32 exact pad geometry and pin nets retained",
+      "pass": true
+    },
+    {
+      "check": "U1 intended footprint and placement retained",
+      "pass": true
+    },
+    {
+      "check": "U1 exact pad geometry and pin nets retained",
+      "pass": true
+    },
+    {
+      "check": "U2 intended footprint and placement retained",
+      "pass": true
+    },
+    {
+      "check": "U2 exact pad geometry and pin nets retained",
+      "pass": true
+    },
+    {
+      "check": "Y1 intended footprint and placement retained",
+      "pass": true
+    },
+    {
+      "check": "Y1 exact pad geometry and pin nets retained",
+      "pass": true
+    },
+    {
+      "check": "USB4110 connector opposite ground exact geometry and permissions retained",
+      "pass": true
+    },
+    {
+      "check": "USB ESD left input opposite ground exact geometry and permissions retained",
+      "pass": true
+    },
+    {
+      "check": "USB ESD right input opposite ground exact geometry and permissions retained",
+      "pass": true
+    },
+    {
+      "check": "USB ESD outputs opposite ground exact geometry and permissions retained",
+      "pass": true
+    },
+    {
+      "check": "charger thermal opposite ground exact geometry and permissions retained",
+      "pass": true
+    },
+    {
+      "check": "converter opposite ground exact geometry and permissions retained",
+      "pass": true
+    },
+    {
+      "check": "inductor opposite ground exact geometry and permissions retained",
+      "pass": true
+    },
+    {
+      "check": "converter capacitor return ground exact geometry and permissions retained",
+      "pass": true
+    },
+    {
+      "check": "switch-node corridor opposite ground exact geometry and permissions retained",
+      "pass": true
+    },
+    {
+      "check": "all twelve superseded USB corridor guards absent",
+      "pass": true
+    },
+    {
+      "check": "U4.1 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "U4.2 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "U4.3 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "U4.4 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "U4.5 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "U4.6 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "U4.7 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "U4.8 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "U4.9 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "U4.10 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "L1.1 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "L1.2 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "Q4.1 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "Q4.2 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "Q4.3 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "Q4.4 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "Q4.5 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "Q4.6 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "Q4.7 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "Q4.8 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "Q5.1 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "Q5.2 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "Q5.3 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "Q5.4 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "Q5.5 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "Q5.6 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "Q5.7 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "Q5.8 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "R25.1 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "R25.2 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "R26.1 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "R26.2 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "R31.1 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "R31.2 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "R32.1 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "R32.2 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "C20.1 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "C20.2 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "C21.1 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "C21.2 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "C22.1 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "C22.2 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "C23.1 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "C23.2 electrical contract",
+      "pass": true
+    },
+    {
+      "check": "C23 ground pad solid connection retained",
+      "pass": true
+    },
+    {
+      "check": "U1 ordinary thermal holes retained",
+      "pass": true
+    },
+    {
+      "check": "U3 ordinary thermal holes retained",
+      "pass": true
+    },
+    {
+      "check": "two copper layers",
+      "pass": true
+    },
+    {
+      "check": "all factory SMD components on rear",
+      "pass": true
+    },
+    {
+      "check": "source did not change during read-only audit",
+      "pass": true
+    }
+  ],
+  "thermal_holes": {
+    "U1": [
+      {
+        "xy": [
+          103.43,
+          100.35
+        ],
+        "drill": [
+          0.3,
+          0.3
+        ],
+        "net": "GND"
+      },
+      {
+        "xy": [
+          104.93,
+          100.35
+        ],
+        "drill": [
+          0.3,
+          0.3
+        ],
+        "net": "GND"
+      },
+      {
+        "xy": [
+          106.43,
+          100.35
+        ],
+        "drill": [
+          0.3,
+          0.3
+        ],
+        "net": "GND"
+      },
+      {
+        "xy": [
+          103.43,
+          98.85
+        ],
+        "drill": [
+          0.3,
+          0.3
+        ],
+        "net": "GND"
+      },
+      {
+        "xy": [
+          104.93,
+          98.85
+        ],
+        "drill": [
+          0.3,
+          0.3
+        ],
+        "net": "GND"
+      },
+      {
+        "xy": [
+          106.43,
+          98.85
+        ],
+        "drill": [
+          0.3,
+          0.3
+        ],
+        "net": "GND"
+      },
+      {
+        "xy": [
+          103.43,
+          97.35
+        ],
+        "drill": [
+          0.3,
+          0.3
+        ],
+        "net": "GND"
+      },
+      {
+        "xy": [
+          104.93,
+          97.35
+        ],
+        "drill": [
+          0.3,
+          0.3
+        ],
+        "net": "GND"
+      },
+      {
+        "xy": [
+          106.43,
+          97.35
+        ],
+        "drill": [
+          0.3,
+          0.3
+        ],
+        "net": "GND"
+      }
+    ],
+    "U3": [
+      {
+        "xy": [
+          108.5,
+          90.95
+        ],
+        "drill": [
+          0.3,
+          0.3
+        ],
+        "net": "GND"
+      },
+      {
+        "xy": [
+          109.3,
+          90.95
+        ],
+        "drill": [
+          0.3,
+          0.3
+        ],
+        "net": "GND"
+      },
+      {
+        "xy": [
+          108.5,
+          90.15
+        ],
+        "drill": [
+          0.3,
+          0.3
+        ],
+        "net": "GND"
+      },
+      {
+        "xy": [
+          109.3,
+          90.15
+        ],
+        "drill": [
+          0.3,
+          0.3
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  "notes": "Read-only main audit against independently DRC-clean integrated probe and manufacturer power net contract. No fabrication, thermal, USB impedance or cell charge-rate qualification is implied."
+}

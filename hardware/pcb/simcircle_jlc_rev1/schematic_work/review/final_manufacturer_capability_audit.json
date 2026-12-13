@@ -1,0 +1,6204 @@
+{
+  "board": "hardware\\pcb\\simcircle_jlc_rev1\\simcircle_jlc_rev1.kicad_pcb",
+  "board_sha256": "11023303943d5fde38ba463a6ef055ecb54f5f6834578beebf9ce03849100948",
+  "copper_layers": 2,
+  "thickness_mm": 1.6,
+  "via_sizes": [
+    {
+      "pad_mm": 0.6,
+      "drill_mm": 0.3,
+      "count": 83,
+      "annular_ring_mm": 0.15,
+      "listed_smallhole_surcharge_condition": false
+    },
+    {
+      "pad_mm": 0.45,
+      "drill_mm": 0.2,
+      "count": 88,
+      "annular_ring_mm": 0.125,
+      "listed_smallhole_surcharge_condition": false
+    },
+    {
+      "pad_mm": 0.55,
+      "drill_mm": 0.3,
+      "count": 1,
+      "annular_ring_mm": 0.12500000000000003,
+      "listed_smallhole_surcharge_condition": false
+    }
+  ],
+  "track_widths": [
+    {
+      "width_mm": 0.6,
+      "count": 134
+    },
+    {
+      "width_mm": 0.25,
+      "count": 196
+    },
+    {
+      "width_mm": 1.2,
+      "count": 1
+    },
+    {
+      "width_mm": 0.18,
+      "count": 145
+    },
+    {
+      "width_mm": 0.3,
+      "count": 79
+    },
+    {
+      "width_mm": 0.15,
+      "count": 1200
+    },
+    {
+      "width_mm": 0.5,
+      "count": 5
+    },
+    {
+      "width_mm": 0.4,
+      "count": 37
+    },
+    {
+      "width_mm": 0.2,
+      "count": 15
+    },
+    {
+      "width_mm": 0.24,
+      "count": 3
+    },
+    {
+      "width_mm": 1.0,
+      "count": 1
+    },
+    {
+      "width_mm": 0.35,
+      "count": 9
+    }
+  ],
+  "component_PTH_rings_below_0p18": [],
+  "hole_to_different_net_trace_findings": [],
+  "holes": [
+    {
+      "ref": "H1",
+      "pad": "",
+      "kind": "NPTH",
+      "net": "",
+      "position": [
+        90.375,
+        121.15
+      ],
+      "size_mm": [
+        2.0,
+        2.0
+      ],
+      "drill_mm": [
+        2.0,
+        2.0
+      ],
+      "annular_ring_mm": 0.0,
+      "hole_segment": [
+        [
+          90.375,
+          121.15
+        ],
+        [
+          90.375,
+          121.15
+        ]
+      ],
+      "hole_width": 2.0
+    },
+    {
+      "ref": "H2",
+      "pad": "",
+      "kind": "NPTH",
+      "net": "",
+      "position": [
+        109.625,
+        121.15
+      ],
+      "size_mm": [
+        2.0,
+        2.0
+      ],
+      "drill_mm": [
+        2.0,
+        2.0
+      ],
+      "annular_ring_mm": 0.0,
+      "hole_segment": [
+        [
+          109.625,
+          121.15
+        ],
+        [
+          109.625,
+          121.15
+        ]
+      ],
+      "hole_width": 2.0
+    },
+    {
+      "ref": "J6",
+      "pad": "1",
+      "kind": "component_or_wire_PTH",
+      "net": "GAME1_BUTTON",
+      "position": [
+        89.73,
+        112.9
+      ],
+      "size_mm": [
+        1.9,
+        1.9
+      ],
+      "drill_mm": [
+        1.1,
+        1.1
+      ],
+      "annular_ring_mm": 0.3999999999999999,
+      "hole_segment": [
+        [
+          89.73,
+          112.9
+        ],
+        [
+          89.73,
+          112.9
+        ]
+      ],
+      "hole_width": 1.1
+    },
+    {
+      "ref": "J6",
+      "pad": "2",
+      "kind": "component_or_wire_PTH",
+      "net": "GND",
+      "position": [
+        92.27,
+        112.9
+      ],
+      "size_mm": [
+        1.9,
+        1.9
+      ],
+      "drill_mm": [
+        1.1,
+        1.1
+      ],
+      "annular_ring_mm": 0.3999999999999999,
+      "hole_segment": [
+        [
+          92.27,
+          112.9
+        ],
+        [
+          92.27,
+          112.9
+        ]
+      ],
+      "hole_width": 1.1
+    },
+    {
+      "ref": "J1",
+      "pad": "1",
+      "kind": "component_or_wire_PTH",
+      "net": "BAT_POS",
+      "position": [
+        109.06,
+        105.4
+      ],
+      "size_mm": [
+        1.9,
+        1.9
+      ],
+      "drill_mm": [
+        1.1,
+        1.1
+      ],
+      "annular_ring_mm": 0.3999999999999999,
+      "hole_segment": [
+        [
+          109.06,
+          105.4
+        ],
+        [
+          109.06,
+          105.4
+        ]
+      ],
+      "hole_width": 1.1
+    },
+    {
+      "ref": "J1",
+      "pad": "2",
+      "kind": "component_or_wire_PTH",
+      "net": "CELL_N",
+      "position": [
+        111.6,
+        105.4
+      ],
+      "size_mm": [
+        1.9,
+        1.9
+      ],
+      "drill_mm": [
+        1.1,
+        1.1
+      ],
+      "annular_ring_mm": 0.3999999999999999,
+      "hole_segment": [
+        [
+          111.6,
+          105.4
+        ],
+        [
+          111.6,
+          105.4
+        ]
+      ],
+      "hole_width": 1.1
+    },
+    {
+      "ref": "J7",
+      "pad": "1",
+      "kind": "component_or_wire_PTH",
+      "net": "GAME2_BUTTON",
+      "position": [
+        90.23,
+        116.1
+      ],
+      "size_mm": [
+        1.9,
+        1.9
+      ],
+      "drill_mm": [
+        1.1,
+        1.1
+      ],
+      "annular_ring_mm": 0.3999999999999999,
+      "hole_segment": [
+        [
+          90.23,
+          116.1
+        ],
+        [
+          90.23,
+          116.1
+        ]
+      ],
+      "hole_width": 1.1
+    },
+    {
+      "ref": "J7",
+      "pad": "2",
+      "kind": "component_or_wire_PTH",
+      "net": "GND",
+      "position": [
+        92.77,
+        116.1
+      ],
+      "size_mm": [
+        1.9,
+        1.9
+      ],
+      "drill_mm": [
+        1.1,
+        1.1
+      ],
+      "annular_ring_mm": 0.3999999999999999,
+      "hole_segment": [
+        [
+          92.77,
+          116.1
+        ],
+        [
+          92.77,
+          116.1
+        ]
+      ],
+      "hole_width": 1.1
+    },
+    {
+      "ref": "U1",
+      "pad": "57",
+      "kind": "thermal_via",
+      "net": "GND",
+      "position": [
+        103.43,
+        100.35
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          103.43,
+          100.35
+        ],
+        [
+          103.43,
+          100.35
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "U1",
+      "pad": "57",
+      "kind": "thermal_via",
+      "net": "GND",
+      "position": [
+        104.93,
+        100.35
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          104.93,
+          100.35
+        ],
+        [
+          104.93,
+          100.35
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "U1",
+      "pad": "57",
+      "kind": "thermal_via",
+      "net": "GND",
+      "position": [
+        106.43,
+        100.35
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          106.43,
+          100.35
+        ],
+        [
+          106.43,
+          100.35
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "U1",
+      "pad": "57",
+      "kind": "thermal_via",
+      "net": "GND",
+      "position": [
+        103.43,
+        98.85
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          103.43,
+          98.85
+        ],
+        [
+          103.43,
+          98.85
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "U1",
+      "pad": "57",
+      "kind": "thermal_via",
+      "net": "GND",
+      "position": [
+        104.93,
+        98.85
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          104.93,
+          98.85
+        ],
+        [
+          104.93,
+          98.85
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "U1",
+      "pad": "57",
+      "kind": "thermal_via",
+      "net": "GND",
+      "position": [
+        106.43,
+        98.85
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          106.43,
+          98.85
+        ],
+        [
+          106.43,
+          98.85
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "U1",
+      "pad": "57",
+      "kind": "thermal_via",
+      "net": "GND",
+      "position": [
+        103.43,
+        97.35
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          103.43,
+          97.35
+        ],
+        [
+          103.43,
+          97.35
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "U1",
+      "pad": "57",
+      "kind": "thermal_via",
+      "net": "GND",
+      "position": [
+        104.93,
+        97.35
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          104.93,
+          97.35
+        ],
+        [
+          104.93,
+          97.35
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "U1",
+      "pad": "57",
+      "kind": "thermal_via",
+      "net": "GND",
+      "position": [
+        106.43,
+        97.35
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          106.43,
+          97.35
+        ],
+        [
+          106.43,
+          97.35
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "J3",
+      "pad": "1",
+      "kind": "component_or_wire_PTH",
+      "net": "LCD_RST",
+      "position": [
+        92.38,
+        124.75
+      ],
+      "size_mm": [
+        1.9,
+        1.9
+      ],
+      "drill_mm": [
+        1.1,
+        1.1
+      ],
+      "annular_ring_mm": 0.3999999999999999,
+      "hole_segment": [
+        [
+          92.38,
+          124.75
+        ],
+        [
+          92.38,
+          124.75
+        ]
+      ],
+      "hole_width": 1.1
+    },
+    {
+      "ref": "J3",
+      "pad": "2",
+      "kind": "component_or_wire_PTH",
+      "net": "LCD_CS",
+      "position": [
+        94.92,
+        124.75
+      ],
+      "size_mm": [
+        1.9,
+        1.9
+      ],
+      "drill_mm": [
+        1.1,
+        1.1
+      ],
+      "annular_ring_mm": 0.3999999999999999,
+      "hole_segment": [
+        [
+          94.92,
+          124.75
+        ],
+        [
+          94.92,
+          124.75
+        ]
+      ],
+      "hole_width": 1.1
+    },
+    {
+      "ref": "J3",
+      "pad": "3",
+      "kind": "component_or_wire_PTH",
+      "net": "LCD_DC",
+      "position": [
+        97.46,
+        124.75
+      ],
+      "size_mm": [
+        1.9,
+        1.9
+      ],
+      "drill_mm": [
+        1.1,
+        1.1
+      ],
+      "annular_ring_mm": 0.3999999999999999,
+      "hole_segment": [
+        [
+          97.46,
+          124.75
+        ],
+        [
+          97.46,
+          124.75
+        ]
+      ],
+      "hole_width": 1.1
+    },
+    {
+      "ref": "J3",
+      "pad": "4",
+      "kind": "component_or_wire_PTH",
+      "net": "LCD_MOSI",
+      "position": [
+        100.0,
+        124.75
+      ],
+      "size_mm": [
+        1.9,
+        1.9
+      ],
+      "drill_mm": [
+        1.1,
+        1.1
+      ],
+      "annular_ring_mm": 0.3999999999999999,
+      "hole_segment": [
+        [
+          100.0,
+          124.75
+        ],
+        [
+          100.0,
+          124.75
+        ]
+      ],
+      "hole_width": 1.1
+    },
+    {
+      "ref": "J3",
+      "pad": "5",
+      "kind": "component_or_wire_PTH",
+      "net": "LCD_SCK",
+      "position": [
+        102.54,
+        124.75
+      ],
+      "size_mm": [
+        1.9,
+        1.9
+      ],
+      "drill_mm": [
+        1.1,
+        1.1
+      ],
+      "annular_ring_mm": 0.3999999999999999,
+      "hole_segment": [
+        [
+          102.54,
+          124.75
+        ],
+        [
+          102.54,
+          124.75
+        ]
+      ],
+      "hole_width": 1.1
+    },
+    {
+      "ref": "J3",
+      "pad": "6",
+      "kind": "component_or_wire_PTH",
+      "net": "GND",
+      "position": [
+        105.08,
+        124.75
+      ],
+      "size_mm": [
+        1.9,
+        1.9
+      ],
+      "drill_mm": [
+        1.1,
+        1.1
+      ],
+      "annular_ring_mm": 0.3999999999999999,
+      "hole_segment": [
+        [
+          105.08,
+          124.75
+        ],
+        [
+          105.08,
+          124.75
+        ]
+      ],
+      "hole_width": 1.1
+    },
+    {
+      "ref": "J3",
+      "pad": "7",
+      "kind": "component_or_wire_PTH",
+      "net": "SYS_SW",
+      "position": [
+        107.62,
+        124.75
+      ],
+      "size_mm": [
+        1.9,
+        1.9
+      ],
+      "drill_mm": [
+        1.1,
+        1.1
+      ],
+      "annular_ring_mm": 0.3999999999999999,
+      "hole_segment": [
+        [
+          107.62,
+          124.75
+        ],
+        [
+          107.62,
+          124.75
+        ]
+      ],
+      "hole_width": 1.1
+    },
+    {
+      "ref": "J5",
+      "pad": "1",
+      "kind": "component_or_wire_PTH",
+      "net": "GATE",
+      "position": [
+        89.73,
+        109.7
+      ],
+      "size_mm": [
+        1.9,
+        1.9
+      ],
+      "drill_mm": [
+        1.1,
+        1.1
+      ],
+      "annular_ring_mm": 0.3999999999999999,
+      "hole_segment": [
+        [
+          89.73,
+          109.7
+        ],
+        [
+          89.73,
+          109.7
+        ]
+      ],
+      "hole_width": 1.1
+    },
+    {
+      "ref": "J5",
+      "pad": "2",
+      "kind": "component_or_wire_PTH",
+      "net": "GND",
+      "position": [
+        92.27,
+        109.7
+      ],
+      "size_mm": [
+        1.9,
+        1.9
+      ],
+      "drill_mm": [
+        1.1,
+        1.1
+      ],
+      "annular_ring_mm": 0.3999999999999999,
+      "hole_segment": [
+        [
+          92.27,
+          109.7
+        ],
+        [
+          92.27,
+          109.7
+        ]
+      ],
+      "hole_width": 1.1
+    },
+    {
+      "ref": "U3",
+      "pad": "17",
+      "kind": "thermal_via",
+      "net": "GND",
+      "position": [
+        108.5,
+        90.95
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          108.5,
+          90.95
+        ],
+        [
+          108.5,
+          90.95
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "U3",
+      "pad": "17",
+      "kind": "thermal_via",
+      "net": "GND",
+      "position": [
+        109.3,
+        90.95
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          109.3,
+          90.95
+        ],
+        [
+          109.3,
+          90.95
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "U3",
+      "pad": "17",
+      "kind": "thermal_via",
+      "net": "GND",
+      "position": [
+        108.5,
+        90.15
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          108.5,
+          90.15
+        ],
+        [
+          108.5,
+          90.15
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "U3",
+      "pad": "17",
+      "kind": "thermal_via",
+      "net": "GND",
+      "position": [
+        109.3,
+        90.15
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          109.3,
+          90.15
+        ],
+        [
+          109.3,
+          90.15
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "J2",
+      "pad": "",
+      "kind": "NPTH",
+      "net": "",
+      "position": [
+        97.11,
+        87.455
+      ],
+      "size_mm": [
+        0.65,
+        0.65
+      ],
+      "drill_mm": [
+        0.65,
+        0.65
+      ],
+      "annular_ring_mm": 0.0,
+      "hole_segment": [
+        [
+          97.11,
+          87.455
+        ],
+        [
+          97.11,
+          87.455
+        ]
+      ],
+      "hole_width": 0.65
+    },
+    {
+      "ref": "J2",
+      "pad": "",
+      "kind": "NPTH",
+      "net": "",
+      "position": [
+        102.89,
+        87.455
+      ],
+      "size_mm": [
+        0.65,
+        0.65
+      ],
+      "drill_mm": [
+        0.65,
+        0.65
+      ],
+      "annular_ring_mm": 0.0,
+      "hole_segment": [
+        [
+          102.89,
+          87.455
+        ],
+        [
+          102.89,
+          87.455
+        ]
+      ],
+      "hole_width": 0.65
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GATE",
+      "position": [
+        92.45,
+        117.95
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          92.45,
+          117.95
+        ],
+        [
+          92.45,
+          117.95
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GATE",
+      "position": [
+        103.5,
+        120.0
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          103.5,
+          120.0
+        ],
+        [
+          103.5,
+          120.0
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GATE",
+      "position": [
+        101.3,
+        114.55
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          101.3,
+          114.55
+        ],
+        [
+          101.3,
+          114.55
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "3V3",
+      "position": [
+        110.875,
+        116.075
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          110.875,
+          116.075
+        ],
+        [
+          110.875,
+          116.075
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "3V3",
+      "position": [
+        98.2,
+        102.75
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          98.2,
+          102.75
+        ],
+        [
+          98.2,
+          102.75
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "3V3",
+      "position": [
+        105.5,
+        91.8
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          105.5,
+          91.8
+        ],
+        [
+          105.5,
+          91.8
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "3V3",
+      "position": [
+        87.475,
+        96.15
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          87.475,
+          96.15
+        ],
+        [
+          87.475,
+          96.15
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "3V3",
+      "position": [
+        97.425,
+        126.375
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          97.425,
+          126.375
+        ],
+        [
+          97.425,
+          126.375
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "3V3",
+      "position": [
+        92.5,
+        96.75
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          92.5,
+          96.75
+        ],
+        [
+          92.5,
+          96.75
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "3V3",
+      "position": [
+        97.8,
+        98.4
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          97.8,
+          98.4
+        ],
+        [
+          97.8,
+          98.4
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "3V3",
+      "position": [
+        93.9,
+        90.7
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          93.9,
+          90.7
+        ],
+        [
+          93.9,
+          90.7
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "3V3",
+      "position": [
+        99.85,
+        120.7
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          99.85,
+          120.7
+        ],
+        [
+          99.85,
+          120.7
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "3V3",
+      "position": [
+        102.2,
+        118.375
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          102.2,
+          118.375
+        ],
+        [
+          102.2,
+          118.375
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "3V3",
+      "position": [
+        101.55,
+        119.0
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          101.55,
+          119.0
+        ],
+        [
+          101.55,
+          119.0
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "3V3",
+      "position": [
+        111.3,
+        113.875
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          111.3,
+          113.875
+        ],
+        [
+          111.3,
+          113.875
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        100.5686,
+        109.13
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          100.5686,
+          109.13
+        ],
+        [
+          100.5686,
+          109.13
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        111.85,
+        98.75
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          111.85,
+          98.75
+        ],
+        [
+          111.85,
+          98.75
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        102.325,
+        92.55
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          102.325,
+          92.55
+        ],
+        [
+          102.325,
+          92.55
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        111.525,
+        101.75
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          111.525,
+          101.75
+        ],
+        [
+          111.525,
+          101.75
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        100.9,
+        92.4
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          100.9,
+          92.4
+        ],
+        [
+          100.9,
+          92.4
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        109.1,
+        117.8
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          109.1,
+          117.8
+        ],
+        [
+          109.1,
+          117.8
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        91.4,
+        87.225
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          91.4,
+          87.225
+        ],
+        [
+          91.4,
+          87.225
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        104.25,
+        89.7
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          104.25,
+          89.7
+        ],
+        [
+          104.25,
+          89.7
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        99.6,
+        90.1
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          99.6,
+          90.1
+        ],
+        [
+          99.6,
+          90.1
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        98.98,
+        111.01
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          98.98,
+          111.01
+        ],
+        [
+          98.98,
+          111.01
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        97.9922,
+        103.7159
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          97.9922,
+          103.7159
+        ],
+        [
+          97.9922,
+          103.7159
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        97.65,
+        101.7
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          97.65,
+          101.7
+        ],
+        [
+          97.65,
+          101.7
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        97.425,
+        114.4
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          97.425,
+          114.4
+        ],
+        [
+          97.425,
+          114.4
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        95.3,
+        112.85
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          95.3,
+          112.85
+        ],
+        [
+          95.3,
+          112.85
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        114.5,
+        91.15
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          114.5,
+          91.15
+        ],
+        [
+          114.5,
+          91.15
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        99.975,
+        107.125
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          99.975,
+          107.125
+        ],
+        [
+          99.975,
+          107.125
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        94.4,
+        85.8
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          94.4,
+          85.8
+        ],
+        [
+          94.4,
+          85.8
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        85.65,
+        101.9
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          85.65,
+          101.9
+        ],
+        [
+          85.65,
+          101.9
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        82.725,
+        98.8
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          82.725,
+          98.8
+        ],
+        [
+          82.725,
+          98.8
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        100.8938,
+        112.9199
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          100.8938,
+          112.9199
+        ],
+        [
+          100.8938,
+          112.9199
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        111.525,
+        96.65
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          111.525,
+          96.65
+        ],
+        [
+          111.525,
+          96.65
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        95.8,
+        117.4
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          95.8,
+          117.4
+        ],
+        [
+          95.8,
+          117.4
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        95.25,
+        90.1
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          95.25,
+          90.1
+        ],
+        [
+          95.25,
+          90.1
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        87.475,
+        100.15
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          87.475,
+          100.15
+        ],
+        [
+          87.475,
+          100.15
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        105.6,
+        85.8
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          105.6,
+          85.8
+        ],
+        [
+          105.6,
+          85.8
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        112.45,
+        87.8
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          112.45,
+          87.8
+        ],
+        [
+          112.45,
+          87.8
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        98.5,
+        98.93
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          98.5,
+          98.93
+        ],
+        [
+          98.5,
+          98.93
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        93.9,
+        93.9
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          93.9,
+          93.9
+        ],
+        [
+          93.9,
+          93.9
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        114.425,
+        100.15
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          114.425,
+          100.15
+        ],
+        [
+          114.425,
+          100.15
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        103.55,
+        92.2
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          103.55,
+          92.2
+        ],
+        [
+          103.55,
+          92.2
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        101.0,
+        106.3
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          101.0,
+          106.3
+        ],
+        [
+          101.0,
+          106.3
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        92.1,
+        114.35
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          92.1,
+          114.35
+        ],
+        [
+          92.1,
+          114.35
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        95.3,
+        114.65
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          95.3,
+          114.65
+        ],
+        [
+          95.3,
+          114.65
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        85.5,
+        91.625
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          85.5,
+          91.625
+        ],
+        [
+          85.5,
+          91.625
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        96.725,
+        92.4
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          96.725,
+          92.4
+        ],
+        [
+          96.725,
+          92.4
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        115.275,
+        105.9
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          115.275,
+          105.9
+        ],
+        [
+          115.275,
+          105.9
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        96.2,
+        113.75
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          96.2,
+          113.75
+        ],
+        [
+          96.2,
+          113.75
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        96.9,
+        114.65
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          96.9,
+          114.65
+        ],
+        [
+          96.9,
+          114.65
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        112.55,
+        88.875
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          112.55,
+          88.875
+        ],
+        [
+          112.55,
+          88.875
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        98.4,
+        92.4
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          98.4,
+          92.4
+        ],
+        [
+          98.4,
+          92.4
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        89.65,
+        93.865
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          89.65,
+          93.865
+        ],
+        [
+          89.65,
+          93.865
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        98.9,
+        106.2
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          98.9,
+          106.2
+        ],
+        [
+          98.9,
+          106.2
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        93.2,
+        88.4
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          93.2,
+          88.4
+        ],
+        [
+          93.2,
+          88.4
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        114.225,
+        96.75
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          114.225,
+          96.75
+        ],
+        [
+          114.225,
+          96.75
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        98.4,
+        97.85
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          98.4,
+          97.85
+        ],
+        [
+          98.4,
+          97.85
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        86.7,
+        105.3
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          86.7,
+          105.3
+        ],
+        [
+          86.7,
+          105.3
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        109.0,
+        85.75
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          109.0,
+          85.75
+        ],
+        [
+          109.0,
+          85.75
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        100.9794,
+        102.9319
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          100.9794,
+          102.9319
+        ],
+        [
+          100.9794,
+          102.9319
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        100.175,
+        118.55
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          100.175,
+          118.55
+        ],
+        [
+          100.175,
+          118.55
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        104.225,
+        104.35
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          104.225,
+          104.35
+        ],
+        [
+          104.225,
+          104.35
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        110.35,
+        97.55
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          110.35,
+          97.55
+        ],
+        [
+          110.35,
+          97.55
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        91.7,
+        91.65
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          91.7,
+          91.65
+        ],
+        [
+          91.7,
+          91.65
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        100.025,
+        98.35
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          100.025,
+          98.35
+        ],
+        [
+          100.025,
+          98.35
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        112.25,
+        103.075
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          112.25,
+          103.075
+        ],
+        [
+          112.25,
+          103.075
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        99.6273,
+        109.1222
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          99.6273,
+          109.1222
+        ],
+        [
+          99.6273,
+          109.1222
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        114.225,
+        101.65
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          114.225,
+          101.65
+        ],
+        [
+          114.225,
+          101.65
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        94.1,
+        99.35
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          94.1,
+          99.35
+        ],
+        [
+          94.1,
+          99.35
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GND",
+      "position": [
+        96.1,
+        114.65
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          96.1,
+          114.65
+        ],
+        [
+          96.1,
+          114.65
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "Q3_BASE",
+      "position": [
+        106.525,
+        115.835
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          106.525,
+          115.835
+        ],
+        [
+          106.525,
+          115.835
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "Q3_BASE",
+      "position": [
+        103.163,
+        109.754
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          103.163,
+          109.754
+        ],
+        [
+          103.163,
+          109.754
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "Q3_BASE",
+      "position": [
+        105.47,
+        120.452
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          105.47,
+          120.452
+        ],
+        [
+          105.47,
+          120.452
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GAME2",
+      "position": [
+        91.4308,
+        102.2269
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          91.4308,
+          102.2269
+        ],
+        [
+          91.4308,
+          102.2269
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GAME2",
+      "position": [
+        88.539,
+        105.4138
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          88.539,
+          105.4138
+        ],
+        [
+          88.539,
+          105.4138
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GAME2",
+      "position": [
+        98.4644,
+        101.1867
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          98.4644,
+          101.1867
+        ],
+        [
+          98.4644,
+          101.1867
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GAME2",
+      "position": [
+        100.2081,
+        100.7925
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          100.2081,
+          100.7925
+        ],
+        [
+          100.2081,
+          100.7925
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GAME2",
+      "position": [
+        100.0,
+        102.875
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          100.0,
+          102.875
+        ],
+        [
+          100.0,
+          102.875
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GAME2_BUTTON",
+      "position": [
+        87.525,
+        107.675
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          87.525,
+          107.675
+        ],
+        [
+          87.525,
+          107.675
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GAME2_BUTTON",
+      "position": [
+        88.2,
+        106.625
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          88.2,
+          106.625
+        ],
+        [
+          88.2,
+          106.625
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "SENSE",
+      "position": [
+        103.9,
+        103.05
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          103.9,
+          103.05
+        ],
+        [
+          103.9,
+          103.05
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "SENSE",
+      "position": [
+        103.489,
+        108.131
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          103.489,
+          108.131
+        ],
+        [
+          103.489,
+          108.131
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "SYS_SW",
+      "position": [
+        103.5,
+        114.4
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          103.5,
+          114.4
+        ],
+        [
+          103.5,
+          114.4
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "SYS_SW",
+      "position": [
+        101.45,
+        112.25
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          101.45,
+          112.25
+        ],
+        [
+          101.45,
+          112.25
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "SYS_SW",
+      "position": [
+        106.15,
+        117.05
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          106.15,
+          117.05
+        ],
+        [
+          106.15,
+          117.05
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "SYS_SW",
+      "position": [
+        94.8,
+        105.25
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          94.8,
+          105.25
+        ],
+        [
+          94.8,
+          105.25
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "VBUS",
+      "position": [
+        112.85,
+        91.4
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          112.85,
+          91.4
+        ],
+        [
+          112.85,
+          91.4
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "VBUS",
+      "position": [
+        99.6,
+        91.8
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          99.6,
+          91.8
+        ],
+        [
+          99.6,
+          91.8
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "VBUS",
+      "position": [
+        110.6,
+        88.5
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          110.6,
+          88.5
+        ],
+        [
+          110.6,
+          88.5
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "VBUS",
+      "position": [
+        98.2,
+        90.95
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          98.2,
+          90.95
+        ],
+        [
+          98.2,
+          90.95
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "VBUS",
+      "position": [
+        103.3,
+        85.8
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          103.3,
+          85.8
+        ],
+        [
+          103.3,
+          85.8
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "SYS_RAW",
+      "position": [
+        104.55,
+        110.55
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          104.55,
+          110.55
+        ],
+        [
+          104.55,
+          110.55
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "SYS_RAW",
+      "position": [
+        106.65,
+        88.4
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          106.65,
+          88.4
+        ],
+        [
+          106.65,
+          88.4
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "SYS_RAW",
+      "position": [
+        106.65,
+        87.65
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          106.65,
+          87.65
+        ],
+        [
+          106.65,
+          87.65
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "BAT_POS",
+      "position": [
+        111.15,
+        104.05
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          111.15,
+          104.05
+        ],
+        [
+          111.15,
+          104.05
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "BAT_POS",
+      "position": [
+        115.1,
+        102.05
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          115.1,
+          102.05
+        ],
+        [
+          115.1,
+          102.05
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "PROT_VDD",
+      "position": [
+        96.45,
+        110.2
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          96.45,
+          110.2
+        ],
+        [
+          96.45,
+          110.2
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "PROT_VDD",
+      "position": [
+        95.15,
+        108.65
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          95.15,
+          108.65
+        ],
+        [
+          95.15,
+          108.65
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "IMU_SDA",
+      "position": [
+        101.65,
+        94.5
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          101.65,
+          94.5
+        ],
+        [
+          101.65,
+          94.5
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "IMU_SDA",
+      "position": [
+        105.75,
+        94.65
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          105.75,
+          94.65
+        ],
+        [
+          105.75,
+          94.65
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "IMU_SDA",
+      "position": [
+        89.25,
+        95.65
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          89.25,
+          95.65
+        ],
+        [
+          89.25,
+          95.65
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "IMU_SDA",
+      "position": [
+        95.85,
+        95.075
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          95.85,
+          95.075
+        ],
+        [
+          95.85,
+          95.075
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "IMU_SDA",
+      "position": [
+        88.875,
+        94.4
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          88.875,
+          94.4
+        ],
+        [
+          88.875,
+          94.4
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "IMU_SDA",
+      "position": [
+        88.75,
+        89.975
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          88.75,
+          89.975
+        ],
+        [
+          88.75,
+          89.975
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GAME1_BUTTON",
+      "position": [
+        93.0,
+        103.7
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          93.0,
+          103.7
+        ],
+        [
+          93.0,
+          103.7
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "BOOT",
+      "position": [
+        106.15,
+        103.65
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          106.15,
+          103.65
+        ],
+        [
+          106.15,
+          103.65
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "BOOT",
+      "position": [
+        107.725,
+        103.325
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          107.725,
+          103.325
+        ],
+        [
+          107.725,
+          103.325
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "BOOT",
+      "position": [
+        106.3,
+        105.75
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          106.3,
+          105.75
+        ],
+        [
+          106.3,
+          105.75
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GAME1",
+      "position": [
+        101.125,
+        101.875
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          101.125,
+          101.875
+        ],
+        [
+          101.125,
+          101.875
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "GAME1",
+      "position": [
+        91.325,
+        103.0
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          91.325,
+          103.0
+        ],
+        [
+          91.325,
+          103.0
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "USB_EN2",
+      "position": [
+        107.55,
+        94.6
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          107.55,
+          94.6
+        ],
+        [
+          107.55,
+          94.6
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "USB_EN2",
+      "position": [
+        107.65,
+        92.825
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          107.65,
+          92.825
+        ],
+        [
+          107.65,
+          92.825
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "USB_EN2",
+      "position": [
+        105.575,
+        90.275
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          105.575,
+          90.275
+        ],
+        [
+          105.575,
+          90.275
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "USB_EN2",
+      "position": [
+        106.625,
+        91.325
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          106.625,
+          91.325
+        ],
+        [
+          106.625,
+          91.325
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "CELL_N",
+      "position": [
+        108.95,
+        107.65
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          108.95,
+          107.65
+        ],
+        [
+          108.95,
+          107.65
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "CELL_N",
+      "position": [
+        101.45,
+        107.7
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          101.45,
+          107.7
+        ],
+        [
+          101.45,
+          107.7
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "CELL_N",
+      "position": [
+        106.5,
+        110.1
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          106.5,
+          110.1
+        ],
+        [
+          106.5,
+          110.1
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "CELL_N",
+      "position": [
+        98.0,
+        107.7
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          98.0,
+          107.7
+        ],
+        [
+          98.0,
+          107.7
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "IMU_SCL",
+      "position": [
+        101.675,
+        95.1
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          101.675,
+          95.1
+        ],
+        [
+          101.675,
+          95.1
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "IMU_SCL",
+      "position": [
+        96.175,
+        95.575
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          96.175,
+          95.575
+        ],
+        [
+          96.175,
+          95.575
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "IMU_SCL",
+      "position": [
+        106.35,
+        94.65
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          106.35,
+          94.65
+        ],
+        [
+          106.35,
+          94.65
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "IMU_SCL",
+      "position": [
+        93.195,
+        96.0425
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          93.195,
+          96.0425
+        ],
+        [
+          93.195,
+          96.0425
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "EN",
+      "position": [
+        106.6,
+        103.075
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          106.6,
+          103.075
+        ],
+        [
+          106.6,
+          103.075
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "EN",
+      "position": [
+        110.675,
+        102.45
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          110.675,
+          102.45
+        ],
+        [
+          110.675,
+          102.45
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "STRAP3",
+      "position": [
+        103.7,
+        105.75
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          103.7,
+          105.75
+        ],
+        [
+          103.7,
+          105.75
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "STRAP3",
+      "position": [
+        104.8,
+        103.05
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          104.8,
+          103.05
+        ],
+        [
+          104.8,
+          103.05
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "LCD_SCK",
+      "position": [
+        105.25,
+        103.65
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          105.25,
+          103.65
+        ],
+        [
+          105.25,
+          103.65
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "LCD_MOSI",
+      "position": [
+        104.35,
+        103.65
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          104.35,
+          103.65
+        ],
+        [
+          104.35,
+          103.65
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "HOLD",
+      "position": [
+        103.45,
+        103.65
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          103.45,
+          103.65
+        ],
+        [
+          103.45,
+          103.65
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "HOLD",
+      "position": [
+        97.4,
+        103.775
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          97.4,
+          103.775
+        ],
+        [
+          97.4,
+          103.775
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "LCD_DC",
+      "position": [
+        109.3,
+        110.1
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          109.3,
+          110.1
+        ],
+        [
+          109.3,
+          110.1
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "LCD_DC",
+      "position": [
+        109.5,
+        111.8
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          109.5,
+          111.8
+        ],
+        [
+          109.5,
+          111.8
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "LCD_DC",
+      "position": [
+        104.278,
+        113.18
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          104.278,
+          113.18
+        ],
+        [
+          104.278,
+          113.18
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "LCD_DC",
+      "position": [
+        103.0,
+        103.05
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          103.0,
+          103.05
+        ],
+        [
+          103.0,
+          103.05
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "LCD_DC",
+      "position": [
+        101.833,
+        111.438
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          101.833,
+          111.438
+        ],
+        [
+          101.833,
+          111.438
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "LCD_CS",
+      "position": [
+        101.9,
+        103.7
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          101.9,
+          103.7
+        ],
+        [
+          101.9,
+          103.7
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "LCD_CS",
+      "position": [
+        107.4,
+        111.525
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          107.4,
+          111.525
+        ],
+        [
+          107.4,
+          111.525
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "LCD_CS",
+      "position": [
+        101.725,
+        106.425
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          101.725,
+          106.425
+        ],
+        [
+          101.725,
+          106.425
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "LCD_CS",
+      "position": [
+        107.725,
+        118.6
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          107.725,
+          118.6
+        ],
+        [
+          107.725,
+          118.6
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "LCD_CS",
+      "position": [
+        104.75,
+        106.5
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          104.75,
+          106.5
+        ],
+        [
+          104.75,
+          106.5
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "LCD_CS",
+      "position": [
+        106.6,
+        111.075
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          106.6,
+          111.075
+        ],
+        [
+          106.6,
+          111.075
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "LCD_RST",
+      "position": [
+        89.25,
+        107.575
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          89.25,
+          107.575
+        ],
+        [
+          89.25,
+          107.575
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "LCD_RST",
+      "position": [
+        102.1,
+        103.05
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          102.1,
+          103.05
+        ],
+        [
+          102.1,
+          103.05
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "LCD_RST",
+      "position": [
+        90.45,
+        111.25
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          90.45,
+          111.25
+        ],
+        [
+          90.45,
+          111.25
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "LCD_RST",
+      "position": [
+        88.475,
+        108.075
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          88.475,
+          108.075
+        ],
+        [
+          88.475,
+          108.075
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "LCD_RST",
+      "position": [
+        93.425,
+        114.0
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          93.425,
+          114.0
+        ],
+        [
+          93.425,
+          114.0
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "USB_EN1",
+      "position": [
+        105.35,
+        92.975
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          105.35,
+          92.975
+        ],
+        [
+          105.35,
+          92.975
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "USB_EN1",
+      "position": [
+        106.95,
+        94.6
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          106.95,
+          94.6
+        ],
+        [
+          106.95,
+          94.6
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "UART_TX",
+      "position": [
+        111.1,
+        95.925
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          111.1,
+          95.925
+        ],
+        [
+          111.1,
+          95.925
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "UART_TX",
+      "position": [
+        109.15,
+        98.0
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          109.15,
+          98.0
+        ],
+        [
+          109.15,
+          98.0
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "UART_RX",
+      "position": [
+        111.275,
+        97.325
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          111.275,
+          97.325
+        ],
+        [
+          111.275,
+          97.325
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "UART_RX",
+      "position": [
+        109.15,
+        99.05
+      ],
+      "size_mm": [
+        0.45,
+        0.45
+      ],
+      "drill_mm": [
+        0.2,
+        0.2
+      ],
+      "annular_ring_mm": 0.125,
+      "hole_segment": [
+        [
+          109.15,
+          99.05
+        ],
+        [
+          109.15,
+          99.05
+        ]
+      ],
+      "hole_width": 0.2
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "FET_DOUT",
+      "position": [
+        100.225,
+        117.525
+      ],
+      "size_mm": [
+        0.55,
+        0.55
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.12500000000000003,
+      "hole_segment": [
+        [
+          100.225,
+          117.525
+        ],
+        [
+          100.225,
+          117.525
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "FET_DOUT",
+      "position": [
+        110.2,
+        110.8
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          110.2,
+          110.8
+        ],
+        [
+          110.2,
+          110.8
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "FET_DOUT",
+      "position": [
+        98.625,
+        112.375
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          98.625,
+          112.375
+        ],
+        [
+          98.625,
+          112.375
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "FET_DOUT",
+      "position": [
+        93.7,
+        108.55
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          93.7,
+          108.55
+        ],
+        [
+          93.7,
+          108.55
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "FET_DOUT",
+      "position": [
+        105.9,
+        120.95
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          105.9,
+          120.95
+        ],
+        [
+          105.9,
+          120.95
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "FET_DOUT",
+      "position": [
+        98.6,
+        110.475
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          98.6,
+          110.475
+        ],
+        [
+          98.6,
+          110.475
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "FET_DOUT",
+      "position": [
+        107.725,
+        110.7
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          107.725,
+          110.7
+        ],
+        [
+          107.725,
+          110.7
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "FET_COUT",
+      "position": [
+        93.7,
+        110.15
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          93.7,
+          110.15
+        ],
+        [
+          93.7,
+          110.15
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "FET_COUT",
+      "position": [
+        100.25,
+        113.2
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          100.25,
+          113.2
+        ],
+        [
+          100.25,
+          113.2
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "FET_COUT",
+      "position": [
+        109.45,
+        114.4
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          109.45,
+          114.4
+        ],
+        [
+          109.45,
+          114.4
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "FET_COUT",
+      "position": [
+        102.55,
+        114.55
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          102.55,
+          114.55
+        ],
+        [
+          102.55,
+          114.55
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "FET_COUT",
+      "position": [
+        104.625,
+        116.6
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          104.625,
+          116.6
+        ],
+        [
+          104.625,
+          116.6
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "FET_COUT",
+      "position": [
+        109.3,
+        118.45
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          109.3,
+          118.45
+        ],
+        [
+          109.3,
+          118.45
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "CC1",
+      "position": [
+        98.5,
+        89.8
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          98.5,
+          89.8
+        ],
+        [
+          98.5,
+          89.8
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "CC1",
+      "position": [
+        94.0753,
+        89.965
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          94.0753,
+          89.965
+        ],
+        [
+          94.0753,
+          89.965
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "BAT_TS",
+      "position": [
+        114.1,
+        93.0
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          114.1,
+          93.0
+        ],
+        [
+          114.1,
+          93.0
+        ]
+      ],
+      "hole_width": 0.3
+    },
+    {
+      "ref": "via",
+      "pad": "",
+      "kind": "routing_via",
+      "net": "BAT_TS",
+      "position": [
+        107.075,
+        93.925
+      ],
+      "size_mm": [
+        0.6,
+        0.6
+      ],
+      "drill_mm": [
+        0.3,
+        0.3
+      ],
+      "annular_ring_mm": 0.15,
+      "hole_segment": [
+        [
+          107.075,
+          93.925
+        ],
+        [
+          107.075,
+          93.925
+        ]
+      ],
+      "hole_width": 0.3
+    }
+  ],
+  "notes": "Native manufacturing capability screen; this math-based straight-track distance subset excludes arc-trace checks and filled-zone shape distance. Supplement with native DRC and the native component-PTH copper-shape audit. Do not confuse component PTH rings with thermal/routing via rings."
+}

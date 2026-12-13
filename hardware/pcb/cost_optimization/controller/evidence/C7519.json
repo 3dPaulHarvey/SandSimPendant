@@ -1,0 +1,74 @@
+{
+  "code": "C7519",
+  "url": "https://jlcpcb.com/partdetail/C7519",
+  "retrieved_utc": "2026-12-11T02:06:03.819376+00:00",
+  "html_sha256": "64de4c01c55af23746a126dc723207605018f00eee8a5882ca4d6ad1b703ab98",
+  "mpn": "USBLC6-2SC6",
+  "manufacturer": "STMicroelectronics",
+  "description": "-40℃~+125℃ 150nA 17V 2 3.5pF 5.25V 5A 6V ESD IEC 61000-4-2 Unidirectional SOT-23-6L ESD and Surge Protection (TVS/ESD) ROHS",
+  "package": "SOT-23-6L",
+  "library_type": "expand",
+  "preferred_flag": "$undefined",
+  "assembly_flag": false,
+  "assembly_mode": "smtWeld",
+  "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121836_STMicroelectronics-USBLC6-2SC6_C7519.pdf",
+  "attributes": {
+    "Operating Temperature": "-40℃~+125℃",
+    "Type": "ESD",
+    "Junction Capacitance": "3.5pF",
+    "Number of Channels": "2",
+    "level of protection": "IEC 61000-4-2",
+    "Clamping Voltage": "17V",
+    "Polarity": "Unidirectional",
+    "Peak Pulse Current (Ipp)": "5A",
+    "Voltage - Breakdown": "6V",
+    "Reverse Stand-Off Voltage (Vrwm)": "5.25V",
+    "Reverse Leakage Current (Ir)": "150nA"
+  },
+  "price_tiers_usd": [
+    {
+      "minimum_quantity": 1,
+      "maximum_quantity": 49,
+      "unit_price": 0.173
+    },
+    {
+      "minimum_quantity": 50,
+      "maximum_quantity": 149,
+      "unit_price": 0.136
+    },
+    {
+      "minimum_quantity": 150,
+      "maximum_quantity": 499,
+      "unit_price": 0.1181
+    },
+    {
+      "minimum_quantity": 500,
+      "maximum_quantity": 2999,
+      "unit_price": 0.1019
+    },
+    {
+      "minimum_quantity": 3000,
+      "maximum_quantity": 5999,
+      "unit_price": 0.0975
+    },
+    {
+      "minimum_quantity": 6000,
+      "maximum_quantity": -1,
+      "unit_price": 0.0949
+    }
+  ],
+  "stock": {
+    "isBuyComponent": "1",
+    "allowPostFlag": true,
+    "miniNumLimit": "$undefined",
+    "preMinPurchaseNum": 67,
+    "encapsulationNumber": 3000,
+    "canPresaleNumber": 1426,
+    "overseasStockCount": 1428,
+    "initialPrice": 0.173,
+    "lossNumber": 2,
+    "largeUsageLossRatio": 0.002,
+    "leastPatchNumber": 5,
+    "noBuyReason": null
+  }
+}

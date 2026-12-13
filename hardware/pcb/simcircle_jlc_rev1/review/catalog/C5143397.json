@@ -1,0 +1,68 @@
+{
+  "code": "C5143397",
+  "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C5143397",
+  "part_page": "https://jlcpcb.com/partdetail/C5143397",
+  "fetched_at_utc": "2026-12-11T06:22:01.404385+00:00",
+  "server_http_date": "Fri, 11 Dec 2026 06:22:01 GMT",
+  "response_sha256": "a7b963e05269ecdce48bf827e5637b3efdf0e74bab363985c6ab53de8c24e1e0",
+  "info": {
+    "componentModelEn": "USB4110-GF-A",
+    "componentBrandEn": "Global Connector Technology",
+    "componentSpecificationEn": "SMD",
+    "componentLibraryType": "expand",
+    "assemblyMode": "smtWeld",
+    "preMinPurchaseNum": 7,
+    "minPurchaseNum": 1,
+    "miniNumLimit": null,
+    "stockCount": 14531,
+    "overseasStockCount": 14531,
+    "canPresaleNumber": 13046,
+    "initialPrice": 1.3861,
+    "xrayFlag": false,
+    "fixtureFlag": false,
+    "dataManualOfficialLink": "",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121848_Global-Connector-Technology-USB4110-GF-A_C5143397.pdf",
+    "lossNumber": 0,
+    "largeUsageLossRatio": 0.002,
+    "leastPatchNumber": 0
+  },
+  "price_tiers": [
+    {
+      "min_qty": 1,
+      "max_qty": 9,
+      "unit_usd": 1.3861
+    },
+    {
+      "min_qty": 10,
+      "max_qty": 29,
+      "unit_usd": 1.1246
+    },
+    {
+      "min_qty": 30,
+      "max_qty": 99,
+      "unit_usd": 0.9808
+    },
+    {
+      "min_qty": 100,
+      "max_qty": 499,
+      "unit_usd": 0.8173
+    },
+    {
+      "min_qty": 500,
+      "max_qty": 1199,
+      "unit_usd": 0.8173
+    },
+    {
+      "min_qty": 1200,
+      "max_qty": -1,
+      "unit_usd": 0.8173
+    }
+  ],
+  "prices_at_quantity": {
+    "5": 1.3861,
+    "10": 1.1246,
+    "25": 1.1246,
+    "50": 0.9808
+  },
+  "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+}

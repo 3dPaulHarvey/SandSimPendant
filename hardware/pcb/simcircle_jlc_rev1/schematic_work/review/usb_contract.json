@@ -1,0 +1,139 @@
+{
+  "ref": "J2",
+  "mpn": "USB4110-GF-A",
+  "jlc_code": "C5143397",
+  "footprint": "SimCircle_JLC:USB_C_GCT_USB4110_JLC_NPTH020",
+  "pins": {
+    "A1": "GND",
+    "A4": "VBUS",
+    "A5": "CC1",
+    "A6": "USB_DP",
+    "A7": "USB_DM",
+    "A8": null,
+    "A9": "VBUS",
+    "A12": "GND",
+    "B1": "GND",
+    "B4": "VBUS",
+    "B5": "CC2",
+    "B6": "USB_DP",
+    "B7": "USB_DM",
+    "B8": null,
+    "B9": "VBUS",
+    "B12": "GND",
+    "SH": "GND"
+  },
+  "schematic_path": "/4235feb4-1c3f-5102-b1a3-c6a0dbbee678/4d70ce7c-23e1-50a1-addc-e68b30c5541b",
+  "assembly_kind": "SMT component",
+  "datasheet": "https://gct.co/files/drawings/usb4110.pdf",
+  "status": "INTEGRATED; native identity and DRC pass; JLC assembly placement preview pending",
+  "native_placement": {
+    "x_mm": 100.0,
+    "y_mm": 84.85,
+    "angle_deg": 0.0,
+    "layer": "B.Cu",
+    "mouth_overhang_mm": 0.325
+  },
+  "drills": {
+    "plated_component_holes": 0,
+    "NPTH_locator_holes": 2,
+    "locator_diameter_mm": 0.65
+  },
+  "physical_lands": {
+    "signal_and_power": 12,
+    "shell": 4
+  },
+  "manufacturer_drawing": {
+    "revision": "B4",
+    "date": "2024-05-22",
+    "source": "https://gct.co/files/drawings/usb4110.pdf",
+    "sha256": "b083cd7825c1d58d590e9b0ec6e8533ec43711b385d448d7b7a0fd25bd7f4d71"
+  },
+  "geometry": {
+    "body_mm": [
+      8.94,
+      7.35,
+      3.26
+    ],
+    "overall_width_mm": 11.3,
+    "signal_row_y_mm": -3.68,
+    "signal_pad_length_mm": 1.15,
+    "small_pad_width_mm": 0.3,
+    "large_pad_width_mm": 0.6,
+    "shell_x_mm": [
+      -5.11,
+      5.11
+    ],
+    "shell_y_mm": [
+      -3.105,
+      0.825
+    ],
+    "shell_land_mm": [
+      2.18,
+      2.0
+    ],
+    "locator_x_mm": [
+      -2.89,
+      2.89
+    ],
+    "locator_y_mm": -2.605
+  },
+  "local_adaptation": {
+    "logical_pads": [
+      "A1",
+      "B12",
+      "A12",
+      "B1"
+    ],
+    "local_y_mm": -3.705,
+    "length_mm": 1.1,
+    "rear_edge_preserved_mm": -4.255,
+    "NPTH_clearance_mm_approx": 0.244,
+    "basis": "Manufacturer PCB-layout tolerance +/-0.05mm; no drill/contact identity/connector position changes"
+  },
+  "compacted_passives": [
+    {
+      "ref": "R23",
+      "value": "5.1k 1%",
+      "mpn": "0402WGF5101TCE",
+      "jlc_code": "C25905",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "CC1",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R24",
+      "value": "5.1k 1%",
+      "mpn": "0402WGF5101TCE",
+      "jlc_code": "C25905",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "CC2",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C26",
+      "value": "100nF 16V X7R",
+      "mpn": "CL05B104KO5NNNC",
+      "jlc_code": "C1525",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "pins": {
+        "1": "VBUS",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R15",
+      "value": "71.5k 0.1%",
+      "mpn": "RT0402BRD0771K5L",
+      "jlc_code": "C852906",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "TMR",
+        "2": "GND"
+      }
+    }
+  ]
+}

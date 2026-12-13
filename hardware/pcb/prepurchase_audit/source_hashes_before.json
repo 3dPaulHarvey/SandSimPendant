@@ -1,0 +1,44 @@
+﻿[
+    {
+        "path":  "hardware\\pcb\\simcircle_lcd_mate_routed\\simcircle_lcd_mate.kicad_pro",
+        "expected":  "73c8405fa9f0a5ba5356fe19fe75bd07dd527bec675f3515be038612910cac6d",
+        "actual":  "73c8405fa9f0a5ba5356fe19fe75bd07dd527bec675f3515be038612910cac6d",
+        "unchanged":  true
+    },
+    {
+        "path":  "hardware\\pcb\\simcircle_lcd_mate_routed\\assembly_bom.csv",
+        "expected":  "0c92033d8e7c94d0756dc01f9226329df4ce77407d051f4f42ab1c00dbd85bc3",
+        "actual":  "0c92033d8e7c94d0756dc01f9226329df4ce77407d051f4f42ab1c00dbd85bc3",
+        "unchanged":  true
+    },
+    {
+        "path":  "hardware\\pcb\\simcircle_lcd_mate_routed\\simcircle_lcd_mate.kicad_pcb",
+        "expected":  "4421d687e41116fdd43971fb7f5d8cf55c563bce94a360f695bf3af871f8d024",
+        "actual":  "4421d687e41116fdd43971fb7f5d8cf55c563bce94a360f695bf3af871f8d024",
+        "unchanged":  true
+    },
+    {
+        "path":  "hardware\\pcb\\simcircle_lcd_mate_routed\\simcircle_lcd_mate.kicad_sch",
+        "expected":  "a452205fdd3ef8a1513e87533578dbb170cf72ab801399dd9518ce7ce9ab4868",
+        "actual":  "a452205fdd3ef8a1513e87533578dbb170cf72ab801399dd9518ce7ce9ab4868",
+        "unchanged":  true
+    },
+    {
+        "path":  "hardware\\pcb\\simcircle_lcd_mate_routed\\bom.csv",
+        "expected":  "943d1d094a778d003fd0ac5456c10eea7a4653466af8f4d017fa2f78b5bd1b13",
+        "actual":  "943d1d094a778d003fd0ac5456c10eea7a4653466af8f4d017fa2f78b5bd1b13",
+        "unchanged":  true
+    },
+    {
+        "path":  "hardware\\pcb\\simcircle_lcd_mate_routed\\design.json",
+        "expected":  "3828d5d2d990a10b4fc2e81d335eaa85f109e64ec1f7a467f6063834a78a2019",
+        "actual":  "3828d5d2d990a10b4fc2e81d335eaa85f109e64ec1f7a467f6063834a78a2019",
+        "unchanged":  true
+    },
+    {
+        "path":  "shared/BoardConfig.h",
+        "expected":  "c8631792ec45a446d59ef1524e2af67e0d6b5a368c3aad9c956158bf6cd6153e",
+        "actual":  "c8631792ec45a446d59ef1524e2af67e0d6b5a368c3aad9c956158bf6cd6153e",
+        "unchanged":  true
+    }
+]

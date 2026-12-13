@@ -1,0 +1,68 @@
+{
+  "code": "C2985715",
+  "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2985715",
+  "part_page": "https://jlcpcb.com/partdetail/C2985715",
+  "fetched_at_utc": "2026-12-11T02:18:11.271863+00:00",
+  "server_http_date": "Fri, 11 Dec 2026 02:18:12 GMT",
+  "response_sha256": "75e5123a4fab64534ee18decf2abbd5a5cfbd790401b9bb98a82ea5a54e982bc",
+  "info": {
+    "componentModelEn": "HoLLR2512-3W-15mR-1%",
+    "componentBrandEn": "Milliohm",
+    "componentSpecificationEn": "2512",
+    "componentLibraryType": "expand",
+    "assemblyMode": "smtWeld",
+    "preMinPurchaseNum": 148,
+    "minPurchaseNum": 1,
+    "miniNumLimit": null,
+    "stockCount": 56675,
+    "overseasStockCount": 56675,
+    "canPresaleNumber": 55945,
+    "initialPrice": 0.0738,
+    "xrayFlag": false,
+    "fixtureFlag": false,
+    "dataManualOfficialLink": "",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2204251600_Milliohm-HoLLR2512-3W-15mR-1-_C2985715.pdf",
+    "lossNumber": 4,
+    "largeUsageLossRatio": 0.004,
+    "leastPatchNumber": 5
+  },
+  "price_tiers": [
+    {
+      "min_qty": 1,
+      "max_qty": 99,
+      "unit_usd": 0.0738
+    },
+    {
+      "min_qty": 100,
+      "max_qty": 299,
+      "unit_usd": 0.0612
+    },
+    {
+      "min_qty": 300,
+      "max_qty": 999,
+      "unit_usd": 0.055
+    },
+    {
+      "min_qty": 1000,
+      "max_qty": 3999,
+      "unit_usd": 0.0502
+    },
+    {
+      "min_qty": 4000,
+      "max_qty": 7999,
+      "unit_usd": 0.0381
+    },
+    {
+      "min_qty": 8000,
+      "max_qty": -1,
+      "unit_usd": 0.0363
+    }
+  ],
+  "prices_at_quantity": {
+    "5": 0.0738,
+    "10": 0.0738,
+    "25": 0.0738,
+    "50": 0.0738
+  },
+  "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+}

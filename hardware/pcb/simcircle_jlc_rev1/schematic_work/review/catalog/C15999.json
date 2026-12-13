@@ -1,0 +1,68 @@
+{
+  "code": "C15999",
+  "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C15999",
+  "part_page": "https://jlcpcb.com/partdetail/C15999",
+  "fetched_at_utc": "2026-12-11T05:55:38.755748+00:00",
+  "server_http_date": "Fri, 11 Dec 2026 05:55:38 GMT",
+  "response_sha256": "80c7d747af55197c5958eef6771afbf6dbb22756d7f39fde9c50fed006799be8",
+  "info": {
+    "componentModelEn": "USBLC6-2P6",
+    "componentBrandEn": "STMicroelectronics",
+    "componentSpecificationEn": "SOT-666-6",
+    "componentLibraryType": "expand",
+    "assemblyMode": "smtWeld",
+    "preMinPurchaseNum": 33,
+    "minPurchaseNum": 1,
+    "miniNumLimit": null,
+    "stockCount": 46644,
+    "overseasStockCount": 46644,
+    "canPresaleNumber": 45598,
+    "initialPrice": 0.281,
+    "xrayFlag": false,
+    "fixtureFlag": false,
+    "dataManualOfficialLink": "",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1809192323_STMicroelectronics-USBLC6-2P6_C15999.pdf",
+    "lossNumber": 1,
+    "largeUsageLossRatio": 0.002,
+    "leastPatchNumber": 5
+  },
+  "price_tiers": [
+    {
+      "min_qty": 1,
+      "max_qty": 49,
+      "unit_usd": 0.281
+    },
+    {
+      "min_qty": 50,
+      "max_qty": 149,
+      "unit_usd": 0.2094
+    },
+    {
+      "min_qty": 150,
+      "max_qty": 499,
+      "unit_usd": 0.1745
+    },
+    {
+      "min_qty": 500,
+      "max_qty": 2999,
+      "unit_usd": 0.1432
+    },
+    {
+      "min_qty": 3000,
+      "max_qty": 5999,
+      "unit_usd": 0.1279
+    },
+    {
+      "min_qty": 6000,
+      "max_qty": -1,
+      "unit_usd": 0.1226
+    }
+  ],
+  "prices_at_quantity": {
+    "5": 0.281,
+    "10": 0.281,
+    "25": 0.281,
+    "50": 0.2094
+  },
+  "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+}

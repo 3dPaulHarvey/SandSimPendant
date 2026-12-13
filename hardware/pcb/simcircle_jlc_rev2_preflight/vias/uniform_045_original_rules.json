@@ -1,0 +1,1337 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-12T19:11:36",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "schematic_parity": [],
+    "source": "simcircle_jlc_rev1.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.875,
+                        "y": 116.075
+                    },
+                    "uuid": "2ce7cc62-b8a5-4109-9a58-183457773b08"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.5,
+                        "y": 91.8
+                    },
+                    "uuid": "47b0856f-ef7e-4682-af78-30c035d7489e"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 97.425,
+                        "y": 126.375
+                    },
+                    "uuid": "68f2f1a9-2338-4790-a079-d3b2a40db5b9"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 99.85,
+                        "y": 120.7
+                    },
+                    "uuid": "a3eda445-ec30-4861-9b48-95766f20b604"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 102.2,
+                        "y": 118.375
+                    },
+                    "uuid": "ba80bb72-6f2f-4a96-8a0a-d4abb68e0c1b"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 101.55,
+                        "y": 119.0
+                    },
+                    "uuid": "c6e85e8b-ddbd-4cf0-b9a0-3d883ca74221"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 111.3,
+                        "y": 113.875
+                    },
+                    "uuid": "f9ab7d06-b272-4e84-9e6e-0b4049d0527a"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 100.5686,
+                        "y": 109.13
+                    },
+                    "uuid": "0248ef40-c0b3-4b79-8a8c-62dc3a1b87c8"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 111.85,
+                        "y": 98.75
+                    },
+                    "uuid": "085e15f1-e872-420a-9572-607907f36128"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 102.325,
+                        "y": 92.55
+                    },
+                    "uuid": "0989333d-94ad-4561-bf78-a96c640bbbd5"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 111.525,
+                        "y": 101.75
+                    },
+                    "uuid": "0a0fc90f-56e6-4bf9-8f77-0bdb4c94e07b"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 109.1,
+                        "y": 117.8
+                    },
+                    "uuid": "111e66e5-f5f9-4fe3-aecf-81a2bea8a98e"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 91.4,
+                        "y": 87.225
+                    },
+                    "uuid": "184d8be1-bd4b-487a-a410-fc156d29ba94"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 98.98,
+                        "y": 111.01
+                    },
+                    "uuid": "25f6d08a-481f-4120-81b3-f704877f79ee"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 97.9922,
+                        "y": 103.7159
+                    },
+                    "uuid": "281ec9d5-381c-4112-b98c-290ede66f781"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 100.8938,
+                        "y": 112.9199
+                    },
+                    "uuid": "434f5d8e-e821-4977-b86b-8d1131a3ee64"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 111.525,
+                        "y": 96.65
+                    },
+                    "uuid": "4be8cdc1-8778-4a4a-bdf5-4099ed223bea"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 95.25,
+                        "y": 90.1
+                    },
+                    "uuid": "4dfb65ac-c2b5-4315-82bf-e97a3cb00d9f"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 93.9,
+                        "y": 93.9
+                    },
+                    "uuid": "6150c803-1464-44be-8b41-9c149ad4c7c2"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 114.425,
+                        "y": 100.15
+                    },
+                    "uuid": "615c49b7-8840-4d17-ab97-bb38cb9386bb"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.55,
+                        "y": 92.2
+                    },
+                    "uuid": "67653eba-1b50-4c06-a8a5-9e74e020661c"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 101.0,
+                        "y": 106.3
+                    },
+                    "uuid": "67f89fd1-8251-4aeb-a36a-e21dd0567124"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 91.625
+                    },
+                    "uuid": "7f675c22-dfd8-498b-915f-d56c641f6bb9"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 96.725,
+                        "y": 92.4
+                    },
+                    "uuid": "7fec4482-f402-415c-930a-e0eed70f5d80"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.275,
+                        "y": 105.9
+                    },
+                    "uuid": "80c5246e-dce4-485b-8e7a-d33f858ea78b"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 89.65,
+                        "y": 93.865
+                    },
+                    "uuid": "aad90d77-c5bd-4770-8b40-f746bcf3bce5"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 98.9,
+                        "y": 106.2
+                    },
+                    "uuid": "b4dcac75-3a31-4e84-b65e-b103b13a5385"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 93.2,
+                        "y": 88.4
+                    },
+                    "uuid": "b9577f28-dd1a-4c0e-8df4-111b1fd581db"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 114.225,
+                        "y": 96.75
+                    },
+                    "uuid": "ba2820ee-bf01-496c-bbd8-2b4504a69b0f"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 100.9794,
+                        "y": 102.9319
+                    },
+                    "uuid": "d0a3f2c9-f739-421b-bc91-80ce0cdfaa7b"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 104.225,
+                        "y": 104.35
+                    },
+                    "uuid": "d7421578-5e9c-4d34-9da5-f15f2b755daa"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.35,
+                        "y": 97.55
+                    },
+                    "uuid": "e40c6621-055f-4391-93bf-2b113728ba26"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 91.7,
+                        "y": 91.65
+                    },
+                    "uuid": "e70b1211-5906-4be4-a6cb-6084917b922f"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 100.025,
+                        "y": 98.35
+                    },
+                    "uuid": "e747ea63-7d16-4d5e-87fa-b41f8813887d"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 112.25,
+                        "y": 103.075
+                    },
+                    "uuid": "e84fa83d-ea59-480c-9ad3-754ec18fac4a"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 99.6273,
+                        "y": 109.1222
+                    },
+                    "uuid": "e86f2f3d-327c-4c01-803c-45ff2b9710d8"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 114.225,
+                        "y": 101.65
+                    },
+                    "uuid": "ef1ec58f-c099-4479-8167-53c947cfdcda"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [Q3_BASE] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.525,
+                        "y": 115.835
+                    },
+                    "uuid": "0a64ff39-6f81-4ee9-a90f-980559b9853a"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [Q3_BASE] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.163,
+                        "y": 109.754
+                    },
+                    "uuid": "b019cec4-9be4-4d44-b9d9-eb849357dbe1"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [Q3_BASE] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.47,
+                        "y": 120.452
+                    },
+                    "uuid": "c8edfc7e-ab91-424b-a922-6028275e8b38"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GAME2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 102.875
+                    },
+                    "uuid": "c4bbdd76-d0a0-4bec-8e93-9623d741d389"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [SENSE] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.9,
+                        "y": 103.05
+                    },
+                    "uuid": "bc39d41b-b74c-470c-aa22-6e1b4a8c157a"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [SENSE] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.489,
+                        "y": 108.131
+                    },
+                    "uuid": "e27c85cd-fb69-4024-9aba-e50beed26b34"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [VBUS] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 98.2,
+                        "y": 90.95
+                    },
+                    "uuid": "b3a3d45a-0f96-439c-bd98-d90aa88e1f89"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [PROT_VDD] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 96.45,
+                        "y": 110.2
+                    },
+                    "uuid": "5eaf5a4a-8f56-4114-a9d1-9addf1008eb7"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [PROT_VDD] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 95.15,
+                        "y": 108.65
+                    },
+                    "uuid": "dae21135-a84c-4d9b-a1f9-6199f8b97fca"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [IMU_SDA] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 101.65,
+                        "y": 94.5
+                    },
+                    "uuid": "1c66922f-ee21-4a0d-a341-aa9056c2e414"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [IMU_SDA] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.75,
+                        "y": 94.65
+                    },
+                    "uuid": "1f301da0-04b4-4db0-a644-e5bf25eec54d"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [IMU_SDA] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 89.25,
+                        "y": 95.65
+                    },
+                    "uuid": "2a2b4fe6-950d-4410-b95f-03d5b4f296a2"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [IMU_SDA] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 95.85,
+                        "y": 95.075
+                    },
+                    "uuid": "989c94f7-d3d2-4135-869d-966b616fa274"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [IMU_SDA] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 88.875,
+                        "y": 94.4
+                    },
+                    "uuid": "ef67c5dc-e787-4328-b7ac-6ecde3fa2251"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [IMU_SDA] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 88.75,
+                        "y": 89.975
+                    },
+                    "uuid": "f51b992e-8817-4267-96a3-0513d42ce598"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [BOOT] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.15,
+                        "y": 103.65
+                    },
+                    "uuid": "29dd7102-5571-481d-bc4f-ba4fe5c0f7cb"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [BOOT] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 107.725,
+                        "y": 103.325
+                    },
+                    "uuid": "6612b3c9-ae1a-4d1e-863a-7561dde57483"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [BOOT] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.3,
+                        "y": 105.75
+                    },
+                    "uuid": "eddc9f9d-a917-4d59-95be-7ba1fa53c878"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GAME1] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 101.125,
+                        "y": 101.875
+                    },
+                    "uuid": "0957b333-eb50-46c9-9f82-66e0ccb5a970"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [USB_EN2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 107.55,
+                        "y": 94.6
+                    },
+                    "uuid": "5d4b3ad2-efa8-4df5-8cfb-6e45ac4b6887"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [IMU_SCL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 101.675,
+                        "y": 95.1
+                    },
+                    "uuid": "387493a8-117b-45d4-8ad3-52b8a48d3e86"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [IMU_SCL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 96.175,
+                        "y": 95.575
+                    },
+                    "uuid": "449c720e-b9c3-4be1-990e-a16fc00eb837"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [IMU_SCL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.35,
+                        "y": 94.65
+                    },
+                    "uuid": "5c1d2e4b-8fc8-4452-a5a5-18e456202dc3"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [IMU_SCL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 93.195,
+                        "y": 96.0425
+                    },
+                    "uuid": "a8771a1a-511b-4aff-831f-893d61dda566"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [EN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.6,
+                        "y": 103.075
+                    },
+                    "uuid": "b8daccdf-e25b-4754-9c19-9ba3e7dad33e"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [EN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.675,
+                        "y": 102.45
+                    },
+                    "uuid": "e4745d7e-1369-48fe-b34c-dfd6bd8b04eb"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [STRAP3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.7,
+                        "y": 105.75
+                    },
+                    "uuid": "ed723f39-a2b9-4da2-b527-830275f1be6e"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [STRAP3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 104.8,
+                        "y": 103.05
+                    },
+                    "uuid": "eece5e31-b3eb-42f7-bbdc-d13b3ae8254b"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [LCD_SCK] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.25,
+                        "y": 103.65
+                    },
+                    "uuid": "b92371c7-d69e-4fef-8d8b-2d6f13710e34"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [LCD_MOSI] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 104.35,
+                        "y": 103.65
+                    },
+                    "uuid": "5851d04c-22ac-4dd6-bc47-f4fdf0fb613c"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [HOLD] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.45,
+                        "y": 103.65
+                    },
+                    "uuid": "23fb24aa-f3a0-4850-aa66-87077043f129"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [HOLD] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 97.4,
+                        "y": 103.775
+                    },
+                    "uuid": "50712f54-4fae-4ba1-a50d-da792fed4b8c"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [LCD_DC] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 104.278,
+                        "y": 113.18
+                    },
+                    "uuid": "a819e174-0d96-4736-a710-c321e9bf7985"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [LCD_DC] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.0,
+                        "y": 103.05
+                    },
+                    "uuid": "d83e5484-821c-48d5-af72-3e127d0fbf0a"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [LCD_DC] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 101.833,
+                        "y": 111.438
+                    },
+                    "uuid": "e0ba4188-45ff-47ae-a2ba-66e9a17d514c"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [LCD_CS] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 101.9,
+                        "y": 103.7
+                    },
+                    "uuid": "1d7fcf33-4442-4c06-904b-6ffa697fa3bf"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [LCD_CS] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 107.4,
+                        "y": 111.525
+                    },
+                    "uuid": "82cf455a-36d0-485d-b28f-d256b249b418"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [LCD_CS] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 101.725,
+                        "y": 106.425
+                    },
+                    "uuid": "8ca9bbfe-5791-4f22-895f-59ef10c7c813"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [LCD_CS] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 107.725,
+                        "y": 118.6
+                    },
+                    "uuid": "af93ebb7-a085-4e94-b33f-6cee5779d1c3"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [LCD_CS] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 104.75,
+                        "y": 106.5
+                    },
+                    "uuid": "e87485f8-8514-4c27-b4d8-59165bfc4068"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [LCD_CS] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.6,
+                        "y": 111.075
+                    },
+                    "uuid": "fee2b198-324b-4fb3-a6c2-f775fd4449a3"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [LCD_RST] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 89.25,
+                        "y": 107.575
+                    },
+                    "uuid": "2863f887-0686-463d-a878-78ff2e520de8"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [LCD_RST] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 102.1,
+                        "y": 103.05
+                    },
+                    "uuid": "545221ea-6d9b-4139-b31b-12f21fc9ba3a"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [LCD_RST] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 90.45,
+                        "y": 111.25
+                    },
+                    "uuid": "aff99bdb-aeb6-4315-a064-c2ea634a1aed"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [LCD_RST] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 88.475,
+                        "y": 108.075
+                    },
+                    "uuid": "c12649d7-f8dd-48f5-a847-1d78e7f7d19f"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [LCD_RST] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 93.425,
+                        "y": 114.0
+                    },
+                    "uuid": "dbbacf0b-aa64-4ca7-b78c-8283fb90a45e"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [USB_EN1] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.95,
+                        "y": 94.6
+                    },
+                    "uuid": "9cf06ccd-1e7a-4b44-b422-b82d1b31137a"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [UART_TX] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 111.1,
+                        "y": 95.925
+                    },
+                    "uuid": "15f629b3-91c3-43cf-a785-7cb3bd4de9ba"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [UART_TX] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 109.15,
+                        "y": 98.0
+                    },
+                    "uuid": "19f2e1eb-8911-4817-8df6-66c68f4e3238"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [UART_RX] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 111.275,
+                        "y": 97.325
+                    },
+                    "uuid": "5925ecfd-735d-41b7-a684-145fa5a1dd6c"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1250 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [UART_RX] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 109.15,
+                        "y": 99.05
+                    },
+                    "uuid": "7270cd1a-c9ad-4cd9-a736-1aff8409e11a"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        }
+    ]
+}

@@ -1,0 +1,68 @@
+{
+  "code": "C852906",
+  "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C852906",
+  "part_page": "https://jlcpcb.com/partdetail/C852906",
+  "fetched_at_utc": "2026-12-11T07:01:40.856003+00:00",
+  "server_http_date": "Fri, 11 Dec 2026 07:01:40 GMT",
+  "response_sha256": "7480571178e312252c260f82f1e57ef6d7ca1ca5fe71e6caded7f0da61815af0",
+  "info": {
+    "componentModelEn": "RT0402BRD0771K5L",
+    "componentBrandEn": "YAGEO",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "assemblyMode": "smtWeld",
+    "preMinPurchaseNum": 370,
+    "minPurchaseNum": 1,
+    "miniNumLimit": null,
+    "stockCount": 1306,
+    "overseasStockCount": 1306,
+    "canPresaleNumber": 1115,
+    "initialPrice": 0.0244,
+    "xrayFlag": false,
+    "fixtureFlag": false,
+    "dataManualOfficialLink": "",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210181700_YAGEO-RT0402BRD0771K5L_C852906.pdf",
+    "lossNumber": 8,
+    "largeUsageLossRatio": 0.004,
+    "leastPatchNumber": 20
+  },
+  "price_tiers": [
+    {
+      "min_qty": 1,
+      "max_qty": 499,
+      "unit_usd": 0.0244
+    },
+    {
+      "min_qty": 500,
+      "max_qty": 1499,
+      "unit_usd": 0.0203
+    },
+    {
+      "min_qty": 1500,
+      "max_qty": 9999,
+      "unit_usd": 0.0182
+    },
+    {
+      "min_qty": 10000,
+      "max_qty": 19999,
+      "unit_usd": 0.0169
+    },
+    {
+      "min_qty": 20000,
+      "max_qty": 49999,
+      "unit_usd": 0.0157
+    },
+    {
+      "min_qty": 50000,
+      "max_qty": -1,
+      "unit_usd": 0.0151
+    }
+  ],
+  "prices_at_quantity": {
+    "5": 0.0244,
+    "10": 0.0244,
+    "25": 0.0244,
+    "50": 0.0244
+  },
+  "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+}

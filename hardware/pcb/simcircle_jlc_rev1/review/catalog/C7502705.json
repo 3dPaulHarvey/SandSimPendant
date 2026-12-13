@@ -1,0 +1,68 @@
+{
+  "code": "C7502705",
+  "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C7502705",
+  "part_page": "https://jlcpcb.com/partdetail/C7502705",
+  "fetched_at_utc": "2026-12-11T05:55:35.695210+00:00",
+  "server_http_date": "Fri, 11 Dec 2026 05:55:35 GMT",
+  "response_sha256": "df8c069ae4ef269057a8314cb0ca44ddbc3dd24efe13fc7038035a8cb47bf557",
+  "info": {
+    "componentModelEn": "BAT54W",
+    "componentBrandEn": "hongjiacheng",
+    "componentSpecificationEn": "SOD-123",
+    "componentLibraryType": "expand",
+    "assemblyMode": "smtWeld",
+    "preMinPurchaseNum": 1220,
+    "minPurchaseNum": 1,
+    "miniNumLimit": null,
+    "stockCount": 98464,
+    "overseasStockCount": 98464,
+    "canPresaleNumber": 96204,
+    "initialPrice": 0.0082,
+    "xrayFlag": false,
+    "fixtureFlag": false,
+    "dataManualOfficialLink": "",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308281443_hongjiacheng-BAT54W_C7502705.pdf",
+    "lossNumber": 4,
+    "largeUsageLossRatio": 0.004,
+    "leastPatchNumber": 15
+  },
+  "price_tiers": [
+    {
+      "min_qty": 1,
+      "max_qty": 499,
+      "unit_usd": 0.0082
+    },
+    {
+      "min_qty": 500,
+      "max_qty": 2999,
+      "unit_usd": 0.0074
+    },
+    {
+      "min_qty": 3000,
+      "max_qty": 5999,
+      "unit_usd": 0.0066
+    },
+    {
+      "min_qty": 6000,
+      "max_qty": 23999,
+      "unit_usd": 0.0064
+    },
+    {
+      "min_qty": 24000,
+      "max_qty": 50999,
+      "unit_usd": 0.0061
+    },
+    {
+      "min_qty": 51000,
+      "max_qty": -1,
+      "unit_usd": 0.006
+    }
+  ],
+  "prices_at_quantity": {
+    "5": 0.0082,
+    "10": 0.0082,
+    "25": 0.0082,
+    "50": 0.0082
+  },
+  "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+}

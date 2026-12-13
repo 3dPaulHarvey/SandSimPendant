@@ -1,0 +1,71 @@
+{
+  "code": "C7502705",
+  "url": "https://jlcpcb.com/partdetail/C7502705",
+  "retrieved_utc": "2026-12-11T02:05:28.776732+00:00",
+  "html_sha256": "4b532717118e00cd1ba18a74858e23a868c26b3e3e65f1b94571c10e4cfb2795",
+  "mpn": "BAT54W",
+  "manufacturer": "hongjiacheng",
+  "description": "-55℃~+150℃ 200mA 2uA 30V 500mW 600mA 800mV@100mA Standalone SOD-123 Schottky Diodes ROHS",
+  "package": "SOD-123",
+  "library_type": "expand",
+  "preferred_flag": "$undefined",
+  "assembly_flag": false,
+  "assembly_mode": "smtWeld",
+  "datasheet_url": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308281443_hongjiacheng-BAT54W_C7502705.pdf",
+  "attributes": {
+    "Voltage - Forward(Vf@If)": "800mV@100mA",
+    "Power Dissipation": "500mW",
+    "Non-Repetitive Peak Forward Surge Current": "600mA",
+    "Voltage - DC Reverse(Vr)": "30V",
+    "Operating Junction Temperature Range": "-55℃~+150℃",
+    "Diode Configuration": "Standalone",
+    "Current - Rectified": "200mA",
+    "Reverse Leakage Current (Ir)": "2uA"
+  },
+  "price_tiers_usd": [
+    {
+      "minimum_quantity": 1,
+      "maximum_quantity": 499,
+      "unit_price": 0.0082
+    },
+    {
+      "minimum_quantity": 500,
+      "maximum_quantity": 2999,
+      "unit_price": 0.0074
+    },
+    {
+      "minimum_quantity": 3000,
+      "maximum_quantity": 5999,
+      "unit_price": 0.0066
+    },
+    {
+      "minimum_quantity": 6000,
+      "maximum_quantity": 23999,
+      "unit_price": 0.0064
+    },
+    {
+      "minimum_quantity": 24000,
+      "maximum_quantity": 50999,
+      "unit_price": 0.0061
+    },
+    {
+      "minimum_quantity": 51000,
+      "maximum_quantity": -1,
+      "unit_price": 0.006
+    }
+  ],
+  "stock": {
+    "isBuyComponent": "1",
+    "allowPostFlag": true,
+    "miniNumLimit": "$undefined",
+    "preMinPurchaseNum": 1220,
+    "encapsulationNumber": 3000,
+    "canPresaleNumber": 96284,
+    "overseasStockCount": 98544,
+    "initialPrice": 0.0082,
+    "lossNumber": 4,
+    "largeUsageLossRatio": 0.004,
+    "leastPatchNumber": 15,
+    "noBuyReason": null
+  }
+}

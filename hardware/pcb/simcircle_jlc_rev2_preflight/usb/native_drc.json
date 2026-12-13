@@ -1,0 +1,372 @@
+{
+  "source_sha256": {
+    "simcircle_jlc_rev1.kicad_pcb": "11023303943d5fde38ba463a6ef055ecb54f5f6834578beebf9ce03849100948",
+    "simcircle_jlc_rev1.kicad_pro": "98a792ed2d89471adc166460e3357c5b9075fc74ab5ef975a397948891a5c9d5",
+    "USB_C_GCT_USB4110_JLC_NPTH020.kicad_mod": "781d7f77a65938748d143abf20f73cc4142f605217e469455221b4492cf02626",
+    "simcircle_jlc_rev1.kicad_sch": "636b73a45a4a914b81b18b550c1665313bbfd015c6db077d1e9c192849966516"
+  },
+  "scope": "Geometry trials only. Temporary J2 pattern and corresponding local library copy retain the original identity, graphics and schematic pin map. No MPN, assembly origin or library release is validated. All trials refill zones, use native 0.127 mm net class and 0.2 mm hole clearance, and retain unchanged U2/U3 copper. Original and alternate via ring rules are explicitly reported. Scratch files removed.",
+  "cases": [
+    {
+      "case": "control",
+      "nominal_contact_length": null,
+      "peg_center_xy": [
+        100,
+        87.455
+      ],
+      "via_diameter": 0.45,
+      "via_drill": 0.2,
+      "min_via_ring": 0.125,
+      "untouched_segments": 1825,
+      "violations": 0,
+      "types": {},
+      "examples": [],
+      "unconnected": 0,
+      "parity_errors": 0,
+      "kicad": "10.0.6"
+    },
+    {
+      "case": "center_forward",
+      "nominal_contact_length": 1.1,
+      "peg_center_xy": [
+        100,
+        87.405
+      ],
+      "via_diameter": 0.45,
+      "via_drill": 0.2,
+      "min_via_ring": 0.125,
+      "untouched_segments": 1825,
+      "violations": 0,
+      "types": {},
+      "examples": [],
+      "unconnected": 0,
+      "parity_errors": 0,
+      "kicad": "10.0.6"
+    },
+    {
+      "case": "center_forward_045",
+      "nominal_contact_length": 1.1,
+      "peg_center_xy": [
+        100,
+        87.405
+      ],
+      "via_diameter": 0.45,
+      "via_drill": 0.3,
+      "min_via_ring": 0.075,
+      "untouched_segments": 1825,
+      "violations": 0,
+      "types": {},
+      "examples": [],
+      "unconnected": 0,
+      "parity_errors": 0,
+      "kicad": "10.0.6"
+    },
+    {
+      "case": "center_forward_045_longer",
+      "nominal_contact_length": 1.15,
+      "peg_center_xy": [
+        100,
+        87.405
+      ],
+      "via_diameter": 0.45,
+      "via_drill": 0.3,
+      "min_via_ring": 0.075,
+      "untouched_segments": 1825,
+      "violations": 0,
+      "types": {},
+      "examples": [],
+      "unconnected": 0,
+      "parity_errors": 0,
+      "kicad": "10.0.6"
+    },
+    {
+      "case": "center_forward_045_longest",
+      "nominal_contact_length": 1.2,
+      "peg_center_xy": [
+        100,
+        87.405
+      ],
+      "via_diameter": 0.45,
+      "via_drill": 0.3,
+      "min_via_ring": 0.075,
+      "untouched_segments": 1825,
+      "violations": 4,
+      "types": {
+        "hole_clearance": 4
+      },
+      "examples": [
+        {
+          "description": "Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.1944 mm)",
+          "items": [
+            {
+              "description": "Pad B12 [GND] of J2 on B.Cu",
+              "pos": {
+                "x": 96.8,
+                "y": 88.505
+              },
+              "uuid": "b984be51-e4a0-4eec-8ca5-033ecbeed68c"
+            },
+            {
+              "description": "NPTH pad of J2",
+              "pos": {
+                "x": 97.11,
+                "y": 87.405
+              },
+              "uuid": "64395e77-57f7-4123-80c8-77a7ab2617ce"
+            }
+          ],
+          "severity": "error",
+          "type": "hole_clearance"
+        },
+        {
+          "description": "Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.1944 mm)",
+          "items": [
+            {
+              "description": "Pad B1 [GND] of J2 on B.Cu",
+              "pos": {
+                "x": 103.2,
+                "y": 88.505
+              },
+              "uuid": "f5e584d7-46ca-4b2f-8da4-b711bdfb1222"
+            },
+            {
+              "description": "NPTH pad of J2",
+              "pos": {
+                "x": 102.89,
+                "y": 87.405
+              },
+              "uuid": "8a6afe41-1215-482b-a094-ce9f32f96527"
+            }
+          ],
+          "severity": "error",
+          "type": "hole_clearance"
+        },
+        {
+          "description": "Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.1944 mm)",
+          "items": [
+            {
+              "description": "Pad A1 [GND] of J2 on B.Cu",
+              "pos": {
+                "x": 96.8,
+                "y": 88.505
+              },
+              "uuid": "efcdc675-1c8f-442c-8b8b-36c27dbf72a9"
+            },
+            {
+              "description": "NPTH pad of J2",
+              "pos": {
+                "x": 97.11,
+                "y": 87.405
+              },
+              "uuid": "64395e77-57f7-4123-80c8-77a7ab2617ce"
+            }
+          ],
+          "severity": "error",
+          "type": "hole_clearance"
+        },
+        {
+          "description": "Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.1944 mm)",
+          "items": [
+            {
+              "description": "Pad A12 [GND] of J2 on B.Cu",
+              "pos": {
+                "x": 103.2,
+                "y": 88.505
+              },
+              "uuid": "16d02ee6-4472-48d3-ba77-b93a79e23630"
+            },
+            {
+              "description": "NPTH pad of J2",
+              "pos": {
+                "x": 102.89,
+                "y": 87.405
+              },
+              "uuid": "8a6afe41-1215-482b-a094-ce9f32f96527"
+            }
+          ],
+          "severity": "error",
+          "type": "hole_clearance"
+        }
+      ],
+      "unconnected": 0,
+      "parity_errors": 0,
+      "kicad": "10.0.6"
+    },
+    {
+      "case": "center_same_pegs_045",
+      "nominal_contact_length": 1.1,
+      "peg_center_xy": [
+        100,
+        87.455
+      ],
+      "via_diameter": 0.45,
+      "via_drill": 0.3,
+      "min_via_ring": 0.075,
+      "untouched_segments": 1825,
+      "violations": 0,
+      "types": {},
+      "examples": [],
+      "unconnected": 0,
+      "parity_errors": 0,
+      "kicad": "10.0.6"
+    },
+    {
+      "case": "left_045",
+      "nominal_contact_length": 1.1,
+      "peg_center_xy": [
+        99.9,
+        87.405
+      ],
+      "via_diameter": 0.45,
+      "via_drill": 0.3,
+      "min_via_ring": 0.075,
+      "untouched_segments": 1825,
+      "violations": 1,
+      "types": {
+        "hole_clearance": 1
+      },
+      "examples": [
+        {
+          "description": "Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.1965 mm)",
+          "items": [
+            {
+              "description": "Track [VBUS] on B.Cu, length 0.5657 mm",
+              "pos": {
+                "x": 102.0,
+                "y": 87.6
+              },
+              "uuid": "f5917972-dc5e-470e-90b7-515bd156510e"
+            },
+            {
+              "description": "NPTH pad of J2",
+              "pos": {
+                "x": 102.79,
+                "y": 87.405
+              },
+              "uuid": "8a6afe41-1215-482b-a094-ce9f32f96527"
+            }
+          ],
+          "severity": "error",
+          "type": "hole_clearance"
+        }
+      ],
+      "unconnected": 0,
+      "parity_errors": 0,
+      "kicad": "10.0.6"
+    },
+    {
+      "case": "right_045",
+      "nominal_contact_length": 1.1,
+      "peg_center_xy": [
+        100.1,
+        87.405
+      ],
+      "via_diameter": 0.45,
+      "via_drill": 0.3,
+      "min_via_ring": 0.075,
+      "untouched_segments": 1825,
+      "violations": 4,
+      "types": {
+        "clearance": 2,
+        "hole_clearance": 2
+      },
+      "examples": [
+        {
+          "description": "Clearance violation ( clearance 0.1270 mm; actual 0.1250 mm)",
+          "items": [
+            {
+              "description": "Pad A12 [GND] of J2 on B.Cu",
+              "pos": {
+                "x": 103.3,
+                "y": 88.555
+              },
+              "uuid": "16d02ee6-4472-48d3-ba77-b93a79e23630"
+            },
+            {
+              "description": "Track [USB_EN2] on B.Cu, length 2.1500 mm",
+              "pos": {
+                "x": 103.8,
+                "y": 86.875
+              },
+              "uuid": "7ec18706-8bcc-4d43-9015-eff0bbe586d9"
+            }
+          ],
+          "severity": "error",
+          "type": "clearance"
+        },
+        {
+          "description": "Clearance violation ( clearance 0.1270 mm; actual 0.1250 mm)",
+          "items": [
+            {
+              "description": "Track [USB_EN2] on B.Cu, length 2.1500 mm",
+              "pos": {
+                "x": 103.8,
+                "y": 86.875
+              },
+              "uuid": "7ec18706-8bcc-4d43-9015-eff0bbe586d9"
+            },
+            {
+              "description": "Pad B1 [GND] of J2 on B.Cu",
+              "pos": {
+                "x": 103.3,
+                "y": 88.555
+              },
+              "uuid": "f5e584d7-46ca-4b2f-8da4-b711bdfb1222"
+            }
+          ],
+          "severity": "error",
+          "type": "clearance"
+        },
+        {
+          "description": "Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.1965 mm)",
+          "items": [
+            {
+              "description": "Track [VBUS] on B.Cu, length 0.5657 mm",
+              "pos": {
+                "x": 97.6,
+                "y": 88.0
+              },
+              "uuid": "be688e21-1888-461b-a410-242f04382f75"
+            },
+            {
+              "description": "NPTH pad of J2",
+              "pos": {
+                "x": 97.21,
+                "y": 87.405
+              },
+              "uuid": "64395e77-57f7-4123-80c8-77a7ab2617ce"
+            }
+          ],
+          "severity": "error",
+          "type": "hole_clearance"
+        },
+        {
+          "description": "Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.1861 mm)",
+          "items": [
+            {
+              "description": "Track [3V3] on F.Cu, length 2.8991 mm",
+              "pos": {
+                "x": 96.65,
+                "y": 88.9
+              },
+              "uuid": "6fedd262-5016-457b-892b-663d74233713"
+            },
+            {
+              "description": "NPTH pad of J2",
+              "pos": {
+                "x": 97.21,
+                "y": 87.405
+              },
+              "uuid": "64395e77-57f7-4123-80c8-77a7ab2617ce"
+            }
+          ],
+          "severity": "error",
+          "type": "hole_clearance"
+        }
+      ],
+      "unconnected": 0,
+      "parity_errors": 0,
+      "kicad": "10.0.6"
+    }
+  ]
+}

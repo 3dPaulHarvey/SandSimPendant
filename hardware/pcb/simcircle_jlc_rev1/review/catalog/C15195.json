@@ -1,0 +1,68 @@
+{
+  "code": "C15195",
+  "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C15195",
+  "part_page": "https://jlcpcb.com/partdetail/C15195",
+  "fetched_at_utc": "2026-12-11T05:55:36.340424+00:00",
+  "server_http_date": "Fri, 11 Dec 2026 05:55:36 GMT",
+  "response_sha256": "9a693967655f99e502713e10ffc48e5d011a4693d17f527c9c1df0ddf76fc35b",
+  "info": {
+    "componentModelEn": "CL05B103KB5NNNC",
+    "componentBrandEn": "Samsung Electro-Mechanics",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "base",
+    "assemblyMode": "smtWeld",
+    "preMinPurchaseNum": 3471,
+    "minPurchaseNum": 1,
+    "miniNumLimit": null,
+    "stockCount": 5107596,
+    "overseasStockCount": 5107596,
+    "canPresaleNumber": 3856182,
+    "initialPrice": 0.0038,
+    "xrayFlag": false,
+    "fixtureFlag": false,
+    "dataManualOfficialLink": "",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B103KB5NNNC_C15195.pdf",
+    "lossNumber": 15,
+    "largeUsageLossRatio": 0.004,
+    "leastPatchNumber": 20
+  },
+  "price_tiers": [
+    {
+      "min_qty": 1,
+      "max_qty": 999,
+      "unit_usd": 0.0038
+    },
+    {
+      "min_qty": 1000,
+      "max_qty": 2999,
+      "unit_usd": 0.003
+    },
+    {
+      "min_qty": 3000,
+      "max_qty": 9999,
+      "unit_usd": 0.0026
+    },
+    {
+      "min_qty": 10000,
+      "max_qty": 49999,
+      "unit_usd": 0.0024
+    },
+    {
+      "min_qty": 50000,
+      "max_qty": 50199,
+      "unit_usd": 0.0023
+    },
+    {
+      "min_qty": 50200,
+      "max_qty": -1,
+      "unit_usd": 0.0023
+    }
+  ],
+  "prices_at_quantity": {
+    "5": 0.0038,
+    "10": 0.0038,
+    "25": 0.0038,
+    "50": 0.0038
+  },
+  "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+}

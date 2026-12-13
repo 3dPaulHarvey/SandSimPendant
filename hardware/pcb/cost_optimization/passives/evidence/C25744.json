@@ -1,0 +1,70 @@
+{
+  "code": "C25744",
+  "url": "https://jlcpcb.com/partdetail/C25744",
+  "retrieved_utc": "2026-12-11T02:06:55.194451+00:00",
+  "html_sha256": "72cfa8045ed9ca0496e2ec75db0407f14202362895c132e1c7c8a5d1f41ffcf2",
+  "mpn": "0402WGF1002TCE",
+  "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+  "description": "-55℃~+155℃ 10kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+  "package": "0402",
+  "library_type": "base",
+  "preferred_flag": "$undefined",
+  "assembly_flag": false,
+  "assembly_mode": "smtWeld",
+  "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf",
+  "attributes": {
+    "Resistance": "10kΩ",
+    "Operating Temperature": "-55℃~+155℃",
+    "Power(Watts)": "62.5mW",
+    "Type": "Thick Film Resistor",
+    "Voltage-Supply(Max)": "50V",
+    "Tolerance": "±1%",
+    "Temperature Coefficient": "±100ppm/℃"
+  },
+  "price_tiers_usd": [
+    {
+      "minimum_quantity": 1,
+      "maximum_quantity": 999,
+      "unit_price": 0.0009
+    },
+    {
+      "minimum_quantity": 1000,
+      "maximum_quantity": 2999,
+      "unit_price": 0.0007
+    },
+    {
+      "minimum_quantity": 3000,
+      "maximum_quantity": 9999,
+      "unit_price": 0.0006
+    },
+    {
+      "minimum_quantity": 10000,
+      "maximum_quantity": 49999,
+      "unit_price": 0.0005
+    },
+    {
+      "minimum_quantity": 50000,
+      "maximum_quantity": 50199,
+      "unit_price": 0.0005
+    },
+    {
+      "minimum_quantity": 50200,
+      "maximum_quantity": -1,
+      "unit_price": 0.0005
+    }
+  ],
+  "stock": {
+    "isBuyComponent": "1",
+    "allowPostFlag": true,
+    "miniNumLimit": "$undefined",
+    "preMinPurchaseNum": 10000,
+    "encapsulationNumber": 10000,
+    "canPresaleNumber": 26658058,
+    "overseasStockCount": 32535703,
+    "initialPrice": 0.0009,
+    "lossNumber": 15,
+    "largeUsageLossRatio": 0.005,
+    "leastPatchNumber": 20,
+    "noBuyReason": null
+  }
+}

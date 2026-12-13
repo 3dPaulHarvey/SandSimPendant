@@ -1,0 +1,4548 @@
+{
+  "C1": {
+    "code": "C86038",
+    "mpn": "GRM21BR71A106KE51L",
+    "manufacturer": "Murata Electronics",
+    "package": "0805",
+    "library_type": "expand",
+    "stock": 24512,
+    "source": "https://jlcpcb.com/partdetail/C86038",
+    "retrieved": "2026-12-11T02:07:56.230976+00:00",
+    "tiers": [
+      [
+        1,
+        99,
+        0.0878
+      ],
+      [
+        100,
+        299,
+        0.073
+      ],
+      [
+        300,
+        2999,
+        0.0654
+      ],
+      [
+        3000,
+        5999,
+        0.0599
+      ],
+      [
+        6000,
+        8999,
+        0.0555
+      ],
+      [
+        9000,
+        -1,
+        0.0532
+      ]
+    ],
+    "loss": 8,
+    "least": 20,
+    "evidence": "power/C86038.json",
+    "refs": [
+      "C1",
+      "C17",
+      "C18",
+      "C20",
+      "C21"
+    ],
+    "qty": 5,
+    "notes": "Retain exact 10 uF 10 V X7R 0805 power capacitors and their existing bias behavior. | Conservative2x10uF input bank; verify effective capacitance at4.4V.",
+    "decision": "retained_original; retained_in_redesign",
+    "original_mpns": "GRM21BR71A106KE51L",
+    "prices": {
+      "5": 0.0878,
+      "10": 0.0878,
+      "25": 0.073,
+      "50": 0.073
+    },
+    "per_board": {
+      "5": 0.439,
+      "10": 0.439,
+      "25": 0.365,
+      "50": 0.365
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410010301_Murata-Electronics-GRM21BR71A106KE51L_C86038.pdf"
+  },
+  "C17": {
+    "code": "C86038",
+    "mpn": "GRM21BR71A106KE51L",
+    "manufacturer": "Murata Electronics",
+    "package": "0805",
+    "library_type": "expand",
+    "stock": 24512,
+    "source": "https://jlcpcb.com/partdetail/C86038",
+    "retrieved": "2026-12-11T02:07:56.230976+00:00",
+    "tiers": [
+      [
+        1,
+        99,
+        0.0878
+      ],
+      [
+        100,
+        299,
+        0.073
+      ],
+      [
+        300,
+        2999,
+        0.0654
+      ],
+      [
+        3000,
+        5999,
+        0.0599
+      ],
+      [
+        6000,
+        8999,
+        0.0555
+      ],
+      [
+        9000,
+        -1,
+        0.0532
+      ]
+    ],
+    "loss": 8,
+    "least": 20,
+    "evidence": "power/C86038.json",
+    "refs": [
+      "C1",
+      "C17",
+      "C18",
+      "C20",
+      "C21"
+    ],
+    "qty": 5,
+    "notes": "Retain exact 10 uF 10 V X7R 0805 power capacitors and their existing bias behavior. | Conservative2x10uF input bank; verify effective capacitance at4.4V.",
+    "decision": "retained_original; retained_in_redesign",
+    "original_mpns": "GRM21BR71A106KE51L",
+    "prices": {
+      "5": 0.0878,
+      "10": 0.0878,
+      "25": 0.073,
+      "50": 0.073
+    },
+    "per_board": {
+      "5": 0.439,
+      "10": 0.439,
+      "25": 0.365,
+      "50": 0.365
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410010301_Murata-Electronics-GRM21BR71A106KE51L_C86038.pdf"
+  },
+  "C18": {
+    "code": "C86038",
+    "mpn": "GRM21BR71A106KE51L",
+    "manufacturer": "Murata Electronics",
+    "package": "0805",
+    "library_type": "expand",
+    "stock": 24512,
+    "source": "https://jlcpcb.com/partdetail/C86038",
+    "retrieved": "2026-12-11T02:07:56.230976+00:00",
+    "tiers": [
+      [
+        1,
+        99,
+        0.0878
+      ],
+      [
+        100,
+        299,
+        0.073
+      ],
+      [
+        300,
+        2999,
+        0.0654
+      ],
+      [
+        3000,
+        5999,
+        0.0599
+      ],
+      [
+        6000,
+        8999,
+        0.0555
+      ],
+      [
+        9000,
+        -1,
+        0.0532
+      ]
+    ],
+    "loss": 8,
+    "least": 20,
+    "evidence": "power/C86038.json",
+    "refs": [
+      "C1",
+      "C17",
+      "C18",
+      "C20",
+      "C21"
+    ],
+    "qty": 5,
+    "notes": "Retain exact 10 uF 10 V X7R 0805 power capacitors and their existing bias behavior. | Conservative2x10uF input bank; verify effective capacitance at4.4V.",
+    "decision": "retained_original; retained_in_redesign",
+    "original_mpns": "GRM21BR71A106KE51L",
+    "prices": {
+      "5": 0.0878,
+      "10": 0.0878,
+      "25": 0.073,
+      "50": 0.073
+    },
+    "per_board": {
+      "5": 0.439,
+      "10": 0.439,
+      "25": 0.365,
+      "50": 0.365
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410010301_Murata-Electronics-GRM21BR71A106KE51L_C86038.pdf"
+  },
+  "C20": {
+    "code": "C86038",
+    "mpn": "GRM21BR71A106KE51L",
+    "manufacturer": "Murata Electronics",
+    "package": "0805",
+    "library_type": "expand",
+    "stock": 24512,
+    "source": "https://jlcpcb.com/partdetail/C86038",
+    "retrieved": "2026-12-11T02:07:56.230976+00:00",
+    "tiers": [
+      [
+        1,
+        99,
+        0.0878
+      ],
+      [
+        100,
+        299,
+        0.073
+      ],
+      [
+        300,
+        2999,
+        0.0654
+      ],
+      [
+        3000,
+        5999,
+        0.0599
+      ],
+      [
+        6000,
+        8999,
+        0.0555
+      ],
+      [
+        9000,
+        -1,
+        0.0532
+      ]
+    ],
+    "loss": 8,
+    "least": 20,
+    "evidence": "power/C86038.json",
+    "refs": [
+      "C1",
+      "C17",
+      "C18",
+      "C20",
+      "C21"
+    ],
+    "qty": 5,
+    "notes": "Retain exact 10 uF 10 V X7R 0805 power capacitors and their existing bias behavior. | Conservative2x10uF input bank; verify effective capacitance at4.4V.",
+    "decision": "retained_original; retained_in_redesign",
+    "original_mpns": "GRM21BR71A106KE51L",
+    "prices": {
+      "5": 0.0878,
+      "10": 0.0878,
+      "25": 0.073,
+      "50": 0.073
+    },
+    "per_board": {
+      "5": 0.439,
+      "10": 0.439,
+      "25": 0.365,
+      "50": 0.365
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410010301_Murata-Electronics-GRM21BR71A106KE51L_C86038.pdf"
+  },
+  "C21": {
+    "code": "C86038",
+    "mpn": "GRM21BR71A106KE51L",
+    "manufacturer": "Murata Electronics",
+    "package": "0805",
+    "library_type": "expand",
+    "stock": 24512,
+    "source": "https://jlcpcb.com/partdetail/C86038",
+    "retrieved": "2026-12-11T02:07:56.230976+00:00",
+    "tiers": [
+      [
+        1,
+        99,
+        0.0878
+      ],
+      [
+        100,
+        299,
+        0.073
+      ],
+      [
+        300,
+        2999,
+        0.0654
+      ],
+      [
+        3000,
+        5999,
+        0.0599
+      ],
+      [
+        6000,
+        8999,
+        0.0555
+      ],
+      [
+        9000,
+        -1,
+        0.0532
+      ]
+    ],
+    "loss": 8,
+    "least": 20,
+    "evidence": "power/C86038.json",
+    "refs": [
+      "C1",
+      "C17",
+      "C18",
+      "C20",
+      "C21"
+    ],
+    "qty": 5,
+    "notes": "Retain exact 10 uF 10 V X7R 0805 power capacitors and their existing bias behavior. | Conservative2x10uF input bank; verify effective capacitance at4.4V.",
+    "decision": "retained_original; retained_in_redesign",
+    "original_mpns": "GRM21BR71A106KE51L",
+    "prices": {
+      "5": 0.0878,
+      "10": 0.0878,
+      "25": 0.073,
+      "50": 0.073
+    },
+    "per_board": {
+      "5": 0.439,
+      "10": 0.439,
+      "25": 0.365,
+      "50": 0.365
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410010301_Murata-Electronics-GRM21BR71A106KE51L_C86038.pdf"
+  },
+  "C2": {
+    "code": "C59782",
+    "mpn": "CL10B105KO8NNNC",
+    "manufacturer": "Samsung Electro-Mechanics",
+    "package": "0603",
+    "library_type": "expand",
+    "stock": 1181752,
+    "source": "https://jlcpcb.com/partdetail/C59782",
+    "retrieved": "2026-12-11T02:05:40.135739+00:00",
+    "tiers": [
+      [
+        1,
+        99,
+        0.0068
+      ],
+      [
+        100,
+        299,
+        0.0052
+      ],
+      [
+        300,
+        999,
+        0.0044
+      ],
+      [
+        1000,
+        3999,
+        0.0039
+      ],
+      [
+        4000,
+        7999,
+        0.0036
+      ],
+      [
+        8000,
+        -1,
+        0.0035
+      ]
+    ],
+    "loss": 14,
+    "least": 20,
+    "evidence": "passives/evidence/C59782.json",
+    "refs": [
+      "C2",
+      "C4",
+      "C9",
+      "C10",
+      "C16"
+    ],
+    "qty": 5,
+    "notes": "1 uF 16 V X7R 10%, 0603; verify manufacturer body and capacitance curves before substitution release.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "C1608X7R1C105K080AC",
+    "prices": {
+      "5": 0.0068,
+      "10": 0.0068,
+      "25": 0.0052,
+      "50": 0.0052
+    },
+    "per_board": {
+      "5": 0.034,
+      "10": 0.034,
+      "25": 0.026,
+      "50": 0.026
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10B105KO8NNNC_C59782.pdf"
+  },
+  "C4": {
+    "code": "C59782",
+    "mpn": "CL10B105KO8NNNC",
+    "manufacturer": "Samsung Electro-Mechanics",
+    "package": "0603",
+    "library_type": "expand",
+    "stock": 1181752,
+    "source": "https://jlcpcb.com/partdetail/C59782",
+    "retrieved": "2026-12-11T02:05:40.135739+00:00",
+    "tiers": [
+      [
+        1,
+        99,
+        0.0068
+      ],
+      [
+        100,
+        299,
+        0.0052
+      ],
+      [
+        300,
+        999,
+        0.0044
+      ],
+      [
+        1000,
+        3999,
+        0.0039
+      ],
+      [
+        4000,
+        7999,
+        0.0036
+      ],
+      [
+        8000,
+        -1,
+        0.0035
+      ]
+    ],
+    "loss": 14,
+    "least": 20,
+    "evidence": "passives/evidence/C59782.json",
+    "refs": [
+      "C2",
+      "C4",
+      "C9",
+      "C10",
+      "C16"
+    ],
+    "qty": 5,
+    "notes": "1 uF 16 V X7R 10%, 0603; verify manufacturer body and capacitance curves before substitution release.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "C1608X7R1C105K080AC",
+    "prices": {
+      "5": 0.0068,
+      "10": 0.0068,
+      "25": 0.0052,
+      "50": 0.0052
+    },
+    "per_board": {
+      "5": 0.034,
+      "10": 0.034,
+      "25": 0.026,
+      "50": 0.026
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10B105KO8NNNC_C59782.pdf"
+  },
+  "C9": {
+    "code": "C59782",
+    "mpn": "CL10B105KO8NNNC",
+    "manufacturer": "Samsung Electro-Mechanics",
+    "package": "0603",
+    "library_type": "expand",
+    "stock": 1181752,
+    "source": "https://jlcpcb.com/partdetail/C59782",
+    "retrieved": "2026-12-11T02:05:40.135739+00:00",
+    "tiers": [
+      [
+        1,
+        99,
+        0.0068
+      ],
+      [
+        100,
+        299,
+        0.0052
+      ],
+      [
+        300,
+        999,
+        0.0044
+      ],
+      [
+        1000,
+        3999,
+        0.0039
+      ],
+      [
+        4000,
+        7999,
+        0.0036
+      ],
+      [
+        8000,
+        -1,
+        0.0035
+      ]
+    ],
+    "loss": 14,
+    "least": 20,
+    "evidence": "passives/evidence/C59782.json",
+    "refs": [
+      "C2",
+      "C4",
+      "C9",
+      "C10",
+      "C16"
+    ],
+    "qty": 5,
+    "notes": "1 uF 16 V X7R 10%, 0603; verify manufacturer body and capacitance curves before substitution release.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "C1608X7R1C105K080AC",
+    "prices": {
+      "5": 0.0068,
+      "10": 0.0068,
+      "25": 0.0052,
+      "50": 0.0052
+    },
+    "per_board": {
+      "5": 0.034,
+      "10": 0.034,
+      "25": 0.026,
+      "50": 0.026
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10B105KO8NNNC_C59782.pdf"
+  },
+  "C10": {
+    "code": "C59782",
+    "mpn": "CL10B105KO8NNNC",
+    "manufacturer": "Samsung Electro-Mechanics",
+    "package": "0603",
+    "library_type": "expand",
+    "stock": 1181752,
+    "source": "https://jlcpcb.com/partdetail/C59782",
+    "retrieved": "2026-12-11T02:05:40.135739+00:00",
+    "tiers": [
+      [
+        1,
+        99,
+        0.0068
+      ],
+      [
+        100,
+        299,
+        0.0052
+      ],
+      [
+        300,
+        999,
+        0.0044
+      ],
+      [
+        1000,
+        3999,
+        0.0039
+      ],
+      [
+        4000,
+        7999,
+        0.0036
+      ],
+      [
+        8000,
+        -1,
+        0.0035
+      ]
+    ],
+    "loss": 14,
+    "least": 20,
+    "evidence": "passives/evidence/C59782.json",
+    "refs": [
+      "C2",
+      "C4",
+      "C9",
+      "C10",
+      "C16"
+    ],
+    "qty": 5,
+    "notes": "1 uF 16 V X7R 10%, 0603; verify manufacturer body and capacitance curves before substitution release.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "C1608X7R1C105K080AC",
+    "prices": {
+      "5": 0.0068,
+      "10": 0.0068,
+      "25": 0.0052,
+      "50": 0.0052
+    },
+    "per_board": {
+      "5": 0.034,
+      "10": 0.034,
+      "25": 0.026,
+      "50": 0.026
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10B105KO8NNNC_C59782.pdf"
+  },
+  "C16": {
+    "code": "C59782",
+    "mpn": "CL10B105KO8NNNC",
+    "manufacturer": "Samsung Electro-Mechanics",
+    "package": "0603",
+    "library_type": "expand",
+    "stock": 1181752,
+    "source": "https://jlcpcb.com/partdetail/C59782",
+    "retrieved": "2026-12-11T02:05:40.135739+00:00",
+    "tiers": [
+      [
+        1,
+        99,
+        0.0068
+      ],
+      [
+        100,
+        299,
+        0.0052
+      ],
+      [
+        300,
+        999,
+        0.0044
+      ],
+      [
+        1000,
+        3999,
+        0.0039
+      ],
+      [
+        4000,
+        7999,
+        0.0036
+      ],
+      [
+        8000,
+        -1,
+        0.0035
+      ]
+    ],
+    "loss": 14,
+    "least": 20,
+    "evidence": "passives/evidence/C59782.json",
+    "refs": [
+      "C2",
+      "C4",
+      "C9",
+      "C10",
+      "C16"
+    ],
+    "qty": 5,
+    "notes": "1 uF 16 V X7R 10%, 0603; verify manufacturer body and capacitance curves before substitution release.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "C1608X7R1C105K080AC",
+    "prices": {
+      "5": 0.0068,
+      "10": 0.0068,
+      "25": 0.0052,
+      "50": 0.0052
+    },
+    "per_board": {
+      "5": 0.034,
+      "10": 0.034,
+      "25": 0.026,
+      "50": 0.026
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10B105KO8NNNC_C59782.pdf"
+  },
+  "C3": {
+    "code": "C1525",
+    "mpn": "CL05B104KO5NNNC",
+    "manufacturer": "Samsung Electro-Mechanics",
+    "package": "0402",
+    "library_type": "base",
+    "stock": 29735282,
+    "source": "https://jlcpcb.com/partdetail/C1525",
+    "retrieved": "2026-12-11T02:02:37.138180+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0021
+      ],
+      [
+        1000,
+        2999,
+        0.0016
+      ],
+      [
+        3000,
+        9999,
+        0.0013
+      ],
+      [
+        10000,
+        49999,
+        0.0012
+      ],
+      [
+        50000,
+        50199,
+        0.0011
+      ],
+      [
+        50200,
+        -1,
+        0.0011
+      ]
+    ],
+    "loss": 15,
+    "least": 20,
+    "evidence": "passives/evidence/C1525.json",
+    "refs": [
+      "C3",
+      "C6",
+      "C7",
+      "C8",
+      "C14",
+      "C25"
+    ],
+    "qty": 6,
+    "notes": "100 nF 16 V X7R 10%, 0402, same nominal ratings.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "GRM155R71C104KA88D",
+    "prices": {
+      "5": 0.0021,
+      "10": 0.0021,
+      "25": 0.0021,
+      "50": 0.0021
+    },
+    "per_board": {
+      "5": 0.0126,
+      "10": 0.0126,
+      "25": 0.0126,
+      "50": 0.0126
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KO5NNNC_C1525.pdf"
+  },
+  "C6": {
+    "code": "C1525",
+    "mpn": "CL05B104KO5NNNC",
+    "manufacturer": "Samsung Electro-Mechanics",
+    "package": "0402",
+    "library_type": "base",
+    "stock": 29735282,
+    "source": "https://jlcpcb.com/partdetail/C1525",
+    "retrieved": "2026-12-11T02:02:37.138180+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0021
+      ],
+      [
+        1000,
+        2999,
+        0.0016
+      ],
+      [
+        3000,
+        9999,
+        0.0013
+      ],
+      [
+        10000,
+        49999,
+        0.0012
+      ],
+      [
+        50000,
+        50199,
+        0.0011
+      ],
+      [
+        50200,
+        -1,
+        0.0011
+      ]
+    ],
+    "loss": 15,
+    "least": 20,
+    "evidence": "passives/evidence/C1525.json",
+    "refs": [
+      "C3",
+      "C6",
+      "C7",
+      "C8",
+      "C14",
+      "C25"
+    ],
+    "qty": 6,
+    "notes": "100 nF 16 V X7R 10%, 0402, same nominal ratings.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "GRM155R71C104KA88D",
+    "prices": {
+      "5": 0.0021,
+      "10": 0.0021,
+      "25": 0.0021,
+      "50": 0.0021
+    },
+    "per_board": {
+      "5": 0.0126,
+      "10": 0.0126,
+      "25": 0.0126,
+      "50": 0.0126
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KO5NNNC_C1525.pdf"
+  },
+  "C7": {
+    "code": "C1525",
+    "mpn": "CL05B104KO5NNNC",
+    "manufacturer": "Samsung Electro-Mechanics",
+    "package": "0402",
+    "library_type": "base",
+    "stock": 29735282,
+    "source": "https://jlcpcb.com/partdetail/C1525",
+    "retrieved": "2026-12-11T02:02:37.138180+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0021
+      ],
+      [
+        1000,
+        2999,
+        0.0016
+      ],
+      [
+        3000,
+        9999,
+        0.0013
+      ],
+      [
+        10000,
+        49999,
+        0.0012
+      ],
+      [
+        50000,
+        50199,
+        0.0011
+      ],
+      [
+        50200,
+        -1,
+        0.0011
+      ]
+    ],
+    "loss": 15,
+    "least": 20,
+    "evidence": "passives/evidence/C1525.json",
+    "refs": [
+      "C3",
+      "C6",
+      "C7",
+      "C8",
+      "C14",
+      "C25"
+    ],
+    "qty": 6,
+    "notes": "100 nF 16 V X7R 10%, 0402, same nominal ratings.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "GRM155R71C104KA88D",
+    "prices": {
+      "5": 0.0021,
+      "10": 0.0021,
+      "25": 0.0021,
+      "50": 0.0021
+    },
+    "per_board": {
+      "5": 0.0126,
+      "10": 0.0126,
+      "25": 0.0126,
+      "50": 0.0126
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KO5NNNC_C1525.pdf"
+  },
+  "C8": {
+    "code": "C1525",
+    "mpn": "CL05B104KO5NNNC",
+    "manufacturer": "Samsung Electro-Mechanics",
+    "package": "0402",
+    "library_type": "base",
+    "stock": 29735282,
+    "source": "https://jlcpcb.com/partdetail/C1525",
+    "retrieved": "2026-12-11T02:02:37.138180+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0021
+      ],
+      [
+        1000,
+        2999,
+        0.0016
+      ],
+      [
+        3000,
+        9999,
+        0.0013
+      ],
+      [
+        10000,
+        49999,
+        0.0012
+      ],
+      [
+        50000,
+        50199,
+        0.0011
+      ],
+      [
+        50200,
+        -1,
+        0.0011
+      ]
+    ],
+    "loss": 15,
+    "least": 20,
+    "evidence": "passives/evidence/C1525.json",
+    "refs": [
+      "C3",
+      "C6",
+      "C7",
+      "C8",
+      "C14",
+      "C25"
+    ],
+    "qty": 6,
+    "notes": "100 nF 16 V X7R 10%, 0402, same nominal ratings.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "GRM155R71C104KA88D",
+    "prices": {
+      "5": 0.0021,
+      "10": 0.0021,
+      "25": 0.0021,
+      "50": 0.0021
+    },
+    "per_board": {
+      "5": 0.0126,
+      "10": 0.0126,
+      "25": 0.0126,
+      "50": 0.0126
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KO5NNNC_C1525.pdf"
+  },
+  "C14": {
+    "code": "C1525",
+    "mpn": "CL05B104KO5NNNC",
+    "manufacturer": "Samsung Electro-Mechanics",
+    "package": "0402",
+    "library_type": "base",
+    "stock": 29735282,
+    "source": "https://jlcpcb.com/partdetail/C1525",
+    "retrieved": "2026-12-11T02:02:37.138180+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0021
+      ],
+      [
+        1000,
+        2999,
+        0.0016
+      ],
+      [
+        3000,
+        9999,
+        0.0013
+      ],
+      [
+        10000,
+        49999,
+        0.0012
+      ],
+      [
+        50000,
+        50199,
+        0.0011
+      ],
+      [
+        50200,
+        -1,
+        0.0011
+      ]
+    ],
+    "loss": 15,
+    "least": 20,
+    "evidence": "passives/evidence/C1525.json",
+    "refs": [
+      "C3",
+      "C6",
+      "C7",
+      "C8",
+      "C14",
+      "C25"
+    ],
+    "qty": 6,
+    "notes": "100 nF 16 V X7R 10%, 0402, same nominal ratings.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "GRM155R71C104KA88D",
+    "prices": {
+      "5": 0.0021,
+      "10": 0.0021,
+      "25": 0.0021,
+      "50": 0.0021
+    },
+    "per_board": {
+      "5": 0.0126,
+      "10": 0.0126,
+      "25": 0.0126,
+      "50": 0.0126
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KO5NNNC_C1525.pdf"
+  },
+  "C25": {
+    "code": "C1525",
+    "mpn": "CL05B104KO5NNNC",
+    "manufacturer": "Samsung Electro-Mechanics",
+    "package": "0402",
+    "library_type": "base",
+    "stock": 29735282,
+    "source": "https://jlcpcb.com/partdetail/C1525",
+    "retrieved": "2026-12-11T02:02:37.138180+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0021
+      ],
+      [
+        1000,
+        2999,
+        0.0016
+      ],
+      [
+        3000,
+        9999,
+        0.0013
+      ],
+      [
+        10000,
+        49999,
+        0.0012
+      ],
+      [
+        50000,
+        50199,
+        0.0011
+      ],
+      [
+        50200,
+        -1,
+        0.0011
+      ]
+    ],
+    "loss": 15,
+    "least": 20,
+    "evidence": "passives/evidence/C1525.json",
+    "refs": [
+      "C3",
+      "C6",
+      "C7",
+      "C8",
+      "C14",
+      "C25"
+    ],
+    "qty": 6,
+    "notes": "100 nF 16 V X7R 10%, 0402, same nominal ratings.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "GRM155R71C104KA88D",
+    "prices": {
+      "5": 0.0021,
+      "10": 0.0021,
+      "25": 0.0021,
+      "50": 0.0021
+    },
+    "per_board": {
+      "5": 0.0126,
+      "10": 0.0126,
+      "25": 0.0126,
+      "50": 0.0126
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KO5NNNC_C1525.pdf"
+  },
+  "C5": {
+    "code": "C15195",
+    "mpn": "CL05B103KB5NNNC",
+    "manufacturer": "Samsung Electro-Mechanics",
+    "package": "0402",
+    "library_type": "base",
+    "stock": 3901678,
+    "source": "https://jlcpcb.com/partdetail/C15195",
+    "retrieved": "2026-12-11T02:04:10.760211+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0038
+      ],
+      [
+        1000,
+        2999,
+        0.003
+      ],
+      [
+        3000,
+        9999,
+        0.0026
+      ],
+      [
+        10000,
+        49999,
+        0.0024
+      ],
+      [
+        50000,
+        50199,
+        0.0023
+      ],
+      [
+        50200,
+        -1,
+        0.0023
+      ]
+    ],
+    "loss": 15,
+    "least": 20,
+    "evidence": "passives/evidence/C15195.json",
+    "refs": [
+      "C5",
+      "C13"
+    ],
+    "qty": 2,
+    "notes": "10 nF 50 V X7R 10%, 0402, same nominal ratings.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "GRM155R71H103KA88D",
+    "prices": {
+      "5": 0.0038,
+      "10": 0.0038,
+      "25": 0.0038,
+      "50": 0.0038
+    },
+    "per_board": {
+      "5": 0.0076,
+      "10": 0.0076,
+      "25": 0.0076,
+      "50": 0.0076
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B103KB5NNNC_C15195.pdf"
+  },
+  "C13": {
+    "code": "C15195",
+    "mpn": "CL05B103KB5NNNC",
+    "manufacturer": "Samsung Electro-Mechanics",
+    "package": "0402",
+    "library_type": "base",
+    "stock": 3901678,
+    "source": "https://jlcpcb.com/partdetail/C15195",
+    "retrieved": "2026-12-11T02:04:10.760211+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0038
+      ],
+      [
+        1000,
+        2999,
+        0.003
+      ],
+      [
+        3000,
+        9999,
+        0.0026
+      ],
+      [
+        10000,
+        49999,
+        0.0024
+      ],
+      [
+        50000,
+        50199,
+        0.0023
+      ],
+      [
+        50200,
+        -1,
+        0.0023
+      ]
+    ],
+    "loss": 15,
+    "least": 20,
+    "evidence": "passives/evidence/C15195.json",
+    "refs": [
+      "C5",
+      "C13"
+    ],
+    "qty": 2,
+    "notes": "10 nF 50 V X7R 10%, 0402, same nominal ratings.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "GRM155R71H103KA88D",
+    "prices": {
+      "5": 0.0038,
+      "10": 0.0038,
+      "25": 0.0038,
+      "50": 0.0038
+    },
+    "per_board": {
+      "5": 0.0076,
+      "10": 0.0076,
+      "25": 0.0076,
+      "50": 0.0076
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B103KB5NNNC_C15195.pdf"
+  },
+  "C11": {
+    "code": "C85936",
+    "mpn": "GRM1555C1H160JA01D",
+    "manufacturer": "Murata Electronics",
+    "package": "0402",
+    "library_type": "expand",
+    "stock": 19373,
+    "source": "https://jlcpcb.com/partdetail/C85936",
+    "retrieved": "2026-12-11T02:05:28.895603+00:00",
+    "tiers": [
+      [
+        1,
+        499,
+        0.0155
+      ],
+      [
+        500,
+        1499,
+        0.0124
+      ],
+      [
+        1500,
+        9999,
+        0.0106
+      ],
+      [
+        10000,
+        19999,
+        0.0091
+      ],
+      [
+        20000,
+        49999,
+        0.0082
+      ],
+      [
+        50000,
+        -1,
+        0.0077
+      ]
+    ],
+    "loss": 10,
+    "least": 20,
+    "evidence": "passives/evidence/C85936.json",
+    "refs": [
+      "C11",
+      "C12"
+    ],
+    "qty": 2,
+    "notes": "Retain exact 16 pF 50 V C0G 5% 0402 crystal load capacitors; no value retuning in this study.",
+    "decision": "retained_original",
+    "original_mpns": "GRM1555C1H160JA01D",
+    "prices": {
+      "5": 0.0155,
+      "10": 0.0155,
+      "25": 0.0155,
+      "50": 0.0155
+    },
+    "per_board": {
+      "5": 0.031,
+      "10": 0.031,
+      "25": 0.031,
+      "50": 0.031
+    },
+    "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Murata-Electronics-GRM1555C1H160JA01D_C85936.pdf"
+  },
+  "C12": {
+    "code": "C85936",
+    "mpn": "GRM1555C1H160JA01D",
+    "manufacturer": "Murata Electronics",
+    "package": "0402",
+    "library_type": "expand",
+    "stock": 19373,
+    "source": "https://jlcpcb.com/partdetail/C85936",
+    "retrieved": "2026-12-11T02:05:28.895603+00:00",
+    "tiers": [
+      [
+        1,
+        499,
+        0.0155
+      ],
+      [
+        500,
+        1499,
+        0.0124
+      ],
+      [
+        1500,
+        9999,
+        0.0106
+      ],
+      [
+        10000,
+        19999,
+        0.0091
+      ],
+      [
+        20000,
+        49999,
+        0.0082
+      ],
+      [
+        50000,
+        -1,
+        0.0077
+      ]
+    ],
+    "loss": 10,
+    "least": 20,
+    "evidence": "passives/evidence/C85936.json",
+    "refs": [
+      "C11",
+      "C12"
+    ],
+    "qty": 2,
+    "notes": "Retain exact 16 pF 50 V C0G 5% 0402 crystal load capacitors; no value retuning in this study.",
+    "decision": "retained_original",
+    "original_mpns": "GRM1555C1H160JA01D",
+    "prices": {
+      "5": 0.0155,
+      "10": 0.0155,
+      "25": 0.0155,
+      "50": 0.0155
+    },
+    "per_board": {
+      "5": 0.031,
+      "10": 0.031,
+      "25": 0.031,
+      "50": 0.031
+    },
+    "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Murata-Electronics-GRM1555C1H160JA01D_C85936.pdf"
+  },
+  "C15": {
+    "code": "C100082",
+    "mpn": "CL10B225KP8NNNC",
+    "manufacturer": "Samsung Electro-Mechanics",
+    "package": "0603",
+    "library_type": "expand",
+    "stock": 10572,
+    "source": "https://jlcpcb.com/partdetail/C100082",
+    "retrieved": "2026-12-11T02:06:04.145188+00:00",
+    "tiers": [
+      [
+        1,
+        199,
+        0.0305
+      ],
+      [
+        200,
+        599,
+        0.0234
+      ],
+      [
+        600,
+        3999,
+        0.0195
+      ],
+      [
+        4000,
+        7999,
+        0.017
+      ],
+      [
+        8000,
+        19999,
+        0.015
+      ],
+      [
+        20000,
+        -1,
+        0.0139
+      ]
+    ],
+    "loss": 8,
+    "least": 20,
+    "evidence": "passives/evidence/C100082.json",
+    "refs": [
+      "C15"
+    ],
+    "qty": 1,
+    "notes": "2.2 uF 10 V X7R 10%, 0603; same temperature class and nominal ratings.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "C1608X7R1A225K080AC",
+    "prices": {
+      "5": 0.0305,
+      "10": 0.0305,
+      "25": 0.0305,
+      "50": 0.0305
+    },
+    "per_board": {
+      "5": 0.0305,
+      "10": 0.0305,
+      "25": 0.0305,
+      "50": 0.0305
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10B225KP8NNNC_C100082.pdf"
+  },
+  "C22": {
+    "code": "C12891",
+    "mpn": "CL31A226KAHNNNE",
+    "manufacturer": "Samsung Electro-Mechanics",
+    "package": "1206",
+    "library_type": "base",
+    "stock": 2542919,
+    "source": "https://jlcpcb.com/partdetail/C12891",
+    "retrieved": "2026-12-11T02:08:21.109344+00:00",
+    "tiers": [
+      [
+        1,
+        199,
+        0.0738
+      ],
+      [
+        200,
+        599,
+        0.0587
+      ],
+      [
+        600,
+        1999,
+        0.051
+      ],
+      [
+        2000,
+        9999,
+        0.0447
+      ],
+      [
+        10000,
+        19999,
+        0.0425
+      ],
+      [
+        20000,
+        -1,
+        0.0409
+      ]
+    ],
+    "loss": 4,
+    "least": 5,
+    "evidence": "power/C12891.json",
+    "refs": [
+      "C22",
+      "C23"
+    ],
+    "qty": 2,
+    "notes": "2x22uF25V; effective DC-bias/temperature data still required.",
+    "decision": "redesign_candidate",
+    "original_mpns": "GRM31CR61A226KE19L",
+    "prices": {
+      "5": 0.0738,
+      "10": 0.0738,
+      "25": 0.0738,
+      "50": 0.0738
+    },
+    "per_board": {
+      "5": 0.1476,
+      "10": 0.1476,
+      "25": 0.1476,
+      "50": 0.1476
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL31A226KAHNNNE_C12891.pdf"
+  },
+  "C23": {
+    "code": "C12891",
+    "mpn": "CL31A226KAHNNNE",
+    "manufacturer": "Samsung Electro-Mechanics",
+    "package": "1206",
+    "library_type": "base",
+    "stock": 2542919,
+    "source": "https://jlcpcb.com/partdetail/C12891",
+    "retrieved": "2026-12-11T02:08:21.109344+00:00",
+    "tiers": [
+      [
+        1,
+        199,
+        0.0738
+      ],
+      [
+        200,
+        599,
+        0.0587
+      ],
+      [
+        600,
+        1999,
+        0.051
+      ],
+      [
+        2000,
+        9999,
+        0.0447
+      ],
+      [
+        10000,
+        19999,
+        0.0425
+      ],
+      [
+        20000,
+        -1,
+        0.0409
+      ]
+    ],
+    "loss": 4,
+    "least": 5,
+    "evidence": "power/C12891.json",
+    "refs": [
+      "C22",
+      "C23"
+    ],
+    "qty": 2,
+    "notes": "2x22uF25V; effective DC-bias/temperature data still required.",
+    "decision": "redesign_candidate",
+    "original_mpns": "GRM31CR61A226KE19L",
+    "prices": {
+      "5": 0.0738,
+      "10": 0.0738,
+      "25": 0.0738,
+      "50": 0.0738
+    },
+    "per_board": {
+      "5": 0.1476,
+      "10": 0.1476,
+      "25": 0.1476,
+      "50": 0.1476
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL31A226KAHNNNE_C12891.pdf"
+  },
+  "C26": {
+    "code": "C1525",
+    "mpn": "CL05B104KO5NNNC",
+    "manufacturer": "Samsung Electro-Mechanics",
+    "package": "0402",
+    "library_type": "base",
+    "stock": 29735282,
+    "source": "https://jlcpcb.com/partdetail/C1525",
+    "retrieved": "2026-12-11T02:02:37.138180+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0021
+      ],
+      [
+        1000,
+        2999,
+        0.0016
+      ],
+      [
+        3000,
+        9999,
+        0.0013
+      ],
+      [
+        10000,
+        49999,
+        0.0012
+      ],
+      [
+        50000,
+        50199,
+        0.0011
+      ],
+      [
+        50200,
+        -1,
+        0.0011
+      ]
+    ],
+    "loss": 15,
+    "least": 20,
+    "evidence": "passives/evidence/C1525.json",
+    "refs": [
+      "C26"
+    ],
+    "qty": 6,
+    "notes": "100nF 16V X7R 10% 0402, shared with other bypass parts. Replaces 50V 0603 capacitor on 5V-only VBUS; no USB PD high-voltage mode is present.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "GRM155R71C104KA88D",
+    "prices": {
+      "5": 0.0021,
+      "10": 0.0021,
+      "25": 0.0021,
+      "50": 0.0021
+    },
+    "per_board": {
+      "5": 0.0126,
+      "10": 0.0126,
+      "25": 0.0126,
+      "50": 0.0126
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KO5NNNC_C1525.pdf",
+    "quantity_per_board": 1
+  },
+  "D1": {
+    "code": "C7502705",
+    "mpn": "BAT54W",
+    "manufacturer": "hongjiacheng",
+    "package": "SOD-123",
+    "library_type": "expand",
+    "stock": 96284,
+    "source": "https://jlcpcb.com/partdetail/C7502705",
+    "retrieved": "2026-12-11T02:05:28.776732+00:00",
+    "tiers": [
+      [
+        1,
+        499,
+        0.0082
+      ],
+      [
+        500,
+        2999,
+        0.0074
+      ],
+      [
+        3000,
+        5999,
+        0.0066
+      ],
+      [
+        6000,
+        23999,
+        0.0064
+      ],
+      [
+        24000,
+        50999,
+        0.0061
+      ],
+      [
+        51000,
+        -1,
+        0.006
+      ]
+    ],
+    "loss": 4,
+    "least": 15,
+    "evidence": "passives/evidence/C7502705.json",
+    "refs": [
+      "D1"
+    ],
+    "qty": 1,
+    "notes": "BAT54W,SOD123,30V200mA,IR<=2uA@25V,VF<=0.8V@100mA. Cathode band polarity must match existing pad1K/pad2A. Preserve low off-state leakage; high-leakage B5819 was rejected.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "BAT54GW,115",
+    "prices": {
+      "5": 0.0082,
+      "10": 0.0082,
+      "25": 0.0082,
+      "50": 0.0082
+    },
+    "per_board": {
+      "5": 0.0082,
+      "10": 0.0082,
+      "25": 0.0082,
+      "50": 0.0082
+    },
+    "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308281443_hongjiacheng-BAT54W_C7502705.pdf"
+  },
+  "J2": {
+    "code": "C5143397",
+    "mpn": "USB4110-GF-A",
+    "manufacturer": "Global Connector Technology",
+    "package": "SMD",
+    "source": "https://jlcpcb.com/partdetail/C5143397",
+    "datasheet": "https://gct.co/files/drawings/usb4110.pdf",
+    "library_type": "expand",
+    "prices": {
+      "5": 1.3861,
+      "10": 1.1246,
+      "25": 1.1246,
+      "50": 0.9808
+    },
+    "notes": "All-SMT top-mount USB-C, including four shell anchors; replaces USB4085 component-PTH ring conflict. Two 0.65mm NPTH locator holes. New top-exit placement must keep all shell pads inside outline; smaller overhang is required."
+  },
+  "L1": {
+    "code": "C668312",
+    "mpn": "DFE201612E-R47M=P2",
+    "manufacturer": "Murata Electronics",
+    "package": "0806",
+    "library_type": "expand",
+    "stock": 20835,
+    "source": "https://jlcpcb.com/partdetail/C668312",
+    "retrieved": "2026-12-11T02:06:04.478496+00:00",
+    "tiers": [
+      [
+        1,
+        49,
+        0.181
+      ],
+      [
+        50,
+        149,
+        0.1548
+      ],
+      [
+        150,
+        499,
+        0.1416
+      ],
+      [
+        500,
+        2999,
+        0.1318
+      ],
+      [
+        3000,
+        5999,
+        0.1239
+      ],
+      [
+        6000,
+        -1,
+        0.12
+      ]
+    ],
+    "loss": 2,
+    "least": 5,
+    "evidence": "power/C668312.json",
+    "refs": [
+      "L1"
+    ],
+    "qty": 1,
+    "notes": "0.47uH, exact recommended inductor family; distinct from current1.5uH.",
+    "decision": "redesign_candidate",
+    "original_mpns": "XFL4020-152MEC",
+    "prices": {
+      "5": 0.181,
+      "10": 0.181,
+      "25": 0.181,
+      "50": 0.1548
+    },
+    "per_board": {
+      "5": 0.181,
+      "10": 0.181,
+      "25": 0.181,
+      "50": 0.1548
+    },
+    "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2207041845_Murata-Electronics-DFE201612E-R47M-P2_C668312.pdf"
+  },
+  "L2": {
+    "code": "C18216",
+    "mpn": "LQG15HS2N0S02D",
+    "manufacturer": "Murata Electronics",
+    "package": "0402",
+    "library_type": "expand",
+    "stock": 87167,
+    "source": "https://jlcpcb.com/partdetail/C18216",
+    "retrieved": "2026-12-11T02:04:10.775670+00:00",
+    "tiers": [
+      [
+        1,
+        499,
+        0.0218
+      ],
+      [
+        500,
+        1499,
+        0.0177
+      ],
+      [
+        1500,
+        9999,
+        0.0155
+      ],
+      [
+        10000,
+        19999,
+        0.0142
+      ],
+      [
+        20000,
+        49999,
+        0.013
+      ],
+      [
+        50000,
+        -1,
+        0.0124
+      ]
+    ],
+    "loss": 12,
+    "least": 20,
+    "evidence": "passives/evidence/C18216.json",
+    "refs": [
+      "L2"
+    ],
+    "qty": 1,
+    "notes": "Retain exact 2 nH RF/filter component.",
+    "decision": "retained_original",
+    "original_mpns": "LQG15HS2N0S02D",
+    "prices": {
+      "5": 0.0218,
+      "10": 0.0218,
+      "25": 0.0218,
+      "50": 0.0218
+    },
+    "per_board": {
+      "5": 0.0218,
+      "10": 0.0218,
+      "25": 0.0218,
+      "50": 0.0218
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Murata-Electronics-LQG15HS2N0S02D_C18216.pdf"
+  },
+  "L3": {
+    "code": "C330863",
+    "mpn": "SCW1005C24NJST",
+    "manufacturer": "Sunltech Tech",
+    "package": "0402",
+    "library_type": "expand",
+    "stock": 6566,
+    "source": "https://jlcpcb.com/partdetail/C330863",
+    "retrieved": "2026-12-11T02:06:54.121422+00:00",
+    "tiers": [
+      [
+        1,
+        99,
+        0.045
+      ],
+      [
+        100,
+        299,
+        0.036
+      ],
+      [
+        300,
+        999,
+        0.0314
+      ],
+      [
+        1000,
+        4999,
+        0.028
+      ],
+      [
+        5000,
+        9999,
+        0.0254
+      ],
+      [
+        10000,
+        -1,
+        0.0239
+      ]
+    ],
+    "loss": 4,
+    "least": 5,
+    "evidence": "passives/evidence/C330863.json",
+    "refs": [
+      "L3"
+    ],
+    "qty": 1,
+    "notes": "24 nH 5% 0402, 330 mA, DCR360mOhm, SRF3.5GHz, Q25@250MHz. This is the series crystal-side inductor; different construction/parasitics require oscillator startup/drive verification. Original Murata C20613007 is zero-stock.",
+    "decision": "conditional_qualification",
+    "original_mpns": "LQG15HS24NJ02D",
+    "prices": {
+      "5": 0.045,
+      "10": 0.045,
+      "25": 0.045,
+      "50": 0.045
+    },
+    "per_board": {
+      "5": 0.045,
+      "10": 0.045,
+      "25": 0.045,
+      "50": 0.045
+    },
+    "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Sunltech-Tech-SCW1005C24NJST_C330863.pdf"
+  },
+  "Q1": {
+    "code": "C110499",
+    "mpn": "DMP2035U-7",
+    "manufacturer": "Diodes Incorporated",
+    "package": "SOT-23",
+    "library_type": "expand",
+    "stock": 192755,
+    "source": "https://jlcpcb.com/partdetail/C110499",
+    "retrieved": "2026-12-11T02:07:09.052336+00:00",
+    "tiers": [
+      [
+        1,
+        49,
+        0.1311
+      ],
+      [
+        50,
+        149,
+        0.1053
+      ],
+      [
+        150,
+        499,
+        0.0924
+      ],
+      [
+        500,
+        2999,
+        0.0826
+      ],
+      [
+        3000,
+        5999,
+        0.0654
+      ],
+      [
+        6000,
+        -1,
+        0.0615
+      ]
+    ],
+    "loss": 4,
+    "least": 5,
+    "evidence": "power/C110499.json",
+    "refs": [
+      "Q1"
+    ],
+    "qty": 1,
+    "notes": "Retain exact DMP2035U-7 P-FET and its low-voltage RDS(on). Cheap AO3401A was not selected because its low-gate-voltage resistance guarantee differs.",
+    "decision": "retained_original",
+    "original_mpns": "DMP2035U-7",
+    "prices": {
+      "5": 0.1311,
+      "10": 0.1311,
+      "25": 0.1311,
+      "50": 0.1053
+    },
+    "per_board": {
+      "5": 0.1311,
+      "10": 0.1311,
+      "25": 0.1311,
+      "50": 0.1053
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_1809191928_Diodes-Incorporated-DMP2035U-7_C110499.pdf"
+  },
+  "Q2": {
+    "code": "C20526",
+    "mpn": "MMBT3904(RANGE:100-300)",
+    "manufacturer": "Jiangsu Changjing Electronics Technology Co., Ltd.",
+    "package": "SOT-23",
+    "library_type": "base",
+    "stock": 3437501,
+    "source": "https://jlcpcb.com/partdetail/C20526",
+    "retrieved": "2026-12-11T02:05:28.591376+00:00",
+    "tiers": [
+      [
+        1,
+        499,
+        0.0103
+      ],
+      [
+        500,
+        2999,
+        0.0079
+      ],
+      [
+        3000,
+        5999,
+        0.0069
+      ],
+      [
+        6000,
+        23999,
+        0.0061
+      ],
+      [
+        24000,
+        50999,
+        0.0058
+      ],
+      [
+        51000,
+        -1,
+        0.0055
+      ]
+    ],
+    "loss": 5,
+    "least": 10,
+    "evidence": "passives/evidence/C20526.json",
+    "refs": [
+      "Q2",
+      "Q3"
+    ],
+    "qty": 2,
+    "notes": "CJ MMBT3904 NPN,40V200mA,SOT23; manufacturer sheet confirms1B2E3C, hFE100..300@10mA, VCEsat<=0.3V@50mA/5mA. Preserve latch bias/saturation and recheck standby leakage on prototype.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "MMBT3904,215",
+    "prices": {
+      "5": 0.0103,
+      "10": 0.0103,
+      "25": 0.0103,
+      "50": 0.0103
+    },
+    "per_board": {
+      "5": 0.0206,
+      "10": 0.0206,
+      "25": 0.0206,
+      "50": 0.0206
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2207041900_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--MMBT3904-RANGE-100-300_C20526.pdf"
+  },
+  "Q3": {
+    "code": "C20526",
+    "mpn": "MMBT3904(RANGE:100-300)",
+    "manufacturer": "Jiangsu Changjing Electronics Technology Co., Ltd.",
+    "package": "SOT-23",
+    "library_type": "base",
+    "stock": 3437501,
+    "source": "https://jlcpcb.com/partdetail/C20526",
+    "retrieved": "2026-12-11T02:05:28.591376+00:00",
+    "tiers": [
+      [
+        1,
+        499,
+        0.0103
+      ],
+      [
+        500,
+        2999,
+        0.0079
+      ],
+      [
+        3000,
+        5999,
+        0.0069
+      ],
+      [
+        6000,
+        23999,
+        0.0061
+      ],
+      [
+        24000,
+        50999,
+        0.0058
+      ],
+      [
+        51000,
+        -1,
+        0.0055
+      ]
+    ],
+    "loss": 5,
+    "least": 10,
+    "evidence": "passives/evidence/C20526.json",
+    "refs": [
+      "Q2",
+      "Q3"
+    ],
+    "qty": 2,
+    "notes": "CJ MMBT3904 NPN,40V200mA,SOT23; manufacturer sheet confirms1B2E3C, hFE100..300@10mA, VCEsat<=0.3V@50mA/5mA. Preserve latch bias/saturation and recheck standby leakage on prototype.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "MMBT3904,215",
+    "prices": {
+      "5": 0.0103,
+      "10": 0.0103,
+      "25": 0.0103,
+      "50": 0.0103
+    },
+    "per_board": {
+      "5": 0.0206,
+      "10": 0.0206,
+      "25": 0.0206,
+      "50": 0.0206
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2207041900_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--MMBT3904-RANGE-100-300_C20526.pdf"
+  },
+  "Q4": {
+    "code": "C187839",
+    "mpn": "CSD13202Q2",
+    "manufacturer": "Texas Instruments",
+    "package": "SON-8(2x2)",
+    "library_type": "expand",
+    "stock": 1012,
+    "source": "https://jlcpcb.com/partdetail/C187839",
+    "retrieved": "2026-12-11T02:14:53.179689+00:00",
+    "tiers": [
+      [
+        1,
+        49,
+        0.2215
+      ],
+      [
+        50,
+        149,
+        0.1743
+      ],
+      [
+        150,
+        499,
+        0.1463
+      ],
+      [
+        500,
+        2999,
+        0.1212
+      ],
+      [
+        3000,
+        5999,
+        0.1099
+      ],
+      [
+        6000,
+        -1,
+        0.1032
+      ]
+    ],
+    "loss": 0,
+    "least": 0,
+    "evidence": "power/C187839.json",
+    "refs": [
+      "Q4",
+      "Q5"
+    ],
+    "qty": 2,
+    "notes": "TI CSD13202Q2 replaces SiSA40DN only with a new footprint/pin mapping, trip recalculation, transient/SOA and hot/depleted-cell load qualification. 12 V drain rating and +/-8 V gate rating require transient review. No hardware changed.",
+    "decision": "conditional_redesign_candidate",
+    "original_mpns": "SiSA40DN-T1-GE3",
+    "prices": {
+      "5": 0.2215,
+      "10": 0.2215,
+      "25": 0.1743,
+      "50": 0.1743
+    },
+    "per_board": {
+      "5": 0.443,
+      "10": 0.443,
+      "25": 0.3486,
+      "50": 0.3486
+    },
+    "datasheet": "https://www.ti.com/cn/lit/gpn/csd13202q2"
+  },
+  "Q5": {
+    "code": "C187839",
+    "mpn": "CSD13202Q2",
+    "manufacturer": "Texas Instruments",
+    "package": "SON-8(2x2)",
+    "library_type": "expand",
+    "stock": 1012,
+    "source": "https://jlcpcb.com/partdetail/C187839",
+    "retrieved": "2026-12-11T02:14:53.179689+00:00",
+    "tiers": [
+      [
+        1,
+        49,
+        0.2215
+      ],
+      [
+        50,
+        149,
+        0.1743
+      ],
+      [
+        150,
+        499,
+        0.1463
+      ],
+      [
+        500,
+        2999,
+        0.1212
+      ],
+      [
+        3000,
+        5999,
+        0.1099
+      ],
+      [
+        6000,
+        -1,
+        0.1032
+      ]
+    ],
+    "loss": 0,
+    "least": 0,
+    "evidence": "power/C187839.json",
+    "refs": [
+      "Q4",
+      "Q5"
+    ],
+    "qty": 2,
+    "notes": "TI CSD13202Q2 replaces SiSA40DN only with a new footprint/pin mapping, trip recalculation, transient/SOA and hot/depleted-cell load qualification. 12 V drain rating and +/-8 V gate rating require transient review. No hardware changed.",
+    "decision": "conditional_redesign_candidate",
+    "original_mpns": "SiSA40DN-T1-GE3",
+    "prices": {
+      "5": 0.2215,
+      "10": 0.2215,
+      "25": 0.1743,
+      "50": 0.1743
+    },
+    "per_board": {
+      "5": 0.443,
+      "10": 0.443,
+      "25": 0.3486,
+      "50": 0.3486
+    },
+    "datasheet": "https://www.ti.com/cn/lit/gpn/csd13202q2"
+  },
+  "R1": {
+    "code": "C21190",
+    "mpn": "0603WAF1001T5E",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library_type": "base",
+    "stock": 29762104,
+    "source": "https://jlcpcb.com/partdetail/C21190",
+    "retrieved": "2026-12-11T02:04:05.317902+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0015
+      ],
+      [
+        1000,
+        4999,
+        0.0012
+      ],
+      [
+        5000,
+        9999,
+        0.001
+      ],
+      [
+        10000,
+        49999,
+        0.0008
+      ],
+      [
+        50000,
+        50199,
+        0.0007
+      ],
+      [
+        50200,
+        -1,
+        0.0007
+      ]
+    ],
+    "loss": 10,
+    "least": 20,
+    "evidence": "passives/evidence/C21190.json",
+    "refs": [
+      "R1"
+    ],
+    "qty": 1,
+    "notes": "1 kOhm1%0603.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "RC0603FR-071KL",
+    "prices": {
+      "5": 0.0015,
+      "10": 0.0015,
+      "25": 0.0015,
+      "50": 0.0015
+    },
+    "per_board": {
+      "5": 0.0015,
+      "10": 0.0015,
+      "25": 0.0015,
+      "50": 0.0015
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF1001T5E_C21190.pdf"
+  },
+  "R2": {
+    "code": "C25900",
+    "mpn": "0402WGF4701TCE",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0402",
+    "library_type": "base",
+    "stock": 10311053,
+    "source": "https://jlcpcb.com/partdetail/C25900",
+    "retrieved": "2026-12-11T02:04:05.193880+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0012
+      ],
+      [
+        1000,
+        2999,
+        0.0009
+      ],
+      [
+        3000,
+        9999,
+        0.0008
+      ],
+      [
+        10000,
+        49999,
+        0.0007
+      ],
+      [
+        50000,
+        50199,
+        0.0006
+      ],
+      [
+        50200,
+        -1,
+        0.0006
+      ]
+    ],
+    "loss": 10,
+    "least": 20,
+    "evidence": "passives/evidence/C25900.json",
+    "refs": [
+      "R2"
+    ],
+    "qty": 1,
+    "notes": "4.7 kOhm1%0402.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "RC0402FR-074K7L",
+    "prices": {
+      "5": 0.0012,
+      "10": 0.0012,
+      "25": 0.0012,
+      "50": 0.0012
+    },
+    "per_board": {
+      "5": 0.0012,
+      "10": 0.0012,
+      "25": 0.0012,
+      "50": 0.0012
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF4701TCE_C25900.pdf"
+  },
+  "R3": {
+    "code": "C25741",
+    "mpn": "0402WGF1003TCE",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0402",
+    "library_type": "base",
+    "stock": 12530921,
+    "source": "https://jlcpcb.com/partdetail/C25741",
+    "retrieved": "2026-12-11T02:04:05.176754+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0009
+      ],
+      [
+        1000,
+        2999,
+        0.0007
+      ],
+      [
+        3000,
+        9999,
+        0.0006
+      ],
+      [
+        10000,
+        49999,
+        0.0006
+      ],
+      [
+        50000,
+        50199,
+        0.0005
+      ],
+      [
+        50200,
+        -1,
+        0.0005
+      ]
+    ],
+    "loss": 12,
+    "least": 20,
+    "evidence": "passives/evidence/C25741.json",
+    "refs": [
+      "R3",
+      "R16",
+      "R17"
+    ],
+    "qty": 3,
+    "notes": "100 kOhm1%0402; preserve R3 front placement and body-clearance allowance.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "RC0402FR-07100KL",
+    "prices": {
+      "5": 0.0009,
+      "10": 0.0009,
+      "25": 0.0009,
+      "50": 0.0009
+    },
+    "per_board": {
+      "5": 0.0027,
+      "10": 0.0027,
+      "25": 0.0027,
+      "50": 0.0027
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0402WGF1003TCE_C25741.pdf"
+  },
+  "R16": {
+    "code": "C25741",
+    "mpn": "0402WGF1003TCE",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0402",
+    "library_type": "base",
+    "stock": 12530921,
+    "source": "https://jlcpcb.com/partdetail/C25741",
+    "retrieved": "2026-12-11T02:04:05.176754+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0009
+      ],
+      [
+        1000,
+        2999,
+        0.0007
+      ],
+      [
+        3000,
+        9999,
+        0.0006
+      ],
+      [
+        10000,
+        49999,
+        0.0006
+      ],
+      [
+        50000,
+        50199,
+        0.0005
+      ],
+      [
+        50200,
+        -1,
+        0.0005
+      ]
+    ],
+    "loss": 12,
+    "least": 20,
+    "evidence": "passives/evidence/C25741.json",
+    "refs": [
+      "R3",
+      "R16",
+      "R17"
+    ],
+    "qty": 3,
+    "notes": "100 kOhm1%0402; preserve R3 front placement and body-clearance allowance.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "RC0402FR-07100KL",
+    "prices": {
+      "5": 0.0009,
+      "10": 0.0009,
+      "25": 0.0009,
+      "50": 0.0009
+    },
+    "per_board": {
+      "5": 0.0027,
+      "10": 0.0027,
+      "25": 0.0027,
+      "50": 0.0027
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0402WGF1003TCE_C25741.pdf"
+  },
+  "R17": {
+    "code": "C25741",
+    "mpn": "0402WGF1003TCE",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0402",
+    "library_type": "base",
+    "stock": 12530921,
+    "source": "https://jlcpcb.com/partdetail/C25741",
+    "retrieved": "2026-12-11T02:04:05.176754+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0009
+      ],
+      [
+        1000,
+        2999,
+        0.0007
+      ],
+      [
+        3000,
+        9999,
+        0.0006
+      ],
+      [
+        10000,
+        49999,
+        0.0006
+      ],
+      [
+        50000,
+        50199,
+        0.0005
+      ],
+      [
+        50200,
+        -1,
+        0.0005
+      ]
+    ],
+    "loss": 12,
+    "least": 20,
+    "evidence": "passives/evidence/C25741.json",
+    "refs": [
+      "R3",
+      "R16",
+      "R17"
+    ],
+    "qty": 3,
+    "notes": "100 kOhm1%0402; preserve R3 front placement and body-clearance allowance.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "RC0402FR-07100KL",
+    "prices": {
+      "5": 0.0009,
+      "10": 0.0009,
+      "25": 0.0009,
+      "50": 0.0009
+    },
+    "per_board": {
+      "5": 0.0027,
+      "10": 0.0027,
+      "25": 0.0027,
+      "50": 0.0027
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0402WGF1003TCE_C25741.pdf"
+  },
+  "R4": {
+    "code": "C23179",
+    "mpn": "0603WAF4700T5E",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library_type": "base",
+    "stock": 3973622,
+    "source": "https://jlcpcb.com/partdetail/C23179",
+    "retrieved": "2026-12-11T02:04:06.742178+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.002
+      ],
+      [
+        1000,
+        4999,
+        0.0016
+      ],
+      [
+        5000,
+        9999,
+        0.0013
+      ],
+      [
+        10000,
+        49999,
+        0.0011
+      ],
+      [
+        50000,
+        50199,
+        0.0009
+      ],
+      [
+        50200,
+        -1,
+        0.0009
+      ]
+    ],
+    "loss": 10,
+    "least": 20,
+    "evidence": "passives/evidence/C23179.json",
+    "refs": [
+      "R4"
+    ],
+    "qty": 1,
+    "notes": "470 Ohm1%0603; front resistor used as crossover, so preserve land/body clearance and verify replacement maximum height.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "RC0603FR-07470RL",
+    "prices": {
+      "5": 0.002,
+      "10": 0.002,
+      "25": 0.002,
+      "50": 0.002
+    },
+    "per_board": {
+      "5": 0.002,
+      "10": 0.002,
+      "25": 0.002,
+      "50": 0.002
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF4700T5E_C23179.pdf"
+  },
+  "R5": {
+    "code": "C31850",
+    "mpn": "0603WAF2202T5E",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library_type": "base",
+    "stock": 1279733,
+    "source": "https://jlcpcb.com/partdetail/C31850",
+    "retrieved": "2026-12-11T02:04:06.757977+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0027
+      ],
+      [
+        1000,
+        4999,
+        0.0021
+      ],
+      [
+        5000,
+        9999,
+        0.0017
+      ],
+      [
+        10000,
+        49999,
+        0.0015
+      ],
+      [
+        50000,
+        50199,
+        0.0013
+      ],
+      [
+        50200,
+        -1,
+        0.0013
+      ]
+    ],
+    "loss": 10,
+    "least": 20,
+    "evidence": "passives/evidence/C31850.json",
+    "refs": [
+      "R5"
+    ],
+    "qty": 1,
+    "notes": "22 kOhm1%0603.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "RC0603FR-0722KL",
+    "prices": {
+      "5": 0.0027,
+      "10": 0.0027,
+      "25": 0.0027,
+      "50": 0.0027
+    },
+    "per_board": {
+      "5": 0.0027,
+      "10": 0.0027,
+      "25": 0.0027,
+      "50": 0.0027
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010030_UNI-ROYAL-Uniroyal-Elec-0603WAF2202T5E_C31850.pdf"
+  },
+  "R6": {
+    "code": "C25804",
+    "mpn": "0603WAF1002T5E",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library_type": "base",
+    "stock": 36784328,
+    "source": "https://jlcpcb.com/partdetail/C25804",
+    "retrieved": "2026-12-11T02:08:19.619158+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0017
+      ],
+      [
+        1000,
+        4999,
+        0.0013
+      ],
+      [
+        5000,
+        9999,
+        0.0012
+      ],
+      [
+        10000,
+        49999,
+        0.0011
+      ],
+      [
+        50000,
+        50199,
+        0.001
+      ],
+      [
+        50200,
+        -1,
+        0.001
+      ]
+    ],
+    "loss": 10,
+    "least": 20,
+    "evidence": "power/C25804.json",
+    "refs": [
+      "R6",
+      "R32"
+    ],
+    "qty": 2,
+    "notes": "10 kOhm 1%, 0603, 100 mW, 75 V, 100 ppm/K; same fitted topology. | 10k lower feedback resistor; shares selected10k MPN elsewhere.",
+    "decision": "same_package_parametric_candidate; new_redesign_part",
+    "original_mpns": "RC0603FR-0710KL; NEW",
+    "prices": {
+      "5": 0.0017,
+      "10": 0.0017,
+      "25": 0.0017,
+      "50": 0.0017
+    },
+    "per_board": {
+      "5": 0.0034,
+      "10": 0.0034,
+      "25": 0.0034,
+      "50": 0.0034
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
+  },
+  "R32": {
+    "code": "C25804",
+    "mpn": "0603WAF1002T5E",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library_type": "base",
+    "stock": 36784328,
+    "source": "https://jlcpcb.com/partdetail/C25804",
+    "retrieved": "2026-12-11T02:08:19.619158+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0017
+      ],
+      [
+        1000,
+        4999,
+        0.0013
+      ],
+      [
+        5000,
+        9999,
+        0.0012
+      ],
+      [
+        10000,
+        49999,
+        0.0011
+      ],
+      [
+        50000,
+        50199,
+        0.001
+      ],
+      [
+        50200,
+        -1,
+        0.001
+      ]
+    ],
+    "loss": 10,
+    "least": 20,
+    "evidence": "power/C25804.json",
+    "refs": [
+      "R6",
+      "R32"
+    ],
+    "qty": 2,
+    "notes": "10 kOhm 1%, 0603, 100 mW, 75 V, 100 ppm/K; same fitted topology. | 10k lower feedback resistor; shares selected10k MPN elsewhere.",
+    "decision": "same_package_parametric_candidate; new_redesign_part",
+    "original_mpns": "RC0603FR-0710KL; NEW",
+    "prices": {
+      "5": 0.0017,
+      "10": 0.0017,
+      "25": 0.0017,
+      "50": 0.0017
+    },
+    "per_board": {
+      "5": 0.0034,
+      "10": 0.0034,
+      "25": 0.0034,
+      "50": 0.0034
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
+  },
+  "R7": {
+    "code": "C25744",
+    "mpn": "0402WGF1002TCE",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0402",
+    "library_type": "base",
+    "stock": 26658058,
+    "source": "https://jlcpcb.com/partdetail/C25744",
+    "retrieved": "2026-12-11T02:06:55.194451+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0009
+      ],
+      [
+        1000,
+        2999,
+        0.0007
+      ],
+      [
+        3000,
+        9999,
+        0.0006
+      ],
+      [
+        10000,
+        49999,
+        0.0005
+      ],
+      [
+        50000,
+        50199,
+        0.0005
+      ],
+      [
+        50200,
+        -1,
+        0.0005
+      ]
+    ],
+    "loss": 15,
+    "least": 20,
+    "evidence": "passives/evidence/C25744.json",
+    "refs": [
+      "R7",
+      "R8",
+      "R9",
+      "R10"
+    ],
+    "qty": 4,
+    "notes": "10 kOhm 1%, 0402, 62.5 mW, 50 V, 100 ppm/K.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "RC0402FR-0710KL",
+    "prices": {
+      "5": 0.0009,
+      "10": 0.0009,
+      "25": 0.0009,
+      "50": 0.0009
+    },
+    "per_board": {
+      "5": 0.0036,
+      "10": 0.0036,
+      "25": 0.0036,
+      "50": 0.0036
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+  },
+  "R8": {
+    "code": "C25744",
+    "mpn": "0402WGF1002TCE",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0402",
+    "library_type": "base",
+    "stock": 26658058,
+    "source": "https://jlcpcb.com/partdetail/C25744",
+    "retrieved": "2026-12-11T02:06:55.194451+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0009
+      ],
+      [
+        1000,
+        2999,
+        0.0007
+      ],
+      [
+        3000,
+        9999,
+        0.0006
+      ],
+      [
+        10000,
+        49999,
+        0.0005
+      ],
+      [
+        50000,
+        50199,
+        0.0005
+      ],
+      [
+        50200,
+        -1,
+        0.0005
+      ]
+    ],
+    "loss": 15,
+    "least": 20,
+    "evidence": "passives/evidence/C25744.json",
+    "refs": [
+      "R7",
+      "R8",
+      "R9",
+      "R10"
+    ],
+    "qty": 4,
+    "notes": "10 kOhm 1%, 0402, 62.5 mW, 50 V, 100 ppm/K.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "RC0402FR-0710KL",
+    "prices": {
+      "5": 0.0009,
+      "10": 0.0009,
+      "25": 0.0009,
+      "50": 0.0009
+    },
+    "per_board": {
+      "5": 0.0036,
+      "10": 0.0036,
+      "25": 0.0036,
+      "50": 0.0036
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+  },
+  "R9": {
+    "code": "C25744",
+    "mpn": "0402WGF1002TCE",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0402",
+    "library_type": "base",
+    "stock": 26658058,
+    "source": "https://jlcpcb.com/partdetail/C25744",
+    "retrieved": "2026-12-11T02:06:55.194451+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0009
+      ],
+      [
+        1000,
+        2999,
+        0.0007
+      ],
+      [
+        3000,
+        9999,
+        0.0006
+      ],
+      [
+        10000,
+        49999,
+        0.0005
+      ],
+      [
+        50000,
+        50199,
+        0.0005
+      ],
+      [
+        50200,
+        -1,
+        0.0005
+      ]
+    ],
+    "loss": 15,
+    "least": 20,
+    "evidence": "passives/evidence/C25744.json",
+    "refs": [
+      "R7",
+      "R8",
+      "R9",
+      "R10"
+    ],
+    "qty": 4,
+    "notes": "10 kOhm 1%, 0402, 62.5 mW, 50 V, 100 ppm/K.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "RC0402FR-0710KL",
+    "prices": {
+      "5": 0.0009,
+      "10": 0.0009,
+      "25": 0.0009,
+      "50": 0.0009
+    },
+    "per_board": {
+      "5": 0.0036,
+      "10": 0.0036,
+      "25": 0.0036,
+      "50": 0.0036
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+  },
+  "R10": {
+    "code": "C25744",
+    "mpn": "0402WGF1002TCE",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0402",
+    "library_type": "base",
+    "stock": 26658058,
+    "source": "https://jlcpcb.com/partdetail/C25744",
+    "retrieved": "2026-12-11T02:06:55.194451+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0009
+      ],
+      [
+        1000,
+        2999,
+        0.0007
+      ],
+      [
+        3000,
+        9999,
+        0.0006
+      ],
+      [
+        10000,
+        49999,
+        0.0005
+      ],
+      [
+        50000,
+        50199,
+        0.0005
+      ],
+      [
+        50200,
+        -1,
+        0.0005
+      ]
+    ],
+    "loss": 15,
+    "least": 20,
+    "evidence": "passives/evidence/C25744.json",
+    "refs": [
+      "R7",
+      "R8",
+      "R9",
+      "R10"
+    ],
+    "qty": 4,
+    "notes": "10 kOhm 1%, 0402, 62.5 mW, 50 V, 100 ppm/K.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "RC0402FR-0710KL",
+    "prices": {
+      "5": 0.0009,
+      "10": 0.0009,
+      "25": 0.0009,
+      "50": 0.0009
+    },
+    "per_board": {
+      "5": 0.0036,
+      "10": 0.0036,
+      "25": 0.0036,
+      "50": 0.0036
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+  },
+  "R11": {
+    "code": "C23162",
+    "mpn": "0603WAF4701T5E",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library_type": "base",
+    "stock": 15783451,
+    "source": "https://jlcpcb.com/partdetail/C23162",
+    "retrieved": "2026-12-11T02:04:05.299261+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0016
+      ],
+      [
+        1000,
+        4999,
+        0.0013
+      ],
+      [
+        5000,
+        9999,
+        0.0011
+      ],
+      [
+        10000,
+        49999,
+        0.0009
+      ],
+      [
+        50000,
+        50199,
+        0.0009
+      ],
+      [
+        50200,
+        -1,
+        0.0009
+      ]
+    ],
+    "loss": 10,
+    "least": 20,
+    "evidence": "passives/evidence/C23162.json",
+    "refs": [
+      "R11",
+      "R12"
+    ],
+    "qty": 2,
+    "notes": "4.7 kOhm 1%, 0603, 100mW75V.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "RC0603FR-074K7L",
+    "prices": {
+      "5": 0.0016,
+      "10": 0.0016,
+      "25": 0.0016,
+      "50": 0.0016
+    },
+    "per_board": {
+      "5": 0.0032,
+      "10": 0.0032,
+      "25": 0.0032,
+      "50": 0.0032
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF4701T5E_C23162.pdf"
+  },
+  "R12": {
+    "code": "C23162",
+    "mpn": "0603WAF4701T5E",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library_type": "base",
+    "stock": 15783451,
+    "source": "https://jlcpcb.com/partdetail/C23162",
+    "retrieved": "2026-12-11T02:04:05.299261+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0016
+      ],
+      [
+        1000,
+        4999,
+        0.0013
+      ],
+      [
+        5000,
+        9999,
+        0.0011
+      ],
+      [
+        10000,
+        49999,
+        0.0009
+      ],
+      [
+        50000,
+        50199,
+        0.0009
+      ],
+      [
+        50200,
+        -1,
+        0.0009
+      ]
+    ],
+    "loss": 10,
+    "least": 20,
+    "evidence": "passives/evidence/C23162.json",
+    "refs": [
+      "R11",
+      "R12"
+    ],
+    "qty": 2,
+    "notes": "4.7 kOhm 1%, 0603, 100mW75V.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "RC0603FR-074K7L",
+    "prices": {
+      "5": 0.0016,
+      "10": 0.0016,
+      "25": 0.0016,
+      "50": 0.0016
+    },
+    "per_board": {
+      "5": 0.0032,
+      "10": 0.0032,
+      "25": 0.0032,
+      "50": 0.0032
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF4701T5E_C23162.pdf"
+  },
+  "R13": {
+    "code": "C141682",
+    "mpn": "RC0603FR-078K66L",
+    "manufacturer": "YAGEO",
+    "package": "0603",
+    "library_type": "expand",
+    "stock": 23764,
+    "source": "https://jlcpcb.com/partdetail/C141682",
+    "retrieved": "2026-12-11T02:10:19.547663+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0019
+      ],
+      [
+        1000,
+        4999,
+        0.0015
+      ],
+      [
+        5000,
+        9999,
+        0.0012
+      ],
+      [
+        10000,
+        49999,
+        0.0011
+      ],
+      [
+        50000,
+        50199,
+        0.001
+      ],
+      [
+        50200,
+        -1,
+        0.001
+      ]
+    ],
+    "loss": 10,
+    "least": 20,
+    "evidence": "passives/evidence/C141682.json",
+    "refs": [
+      "R13"
+    ],
+    "qty": 1,
+    "notes": "Change 8.87 kOhm0.1%25ppm to8.66 kOhm1%100ppm, same0603. Rmax8.7466kOhm remains below TI RISET8.9kOhm maximum. Nominal102.77mA instead100.34mA; KISET797..975 and resistor1% give91.12..113.72mA at reference temperature. TCR adds drift; verify full temperature budget. This is an explicitly near100mA redesign, not an equivalent exact-value substitution. USB100mA input policy remains separate.",
+    "decision": "conditional_redesign_candidate",
+    "original_mpns": "RT0603BRD078K87L",
+    "prices": {
+      "5": 0.0019,
+      "10": 0.0019,
+      "25": 0.0019,
+      "50": 0.0019
+    },
+    "per_board": {
+      "5": 0.0019,
+      "10": 0.0019,
+      "25": 0.0019,
+      "50": 0.0019
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC0603FR-078K66L_C141682.pdf"
+  },
+  "R14": {
+    "code": "C22994",
+    "mpn": "0603WAF3241T5E",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library_type": "expand",
+    "stock": 490269,
+    "source": "https://jlcpcb.com/partdetail/C22994",
+    "retrieved": "2026-12-11T02:06:04.633658+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0016
+      ],
+      [
+        1000,
+        4999,
+        0.0013
+      ],
+      [
+        5000,
+        9999,
+        0.0011
+      ],
+      [
+        10000,
+        49999,
+        0.001
+      ],
+      [
+        50000,
+        50199,
+        0.0009
+      ],
+      [
+        50200,
+        -1,
+        0.0009
+      ]
+    ],
+    "loss": 10,
+    "least": 20,
+    "evidence": "passives/evidence/C22994.json",
+    "refs": [
+      "R14"
+    ],
+    "qty": 1,
+    "notes": "3.24 kOhm1%0603; preserve input-current-limit setting.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "RC0603FR-073K24L",
+    "prices": {
+      "5": 0.0016,
+      "10": 0.0016,
+      "25": 0.0016,
+      "50": 0.0016
+    },
+    "per_board": {
+      "5": 0.0016,
+      "10": 0.0016,
+      "25": 0.0016,
+      "50": 0.0016
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF3241T5E_C22994.pdf"
+  },
+  "R15": {
+    "code": "C852906",
+    "mpn": "RT0402BRD0771K5L",
+    "manufacturer": "YAGEO",
+    "package": "0402",
+    "source": "https://jlcpcb.com/partdetail/C852906",
+    "datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RT0402BRD0771K5L",
+    "library_type": "expand",
+    "prices": {
+      "5": 0.0244,
+      "10": 0.0244,
+      "25": 0.0244,
+      "50": 0.0244
+    },
+    "notes": "Exact 71.5k 0.1% 25ppm timer resistance retained in 0402, 62.5mW 50V, to shorten TMR routing beside U3."
+  },
+  "R19": {
+    "code": "C23138",
+    "mpn": "0603WAF3300T5E",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library_type": "base",
+    "stock": 1649178,
+    "source": "https://jlcpcb.com/partdetail/C23138",
+    "retrieved": "2026-12-11T02:04:06.788508+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0014
+      ],
+      [
+        1000,
+        4999,
+        0.0011
+      ],
+      [
+        5000,
+        9999,
+        0.0009
+      ],
+      [
+        10000,
+        49999,
+        0.0008
+      ],
+      [
+        50000,
+        50199,
+        0.0007
+      ],
+      [
+        50200,
+        -1,
+        0.0007
+      ]
+    ],
+    "loss": 10,
+    "least": 20,
+    "evidence": "passives/evidence/C23138.json",
+    "refs": [
+      "R19"
+    ],
+    "qty": 1,
+    "notes": "330 Ohm1%0603; preserve protection reference filter.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "RC0603FR-07330RL",
+    "prices": {
+      "5": 0.0014,
+      "10": 0.0014,
+      "25": 0.0014,
+      "50": 0.0014
+    },
+    "per_board": {
+      "5": 0.0014,
+      "10": 0.0014,
+      "25": 0.0014,
+      "50": 0.0014
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF3300T5E_C23138.pdf"
+  },
+  "R20": {
+    "code": "C4190",
+    "mpn": "0603WAF2201T5E",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library_type": "base",
+    "stock": 3924412,
+    "source": "https://jlcpcb.com/partdetail/C4190",
+    "retrieved": "2026-12-11T02:04:06.954163+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0015
+      ],
+      [
+        1000,
+        4999,
+        0.0012
+      ],
+      [
+        5000,
+        9999,
+        0.001
+      ],
+      [
+        10000,
+        49999,
+        0.0009
+      ],
+      [
+        50000,
+        50199,
+        0.0008
+      ],
+      [
+        50200,
+        -1,
+        0.0008
+      ]
+    ],
+    "loss": 10,
+    "least": 20,
+    "evidence": "passives/evidence/C4190.json",
+    "refs": [
+      "R20"
+    ],
+    "qty": 1,
+    "notes": "2.2 kOhm1%0603.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "RC0603FR-072K2L",
+    "prices": {
+      "5": 0.0015,
+      "10": 0.0015,
+      "25": 0.0015,
+      "50": 0.0015
+    },
+    "per_board": {
+      "5": 0.0015,
+      "10": 0.0015,
+      "25": 0.0015,
+      "50": 0.0015
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010230_UNI-ROYAL-Uniroyal-Elec-0603WAF2201T5E_C4190.pdf"
+  },
+  "R21": {
+    "code": "C23345",
+    "mpn": "0603WAF220JT5E",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library_type": "base",
+    "stock": 5119898,
+    "source": "https://jlcpcb.com/partdetail/C23345",
+    "retrieved": "2026-12-11T02:04:08.820301+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0014
+      ],
+      [
+        1000,
+        4999,
+        0.0011
+      ],
+      [
+        5000,
+        9999,
+        0.0009
+      ],
+      [
+        10000,
+        49999,
+        0.0008
+      ],
+      [
+        50000,
+        50199,
+        0.0007
+      ],
+      [
+        50200,
+        -1,
+        0.0007
+      ]
+    ],
+    "loss": 15,
+    "least": 20,
+    "evidence": "passives/evidence/C23345.json",
+    "refs": [
+      "R21",
+      "R22"
+    ],
+    "qty": 2,
+    "notes": "22 Ohm1%0603 USB series; retain body/land geometry because another signal passes through the resistor body-gap corridor.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "RC0603FR-0722RL",
+    "prices": {
+      "5": 0.0014,
+      "10": 0.0014,
+      "25": 0.0014,
+      "50": 0.0014
+    },
+    "per_board": {
+      "5": 0.0028,
+      "10": 0.0028,
+      "25": 0.0028,
+      "50": 0.0028
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0603WAF220JT5E_C23345.pdf"
+  },
+  "R22": {
+    "code": "C23345",
+    "mpn": "0603WAF220JT5E",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library_type": "base",
+    "stock": 5119898,
+    "source": "https://jlcpcb.com/partdetail/C23345",
+    "retrieved": "2026-12-11T02:04:08.820301+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0014
+      ],
+      [
+        1000,
+        4999,
+        0.0011
+      ],
+      [
+        5000,
+        9999,
+        0.0009
+      ],
+      [
+        10000,
+        49999,
+        0.0008
+      ],
+      [
+        50000,
+        50199,
+        0.0007
+      ],
+      [
+        50200,
+        -1,
+        0.0007
+      ]
+    ],
+    "loss": 15,
+    "least": 20,
+    "evidence": "passives/evidence/C23345.json",
+    "refs": [
+      "R21",
+      "R22"
+    ],
+    "qty": 2,
+    "notes": "22 Ohm1%0603 USB series; retain body/land geometry because another signal passes through the resistor body-gap corridor.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "RC0603FR-0722RL",
+    "prices": {
+      "5": 0.0014,
+      "10": 0.0014,
+      "25": 0.0014,
+      "50": 0.0014
+    },
+    "per_board": {
+      "5": 0.0028,
+      "10": 0.0028,
+      "25": 0.0028,
+      "50": 0.0028
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0603WAF220JT5E_C23345.pdf"
+  },
+  "R23": {
+    "code": "C25905",
+    "mpn": "0402WGF5101TCE",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0402",
+    "source": "https://jlcpcb.com/partdetail/C25905",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF5101TCE_C25905.pdf",
+    "library_type": "base",
+    "prices": {
+      "5": 0.0008,
+      "10": 0.0008,
+      "25": 0.0008,
+      "50": 0.0008
+    },
+    "notes": "5.1k 1% 62.5mW 0402 CC pull-down; same nominal resistance/tolerance, smaller footprint for USB fit."
+  },
+  "R24": {
+    "code": "C25905",
+    "mpn": "0402WGF5101TCE",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0402",
+    "source": "https://jlcpcb.com/partdetail/C25905",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF5101TCE_C25905.pdf",
+    "library_type": "base",
+    "prices": {
+      "5": 0.0008,
+      "10": 0.0008,
+      "25": 0.0008,
+      "50": 0.0008
+    },
+    "notes": "5.1k 1% 62.5mW 0402 CC pull-down; same nominal resistance/tolerance, smaller footprint for USB fit."
+  },
+  "R25": {
+    "code": "C2985715",
+    "mpn": "HoLLR2512-3W-15mR-1%",
+    "manufacturer": "Milliohm",
+    "package": "2512",
+    "library_type": "expand",
+    "stock": 55945,
+    "source": "https://jlcpcb.com/partdetail/C2985715",
+    "retrieved": "2026-12-11T02:18:11.271863+00:00",
+    "tiers": [
+      [
+        1,
+        99,
+        0.0738
+      ],
+      [
+        100,
+        299,
+        0.0612
+      ],
+      [
+        300,
+        999,
+        0.055
+      ],
+      [
+        1000,
+        3999,
+        0.0502
+      ],
+      [
+        4000,
+        7999,
+        0.0381
+      ],
+      [
+        8000,
+        -1,
+        0.0363
+      ]
+    ],
+    "loss": 4,
+    "least": 5,
+    "evidence": "power/C2985715.json",
+    "refs": [
+      "R25",
+      "R26"
+    ],
+    "qty": 2,
+    "notes": "Two 15 milliohm 1% 3 W metal-alloy 2512 shunts deliberately raise nominal trip to about 1.56 A with the selected TI FETs and present sensed copper. This improves operating-load margin but increases prospective short current; resistor pulse/FET SOA, actual gate cutoff, cell and wiring qualification remain required. Not equivalent to original 33 milliohm shunts.",
+    "decision": "conditional_redesign_candidate",
+    "original_mpns": "WSL2512R0330FEA18",
+    "prices": {
+      "5": 0.0738,
+      "10": 0.0738,
+      "25": 0.0738,
+      "50": 0.0612
+    },
+    "per_board": {
+      "5": 0.1476,
+      "10": 0.1476,
+      "25": 0.1476,
+      "50": 0.1224
+    },
+    "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2204251600_Milliohm-HoLLR2512-3W-15mR-1-_C2985715.pdf"
+  },
+  "R26": {
+    "code": "C2985715",
+    "mpn": "HoLLR2512-3W-15mR-1%",
+    "manufacturer": "Milliohm",
+    "package": "2512",
+    "library_type": "expand",
+    "stock": 55945,
+    "source": "https://jlcpcb.com/partdetail/C2985715",
+    "retrieved": "2026-12-11T02:18:11.271863+00:00",
+    "tiers": [
+      [
+        1,
+        99,
+        0.0738
+      ],
+      [
+        100,
+        299,
+        0.0612
+      ],
+      [
+        300,
+        999,
+        0.055
+      ],
+      [
+        1000,
+        3999,
+        0.0502
+      ],
+      [
+        4000,
+        7999,
+        0.0381
+      ],
+      [
+        8000,
+        -1,
+        0.0363
+      ]
+    ],
+    "loss": 4,
+    "least": 5,
+    "evidence": "power/C2985715.json",
+    "refs": [
+      "R25",
+      "R26"
+    ],
+    "qty": 2,
+    "notes": "Two 15 milliohm 1% 3 W metal-alloy 2512 shunts deliberately raise nominal trip to about 1.56 A with the selected TI FETs and present sensed copper. This improves operating-load margin but increases prospective short current; resistor pulse/FET SOA, actual gate cutoff, cell and wiring qualification remain required. Not equivalent to original 33 milliohm shunts.",
+    "decision": "conditional_redesign_candidate",
+    "original_mpns": "WSL2512R0330FEA18",
+    "prices": {
+      "5": 0.0738,
+      "10": 0.0738,
+      "25": 0.0738,
+      "50": 0.0612
+    },
+    "per_board": {
+      "5": 0.1476,
+      "10": 0.1476,
+      "25": 0.1476,
+      "50": 0.1224
+    },
+    "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2204251600_Milliohm-HoLLR2512-3W-15mR-1-_C2985715.pdf"
+  },
+  "R27": {
+    "code": "C13320",
+    "mpn": "0603WAF5104T5E",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library_type": "expand",
+    "stock": 805164,
+    "source": "https://jlcpcb.com/partdetail/C13320",
+    "retrieved": "2026-12-11T02:04:09.547504+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0018
+      ],
+      [
+        1000,
+        4999,
+        0.0013
+      ],
+      [
+        5000,
+        9999,
+        0.0011
+      ],
+      [
+        10000,
+        49999,
+        0.001
+      ],
+      [
+        50000,
+        50199,
+        0.0009
+      ],
+      [
+        50200,
+        -1,
+        0.0009
+      ]
+    ],
+    "loss": 10,
+    "least": 20,
+    "evidence": "passives/evidence/C13320.json",
+    "refs": [
+      "R27",
+      "R28"
+    ],
+    "qty": 2,
+    "notes": "5.1 MOhm1%0603; preserve high-value leakage/standby behavior.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "RC0603FR-075M1L",
+    "prices": {
+      "5": 0.0018,
+      "10": 0.0018,
+      "25": 0.0018,
+      "50": 0.0018
+    },
+    "per_board": {
+      "5": 0.0036,
+      "10": 0.0036,
+      "25": 0.0036,
+      "50": 0.0036
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0603WAF5104T5E_C13320.pdf"
+  },
+  "R28": {
+    "code": "C13320",
+    "mpn": "0603WAF5104T5E",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library_type": "expand",
+    "stock": 805164,
+    "source": "https://jlcpcb.com/partdetail/C13320",
+    "retrieved": "2026-12-11T02:04:09.547504+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0018
+      ],
+      [
+        1000,
+        4999,
+        0.0013
+      ],
+      [
+        5000,
+        9999,
+        0.0011
+      ],
+      [
+        10000,
+        49999,
+        0.001
+      ],
+      [
+        50000,
+        50199,
+        0.0009
+      ],
+      [
+        50200,
+        -1,
+        0.0009
+      ]
+    ],
+    "loss": 10,
+    "least": 20,
+    "evidence": "passives/evidence/C13320.json",
+    "refs": [
+      "R27",
+      "R28"
+    ],
+    "qty": 2,
+    "notes": "5.1 MOhm1%0603; preserve high-value leakage/standby behavior.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "RC0603FR-075M1L",
+    "prices": {
+      "5": 0.0018,
+      "10": 0.0018,
+      "25": 0.0018,
+      "50": 0.0018
+    },
+    "per_board": {
+      "5": 0.0036,
+      "10": 0.0036,
+      "25": 0.0036,
+      "50": 0.0036
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0603WAF5104T5E_C13320.pdf"
+  },
+  "R29": {
+    "code": "C21189",
+    "mpn": "0603WAF0000T5E",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library_type": "base",
+    "stock": 11297713,
+    "source": "https://jlcpcb.com/partdetail/C21189",
+    "retrieved": "2026-12-11T02:04:08.646802+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.002
+      ],
+      [
+        1000,
+        4999,
+        0.0015
+      ],
+      [
+        5000,
+        9999,
+        0.0013
+      ],
+      [
+        10000,
+        49999,
+        0.0011
+      ],
+      [
+        50000,
+        50199,
+        0.001
+      ],
+      [
+        50200,
+        -1,
+        0.001
+      ]
+    ],
+    "loss": 10,
+    "least": 20,
+    "evidence": "passives/evidence/C21189.json",
+    "refs": [
+      "R29",
+      "R30"
+    ],
+    "qty": 2,
+    "notes": "0 Ohm0603 front crossover links. Verify current/rating and maximum body height/land gap against LCD sandwich and existing crossed copper before release; no wire or net changes.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "RC0603JR-070RL",
+    "prices": {
+      "5": 0.002,
+      "10": 0.002,
+      "25": 0.002,
+      "50": 0.002
+    },
+    "per_board": {
+      "5": 0.004,
+      "10": 0.004,
+      "25": 0.004,
+      "50": 0.004
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0603WAF0000T5E_C21189.pdf"
+  },
+  "R30": {
+    "code": "C21189",
+    "mpn": "0603WAF0000T5E",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library_type": "base",
+    "stock": 11297713,
+    "source": "https://jlcpcb.com/partdetail/C21189",
+    "retrieved": "2026-12-11T02:04:08.646802+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.002
+      ],
+      [
+        1000,
+        4999,
+        0.0015
+      ],
+      [
+        5000,
+        9999,
+        0.0013
+      ],
+      [
+        10000,
+        49999,
+        0.0011
+      ],
+      [
+        50000,
+        50199,
+        0.001
+      ],
+      [
+        50200,
+        -1,
+        0.001
+      ]
+    ],
+    "loss": 10,
+    "least": 20,
+    "evidence": "passives/evidence/C21189.json",
+    "refs": [
+      "R29",
+      "R30"
+    ],
+    "qty": 2,
+    "notes": "0 Ohm0603 front crossover links. Verify current/rating and maximum body height/land gap against LCD sandwich and existing crossed copper before release; no wire or net changes.",
+    "decision": "same_package_parametric_candidate",
+    "original_mpns": "RC0603JR-070RL",
+    "prices": {
+      "5": 0.002,
+      "10": 0.002,
+      "25": 0.002,
+      "50": 0.002
+    },
+    "per_board": {
+      "5": 0.004,
+      "10": 0.004,
+      "25": 0.004,
+      "50": 0.004
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0603WAF0000T5E_C21189.pdf"
+  },
+  "R31": {
+    "code": "C23206",
+    "mpn": "0603WAF5602T5E",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library_type": "base",
+    "stock": 495711,
+    "source": "https://jlcpcb.com/partdetail/C23206",
+    "retrieved": "2026-12-11T02:08:18.232381+00:00",
+    "tiers": [
+      [
+        1,
+        999,
+        0.0016
+      ],
+      [
+        1000,
+        4999,
+        0.0013
+      ],
+      [
+        5000,
+        9999,
+        0.0011
+      ],
+      [
+        10000,
+        49999,
+        0.0009
+      ],
+      [
+        50000,
+        50199,
+        0.0008
+      ],
+      [
+        50200,
+        -1,
+        0.0008
+      ]
+    ],
+    "loss": 10,
+    "least": 20,
+    "evidence": "power/C23206.json",
+    "refs": [
+      "R31"
+    ],
+    "qty": 1,
+    "notes": "56k upper feedback resistor; new reference only in proposed BOM.",
+    "decision": "new_redesign_part",
+    "original_mpns": "NEW",
+    "prices": {
+      "5": 0.0016,
+      "10": 0.0016,
+      "25": 0.0016,
+      "50": 0.0016
+    },
+    "per_board": {
+      "5": 0.0016,
+      "10": 0.0016,
+      "25": 0.0016,
+      "50": 0.0016
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF5602T5E_C23206.pdf"
+  },
+  "U1": {
+    "code": "C3013940",
+    "mpn": "ESP32-S3FH4R2",
+    "manufacturer": "Espressif Systems",
+    "package": "QFN-56(7x7)",
+    "library_type": "expand",
+    "stock": 5187,
+    "source": "https://jlcpcb.com/partdetail/C3013940",
+    "retrieved": "2026-12-11T02:03:19.976727+00:00",
+    "tiers": [
+      [
+        1,
+        9,
+        3.4735
+      ],
+      [
+        10,
+        29,
+        3.037
+      ],
+      [
+        30,
+        99,
+        2.8164
+      ],
+      [
+        100,
+        499,
+        2.5189
+      ],
+      [
+        500,
+        999,
+        2.4126
+      ],
+      [
+        1000,
+        -1,
+        2.3669
+      ]
+    ],
+    "loss": 0,
+    "least": 0,
+    "evidence": "controller/evidence/C3013940.json",
+    "refs": [
+      "U1"
+    ],
+    "qty": 1,
+    "notes": "ESP32-S3FH4R2: 4 MB flash and 2 MB quad PSRAM in package. Current Rev B build enables quad PSRAM; retain compatibility and allocation margin.",
+    "decision": "Retain",
+    "original_mpns": "ESP32-S3FH4R2",
+    "prices": {
+      "5": 3.4735,
+      "10": 3.037,
+      "25": 3.037,
+      "50": 2.8164
+    },
+    "per_board": {
+      "5": 3.4735,
+      "10": 3.037,
+      "25": 3.037,
+      "50": 2.8164
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410301608_Espressif-Systems-ESP32-S3FH4R2_C3013940.pdf"
+  },
+  "U2": {
+    "code": "C3288646",
+    "mpn": "ICM-42670-P",
+    "manufacturer": "TDK InvenSense",
+    "package": "LGA-14(2.5x3)",
+    "library_type": "expand",
+    "stock": 8504,
+    "source": "https://jlcpcb.com/partdetail/C3288646",
+    "retrieved": "2026-12-11T02:03:21.671475+00:00",
+    "tiers": [
+      [
+        1,
+        9,
+        1.8896
+      ],
+      [
+        10,
+        29,
+        1.6558
+      ],
+      [
+        30,
+        99,
+        1.4908
+      ],
+      [
+        100,
+        499,
+        1.3404
+      ],
+      [
+        500,
+        999,
+        1.2717
+      ],
+      [
+        1000,
+        -1,
+        1.2423
+      ]
+    ],
+    "loss": 0,
+    "least": 0,
+    "evidence": "controller/evidence/C3288646.json",
+    "refs": [
+      "U2"
+    ],
+    "qty": 1,
+    "notes": "ICM-42670-P retains current sensor driver and axis configuration; no firmware port.",
+    "decision": "Retain",
+    "original_mpns": "ICM-42670-P",
+    "prices": {
+      "5": 1.8896,
+      "10": 1.6558,
+      "25": 1.6558,
+      "50": 1.4908
+    },
+    "per_board": {
+      "5": 1.8896,
+      "10": 1.6558,
+      "25": 1.6558,
+      "50": 1.4908
+    },
+    "datasheet": ""
+  },
+  "U3": {
+    "code": "C54313",
+    "mpn": "BQ24074RGTR",
+    "manufacturer": "Texas Instruments",
+    "package": "QFN-16-EP(3x3)",
+    "library_type": "expand",
+    "stock": 6117,
+    "source": "https://jlcpcb.com/partdetail/C54313",
+    "retrieved": "2026-12-11T02:07:15.819967+00:00",
+    "tiers": [
+      [
+        1,
+        9,
+        2.1642
+      ],
+      [
+        10,
+        29,
+        1.8863
+      ],
+      [
+        30,
+        99,
+        1.7131
+      ],
+      [
+        100,
+        499,
+        1.5333
+      ],
+      [
+        500,
+        999,
+        1.3208
+      ],
+      [
+        1000,
+        -1,
+        1.2848
+      ]
+    ],
+    "loss": 0,
+    "least": 0,
+    "evidence": "power/C54313.json",
+    "refs": [
+      "U3"
+    ],
+    "qty": 1,
+    "notes": "Retain power path, TS, 100mA input default and charge-off behavior.",
+    "decision": "retained",
+    "original_mpns": "BQ24074RGTR",
+    "prices": {
+      "5": 2.1642,
+      "10": 1.8863,
+      "25": 1.8863,
+      "50": 1.7131
+    },
+    "per_board": {
+      "5": 2.1642,
+      "10": 1.8863,
+      "25": 1.8863,
+      "50": 1.7131
+    },
+    "datasheet": "https://www.ti.com/cn/lit/ds/symlink/bq24074.pdf"
+  },
+  "U4": {
+    "code": "C2845237",
+    "mpn": "TPS63802DLAR",
+    "manufacturer": "Texas Instruments",
+    "package": "VSON-10(2x3)",
+    "library_type": "expand",
+    "stock": 28882,
+    "source": "https://jlcpcb.com/partdetail/C2845237",
+    "retrieved": "2026-12-11T02:07:13.259604+00:00",
+    "tiers": [
+      [
+        1,
+        9,
+        0.9579
+      ],
+      [
+        10,
+        29,
+        0.8092
+      ],
+      [
+        30,
+        99,
+        0.7029
+      ],
+      [
+        100,
+        499,
+        0.6163
+      ],
+      [
+        500,
+        999,
+        0.5885
+      ],
+      [
+        1000,
+        -1,
+        0.5721
+      ]
+    ],
+    "loss": 0,
+    "least": 0,
+    "evidence": "power/C2845237.json",
+    "refs": [
+      "U4"
+    ],
+    "qty": 1,
+    "notes": "Different package and circuit; no native changes.",
+    "decision": "redesign_candidate",
+    "original_mpns": "TPS63021DSJR",
+    "prices": {
+      "5": 0.9579,
+      "10": 0.8092,
+      "25": 0.8092,
+      "50": 0.7029
+    },
+    "per_board": {
+      "5": 0.9579,
+      "10": 0.8092,
+      "25": 0.8092,
+      "50": 0.7029
+    },
+    "datasheet": "https://www.ti.com/cn/lit/gpn/tps63802"
+  },
+  "U5": {
+    "code": "C15999",
+    "mpn": "USBLC6-2P6",
+    "manufacturer": "STMicroelectronics",
+    "package": "SOT-666-6",
+    "source": "https://jlcpcb.com/partdetail/C15999",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_1809192323_STMicroelectronics-USBLC6-2P6_C15999.pdf",
+    "library_type": "expand",
+    "notes": "Retained original part to preserve qualified-footprint/mechanical routing basis; physical operation remains prototype validation.",
+    "prices": {
+      "5": 0.281,
+      "10": 0.281,
+      "25": 0.281,
+      "50": 0.2094
+    }
+  },
+  "U6": {
+    "code": "C183096",
+    "mpn": "BQ29700DSER",
+    "manufacturer": "Texas Instruments",
+    "package": "WSON-6(1.5x1.5)",
+    "library_type": "expand",
+    "stock": 363,
+    "source": "https://jlcpcb.com/partdetail/C183096",
+    "retrieved": "2026-12-11T02:06:07.271787+00:00",
+    "tiers": [
+      [
+        1,
+        9,
+        0.5427
+      ],
+      [
+        10,
+        29,
+        0.4348
+      ],
+      [
+        30,
+        99,
+        0.3891
+      ],
+      [
+        100,
+        499,
+        0.3319
+      ],
+      [
+        500,
+        999,
+        0.3057
+      ],
+      [
+        1000,
+        -1,
+        0.291
+      ]
+    ],
+    "loss": 0,
+    "least": 5,
+    "evidence": "power/C183096.json",
+    "refs": [
+      "U6"
+    ],
+    "qty": 1,
+    "notes": "Retain protection IC; no integrated alternative qualified for target.",
+    "decision": "retained",
+    "original_mpns": "BQ29700DSER",
+    "prices": {
+      "5": 0.5427,
+      "10": 0.4348,
+      "25": 0.4348,
+      "50": 0.3891
+    },
+    "per_board": {
+      "5": 0.5427,
+      "10": 0.4348,
+      "25": 0.4348,
+      "50": 0.3891
+    },
+    "datasheet": "https://www.ti.com/cn/lit/gpn/bq2970"
+  },
+  "Y1": {
+    "code": "C648973",
+    "mpn": "7D040000I01",
+    "manufacturer": "HD",
+    "package": "SMD2016-4P",
+    "library_type": "expand",
+    "stock": 6872,
+    "source": "https://jlcpcb.com/partdetail/C648973",
+    "retrieved": "2026-12-11T02:06:53.675220+00:00",
+    "tiers": [
+      [
+        1,
+        49,
+        0.1249
+      ],
+      [
+        50,
+        149,
+        0.0991
+      ],
+      [
+        150,
+        499,
+        0.086
+      ],
+      [
+        500,
+        2999,
+        0.0764
+      ],
+      [
+        3000,
+        5999,
+        0.0677
+      ],
+      [
+        6000,
+        -1,
+        0.064
+      ]
+    ],
+    "loss": 2,
+    "least": 5,
+    "evidence": "passives/evidence/C648973.json",
+    "refs": [
+      "Y1"
+    ],
+    "qty": 1,
+    "notes": "HD 40 MHz CL10pF 2016-4: ESR35 Ohm max, C0<=2pF, drive<=100uW, initial10ppm, stability20ppm, -20..70C. Original ECS is stability10ppm and -30..85C: temperature/stability requirements narrow. Pins1/3 crystal,2/4 GND. Retain 16pF loads/24nH initially, but verify oscillator startup, frequency and drive on assembled board; not declared a fully qualified drop-in.",
+    "decision": "conditional_redesign_candidate",
+    "original_mpns": "ECS-400-10-37B-CKY-TR",
+    "prices": {
+      "5": 0.1249,
+      "10": 0.1249,
+      "25": 0.1249,
+      "50": 0.0991
+    },
+    "per_board": {
+      "5": 0.1249,
+      "10": 0.1249,
+      "25": 0.1249,
+      "50": 0.0991
+    },
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2202231530_HD-7D040000I01_C648973.pdf"
+  }
+}

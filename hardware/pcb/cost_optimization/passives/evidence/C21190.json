@@ -1,0 +1,70 @@
+{
+  "code": "C21190",
+  "url": "https://jlcpcb.com/partdetail/C21190",
+  "retrieved_utc": "2026-12-11T02:04:05.317902+00:00",
+  "html_sha256": "20c2cac12ae985657da28e8c35ed5d383edfaa07e5230c0cc04d738a3ca226df",
+  "mpn": "0603WAF1001T5E",
+  "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+  "description": "-55℃~+155℃ 100mW 1kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+  "package": "0603",
+  "library_type": "base",
+  "preferred_flag": "$undefined",
+  "assembly_flag": false,
+  "assembly_mode": "smtWeld",
+  "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF1001T5E_C21190.pdf",
+  "attributes": {
+    "Resistance": "1kΩ",
+    "Operating Temperature": "-55℃~+155℃",
+    "Power(Watts)": "100mW",
+    "Type": "Thick Film Resistor",
+    "Voltage-Supply(Max)": "75V",
+    "Tolerance": "±1%",
+    "Temperature Coefficient": "±100ppm/℃"
+  },
+  "price_tiers_usd": [
+    {
+      "minimum_quantity": 1,
+      "maximum_quantity": 999,
+      "unit_price": 0.0015
+    },
+    {
+      "minimum_quantity": 1000,
+      "maximum_quantity": 4999,
+      "unit_price": 0.0012
+    },
+    {
+      "minimum_quantity": 5000,
+      "maximum_quantity": 9999,
+      "unit_price": 0.001
+    },
+    {
+      "minimum_quantity": 10000,
+      "maximum_quantity": 49999,
+      "unit_price": 0.0008
+    },
+    {
+      "minimum_quantity": 50000,
+      "maximum_quantity": 50199,
+      "unit_price": 0.0007
+    },
+    {
+      "minimum_quantity": 50200,
+      "maximum_quantity": -1,
+      "unit_price": 0.0007
+    }
+  ],
+  "stock": {
+    "isBuyComponent": "1",
+    "allowPostFlag": true,
+    "miniNumLimit": "$undefined",
+    "preMinPurchaseNum": 5000,
+    "encapsulationNumber": 5000,
+    "canPresaleNumber": 29762104,
+    "overseasStockCount": 36208842,
+    "initialPrice": 0.0015,
+    "lossNumber": 10,
+    "largeUsageLossRatio": 0.004,
+    "leastPatchNumber": 20,
+    "noBuyReason": null
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "code": "C20526",
+  "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C20526",
+  "part_page": "https://jlcpcb.com/partdetail/C20526",
+  "fetched_at_utc": "2026-12-11T05:56:29.292308+00:00",
+  "server_http_date": "Fri, 11 Dec 2026 05:56:29 GMT",
+  "response_sha256": "2914475c7e5c054cf613288103f47ee9c94436d5ac55dd1afa3298f1c8a2c117",
+  "info": {
+    "componentModelEn": "MMBT3904(RANGE:100-300)",
+    "componentBrandEn": "Jiangsu Changjing Electronics Technology Co., Ltd.",
+    "componentSpecificationEn": "SOT-23",
+    "componentLibraryType": "base",
+    "assemblyMode": "smtWeld",
+    "preMinPurchaseNum": 1143,
+    "minPurchaseNum": 1,
+    "miniNumLimit": null,
+    "stockCount": 3556738,
+    "overseasStockCount": 3556738,
+    "canPresaleNumber": 3429792,
+    "initialPrice": 0.0103,
+    "xrayFlag": false,
+    "fixtureFlag": false,
+    "dataManualOfficialLink": "",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2207041900_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--MMBT3904-RANGE-100-300_C20526.pdf",
+    "lossNumber": 5,
+    "largeUsageLossRatio": 0.004,
+    "leastPatchNumber": 10
+  },
+  "price_tiers": [
+    {
+      "min_qty": 1,
+      "max_qty": 499,
+      "unit_usd": 0.0103
+    },
+    {
+      "min_qty": 500,
+      "max_qty": 2999,
+      "unit_usd": 0.0079
+    },
+    {
+      "min_qty": 3000,
+      "max_qty": 5999,
+      "unit_usd": 0.0069
+    },
+    {
+      "min_qty": 6000,
+      "max_qty": 23999,
+      "unit_usd": 0.0061
+    },
+    {
+      "min_qty": 24000,
+      "max_qty": 50999,
+      "unit_usd": 0.0058
+    },
+    {
+      "min_qty": 51000,
+      "max_qty": -1,
+      "unit_usd": 0.0055
+    }
+  ],
+  "prices_at_quantity": {
+    "5": 0.0103,
+    "10": 0.0103,
+    "25": 0.0103,
+    "50": 0.0103
+  },
+  "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+}

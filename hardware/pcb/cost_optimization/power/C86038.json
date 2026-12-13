@@ -1,0 +1,68 @@
+{
+  "code": "C86038",
+  "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C86038",
+  "part_page": "https://jlcpcb.com/partdetail/C86038",
+  "fetched_at_utc": "2026-12-11T02:07:56.230976+00:00",
+  "server_http_date": "Fri, 11 Dec 2026 02:07:57 GMT",
+  "response_sha256": "0be516fe978e86ab38fa9e2e4a40310c4f4a879f8d45963989c66f4f9009660d",
+  "info": {
+    "componentModelEn": "GRM21BR71A106KE51L",
+    "componentBrandEn": "Murata Electronics",
+    "componentSpecificationEn": "0805",
+    "componentLibraryType": "expand",
+    "assemblyMode": "smtWeld",
+    "preMinPurchaseNum": 124,
+    "minPurchaseNum": 1,
+    "miniNumLimit": null,
+    "stockCount": 30055,
+    "overseasStockCount": 30055,
+    "canPresaleNumber": 24512,
+    "initialPrice": 0.0878,
+    "xrayFlag": false,
+    "fixtureFlag": false,
+    "dataManualOfficialLink": "",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410010301_Murata-Electronics-GRM21BR71A106KE51L_C86038.pdf",
+    "lossNumber": 8,
+    "largeUsageLossRatio": 0.004,
+    "leastPatchNumber": 20
+  },
+  "price_tiers": [
+    {
+      "min_qty": 1,
+      "max_qty": 99,
+      "unit_usd": 0.0878
+    },
+    {
+      "min_qty": 100,
+      "max_qty": 299,
+      "unit_usd": 0.073
+    },
+    {
+      "min_qty": 300,
+      "max_qty": 2999,
+      "unit_usd": 0.0654
+    },
+    {
+      "min_qty": 3000,
+      "max_qty": 5999,
+      "unit_usd": 0.0599
+    },
+    {
+      "min_qty": 6000,
+      "max_qty": 8999,
+      "unit_usd": 0.0555
+    },
+    {
+      "min_qty": 9000,
+      "max_qty": -1,
+      "unit_usd": 0.0532
+    }
+  ],
+  "prices_at_quantity": {
+    "5": 0.0878,
+    "10": 0.0878,
+    "25": 0.0878,
+    "50": 0.0878
+  },
+  "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+}

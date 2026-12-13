@@ -1,0 +1,1205 @@
+{
+  "basis": "Read-only public JLC catalog price tiers at exact fitted usage. Not a quotation.",
+  "excluded": "PCB fabrication, assembly, setup/feeders, X-ray, stencil, tooling/panelization, any fabrication surcharges, purchasing overage/loss/minimums, freight, duty, tax.",
+  "catalog_timestamp_range_utc": [
+    "2026-12-11T05:55:33.430029+00:00",
+    "2026-12-11T07:01:40.856003+00:00"
+  ],
+  "fitted_parts_per_board": 72,
+  "distinct_codes": 41,
+  "totals": {
+    "10": {
+      "per_board_usd": 11.121,
+      "batch_usage_usd": 111.21
+    },
+    "25": {
+      "per_board_usd": 10.9446,
+      "batch_usage_usd": 273.615
+    },
+    "50": {
+      "per_board_usd": 9.9154,
+      "batch_usage_usd": 495.77
+    }
+  },
+  "rows": [
+    {
+      "code": "C25744",
+      "mpn": "0402WGF1002TCE",
+      "refs": [
+        "R7",
+        "R8",
+        "R9",
+        "R10"
+      ],
+      "quantity_per_board": 4,
+      "costs": {
+        "10": {
+          "usage_quantity": 40,
+          "unit_usd": 0.0009,
+          "per_board_usd": 0.0036,
+          "batch_usage_usd": 0.036
+        },
+        "25": {
+          "usage_quantity": 100,
+          "unit_usd": 0.0009,
+          "per_board_usd": 0.0036,
+          "batch_usage_usd": 0.09
+        },
+        "50": {
+          "usage_quantity": 200,
+          "unit_usd": 0.0009,
+          "per_board_usd": 0.0036,
+          "batch_usage_usd": 0.18
+        }
+      }
+    },
+    {
+      "code": "C25741",
+      "mpn": "0402WGF1003TCE",
+      "refs": [
+        "R16",
+        "R17",
+        "R3"
+      ],
+      "quantity_per_board": 3,
+      "costs": {
+        "10": {
+          "usage_quantity": 30,
+          "unit_usd": 0.0009,
+          "per_board_usd": 0.0027,
+          "batch_usage_usd": 0.027
+        },
+        "25": {
+          "usage_quantity": 75,
+          "unit_usd": 0.0009,
+          "per_board_usd": 0.0027,
+          "batch_usage_usd": 0.0675
+        },
+        "50": {
+          "usage_quantity": 150,
+          "unit_usd": 0.0009,
+          "per_board_usd": 0.0027,
+          "batch_usage_usd": 0.135
+        }
+      }
+    },
+    {
+      "code": "C25900",
+      "mpn": "0402WGF4701TCE",
+      "refs": [
+        "R2"
+      ],
+      "quantity_per_board": 1,
+      "costs": {
+        "10": {
+          "usage_quantity": 10,
+          "unit_usd": 0.0012,
+          "per_board_usd": 0.0012,
+          "batch_usage_usd": 0.011999999999999999
+        },
+        "25": {
+          "usage_quantity": 25,
+          "unit_usd": 0.0012,
+          "per_board_usd": 0.0012,
+          "batch_usage_usd": 0.03
+        },
+        "50": {
+          "usage_quantity": 50,
+          "unit_usd": 0.0012,
+          "per_board_usd": 0.0012,
+          "batch_usage_usd": 0.06
+        }
+      }
+    },
+    {
+      "code": "C25905",
+      "mpn": "0402WGF5101TCE",
+      "refs": [
+        "R23",
+        "R24"
+      ],
+      "quantity_per_board": 2,
+      "costs": {
+        "10": {
+          "usage_quantity": 20,
+          "unit_usd": 0.0008,
+          "per_board_usd": 0.0016,
+          "batch_usage_usd": 0.016
+        },
+        "25": {
+          "usage_quantity": 50,
+          "unit_usd": 0.0008,
+          "per_board_usd": 0.0016,
+          "batch_usage_usd": 0.04
+        },
+        "50": {
+          "usage_quantity": 100,
+          "unit_usd": 0.0008,
+          "per_board_usd": 0.0016,
+          "batch_usage_usd": 0.08
+        }
+      }
+    },
+    {
+      "code": "C21189",
+      "mpn": "0603WAF0000T5E",
+      "refs": [
+        "R29",
+        "R30"
+      ],
+      "quantity_per_board": 2,
+      "costs": {
+        "10": {
+          "usage_quantity": 20,
+          "unit_usd": 0.002,
+          "per_board_usd": 0.004,
+          "batch_usage_usd": 0.04
+        },
+        "25": {
+          "usage_quantity": 50,
+          "unit_usd": 0.002,
+          "per_board_usd": 0.004,
+          "batch_usage_usd": 0.1
+        },
+        "50": {
+          "usage_quantity": 100,
+          "unit_usd": 0.002,
+          "per_board_usd": 0.004,
+          "batch_usage_usd": 0.2
+        }
+      }
+    },
+    {
+      "code": "C21190",
+      "mpn": "0603WAF1001T5E",
+      "refs": [
+        "R1"
+      ],
+      "quantity_per_board": 1,
+      "costs": {
+        "10": {
+          "usage_quantity": 10,
+          "unit_usd": 0.0015,
+          "per_board_usd": 0.0015,
+          "batch_usage_usd": 0.015
+        },
+        "25": {
+          "usage_quantity": 25,
+          "unit_usd": 0.0015,
+          "per_board_usd": 0.0015,
+          "batch_usage_usd": 0.0375
+        },
+        "50": {
+          "usage_quantity": 50,
+          "unit_usd": 0.0015,
+          "per_board_usd": 0.0015,
+          "batch_usage_usd": 0.075
+        }
+      }
+    },
+    {
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "refs": [
+        "R6",
+        "R32"
+      ],
+      "quantity_per_board": 2,
+      "costs": {
+        "10": {
+          "usage_quantity": 20,
+          "unit_usd": 0.0017,
+          "per_board_usd": 0.0034,
+          "batch_usage_usd": 0.033999999999999996
+        },
+        "25": {
+          "usage_quantity": 50,
+          "unit_usd": 0.0017,
+          "per_board_usd": 0.0034,
+          "batch_usage_usd": 0.08499999999999999
+        },
+        "50": {
+          "usage_quantity": 100,
+          "unit_usd": 0.0017,
+          "per_board_usd": 0.0034,
+          "batch_usage_usd": 0.16999999999999998
+        }
+      }
+    },
+    {
+      "code": "C4190",
+      "mpn": "0603WAF2201T5E",
+      "refs": [
+        "R20"
+      ],
+      "quantity_per_board": 1,
+      "costs": {
+        "10": {
+          "usage_quantity": 10,
+          "unit_usd": 0.0015,
+          "per_board_usd": 0.0015,
+          "batch_usage_usd": 0.015
+        },
+        "25": {
+          "usage_quantity": 25,
+          "unit_usd": 0.0015,
+          "per_board_usd": 0.0015,
+          "batch_usage_usd": 0.0375
+        },
+        "50": {
+          "usage_quantity": 50,
+          "unit_usd": 0.0015,
+          "per_board_usd": 0.0015,
+          "batch_usage_usd": 0.075
+        }
+      }
+    },
+    {
+      "code": "C31850",
+      "mpn": "0603WAF2202T5E",
+      "refs": [
+        "R5"
+      ],
+      "quantity_per_board": 1,
+      "costs": {
+        "10": {
+          "usage_quantity": 10,
+          "unit_usd": 0.0027,
+          "per_board_usd": 0.0027,
+          "batch_usage_usd": 0.027000000000000003
+        },
+        "25": {
+          "usage_quantity": 25,
+          "unit_usd": 0.0027,
+          "per_board_usd": 0.0027,
+          "batch_usage_usd": 0.0675
+        },
+        "50": {
+          "usage_quantity": 50,
+          "unit_usd": 0.0027,
+          "per_board_usd": 0.0027,
+          "batch_usage_usd": 0.135
+        }
+      }
+    },
+    {
+      "code": "C23345",
+      "mpn": "0603WAF220JT5E",
+      "refs": [
+        "R21",
+        "R22"
+      ],
+      "quantity_per_board": 2,
+      "costs": {
+        "10": {
+          "usage_quantity": 20,
+          "unit_usd": 0.0014,
+          "per_board_usd": 0.0028,
+          "batch_usage_usd": 0.028
+        },
+        "25": {
+          "usage_quantity": 50,
+          "unit_usd": 0.0014,
+          "per_board_usd": 0.0028,
+          "batch_usage_usd": 0.06999999999999999
+        },
+        "50": {
+          "usage_quantity": 100,
+          "unit_usd": 0.0014,
+          "per_board_usd": 0.0028,
+          "batch_usage_usd": 0.13999999999999999
+        }
+      }
+    },
+    {
+      "code": "C22994",
+      "mpn": "0603WAF3241T5E",
+      "refs": [
+        "R14"
+      ],
+      "quantity_per_board": 1,
+      "costs": {
+        "10": {
+          "usage_quantity": 10,
+          "unit_usd": 0.0016,
+          "per_board_usd": 0.0016,
+          "batch_usage_usd": 0.016
+        },
+        "25": {
+          "usage_quantity": 25,
+          "unit_usd": 0.0016,
+          "per_board_usd": 0.0016,
+          "batch_usage_usd": 0.04
+        },
+        "50": {
+          "usage_quantity": 50,
+          "unit_usd": 0.0016,
+          "per_board_usd": 0.0016,
+          "batch_usage_usd": 0.08
+        }
+      }
+    },
+    {
+      "code": "C23138",
+      "mpn": "0603WAF3300T5E",
+      "refs": [
+        "R19"
+      ],
+      "quantity_per_board": 1,
+      "costs": {
+        "10": {
+          "usage_quantity": 10,
+          "unit_usd": 0.0014,
+          "per_board_usd": 0.0014,
+          "batch_usage_usd": 0.014
+        },
+        "25": {
+          "usage_quantity": 25,
+          "unit_usd": 0.0014,
+          "per_board_usd": 0.0014,
+          "batch_usage_usd": 0.034999999999999996
+        },
+        "50": {
+          "usage_quantity": 50,
+          "unit_usd": 0.0014,
+          "per_board_usd": 0.0014,
+          "batch_usage_usd": 0.06999999999999999
+        }
+      }
+    },
+    {
+      "code": "C23179",
+      "mpn": "0603WAF4700T5E",
+      "refs": [
+        "R4"
+      ],
+      "quantity_per_board": 1,
+      "costs": {
+        "10": {
+          "usage_quantity": 10,
+          "unit_usd": 0.002,
+          "per_board_usd": 0.002,
+          "batch_usage_usd": 0.02
+        },
+        "25": {
+          "usage_quantity": 25,
+          "unit_usd": 0.002,
+          "per_board_usd": 0.002,
+          "batch_usage_usd": 0.05
+        },
+        "50": {
+          "usage_quantity": 50,
+          "unit_usd": 0.002,
+          "per_board_usd": 0.002,
+          "batch_usage_usd": 0.1
+        }
+      }
+    },
+    {
+      "code": "C23162",
+      "mpn": "0603WAF4701T5E",
+      "refs": [
+        "R11",
+        "R12"
+      ],
+      "quantity_per_board": 2,
+      "costs": {
+        "10": {
+          "usage_quantity": 20,
+          "unit_usd": 0.0016,
+          "per_board_usd": 0.0032,
+          "batch_usage_usd": 0.032
+        },
+        "25": {
+          "usage_quantity": 50,
+          "unit_usd": 0.0016,
+          "per_board_usd": 0.0032,
+          "batch_usage_usd": 0.08
+        },
+        "50": {
+          "usage_quantity": 100,
+          "unit_usd": 0.0016,
+          "per_board_usd": 0.0032,
+          "batch_usage_usd": 0.16
+        }
+      }
+    },
+    {
+      "code": "C13320",
+      "mpn": "0603WAF5104T5E",
+      "refs": [
+        "R27",
+        "R28"
+      ],
+      "quantity_per_board": 2,
+      "costs": {
+        "10": {
+          "usage_quantity": 20,
+          "unit_usd": 0.0018,
+          "per_board_usd": 0.0036,
+          "batch_usage_usd": 0.036
+        },
+        "25": {
+          "usage_quantity": 50,
+          "unit_usd": 0.0018,
+          "per_board_usd": 0.0036,
+          "batch_usage_usd": 0.09
+        },
+        "50": {
+          "usage_quantity": 100,
+          "unit_usd": 0.0018,
+          "per_board_usd": 0.0036,
+          "batch_usage_usd": 0.18
+        }
+      }
+    },
+    {
+      "code": "C23206",
+      "mpn": "0603WAF5602T5E",
+      "refs": [
+        "R31"
+      ],
+      "quantity_per_board": 1,
+      "costs": {
+        "10": {
+          "usage_quantity": 10,
+          "unit_usd": 0.0016,
+          "per_board_usd": 0.0016,
+          "batch_usage_usd": 0.016
+        },
+        "25": {
+          "usage_quantity": 25,
+          "unit_usd": 0.0016,
+          "per_board_usd": 0.0016,
+          "batch_usage_usd": 0.04
+        },
+        "50": {
+          "usage_quantity": 50,
+          "unit_usd": 0.0016,
+          "per_board_usd": 0.0016,
+          "batch_usage_usd": 0.08
+        }
+      }
+    },
+    {
+      "code": "C648973",
+      "mpn": "7D040000I01",
+      "refs": [
+        "Y1"
+      ],
+      "quantity_per_board": 1,
+      "costs": {
+        "10": {
+          "usage_quantity": 10,
+          "unit_usd": 0.1249,
+          "per_board_usd": 0.1249,
+          "batch_usage_usd": 1.2489999999999999
+        },
+        "25": {
+          "usage_quantity": 25,
+          "unit_usd": 0.1249,
+          "per_board_usd": 0.1249,
+          "batch_usage_usd": 3.1225
+        },
+        "50": {
+          "usage_quantity": 50,
+          "unit_usd": 0.0991,
+          "per_board_usd": 0.0991,
+          "batch_usage_usd": 4.955
+        }
+      }
+    },
+    {
+      "code": "C7502705",
+      "mpn": "BAT54W",
+      "refs": [
+        "D1"
+      ],
+      "quantity_per_board": 1,
+      "costs": {
+        "10": {
+          "usage_quantity": 10,
+          "unit_usd": 0.0082,
+          "per_board_usd": 0.0082,
+          "batch_usage_usd": 0.082
+        },
+        "25": {
+          "usage_quantity": 25,
+          "unit_usd": 0.0082,
+          "per_board_usd": 0.0082,
+          "batch_usage_usd": 0.20500000000000002
+        },
+        "50": {
+          "usage_quantity": 50,
+          "unit_usd": 0.0082,
+          "per_board_usd": 0.0082,
+          "batch_usage_usd": 0.41000000000000003
+        }
+      }
+    },
+    {
+      "code": "C54313",
+      "mpn": "BQ24074RGTR",
+      "refs": [
+        "U3"
+      ],
+      "quantity_per_board": 1,
+      "costs": {
+        "10": {
+          "usage_quantity": 10,
+          "unit_usd": 1.8863,
+          "per_board_usd": 1.8863,
+          "batch_usage_usd": 18.863
+        },
+        "25": {
+          "usage_quantity": 25,
+          "unit_usd": 1.8863,
+          "per_board_usd": 1.8863,
+          "batch_usage_usd": 47.1575
+        },
+        "50": {
+          "usage_quantity": 50,
+          "unit_usd": 1.7131,
+          "per_board_usd": 1.7131,
+          "batch_usage_usd": 85.655
+        }
+      }
+    },
+    {
+      "code": "C183096",
+      "mpn": "BQ29700DSER",
+      "refs": [
+        "U6"
+      ],
+      "quantity_per_board": 1,
+      "costs": {
+        "10": {
+          "usage_quantity": 10,
+          "unit_usd": 0.4348,
+          "per_board_usd": 0.4348,
+          "batch_usage_usd": 4.348
+        },
+        "25": {
+          "usage_quantity": 25,
+          "unit_usd": 0.4348,
+          "per_board_usd": 0.4348,
+          "batch_usage_usd": 10.870000000000001
+        },
+        "50": {
+          "usage_quantity": 50,
+          "unit_usd": 0.3891,
+          "per_board_usd": 0.3891,
+          "batch_usage_usd": 19.455
+        }
+      }
+    },
+    {
+      "code": "C15195",
+      "mpn": "CL05B103KB5NNNC",
+      "refs": [
+        "C5",
+        "C13"
+      ],
+      "quantity_per_board": 2,
+      "costs": {
+        "10": {
+          "usage_quantity": 20,
+          "unit_usd": 0.0038,
+          "per_board_usd": 0.0076,
+          "batch_usage_usd": 0.076
+        },
+        "25": {
+          "usage_quantity": 50,
+          "unit_usd": 0.0038,
+          "per_board_usd": 0.0076,
+          "batch_usage_usd": 0.19
+        },
+        "50": {
+          "usage_quantity": 100,
+          "unit_usd": 0.0038,
+          "per_board_usd": 0.0076,
+          "batch_usage_usd": 0.38
+        }
+      }
+    },
+    {
+      "code": "C1525",
+      "mpn": "CL05B104KO5NNNC",
+      "refs": [
+        "C3",
+        "C6",
+        "C7",
+        "C8",
+        "C14",
+        "C25",
+        "C26"
+      ],
+      "quantity_per_board": 7,
+      "costs": {
+        "10": {
+          "usage_quantity": 70,
+          "unit_usd": 0.0021,
+          "per_board_usd": 0.0147,
+          "batch_usage_usd": 0.147
+        },
+        "25": {
+          "usage_quantity": 175,
+          "unit_usd": 0.0021,
+          "per_board_usd": 0.0147,
+          "batch_usage_usd": 0.3675
+        },
+        "50": {
+          "usage_quantity": 350,
+          "unit_usd": 0.0021,
+          "per_board_usd": 0.0147,
+          "batch_usage_usd": 0.735
+        }
+      }
+    },
+    {
+      "code": "C59782",
+      "mpn": "CL10B105KO8NNNC",
+      "refs": [
+        "C2",
+        "C4",
+        "C9",
+        "C10",
+        "C16"
+      ],
+      "quantity_per_board": 5,
+      "costs": {
+        "10": {
+          "usage_quantity": 50,
+          "unit_usd": 0.0068,
+          "per_board_usd": 0.033999999999999996,
+          "batch_usage_usd": 0.33999999999999997
+        },
+        "25": {
+          "usage_quantity": 125,
+          "unit_usd": 0.0052,
+          "per_board_usd": 0.026,
+          "batch_usage_usd": 0.65
+        },
+        "50": {
+          "usage_quantity": 250,
+          "unit_usd": 0.0052,
+          "per_board_usd": 0.026,
+          "batch_usage_usd": 1.3
+        }
+      }
+    },
+    {
+      "code": "C100082",
+      "mpn": "CL10B225KP8NNNC",
+      "refs": [
+        "C15"
+      ],
+      "quantity_per_board": 1,
+      "costs": {
+        "10": {
+          "usage_quantity": 10,
+          "unit_usd": 0.0305,
+          "per_board_usd": 0.0305,
+          "batch_usage_usd": 0.305
+        },
+        "25": {
+          "usage_quantity": 25,
+          "unit_usd": 0.0305,
+          "per_board_usd": 0.0305,
+          "batch_usage_usd": 0.7625
+        },
+        "50": {
+          "usage_quantity": 50,
+          "unit_usd": 0.0305,
+          "per_board_usd": 0.0305,
+          "batch_usage_usd": 1.525
+        }
+      }
+    },
+    {
+      "code": "C12891",
+      "mpn": "CL31A226KAHNNNE",
+      "refs": [
+        "C22",
+        "C23"
+      ],
+      "quantity_per_board": 2,
+      "costs": {
+        "10": {
+          "usage_quantity": 20,
+          "unit_usd": 0.0738,
+          "per_board_usd": 0.1476,
+          "batch_usage_usd": 1.476
+        },
+        "25": {
+          "usage_quantity": 50,
+          "unit_usd": 0.0738,
+          "per_board_usd": 0.1476,
+          "batch_usage_usd": 3.6900000000000004
+        },
+        "50": {
+          "usage_quantity": 100,
+          "unit_usd": 0.0738,
+          "per_board_usd": 0.1476,
+          "batch_usage_usd": 7.380000000000001
+        }
+      }
+    },
+    {
+      "code": "C187839",
+      "mpn": "CSD13202Q2",
+      "refs": [
+        "Q4",
+        "Q5"
+      ],
+      "quantity_per_board": 2,
+      "costs": {
+        "10": {
+          "usage_quantity": 20,
+          "unit_usd": 0.2215,
+          "per_board_usd": 0.443,
+          "batch_usage_usd": 4.43
+        },
+        "25": {
+          "usage_quantity": 50,
+          "unit_usd": 0.1743,
+          "per_board_usd": 0.3486,
+          "batch_usage_usd": 8.715
+        },
+        "50": {
+          "usage_quantity": 100,
+          "unit_usd": 0.1743,
+          "per_board_usd": 0.3486,
+          "batch_usage_usd": 17.43
+        }
+      }
+    },
+    {
+      "code": "C668312",
+      "mpn": "DFE201612E-R47M=P2",
+      "refs": [
+        "L1"
+      ],
+      "quantity_per_board": 1,
+      "costs": {
+        "10": {
+          "usage_quantity": 10,
+          "unit_usd": 0.181,
+          "per_board_usd": 0.181,
+          "batch_usage_usd": 1.81
+        },
+        "25": {
+          "usage_quantity": 25,
+          "unit_usd": 0.181,
+          "per_board_usd": 0.181,
+          "batch_usage_usd": 4.5249999999999995
+        },
+        "50": {
+          "usage_quantity": 50,
+          "unit_usd": 0.1548,
+          "per_board_usd": 0.1548,
+          "batch_usage_usd": 7.739999999999999
+        }
+      }
+    },
+    {
+      "code": "C110499",
+      "mpn": "DMP2035U-7",
+      "refs": [
+        "Q1"
+      ],
+      "quantity_per_board": 1,
+      "costs": {
+        "10": {
+          "usage_quantity": 10,
+          "unit_usd": 0.1311,
+          "per_board_usd": 0.1311,
+          "batch_usage_usd": 1.311
+        },
+        "25": {
+          "usage_quantity": 25,
+          "unit_usd": 0.1311,
+          "per_board_usd": 0.1311,
+          "batch_usage_usd": 3.2775
+        },
+        "50": {
+          "usage_quantity": 50,
+          "unit_usd": 0.1053,
+          "per_board_usd": 0.1053,
+          "batch_usage_usd": 5.265000000000001
+        }
+      }
+    },
+    {
+      "code": "C3013940",
+      "mpn": "ESP32-S3FH4R2",
+      "refs": [
+        "U1"
+      ],
+      "quantity_per_board": 1,
+      "costs": {
+        "10": {
+          "usage_quantity": 10,
+          "unit_usd": 3.037,
+          "per_board_usd": 3.037,
+          "batch_usage_usd": 30.369999999999997
+        },
+        "25": {
+          "usage_quantity": 25,
+          "unit_usd": 3.037,
+          "per_board_usd": 3.037,
+          "batch_usage_usd": 75.925
+        },
+        "50": {
+          "usage_quantity": 50,
+          "unit_usd": 2.8164,
+          "per_board_usd": 2.8164,
+          "batch_usage_usd": 140.82
+        }
+      }
+    },
+    {
+      "code": "C85936",
+      "mpn": "GRM1555C1H160JA01D",
+      "refs": [
+        "C11",
+        "C12"
+      ],
+      "quantity_per_board": 2,
+      "costs": {
+        "10": {
+          "usage_quantity": 20,
+          "unit_usd": 0.0155,
+          "per_board_usd": 0.031,
+          "batch_usage_usd": 0.31
+        },
+        "25": {
+          "usage_quantity": 50,
+          "unit_usd": 0.0155,
+          "per_board_usd": 0.031,
+          "batch_usage_usd": 0.775
+        },
+        "50": {
+          "usage_quantity": 100,
+          "unit_usd": 0.0155,
+          "per_board_usd": 0.031,
+          "batch_usage_usd": 1.55
+        }
+      }
+    },
+    {
+      "code": "C86038",
+      "mpn": "GRM21BR71A106KE51L",
+      "refs": [
+        "C1",
+        "C17",
+        "C18",
+        "C20",
+        "C21"
+      ],
+      "quantity_per_board": 5,
+      "costs": {
+        "10": {
+          "usage_quantity": 50,
+          "unit_usd": 0.0878,
+          "per_board_usd": 0.439,
+          "batch_usage_usd": 4.390000000000001
+        },
+        "25": {
+          "usage_quantity": 125,
+          "unit_usd": 0.073,
+          "per_board_usd": 0.365,
+          "batch_usage_usd": 9.125
+        },
+        "50": {
+          "usage_quantity": 250,
+          "unit_usd": 0.073,
+          "per_board_usd": 0.365,
+          "batch_usage_usd": 18.25
+        }
+      }
+    },
+    {
+      "code": "C2985715",
+      "mpn": "HoLLR2512-3W-15mR-1%",
+      "refs": [
+        "R25",
+        "R26"
+      ],
+      "quantity_per_board": 2,
+      "costs": {
+        "10": {
+          "usage_quantity": 20,
+          "unit_usd": 0.0738,
+          "per_board_usd": 0.1476,
+          "batch_usage_usd": 1.476
+        },
+        "25": {
+          "usage_quantity": 50,
+          "unit_usd": 0.0738,
+          "per_board_usd": 0.1476,
+          "batch_usage_usd": 3.6900000000000004
+        },
+        "50": {
+          "usage_quantity": 100,
+          "unit_usd": 0.0612,
+          "per_board_usd": 0.1224,
+          "batch_usage_usd": 6.12
+        }
+      }
+    },
+    {
+      "code": "C3288646",
+      "mpn": "ICM-42670-P",
+      "refs": [
+        "U2"
+      ],
+      "quantity_per_board": 1,
+      "costs": {
+        "10": {
+          "usage_quantity": 10,
+          "unit_usd": 1.6558,
+          "per_board_usd": 1.6558,
+          "batch_usage_usd": 16.558
+        },
+        "25": {
+          "usage_quantity": 25,
+          "unit_usd": 1.6558,
+          "per_board_usd": 1.6558,
+          "batch_usage_usd": 41.394999999999996
+        },
+        "50": {
+          "usage_quantity": 50,
+          "unit_usd": 1.4908,
+          "per_board_usd": 1.4908,
+          "batch_usage_usd": 74.53999999999999
+        }
+      }
+    },
+    {
+      "code": "C18216",
+      "mpn": "LQG15HS2N0S02D",
+      "refs": [
+        "L2"
+      ],
+      "quantity_per_board": 1,
+      "costs": {
+        "10": {
+          "usage_quantity": 10,
+          "unit_usd": 0.0218,
+          "per_board_usd": 0.0218,
+          "batch_usage_usd": 0.218
+        },
+        "25": {
+          "usage_quantity": 25,
+          "unit_usd": 0.0218,
+          "per_board_usd": 0.0218,
+          "batch_usage_usd": 0.545
+        },
+        "50": {
+          "usage_quantity": 50,
+          "unit_usd": 0.0218,
+          "per_board_usd": 0.0218,
+          "batch_usage_usd": 1.09
+        }
+      }
+    },
+    {
+      "code": "C20526",
+      "mpn": "MMBT3904(RANGE:100-300)",
+      "refs": [
+        "Q2",
+        "Q3"
+      ],
+      "quantity_per_board": 2,
+      "costs": {
+        "10": {
+          "usage_quantity": 20,
+          "unit_usd": 0.0103,
+          "per_board_usd": 0.0206,
+          "batch_usage_usd": 0.20600000000000002
+        },
+        "25": {
+          "usage_quantity": 50,
+          "unit_usd": 0.0103,
+          "per_board_usd": 0.0206,
+          "batch_usage_usd": 0.515
+        },
+        "50": {
+          "usage_quantity": 100,
+          "unit_usd": 0.0103,
+          "per_board_usd": 0.0206,
+          "batch_usage_usd": 1.03
+        }
+      }
+    },
+    {
+      "code": "C141682",
+      "mpn": "RC0603FR-078K66L",
+      "refs": [
+        "R13"
+      ],
+      "quantity_per_board": 1,
+      "costs": {
+        "10": {
+          "usage_quantity": 10,
+          "unit_usd": 0.0019,
+          "per_board_usd": 0.0019,
+          "batch_usage_usd": 0.019
+        },
+        "25": {
+          "usage_quantity": 25,
+          "unit_usd": 0.0019,
+          "per_board_usd": 0.0019,
+          "batch_usage_usd": 0.0475
+        },
+        "50": {
+          "usage_quantity": 50,
+          "unit_usd": 0.0019,
+          "per_board_usd": 0.0019,
+          "batch_usage_usd": 0.095
+        }
+      }
+    },
+    {
+      "code": "C852906",
+      "mpn": "RT0402BRD0771K5L",
+      "refs": [
+        "R15"
+      ],
+      "quantity_per_board": 1,
+      "costs": {
+        "10": {
+          "usage_quantity": 10,
+          "unit_usd": 0.0244,
+          "per_board_usd": 0.0244,
+          "batch_usage_usd": 0.24400000000000002
+        },
+        "25": {
+          "usage_quantity": 25,
+          "unit_usd": 0.0244,
+          "per_board_usd": 0.0244,
+          "batch_usage_usd": 0.61
+        },
+        "50": {
+          "usage_quantity": 50,
+          "unit_usd": 0.0244,
+          "per_board_usd": 0.0244,
+          "batch_usage_usd": 1.22
+        }
+      }
+    },
+    {
+      "code": "C330863",
+      "mpn": "SCW1005C24NJST",
+      "refs": [
+        "L3"
+      ],
+      "quantity_per_board": 1,
+      "costs": {
+        "10": {
+          "usage_quantity": 10,
+          "unit_usd": 0.045,
+          "per_board_usd": 0.045,
+          "batch_usage_usd": 0.44999999999999996
+        },
+        "25": {
+          "usage_quantity": 25,
+          "unit_usd": 0.045,
+          "per_board_usd": 0.045,
+          "batch_usage_usd": 1.125
+        },
+        "50": {
+          "usage_quantity": 50,
+          "unit_usd": 0.045,
+          "per_board_usd": 0.045,
+          "batch_usage_usd": 2.25
+        }
+      }
+    },
+    {
+      "code": "C2845237",
+      "mpn": "TPS63802DLAR",
+      "refs": [
+        "U4"
+      ],
+      "quantity_per_board": 1,
+      "costs": {
+        "10": {
+          "usage_quantity": 10,
+          "unit_usd": 0.8092,
+          "per_board_usd": 0.8092,
+          "batch_usage_usd": 8.092
+        },
+        "25": {
+          "usage_quantity": 25,
+          "unit_usd": 0.8092,
+          "per_board_usd": 0.8092,
+          "batch_usage_usd": 20.23
+        },
+        "50": {
+          "usage_quantity": 50,
+          "unit_usd": 0.7029,
+          "per_board_usd": 0.7029,
+          "batch_usage_usd": 35.144999999999996
+        }
+      }
+    },
+    {
+      "code": "C5143397",
+      "mpn": "USB4110-GF-A",
+      "refs": [
+        "J2"
+      ],
+      "quantity_per_board": 1,
+      "costs": {
+        "10": {
+          "usage_quantity": 10,
+          "unit_usd": 1.1246,
+          "per_board_usd": 1.1246,
+          "batch_usage_usd": 11.246
+        },
+        "25": {
+          "usage_quantity": 25,
+          "unit_usd": 1.1246,
+          "per_board_usd": 1.1246,
+          "batch_usage_usd": 28.115000000000002
+        },
+        "50": {
+          "usage_quantity": 50,
+          "unit_usd": 0.9808,
+          "per_board_usd": 0.9808,
+          "batch_usage_usd": 49.04
+        }
+      }
+    },
+    {
+      "code": "C15999",
+      "mpn": "USBLC6-2P6",
+      "refs": [
+        "U5"
+      ],
+      "quantity_per_board": 1,
+      "costs": {
+        "10": {
+          "usage_quantity": 10,
+          "unit_usd": 0.281,
+          "per_board_usd": 0.281,
+          "batch_usage_usd": 2.8100000000000005
+        },
+        "25": {
+          "usage_quantity": 25,
+          "unit_usd": 0.281,
+          "per_board_usd": 0.281,
+          "batch_usage_usd": 7.025
+        },
+        "50": {
+          "usage_quantity": 50,
+          "unit_usd": 0.2094,
+          "per_board_usd": 0.2094,
+          "batch_usage_usd": 10.47
+        }
+      }
+    }
+  ]
+}

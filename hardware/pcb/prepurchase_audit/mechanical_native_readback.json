@@ -1,0 +1,1017 @@
+{
+  "sha256": "4421d687e41116fdd43971fb7f5d8cf55c563bce94a360f695bf3af871f8d024",
+  "copper_layers": 2,
+  "thickness_mm": 1.6,
+  "items": [
+    {
+      "ref": "R4",
+      "value": "470",
+      "footprint": "R_0603_1608Metric",
+      "layer": "F.Cu",
+      "pos": [
+        94.9,
+        106.3
+      ],
+      "angle": 90.0,
+      "exclude_bom": false,
+      "exclude_pos": false,
+      "pads": [
+        {
+          "pad": "1",
+          "net": "GATE",
+          "pos": [
+            94.9,
+            107.125
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "size": [
+            0.8,
+            0.95
+          ]
+        },
+        {
+          "pad": "2",
+          "net": "Q2_COL",
+          "pos": [
+            94.9,
+            105.475
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "size": [
+            0.8,
+            0.95
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "R30",
+      "value": "0",
+      "footprint": "R_0603_1608Metric",
+      "layer": "F.Cu",
+      "pos": [
+        100.0,
+        104.45
+      ],
+      "angle": -90.0,
+      "exclude_bom": false,
+      "exclude_pos": false,
+      "pads": [
+        {
+          "pad": "1",
+          "net": "GAME2",
+          "pos": [
+            100.0,
+            103.625
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "size": [
+            0.8,
+            0.95
+          ]
+        },
+        {
+          "pad": "2",
+          "net": "GAME2_BUTTON",
+          "pos": [
+            100.0,
+            105.275
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "size": [
+            0.8,
+            0.95
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "R29",
+      "value": "0",
+      "footprint": "R_0603_1608Metric",
+      "layer": "F.Cu",
+      "pos": [
+        96.55,
+        104.45
+      ],
+      "angle": -90.0,
+      "exclude_bom": false,
+      "exclude_pos": false,
+      "pads": [
+        {
+          "pad": "1",
+          "net": "GAME1",
+          "pos": [
+            96.55,
+            103.625
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "size": [
+            0.8,
+            0.95
+          ]
+        },
+        {
+          "pad": "2",
+          "net": "GAME1_BUTTON",
+          "pos": [
+            96.55,
+            105.275
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "size": [
+            0.8,
+            0.95
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "R3",
+      "value": "100k",
+      "footprint": "R_0402_1005Metric",
+      "layer": "F.Cu",
+      "pos": [
+        98.275,
+        105.5
+      ],
+      "angle": 0.0,
+      "exclude_bom": false,
+      "exclude_pos": false,
+      "pads": [
+        {
+          "pad": "1",
+          "net": "Q2_BASE",
+          "pos": [
+            97.765,
+            105.5
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "size": [
+            0.54,
+            0.64
+          ]
+        },
+        {
+          "pad": "2",
+          "net": "GND",
+          "pos": [
+            98.785,
+            105.5
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "size": [
+            0.54,
+            0.64
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "H1",
+      "value": "LCD ALIGNMENT HOLE 2mm",
+      "footprint": "MountingHole_2mm",
+      "layer": "F.Cu",
+      "pos": [
+        90.375,
+        121.15
+      ],
+      "angle": 0.0,
+      "exclude_bom": true,
+      "exclude_pos": true,
+      "pads": [
+        {
+          "pad": "",
+          "net": "",
+          "pos": [
+            90.375,
+            121.15
+          ],
+          "drill": [
+            2.0,
+            2.0
+          ],
+          "size": [
+            2.0,
+            2.0
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "H2",
+      "value": "LCD ALIGNMENT HOLE 2mm",
+      "footprint": "MountingHole_2mm",
+      "layer": "F.Cu",
+      "pos": [
+        109.625,
+        121.15
+      ],
+      "angle": 0.0,
+      "exclude_bom": true,
+      "exclude_pos": true,
+      "pads": [
+        {
+          "pad": "",
+          "net": "",
+          "pos": [
+            109.625,
+            121.15
+          ],
+          "drill": [
+            2.0,
+            2.0
+          ],
+          "size": [
+            2.0,
+            2.0
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "J6",
+      "value": "REMOTE GAME1",
+      "footprint": "WirePads_1x2_P2.54",
+      "layer": "B.Cu",
+      "pos": [
+        89.73,
+        112.9
+      ],
+      "angle": 0.0,
+      "exclude_bom": true,
+      "exclude_pos": true,
+      "pads": [
+        {
+          "pad": "1",
+          "net": "GAME1_BUTTON",
+          "pos": [
+            89.73,
+            112.9
+          ],
+          "drill": [
+            1.1,
+            1.1
+          ],
+          "size": [
+            1.9,
+            1.9
+          ]
+        },
+        {
+          "pad": "2",
+          "net": "GND",
+          "pos": [
+            92.27,
+            112.9
+          ],
+          "drill": [
+            1.1,
+            1.1
+          ],
+          "size": [
+            1.9,
+            1.9
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "J2",
+      "value": "USB4085-GF-A",
+      "footprint": "USB_C_Receptacle_GCT_USB4085",
+      "layer": "B.Cu",
+      "pos": [
+        97.025,
+        87.66
+      ],
+      "angle": 0.0,
+      "exclude_bom": false,
+      "exclude_pos": false,
+      "pads": [
+        {
+          "pad": "A1",
+          "net": "GND",
+          "pos": [
+            97.025,
+            87.66
+          ],
+          "drill": [
+            0.4,
+            0.4
+          ],
+          "size": [
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "pad": "A4",
+          "net": "VBUS",
+          "pos": [
+            97.875,
+            87.66
+          ],
+          "drill": [
+            0.4,
+            0.4
+          ],
+          "size": [
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "pad": "A5",
+          "net": "CC1",
+          "pos": [
+            98.725,
+            87.66
+          ],
+          "drill": [
+            0.4,
+            0.4
+          ],
+          "size": [
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "pad": "A6",
+          "net": "USB_DP",
+          "pos": [
+            99.575,
+            87.66
+          ],
+          "drill": [
+            0.4,
+            0.4
+          ],
+          "size": [
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "pad": "A7",
+          "net": "USB_DM",
+          "pos": [
+            100.425,
+            87.66
+          ],
+          "drill": [
+            0.4,
+            0.4
+          ],
+          "size": [
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "pad": "A8",
+          "net": "unconnected-(J2-SBU1-PadA8)",
+          "pos": [
+            101.275,
+            87.66
+          ],
+          "drill": [
+            0.4,
+            0.4
+          ],
+          "size": [
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "pad": "A9",
+          "net": "VBUS",
+          "pos": [
+            102.125,
+            87.66
+          ],
+          "drill": [
+            0.4,
+            0.4
+          ],
+          "size": [
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "pad": "A12",
+          "net": "GND",
+          "pos": [
+            102.975,
+            87.66
+          ],
+          "drill": [
+            0.4,
+            0.4
+          ],
+          "size": [
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "pad": "B1",
+          "net": "GND",
+          "pos": [
+            102.975,
+            86.31
+          ],
+          "drill": [
+            0.4,
+            0.4
+          ],
+          "size": [
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "pad": "B4",
+          "net": "VBUS",
+          "pos": [
+            102.125,
+            86.31
+          ],
+          "drill": [
+            0.4,
+            0.4
+          ],
+          "size": [
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "pad": "B5",
+          "net": "CC2",
+          "pos": [
+            101.275,
+            86.31
+          ],
+          "drill": [
+            0.4,
+            0.4
+          ],
+          "size": [
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "pad": "B6",
+          "net": "USB_DP",
+          "pos": [
+            100.425,
+            86.31
+          ],
+          "drill": [
+            0.4,
+            0.4
+          ],
+          "size": [
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "pad": "B7",
+          "net": "USB_DM",
+          "pos": [
+            99.575,
+            86.31
+          ],
+          "drill": [
+            0.4,
+            0.4
+          ],
+          "size": [
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "pad": "B8",
+          "net": "unconnected-(J2-SBU2-PadB8)",
+          "pos": [
+            98.725,
+            86.31
+          ],
+          "drill": [
+            0.4,
+            0.4
+          ],
+          "size": [
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "pad": "B9",
+          "net": "VBUS",
+          "pos": [
+            97.875,
+            86.31
+          ],
+          "drill": [
+            0.4,
+            0.4
+          ],
+          "size": [
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "pad": "B12",
+          "net": "GND",
+          "pos": [
+            97.025,
+            86.31
+          ],
+          "drill": [
+            0.4,
+            0.4
+          ],
+          "size": [
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "pad": "SH",
+          "net": "GND",
+          "pos": [
+            95.675,
+            83.3
+          ],
+          "drill": [
+            0.6,
+            1.4
+          ],
+          "size": [
+            0.9,
+            1.7
+          ]
+        },
+        {
+          "pad": "SH",
+          "net": "GND",
+          "pos": [
+            95.675,
+            86.68
+          ],
+          "drill": [
+            0.6,
+            2.1
+          ],
+          "size": [
+            0.9,
+            2.4
+          ]
+        },
+        {
+          "pad": "SH",
+          "net": "GND",
+          "pos": [
+            104.325,
+            83.3
+          ],
+          "drill": [
+            0.6,
+            1.4
+          ],
+          "size": [
+            0.9,
+            1.7
+          ]
+        },
+        {
+          "pad": "SH",
+          "net": "GND",
+          "pos": [
+            104.325,
+            86.68
+          ],
+          "drill": [
+            0.6,
+            2.1
+          ],
+          "size": [
+            0.9,
+            2.4
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "J1",
+      "value": "CELL + -",
+      "footprint": "WirePads_1x2_P2.54",
+      "layer": "B.Cu",
+      "pos": [
+        109.06,
+        105.4
+      ],
+      "angle": 0.0,
+      "exclude_bom": true,
+      "exclude_pos": true,
+      "pads": [
+        {
+          "pad": "1",
+          "net": "BAT_POS",
+          "pos": [
+            109.06,
+            105.4
+          ],
+          "drill": [
+            1.1,
+            1.1
+          ],
+          "size": [
+            1.9,
+            1.9
+          ]
+        },
+        {
+          "pad": "2",
+          "net": "CELL_N",
+          "pos": [
+            111.6,
+            105.4
+          ],
+          "drill": [
+            1.1,
+            1.1
+          ],
+          "size": [
+            1.9,
+            1.9
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "J7",
+      "value": "REMOTE GAME2",
+      "footprint": "WirePads_1x2_P2.54",
+      "layer": "B.Cu",
+      "pos": [
+        90.23,
+        116.1
+      ],
+      "angle": 0.0,
+      "exclude_bom": true,
+      "exclude_pos": true,
+      "pads": [
+        {
+          "pad": "1",
+          "net": "GAME2_BUTTON",
+          "pos": [
+            90.23,
+            116.1
+          ],
+          "drill": [
+            1.1,
+            1.1
+          ],
+          "size": [
+            1.9,
+            1.9
+          ]
+        },
+        {
+          "pad": "2",
+          "net": "GND",
+          "pos": [
+            92.77,
+            116.1
+          ],
+          "drill": [
+            1.1,
+            1.1
+          ],
+          "size": [
+            1.9,
+            1.9
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "J3",
+      "value": "LCD RST CS DC SDA SCL GND VCC",
+      "footprint": "WirePads_1x7_P2.54",
+      "layer": "B.Cu",
+      "pos": [
+        92.38,
+        124.75
+      ],
+      "angle": 0.0,
+      "exclude_bom": true,
+      "exclude_pos": true,
+      "pads": [
+        {
+          "pad": "1",
+          "net": "LCD_RST",
+          "pos": [
+            92.38,
+            124.75
+          ],
+          "drill": [
+            1.1,
+            1.1
+          ],
+          "size": [
+            1.9,
+            1.9
+          ]
+        },
+        {
+          "pad": "2",
+          "net": "LCD_CS",
+          "pos": [
+            94.92,
+            124.75
+          ],
+          "drill": [
+            1.1,
+            1.1
+          ],
+          "size": [
+            1.9,
+            1.9
+          ]
+        },
+        {
+          "pad": "3",
+          "net": "LCD_DC",
+          "pos": [
+            97.46,
+            124.75
+          ],
+          "drill": [
+            1.1,
+            1.1
+          ],
+          "size": [
+            1.9,
+            1.9
+          ]
+        },
+        {
+          "pad": "4",
+          "net": "LCD_MOSI",
+          "pos": [
+            100.0,
+            124.75
+          ],
+          "drill": [
+            1.1,
+            1.1
+          ],
+          "size": [
+            1.9,
+            1.9
+          ]
+        },
+        {
+          "pad": "5",
+          "net": "LCD_SCK",
+          "pos": [
+            102.54,
+            124.75
+          ],
+          "drill": [
+            1.1,
+            1.1
+          ],
+          "size": [
+            1.9,
+            1.9
+          ]
+        },
+        {
+          "pad": "6",
+          "net": "GND",
+          "pos": [
+            105.08,
+            124.75
+          ],
+          "drill": [
+            1.1,
+            1.1
+          ],
+          "size": [
+            1.9,
+            1.9
+          ]
+        },
+        {
+          "pad": "7",
+          "net": "SYS_SW",
+          "pos": [
+            107.62,
+            124.75
+          ],
+          "drill": [
+            1.1,
+            1.1
+          ],
+          "size": [
+            1.9,
+            1.9
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "J5",
+      "value": "REMOTE POWER",
+      "footprint": "WirePads_1x2_P2.54",
+      "layer": "B.Cu",
+      "pos": [
+        89.73,
+        109.7
+      ],
+      "angle": 0.0,
+      "exclude_bom": true,
+      "exclude_pos": true,
+      "pads": [
+        {
+          "pad": "1",
+          "net": "GATE",
+          "pos": [
+            89.73,
+            109.7
+          ],
+          "drill": [
+            1.1,
+            1.1
+          ],
+          "size": [
+            1.9,
+            1.9
+          ]
+        },
+        {
+          "pad": "2",
+          "net": "GND",
+          "pos": [
+            92.27,
+            109.7
+          ],
+          "drill": [
+            1.1,
+            1.1
+          ],
+          "size": [
+            1.9,
+            1.9
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "J4",
+      "value": "NTC 103AT-2",
+      "footprint": "NTC_WirePads_1x2_P1.50_SMD",
+      "layer": "B.Cu",
+      "pos": [
+        106.1,
+        93.7
+      ],
+      "angle": 180.0,
+      "exclude_bom": true,
+      "exclude_pos": true,
+      "pads": [
+        {
+          "pad": "1",
+          "net": "BAT_TS",
+          "pos": [
+            106.1,
+            93.7
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "size": [
+            1.2,
+            1.2
+          ]
+        },
+        {
+          "pad": "2",
+          "net": "GND",
+          "pos": [
+            104.6,
+            93.7
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "size": [
+            1.2,
+            1.2
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "J8",
+      "value": "UART TX RX GND",
+      "footprint": "UART_ProbePads_1x3_P1.27_SMD",
+      "layer": "B.Cu",
+      "pos": [
+        111.6,
+        95.4
+      ],
+      "angle": 0.0,
+      "exclude_bom": true,
+      "exclude_pos": true,
+      "pads": [
+        {
+          "pad": "1",
+          "net": "UART_TX",
+          "pos": [
+            111.6,
+            95.4
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "size": [
+            0.8,
+            0.8
+          ]
+        },
+        {
+          "pad": "2",
+          "net": "UART_RX",
+          "pos": [
+            112.87,
+            95.4
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "size": [
+            0.8,
+            0.8
+          ]
+        },
+        {
+          "pad": "3",
+          "net": "GND",
+          "pos": [
+            114.14,
+            95.4
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "size": [
+            0.8,
+            0.8
+          ]
+        }
+      ]
+    }
+  ]
+}

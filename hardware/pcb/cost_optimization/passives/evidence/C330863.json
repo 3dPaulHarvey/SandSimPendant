@@ -1,0 +1,71 @@
+{
+  "code": "C330863",
+  "url": "https://jlcpcb.com/partdetail/C330863",
+  "retrieved_utc": "2026-12-11T02:06:54.121422+00:00",
+  "html_sha256": "7dba6547d78ba0eca84983f16ed633f5e42b31fd977c02c6b9f7240cd9d20446",
+  "mpn": "SCW1005C24NJST",
+  "manufacturer": "Sunltech Tech",
+  "description": "24nH 25@250MHz 3.5GHz 330mA 360mΩ Wire-wound chip inductor ±5% 0402 Inductors (SMD) ROHS",
+  "package": "0402",
+  "library_type": "expand",
+  "preferred_flag": "$undefined",
+  "assembly_flag": false,
+  "assembly_mode": "smtWeld",
+  "datasheet_url": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Sunltech-Tech-SCW1005C24NJST_C330863.pdf",
+  "attributes": {
+    "Inductance": "24nH",
+    "Type": "Wire-wound chip inductor",
+    "Q @ Frequency": "25@250MHz",
+    "Frequency - Self Resonant": "3.5GHz",
+    "Tolerance": "±5%",
+    "Current Rating": "330mA",
+    "Application Grade": "Consumer grade",
+    "DC Resistance(DCR)": "360mΩ"
+  },
+  "price_tiers_usd": [
+    {
+      "minimum_quantity": 1,
+      "maximum_quantity": 99,
+      "unit_price": 0.045
+    },
+    {
+      "minimum_quantity": 100,
+      "maximum_quantity": 299,
+      "unit_price": 0.036
+    },
+    {
+      "minimum_quantity": 300,
+      "maximum_quantity": 999,
+      "unit_price": 0.0314
+    },
+    {
+      "minimum_quantity": 1000,
+      "maximum_quantity": 4999,
+      "unit_price": 0.028
+    },
+    {
+      "minimum_quantity": 5000,
+      "maximum_quantity": 9999,
+      "unit_price": 0.0254
+    },
+    {
+      "minimum_quantity": 10000,
+      "maximum_quantity": -1,
+      "unit_price": 0.0239
+    }
+  ],
+  "stock": {
+    "isBuyComponent": "1",
+    "allowPostFlag": true,
+    "miniNumLimit": "$undefined",
+    "preMinPurchaseNum": 251,
+    "encapsulationNumber": 10000,
+    "canPresaleNumber": 6566,
+    "overseasStockCount": 6704,
+    "initialPrice": 0.045,
+    "lossNumber": 4,
+    "largeUsageLossRatio": 0.004,
+    "leastPatchNumber": 5,
+    "noBuyReason": null
+  }
+}

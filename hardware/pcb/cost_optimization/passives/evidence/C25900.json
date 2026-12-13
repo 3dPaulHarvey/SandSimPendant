@@ -1,0 +1,70 @@
+{
+  "code": "C25900",
+  "url": "https://jlcpcb.com/partdetail/C25900",
+  "retrieved_utc": "2026-12-11T02:04:05.193880+00:00",
+  "html_sha256": "3ede92071de8752eeb428b6b1f43aa991a3bb52bdfc57a507ce5a32ee79a3aba",
+  "mpn": "0402WGF4701TCE",
+  "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+  "description": "-55℃~+155℃ 4.7kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+  "package": "0402",
+  "library_type": "base",
+  "preferred_flag": "$undefined",
+  "assembly_flag": false,
+  "assembly_mode": "smtWeld",
+  "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF4701TCE_C25900.pdf",
+  "attributes": {
+    "Resistance": "4.7kΩ",
+    "Operating Temperature": "-55℃~+155℃",
+    "Power(Watts)": "62.5mW",
+    "Type": "Thick Film Resistor",
+    "Voltage-Supply(Max)": "50V",
+    "Tolerance": "±1%",
+    "Temperature Coefficient": "±100ppm/℃"
+  },
+  "price_tiers_usd": [
+    {
+      "minimum_quantity": 1,
+      "maximum_quantity": 999,
+      "unit_price": 0.0012
+    },
+    {
+      "minimum_quantity": 1000,
+      "maximum_quantity": 2999,
+      "unit_price": 0.0009
+    },
+    {
+      "minimum_quantity": 3000,
+      "maximum_quantity": 9999,
+      "unit_price": 0.0008
+    },
+    {
+      "minimum_quantity": 10000,
+      "maximum_quantity": 49999,
+      "unit_price": 0.0007
+    },
+    {
+      "minimum_quantity": 50000,
+      "maximum_quantity": 50199,
+      "unit_price": 0.0006
+    },
+    {
+      "minimum_quantity": 50200,
+      "maximum_quantity": -1,
+      "unit_price": 0.0006
+    }
+  ],
+  "stock": {
+    "isBuyComponent": "1",
+    "allowPostFlag": true,
+    "miniNumLimit": "$undefined",
+    "preMinPurchaseNum": 10000,
+    "encapsulationNumber": 10000,
+    "canPresaleNumber": 10311053,
+    "overseasStockCount": 12458393,
+    "initialPrice": 0.0012,
+    "lossNumber": 10,
+    "largeUsageLossRatio": 0.004,
+    "leastPatchNumber": 20,
+    "noBuyReason": null
+  }
+}

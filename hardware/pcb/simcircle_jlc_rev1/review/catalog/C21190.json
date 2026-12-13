@@ -1,0 +1,68 @@
+{
+  "code": "C21190",
+  "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C21190",
+  "part_page": "https://jlcpcb.com/partdetail/C21190",
+  "fetched_at_utc": "2026-12-11T05:55:34.032763+00:00",
+  "server_http_date": "Fri, 11 Dec 2026 05:55:34 GMT",
+  "response_sha256": "ba89bd70058d24ca89db22b45369725069cc48cc98ca72a72be83a8aab601e63",
+  "info": {
+    "componentModelEn": "0603WAF1001T5E",
+    "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+    "componentSpecificationEn": "0603",
+    "componentLibraryType": "base",
+    "assemblyMode": "smtWeld",
+    "preMinPurchaseNum": 5000,
+    "minPurchaseNum": 1,
+    "miniNumLimit": null,
+    "stockCount": 36078860,
+    "overseasStockCount": 36078860,
+    "canPresaleNumber": 29632142,
+    "initialPrice": 0.0015,
+    "xrayFlag": false,
+    "fixtureFlag": false,
+    "dataManualOfficialLink": "",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF1001T5E_C21190.pdf",
+    "lossNumber": 10,
+    "largeUsageLossRatio": 0.004,
+    "leastPatchNumber": 20
+  },
+  "price_tiers": [
+    {
+      "min_qty": 1,
+      "max_qty": 999,
+      "unit_usd": 0.0015
+    },
+    {
+      "min_qty": 1000,
+      "max_qty": 4999,
+      "unit_usd": 0.0012
+    },
+    {
+      "min_qty": 5000,
+      "max_qty": 9999,
+      "unit_usd": 0.001
+    },
+    {
+      "min_qty": 10000,
+      "max_qty": 49999,
+      "unit_usd": 0.0008
+    },
+    {
+      "min_qty": 50000,
+      "max_qty": 50199,
+      "unit_usd": 0.0007
+    },
+    {
+      "min_qty": 50200,
+      "max_qty": -1,
+      "unit_usd": 0.0007
+    }
+  ],
+  "prices_at_quantity": {
+    "5": 0.0015,
+    "10": 0.0015,
+    "25": 0.0015,
+    "50": 0.0015
+  },
+  "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+}

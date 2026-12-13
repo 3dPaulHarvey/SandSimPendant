@@ -1,0 +1,68 @@
+{
+  "code": "C12891",
+  "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C12891",
+  "part_page": "https://jlcpcb.com/partdetail/C12891",
+  "fetched_at_utc": "2026-12-11T02:08:21.109344+00:00",
+  "server_http_date": "Fri, 11 Dec 2026 02:08:22 GMT",
+  "response_sha256": "f1c32f911742bdd0ad733f4b192b0e170d1cb703c82c51069069650eaa065968",
+  "info": {
+    "componentModelEn": "CL31A226KAHNNNE",
+    "componentBrandEn": "Samsung Electro-Mechanics",
+    "componentSpecificationEn": "1206",
+    "componentLibraryType": "base",
+    "assemblyMode": "smtWeld",
+    "preMinPurchaseNum": 123,
+    "minPurchaseNum": 1,
+    "miniNumLimit": null,
+    "stockCount": 2939052,
+    "overseasStockCount": 2939052,
+    "canPresaleNumber": 2542919,
+    "initialPrice": 0.0738,
+    "xrayFlag": false,
+    "fixtureFlag": false,
+    "dataManualOfficialLink": "",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL31A226KAHNNNE_C12891.pdf",
+    "lossNumber": 4,
+    "largeUsageLossRatio": 0.004,
+    "leastPatchNumber": 5
+  },
+  "price_tiers": [
+    {
+      "min_qty": 1,
+      "max_qty": 199,
+      "unit_usd": 0.0738
+    },
+    {
+      "min_qty": 200,
+      "max_qty": 599,
+      "unit_usd": 0.0587
+    },
+    {
+      "min_qty": 600,
+      "max_qty": 1999,
+      "unit_usd": 0.051
+    },
+    {
+      "min_qty": 2000,
+      "max_qty": 9999,
+      "unit_usd": 0.0447
+    },
+    {
+      "min_qty": 10000,
+      "max_qty": 19999,
+      "unit_usd": 0.0425
+    },
+    {
+      "min_qty": 20000,
+      "max_qty": -1,
+      "unit_usd": 0.0409
+    }
+  ],
+  "prices_at_quantity": {
+    "5": 0.0738,
+    "10": 0.0738,
+    "25": 0.0738,
+    "50": 0.0738
+  },
+  "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+}

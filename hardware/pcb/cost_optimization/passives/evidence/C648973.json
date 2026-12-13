@@ -1,0 +1,68 @@
+{
+  "code": "C648973",
+  "url": "https://jlcpcb.com/partdetail/C648973",
+  "retrieved_utc": "2026-12-11T02:06:53.675220+00:00",
+  "html_sha256": "d56923781872721f013c1b131e2d85ea9aba071aa22e2a37d112503692f1cbd5",
+  "mpn": "7D040000I01",
+  "manufacturer": "HD",
+  "description": "10pF 40MHz Crystal Oscillator ±10ppm ±20ppm SMD2016-4P Crystals ROHS",
+  "package": "SMD2016-4P",
+  "library_type": "expand",
+  "preferred_flag": "$undefined",
+  "assembly_flag": false,
+  "assembly_mode": "smtWeld",
+  "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2202231530_HD-7D040000I01_C648973.pdf",
+  "attributes": {
+    "Load Capacitance": "10pF",
+    "Type": "SMD crystal oscillator",
+    "Normal temperature Frequency Tolerance": "±10ppm",
+    "Frequency Stability": "±20ppm",
+    "Frequency": "40MHz"
+  },
+  "price_tiers_usd": [
+    {
+      "minimum_quantity": 1,
+      "maximum_quantity": 49,
+      "unit_price": 0.1249
+    },
+    {
+      "minimum_quantity": 50,
+      "maximum_quantity": 149,
+      "unit_price": 0.0991
+    },
+    {
+      "minimum_quantity": 150,
+      "maximum_quantity": 499,
+      "unit_price": 0.086
+    },
+    {
+      "minimum_quantity": 500,
+      "maximum_quantity": 2999,
+      "unit_price": 0.0764
+    },
+    {
+      "minimum_quantity": 3000,
+      "maximum_quantity": 5999,
+      "unit_price": 0.0677
+    },
+    {
+      "minimum_quantity": 6000,
+      "maximum_quantity": -1,
+      "unit_price": 0.064
+    }
+  ],
+  "stock": {
+    "isBuyComponent": "1",
+    "allowPostFlag": true,
+    "miniNumLimit": "$undefined",
+    "preMinPurchaseNum": 92,
+    "encapsulationNumber": 3000,
+    "canPresaleNumber": 6872,
+    "overseasStockCount": 7081,
+    "initialPrice": 0.1249,
+    "lossNumber": 2,
+    "largeUsageLossRatio": 0.004,
+    "leastPatchNumber": 5,
+    "noBuyReason": null
+  }
+}

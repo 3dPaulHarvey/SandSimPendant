@@ -1,0 +1,68 @@
+{
+  "code": "C668312",
+  "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C668312",
+  "part_page": "https://jlcpcb.com/partdetail/C668312",
+  "fetched_at_utc": "2026-12-11T02:06:04.478496+00:00",
+  "server_http_date": "Fri, 11 Dec 2026 02:06:05 GMT",
+  "response_sha256": "74980be5c98803b6d89e67aa6ac2f45f893ae600fee32e4f0f11c3a7f8ef59a1",
+  "info": {
+    "componentModelEn": "DFE201612E-R47M=P2",
+    "componentBrandEn": "Murata Electronics",
+    "componentSpecificationEn": "0806",
+    "componentLibraryType": "expand",
+    "assemblyMode": "smtWeld",
+    "preMinPurchaseNum": 59,
+    "minPurchaseNum": 1,
+    "miniNumLimit": null,
+    "stockCount": 20879,
+    "overseasStockCount": 20879,
+    "canPresaleNumber": 20835,
+    "initialPrice": 0.181,
+    "xrayFlag": false,
+    "fixtureFlag": false,
+    "dataManualOfficialLink": "",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2207041845_Murata-Electronics-DFE201612E-R47M-P2_C668312.pdf",
+    "lossNumber": 2,
+    "largeUsageLossRatio": 0.002,
+    "leastPatchNumber": 5
+  },
+  "price_tiers": [
+    {
+      "min_qty": 1,
+      "max_qty": 49,
+      "unit_usd": 0.181
+    },
+    {
+      "min_qty": 50,
+      "max_qty": 149,
+      "unit_usd": 0.1548
+    },
+    {
+      "min_qty": 150,
+      "max_qty": 499,
+      "unit_usd": 0.1416
+    },
+    {
+      "min_qty": 500,
+      "max_qty": 2999,
+      "unit_usd": 0.1318
+    },
+    {
+      "min_qty": 3000,
+      "max_qty": 5999,
+      "unit_usd": 0.1239
+    },
+    {
+      "min_qty": 6000,
+      "max_qty": -1,
+      "unit_usd": 0.12
+    }
+  ],
+  "prices_at_quantity": {
+    "5": 0.181,
+    "10": 0.181,
+    "25": 0.181,
+    "50": 0.1548
+  },
+  "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+}

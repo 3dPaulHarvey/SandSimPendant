@@ -1,0 +1,207 @@
+{
+  "status": "Implemented prototype footprints and electrical contract; process/thermal/fault qualification still required",
+  "library": "SimCircle_JLC.pretty",
+  "U4": {
+    "mpn": "TPS63802DLAR",
+    "jlc": "C2845237",
+    "footprint": "SimCircle_JLC:TPS63802_DLA10",
+    "pins": {
+      "1": "SYS_SW",
+      "2": "GND",
+      "3": "GND",
+      "4": "REG_FB",
+      "5": null,
+      "6": "3V3",
+      "7": "SW_L2",
+      "8": "GND",
+      "9": "SW_L1",
+      "10": "SYS_SW"
+    },
+    "pin_functions": {
+      "1": "EN",
+      "2": "MODE",
+      "3": "AGND",
+      "4": "FB",
+      "5": "PG",
+      "6": "VOUT",
+      "7": "L2",
+      "8": "GND",
+      "9": "L1",
+      "10": "VIN"
+    },
+    "mode": "MODE low: automaticPFM/PWM; enabled only with latchSYS_SW; PGunusedNC"
+  },
+  "L1": {
+    "mpn": "DFE201612E-R47M=P2",
+    "jlc": "C668312",
+    "value": "0.47uH",
+    "footprint": "SimCircle_JLC:Murata_DFE201612E",
+    "pins": {
+      "1": "SW_L2",
+      "2": "SW_L1"
+    }
+  },
+  "Q4": {
+    "mpn": "CSD13202Q2",
+    "jlc": "C187839",
+    "footprint": "SimCircle_JLC:CSD13202Q2_2x2",
+    "pins": {
+      "1": "FET_MID",
+      "2": "FET_MID",
+      "3": "FET_DOUT",
+      "4": "CELL_N",
+      "5": "FET_MID",
+      "6": "FET_MID",
+      "7": "CELL_N",
+      "8": "FET_MID"
+    }
+  },
+  "Q5": {
+    "mpn": "CSD13202Q2",
+    "jlc": "C187839",
+    "footprint": "SimCircle_JLC:CSD13202Q2_2x2",
+    "pins": {
+      "1": "FET_MID",
+      "2": "FET_MID",
+      "3": "FET_COUT",
+      "4": "SENSE_IN",
+      "5": "FET_MID",
+      "6": "FET_MID",
+      "7": "SENSE_IN",
+      "8": "FET_MID"
+    }
+  },
+  "R25": {
+    "mpn": "HoLLR2512-3W-15mR-1%",
+    "jlc": "C2985715",
+    "value": "15mohm 3W",
+    "footprint": "SimCircle_JLC:HoLLR2512_3W",
+    "pins": {
+      "1": "SENSE_IN",
+      "2": "SENSE_MID"
+    }
+  },
+  "R26": {
+    "mpn": "HoLLR2512-3W-15mR-1%",
+    "jlc": "C2985715",
+    "value": "15mohm 3W",
+    "footprint": "SimCircle_JLC:HoLLR2512_3W",
+    "pins": {
+      "1": "SENSE_MID",
+      "2": "GND"
+    }
+  },
+  "R31": {
+    "value": "56k",
+    "jlc": "C23206",
+    "pins": {
+      "1": "3V3",
+      "2": "REG_FB"
+    }
+  },
+  "R32": {
+    "value": "10k",
+    "jlc": "C25804",
+    "pins": {
+      "1": "REG_FB",
+      "2": "GND"
+    }
+  },
+  "C20": {
+    "value": "10uF 10V X7R",
+    "pins": {
+      "1": "SYS_SW",
+      "2": "GND"
+    }
+  },
+  "C21": {
+    "value": "10uF 10V X7R",
+    "pins": {
+      "1": "SYS_SW",
+      "2": "GND"
+    }
+  },
+  "C22": {
+    "value": "22uF 25V X5R",
+    "pins": {
+      "1": "3V3",
+      "2": "GND"
+    }
+  },
+  "C23": {
+    "value": "22uF 25V X5R",
+    "pins": {
+      "1": "3V3",
+      "2": "GND"
+    }
+  },
+  "remove_refs": [
+    "C19",
+    "C24"
+  ],
+  "remove_old_converter_net": "VINA",
+  "thermal": {
+    "U1": {
+      "footprint": "SimCircle_JLC:ESP32S3_QFN56_7x7_TentedThermal",
+      "holes": 9,
+      "finished_drill_mm": 0.3,
+      "pad_diameter_mm": 0.6,
+      "solder_mask_island_mm": 0.4,
+      "ep_area_mm2": 32.49,
+      "mask_open_mm2": 31.05000000000002,
+      "paste_area_mm2": 18.835600000000003,
+      "paste_percent": 57.97353031702063,
+      "min_paste_width_mm": 1.06
+    },
+    "U3": {
+      "footprint": "SimCircle_JLC:BQ24074_RGT16_TentedThermal",
+      "holes": 4,
+      "finished_drill_mm": 0.3,
+      "pad_diameter_mm": 0.6,
+      "solder_mask_island_mm": 0.4,
+      "ep_area_mm2": 2.5600000000000005,
+      "mask_open_mm2": 1.9200000000000008,
+      "paste_area_mm2": 1.3679999999999999,
+      "paste_percent": 53.437499999999986,
+      "min_paste_width_mm": 0.18
+    },
+    "construction": "continuousCuEP; ordinaryPTH, component-side mask islands and opposite-side mask tenting, paste not printed over drills; no resin/coppercap; must obtain manufacturability/voiding review"
+  },
+  "layout": {
+    "U4": "Input C20/C21 close to VIN10/GND8; output C22/C23 close to VOUT6/GND8; inductor between SW9/SW7 with wide short same-layer copper; R31/R32 and AGND3 quiet takeoffs join GND near IC; no switching copper under feedback",
+    "protection": "CELL_N -> Q4 source -> common FET_MID drains -> Q5 source -> R25 -> R26 -> GND; PROT_VM R20 Kelvin at R26 GND end; U6 VSS Kelvin at Q4 source; do not bridge CELL_N and GND"
+  },
+  "protection_review": {
+    "decision": "Retain CSD13202Q2 as prototype candidate; unknown cell minimum impedance prevents worst-case fault qualification. No known operating requirement establishes a definite failure that would justify another substitution yet.",
+    "BQ29700_OCD_V": 0.1,
+    "BQ29700_OCD_extreme_V": [
+      0.085,
+      0.115
+    ],
+    "BQ29700_OCD_nominal_ms": 20,
+    "BQ29700_SCD_nominal_V": 0.5,
+    "BQ29700_SCD_detector_max_us": 375,
+    "additional_gate_turnoff_delay": "Must be added to detector delay; not measured",
+    "shunts_total_nominal_ohm": 0.03,
+    "threshold_formula": "I_OCD = V_OCD / (R25 + R26 + RdsQ4 + RdsQ5 + sensed copper resistance)",
+    "prior_layout_nominal_trip_A": 1.5634,
+    "prior_layout_value_is_not_new_layout_guarantee": true,
+    "FET_VDS_absolute_max_V": 12,
+    "FET_VGS_absolute_max_V": 8,
+    "FET_Rds_max_ohm_at2p5V25C": 0.0116,
+    "FET_headline76A_pulse_duration_us": 10,
+    "requirements": [
+      "Extract final sensed copper resistance",
+      "Check rail/LCD peak load at minimum cell voltage and maximum temperature",
+      "Bound cell and cable minimum resistance and fault inductance",
+      "Check complete turnoff waveform against FET SOA/voltage limits and shunt pulse capability"
+    ]
+  },
+  "sources": {
+    "U4": "https://www.ti.com/lit/ds/symlink/tps63802.pdf",
+    "Q4Q5": "https://www.ti.com/lit/ds/symlink/csd13202q2.pdf",
+    "L1": "https://downloads.codico.com/misc/Newsletter_Passive/2016/Inductors/Murata_DFE_Serie/dfe201612e.pdf",
+    "shunts": "https://atta.szlcsc.com/upload/public/pdf/source/20240531/A254BF4AE89F9A5B5173C176DFCFC547.pdf",
+    "thermal": "https://www.ti.com/lit/an/slua271c/slua271c.pdf"
+  }
+}

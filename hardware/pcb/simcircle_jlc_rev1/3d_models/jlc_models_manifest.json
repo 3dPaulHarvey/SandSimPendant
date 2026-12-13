@@ -1,0 +1,52 @@
+[
+  {
+    "refs": [
+      "U4"
+    ],
+    "model": "TPS63802_DLA10_APPROX.wrl",
+    "body_mm": [
+      2.0,
+      3.0,
+      1.0
+    ],
+    "approximate": true
+  },
+  {
+    "refs": [
+      "Q4",
+      "Q5"
+    ],
+    "model": "CSD13202Q2_2x2_APPROX.wrl",
+    "body_mm": [
+      2.0,
+      2.0,
+      0.8
+    ],
+    "approximate": true
+  },
+  {
+    "refs": [
+      "L1"
+    ],
+    "model": "Murata_DFE201612E_APPROX.wrl",
+    "body_mm": [
+      2.0,
+      1.6,
+      1.2
+    ],
+    "approximate": true
+  },
+  {
+    "refs": [
+      "R25",
+      "R26"
+    ],
+    "model": "HoLLR2512_3W_APPROX.wrl",
+    "body_mm": [
+      6.4,
+      3.2,
+      1.1
+    ],
+    "approximate": true
+  }
+]

@@ -1,0 +1,74 @@
+{
+  "code": "C15999",
+  "url": "https://jlcpcb.com/partdetail/C15999",
+  "retrieved_utc": "2026-12-11T02:06:04.391226+00:00",
+  "html_sha256": "66d45664d4849ea8e1a81dd57e4b63ccf5e1b68d781130ed4396b7edc3ad2c55",
+  "mpn": "USBLC6-2P6",
+  "manufacturer": "STMicroelectronics",
+  "description": "-40℃~+125℃ 150nA 17V 2 3.5pF 5.25V 5A@8/20us 6V ESD IEC 61000-4-2 Unidirectional SOT-666-6 ESD and Surge Protection (TVS/ESD) ROHS",
+  "package": "SOT-666-6",
+  "library_type": "expand",
+  "preferred_flag": "$undefined",
+  "assembly_flag": false,
+  "assembly_mode": "smtWeld",
+  "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_1809192323_STMicroelectronics-USBLC6-2P6_C15999.pdf",
+  "attributes": {
+    "Operating Temperature": "-40℃~+125℃",
+    "Type": "ESD",
+    "Junction Capacitance": "3.5pF",
+    "Number of Channels": "2",
+    "level of protection": "IEC 61000-4-2",
+    "Clamping Voltage": "17V",
+    "Polarity": "Unidirectional",
+    "Peak Pulse Current (Ipp)": "5A@8/20us",
+    "Voltage - Breakdown": "6V",
+    "Reverse Stand-Off Voltage (Vrwm)": "5.25V",
+    "Reverse Leakage Current (Ir)": "150nA"
+  },
+  "price_tiers_usd": [
+    {
+      "minimum_quantity": 1,
+      "maximum_quantity": 49,
+      "unit_price": 0.281
+    },
+    {
+      "minimum_quantity": 50,
+      "maximum_quantity": 149,
+      "unit_price": 0.2094
+    },
+    {
+      "minimum_quantity": 150,
+      "maximum_quantity": 499,
+      "unit_price": 0.1745
+    },
+    {
+      "minimum_quantity": 500,
+      "maximum_quantity": 2999,
+      "unit_price": 0.1432
+    },
+    {
+      "minimum_quantity": 3000,
+      "maximum_quantity": 5999,
+      "unit_price": 0.1279
+    },
+    {
+      "minimum_quantity": 6000,
+      "maximum_quantity": -1,
+      "unit_price": 0.1226
+    }
+  ],
+  "stock": {
+    "isBuyComponent": "1",
+    "allowPostFlag": true,
+    "miniNumLimit": "$undefined",
+    "preMinPurchaseNum": 33,
+    "encapsulationNumber": 3000,
+    "canPresaleNumber": 45875,
+    "overseasStockCount": 46921,
+    "initialPrice": 0.281,
+    "lossNumber": 1,
+    "largeUsageLossRatio": 0.002,
+    "leastPatchNumber": 5,
+    "noBuyReason": null
+  }
+}

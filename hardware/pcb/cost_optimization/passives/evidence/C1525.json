@@ -1,0 +1,67 @@
+{
+  "code": "C1525",
+  "url": "https://jlcpcb.com/partdetail/C1525",
+  "retrieved_utc": "2026-12-11T02:02:37.138180+00:00",
+  "html_sha256": "23334efb4ec59f2b25032ced7c2e4ab4f28d122013ad285524214cb46150377d",
+  "mpn": "CL05B104KO5NNNC",
+  "manufacturer": "Samsung Electro-Mechanics",
+  "description": "100nF 16V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+  "package": "0402",
+  "library_type": "base",
+  "preferred_flag": "$undefined",
+  "assembly_flag": false,
+  "assembly_mode": "smtWeld",
+  "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KO5NNNC_C1525.pdf",
+  "attributes": {
+    "Voltage Rating": "16V",
+    "Tolerance": "±10%",
+    "Capacitance": "100nF",
+    "Temperature Coefficient": "X7R"
+  },
+  "price_tiers_usd": [
+    {
+      "minimum_quantity": 1,
+      "maximum_quantity": 999,
+      "unit_price": 0.0021
+    },
+    {
+      "minimum_quantity": 1000,
+      "maximum_quantity": 2999,
+      "unit_price": 0.0016
+    },
+    {
+      "minimum_quantity": 3000,
+      "maximum_quantity": 9999,
+      "unit_price": 0.0013
+    },
+    {
+      "minimum_quantity": 10000,
+      "maximum_quantity": 49999,
+      "unit_price": 0.0012
+    },
+    {
+      "minimum_quantity": 50000,
+      "maximum_quantity": 50199,
+      "unit_price": 0.0011
+    },
+    {
+      "minimum_quantity": 50200,
+      "maximum_quantity": -1,
+      "unit_price": 0.0011
+    }
+  ],
+  "stock": {
+    "isBuyComponent": "1",
+    "allowPostFlag": true,
+    "miniNumLimit": "$undefined",
+    "preMinPurchaseNum": 6941,
+    "encapsulationNumber": 10000,
+    "canPresaleNumber": 29735282,
+    "overseasStockCount": 37930503,
+    "initialPrice": 0.0021,
+    "lossNumber": 15,
+    "largeUsageLossRatio": 0.005,
+    "leastPatchNumber": 20,
+    "noBuyReason": null
+  }
+}

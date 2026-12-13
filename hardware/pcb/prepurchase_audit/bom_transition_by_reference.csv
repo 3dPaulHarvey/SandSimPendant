@@ -1,0 +1,75 @@
+reference,original_mpn,candidate_mpn,original_footprint,candidate_catalog_package,decision,routing_implication
+C1,GRM21BR71A106KE51L,GRM21BR71A106KE51L,Capacitor_SMD:C_0805_2012Metric,0805,retained_original; retained_in_redesign,same package family; retain copper only after land/pin/rating review
+C17,GRM21BR71A106KE51L,GRM21BR71A106KE51L,Capacitor_SMD:C_0805_2012Metric,0805,retained_original; retained_in_redesign,same package family; retain copper only after land/pin/rating review
+C18,GRM21BR71A106KE51L,GRM21BR71A106KE51L,Capacitor_SMD:C_0805_2012Metric,0805,retained_original; retained_in_redesign,same package family; retain copper only after land/pin/rating review
+C20,GRM21BR71A106KE51L,GRM21BR71A106KE51L,Capacitor_SMD:C_0805_2012Metric,0805,retained_original; retained_in_redesign,converter support; same package but placement/loops must follow redesigned converter
+C21,GRM21BR71A106KE51L,GRM21BR71A106KE51L,Capacitor_SMD:C_0805_2012Metric,0805,retained_original; retained_in_redesign,converter support; same package but placement/loops must follow redesigned converter
+C2,C1608X7R1C105K080AC,CL10B105KO8NNNC,Capacitor_SMD:C_0603_1608Metric,0603,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+C4,C1608X7R1C105K080AC,CL10B105KO8NNNC,Capacitor_SMD:C_0603_1608Metric,0603,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+C9,C1608X7R1C105K080AC,CL10B105KO8NNNC,Capacitor_SMD:C_0603_1608Metric,0603,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+C10,C1608X7R1C105K080AC,CL10B105KO8NNNC,Capacitor_SMD:C_0603_1608Metric,0603,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+C16,C1608X7R1C105K080AC,CL10B105KO8NNNC,Capacitor_SMD:C_0603_1608Metric,0603,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+C3,GRM155R71C104KA88D,CL05B104KO5NNNC,Capacitor_SMD:C_0402_1005Metric,0402,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+C6,GRM155R71C104KA88D,CL05B104KO5NNNC,Capacitor_SMD:C_0402_1005Metric,0402,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+C7,GRM155R71C104KA88D,CL05B104KO5NNNC,Capacitor_SMD:C_0402_1005Metric,0402,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+C8,GRM155R71C104KA88D,CL05B104KO5NNNC,Capacitor_SMD:C_0402_1005Metric,0402,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+C14,GRM155R71C104KA88D,CL05B104KO5NNNC,Capacitor_SMD:C_0402_1005Metric,0402,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+C25,GRM155R71C104KA88D,CL05B104KO5NNNC,Capacitor_SMD:C_0402_1005Metric,0402,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+C5,GRM155R71H103KA88D,CL05B103KB5NNNC,Capacitor_SMD:C_0402_1005Metric,0402,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+C13,GRM155R71H103KA88D,CL05B103KB5NNNC,Capacitor_SMD:C_0402_1005Metric,0402,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+C11,GRM1555C1H160JA01D,GRM1555C1H160JA01D,Capacitor_SMD:C_0402_1005Metric,0402,retained_original,same package family; retain copper only after land/pin/rating review
+C12,GRM1555C1H160JA01D,GRM1555C1H160JA01D,Capacitor_SMD:C_0402_1005Metric,0402,retained_original,same package family; retain copper only after land/pin/rating review
+C15,C1608X7R1A225K080AC,CL10B225KP8NNNC,Capacitor_SMD:C_0603_1608Metric,0603,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+C22,GRM31CR61A226KE19L,CL31A226KAHNNNE,Capacitor_SMD:C_1206_3216Metric,1206,redesign_candidate,converter support; same package but placement/loops must follow redesigned converter
+C23,GRM31CR61A226KE19L,CL31A226KAHNNNE,Capacitor_SMD:C_1206_3216Metric,1206,redesign_candidate,converter support; same package but placement/loops must follow redesigned converter
+C26,CGA3E2X7R1H104K080AA,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,0603,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+D1,"BAT54GW,115",BAT54W,Diode_SMD:D_SOD-123,SOD-123,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+J2,USB4085-GF-A,TYPE-C 16PIN 2MD(073),Connector_USB:USB_C_Receptacle_GCT_USB4085,SMD,Proposed footprint replacement,different land pattern; local reroute; original GCT budget fallback can preserve original footprint
+L1,XFL4020-152MEC,DFE201612E-R47M=P2,SimCircle_RevB:XFL4020,0806,redesign_candidate,different land pattern; local reroute
+L2,LQG15HS2N0S02D,LQG15HS2N0S02D,Inductor_SMD:L_0402_1005Metric,0402,retained_original,same package family; retain copper only after land/pin/rating review
+L3,LQG15HS24NJ02D,SCW1005C24NJST,Inductor_SMD:L_0402_1005Metric,0402,conditional_qualification,same package family; retain copper only after land/pin/rating review
+Q1,DMP2035U-7,DMP2035U-7,Package_TO_SOT_SMD:SOT-23,SOT-23,retained_original,same package family; retain copper only after land/pin/rating review
+Q2,"MMBT3904,215",MMBT3904(RANGE:100-300),Package_TO_SOT_SMD:SOT-23,SOT-23,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+Q3,"MMBT3904,215",MMBT3904(RANGE:100-300),Package_TO_SOT_SMD:SOT-23,SOT-23,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+Q4,SiSA40DN-T1-GE3,CSD13202Q2,Package_SO:Vishay_PowerPAK_1212-8_Single,SON-8(2x2),conditional_redesign_candidate,different land pattern; local reroute
+Q5,SiSA40DN-T1-GE3,CSD13202Q2,Package_SO:Vishay_PowerPAK_1212-8_Single,SON-8(2x2),conditional_redesign_candidate,different land pattern; local reroute
+R1,RC0603FR-071KL,0603WAF1001T5E,Resistor_SMD:R_0603_1608Metric,0603,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+R2,RC0402FR-074K7L,0402WGF4701TCE,Resistor_SMD:R_0402_1005Metric,0402,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+R3,RC0402FR-07100KL,0402WGF1003TCE,Resistor_SMD:R_0402_1005Metric,0402,same_package_parametric_candidate,front-side part; relocate or remove crossover via rerouting for one-face assembly
+R16,RC0402FR-07100KL,0402WGF1003TCE,Resistor_SMD:R_0402_1005Metric,0402,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+R17,RC0402FR-07100KL,0402WGF1003TCE,Resistor_SMD:R_0402_1005Metric,0402,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+R4,RC0603FR-07470RL,0603WAF4700T5E,Resistor_SMD:R_0603_1608Metric,0603,same_package_parametric_candidate,front-side part; relocate or remove crossover via rerouting for one-face assembly
+R5,RC0603FR-0722KL,0603WAF2202T5E,Resistor_SMD:R_0603_1608Metric,0603,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+R6,RC0603FR-0710KL,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,0603,same_package_parametric_candidate; new_redesign_part,same package family; retain copper only after land/pin/rating review
+R32,NEW,0603WAF1002T5E,,0603,same_package_parametric_candidate; new_redesign_part,new circuit part
+R7,RC0402FR-0710KL,0402WGF1002TCE,Resistor_SMD:R_0402_1005Metric,0402,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+R8,RC0402FR-0710KL,0402WGF1002TCE,Resistor_SMD:R_0402_1005Metric,0402,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+R9,RC0402FR-0710KL,0402WGF1002TCE,Resistor_SMD:R_0402_1005Metric,0402,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+R10,RC0402FR-0710KL,0402WGF1002TCE,Resistor_SMD:R_0402_1005Metric,0402,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+R11,RC0603FR-074K7L,0603WAF4701T5E,Resistor_SMD:R_0603_1608Metric,0603,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+R12,RC0603FR-074K7L,0603WAF4701T5E,Resistor_SMD:R_0603_1608Metric,0603,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+R13,RT0603BRD078K87L,RC0603FR-078K66L,Resistor_SMD:R_0603_1608Metric,0603,conditional_redesign_candidate,same package family; retain copper only after land/pin/rating review
+R14,RC0603FR-073K24L,0603WAF3241T5E,Resistor_SMD:R_0603_1608Metric,0603,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+R15,RT0603BRD0771K5L,RT0603BRD0771K5L,Resistor_SMD:R_0603_1608Metric,0603,retained_original,same package family; retain copper only after land/pin/rating review
+R19,RC0603FR-07330RL,0603WAF3300T5E,Resistor_SMD:R_0603_1608Metric,0603,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+R20,RC0603FR-072K2L,0603WAF2201T5E,Resistor_SMD:R_0603_1608Metric,0603,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+R21,RC0603FR-0722RL,0603WAF220JT5E,Resistor_SMD:R_0603_1608Metric,0603,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+R22,RC0603FR-0722RL,0603WAF220JT5E,Resistor_SMD:R_0603_1608Metric,0603,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+R23,RC0603FR-075K1L,0603WAF5101T5E,Resistor_SMD:R_0603_1608Metric,0603,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+R24,RC0603FR-075K1L,0603WAF5101T5E,Resistor_SMD:R_0603_1608Metric,0603,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+R25,WSL2512R0330FEA18,HoLLR2512-3W-15mR-1%,SimCircle_RevB:WSL2512_18_7m_40m,2512,conditional_redesign_candidate,protection threshold/pulse change; sense copper participates in threshold
+R26,WSL2512R0330FEA18,HoLLR2512-3W-15mR-1%,SimCircle_RevB:WSL2512_18_7m_40m,2512,conditional_redesign_candidate,protection threshold/pulse change; sense copper participates in threshold
+R27,RC0603FR-075M1L,0603WAF5104T5E,Resistor_SMD:R_0603_1608Metric,0603,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+R28,RC0603FR-075M1L,0603WAF5104T5E,Resistor_SMD:R_0603_1608Metric,0603,same_package_parametric_candidate,same package family; retain copper only after land/pin/rating review
+R29,RC0603JR-070RL,0603WAF0000T5E,Resistor_SMD:R_0603_1608Metric,0603,same_package_parametric_candidate,front-side part; relocate or remove crossover via rerouting for one-face assembly
+R30,RC0603JR-070RL,0603WAF0000T5E,Resistor_SMD:R_0603_1608Metric,0603,same_package_parametric_candidate,front-side part; relocate or remove crossover via rerouting for one-face assembly
+R31,NEW,0603WAF5602T5E,,0603,new_redesign_part,new circuit part
+U1,ESP32-S3FH4R2,ESP32-S3FH4R2,SimCircle_RevB:ESP32-S3FH4R2_QFN56_7x7_EP5.7_VIPPO,QFN-56(7x7),Retain,same package family; retain copper only after land/pin/rating review
+U2,ICM-42670-P,ICM-42670-P,SimCircle_RevB:ICM42670P,LGA-14(2.5x3),Retain,same package family; retain copper only after land/pin/rating review
+U3,BQ24074RGTR,BQ24074RGTR,SimCircle_RevB:BQ24074_VQFN16_EP1.6_VIPPO,QFN-16-EP(3x3),retained,same package family; retain copper only after land/pin/rating review
+U4,TPS63021DSJR,TPS63802DLAR,SimCircle_RevB:TPS63021DSJ,VSON-10(2x3),redesign_candidate,different land pattern; local reroute
+U5,USBLC6-2P6,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-666,SOT-23-6L,Proposed footprint replacement,different land pattern; local reroute
+U6,BQ29700DSER,BQ29700DSER,SimCircle_RevB:BQ29700_DSE,WSON-6(1.5x1.5),retained,same package family; retain copper only after land/pin/rating review
+Y1,ECS-400-10-37B-CKY-TR,7D040000I01,Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm,SMD2016-4P,conditional_redesign_candidate,same package family; retain copper only after land/pin/rating review
+C19,GRM155R71C104KA88D,REMOVED,Capacitor_SMD:C_0402_1005Metric,,remove converter support part,remove associated local copper; validate new converter
+C24,GRM31CR61A226KE19L,REMOVED,Capacitor_SMD:C_1206_3216Metric,,remove converter support part,remove associated local copper; validate new converter

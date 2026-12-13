@@ -1,0 +1,70 @@
+{
+  "code": "C18216",
+  "url": "https://jlcpcb.com/partdetail/C18216",
+  "retrieved_utc": "2026-12-11T02:04:10.775670+00:00",
+  "html_sha256": "33c6ebddcba46780a2a3878b4544fccc190d7092b283e5a6191adbc1206fb162",
+  "mpn": "LQG15HS2N0S02D",
+  "manufacturer": "Murata Electronics",
+  "description": "2nH 6GHz 8@100MHz 900mA 90mΩ 0402 Inductors (SMD) ROHS",
+  "package": "0402",
+  "library_type": "expand",
+  "preferred_flag": "$undefined",
+  "assembly_flag": false,
+  "assembly_mode": "smtWeld",
+  "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Murata-Electronics-LQG15HS2N0S02D_C18216.pdf",
+  "attributes": {
+    "Inductance": "2nH",
+    "Type": "Multilayer inductor",
+    "Q @ Frequency": "8@100MHz",
+    "Frequency - Self Resonant": "6GHz",
+    "Current Rating": "900mA",
+    "Application Grade": "Consumer grade",
+    "DC Resistance(DCR)": "100mΩ"
+  },
+  "price_tiers_usd": [
+    {
+      "minimum_quantity": 1,
+      "maximum_quantity": 499,
+      "unit_price": 0.0218
+    },
+    {
+      "minimum_quantity": 500,
+      "maximum_quantity": 1499,
+      "unit_price": 0.0177
+    },
+    {
+      "minimum_quantity": 1500,
+      "maximum_quantity": 9999,
+      "unit_price": 0.0155
+    },
+    {
+      "minimum_quantity": 10000,
+      "maximum_quantity": 19999,
+      "unit_price": 0.0142
+    },
+    {
+      "minimum_quantity": 20000,
+      "maximum_quantity": 49999,
+      "unit_price": 0.013
+    },
+    {
+      "minimum_quantity": 50000,
+      "maximum_quantity": -1,
+      "unit_price": 0.0124
+    }
+  ],
+  "stock": {
+    "isBuyComponent": "1",
+    "allowPostFlag": true,
+    "miniNumLimit": "$undefined",
+    "preMinPurchaseNum": 414,
+    "encapsulationNumber": 10000,
+    "canPresaleNumber": 87167,
+    "overseasStockCount": 89382,
+    "initialPrice": 0.0218,
+    "lossNumber": 12,
+    "largeUsageLossRatio": 0.004,
+    "leastPatchNumber": 20,
+    "noBuyReason": null
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "code": "C85936",
+  "url": "https://jlcpcb.com/partdetail/C85936",
+  "retrieved_utc": "2026-12-11T02:05:28.895603+00:00",
+  "html_sha256": "82158774f3aaeac71ca666a94e16e01a1d50715371b7a8368b15a0076f8cd930",
+  "mpn": "GRM1555C1H160JA01D",
+  "manufacturer": "Murata Electronics",
+  "description": "16pF 50V C0G ±5% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+  "package": "0402",
+  "library_type": "expand",
+  "preferred_flag": "$undefined",
+  "assembly_flag": false,
+  "assembly_mode": "smtWeld",
+  "datasheet_url": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Murata-Electronics-GRM1555C1H160JA01D_C85936.pdf",
+  "attributes": {
+    "Voltage Rating": "50V",
+    "Tolerance": "±5%",
+    "Capacitance": "16pF",
+    "Temperature Coefficient": "C0G"
+  },
+  "price_tiers_usd": [
+    {
+      "minimum_quantity": 1,
+      "maximum_quantity": 499,
+      "unit_price": 0.0155
+    },
+    {
+      "minimum_quantity": 500,
+      "maximum_quantity": 1499,
+      "unit_price": 0.0124
+    },
+    {
+      "minimum_quantity": 1500,
+      "maximum_quantity": 9999,
+      "unit_price": 0.0106
+    },
+    {
+      "minimum_quantity": 10000,
+      "maximum_quantity": 19999,
+      "unit_price": 0.0091
+    },
+    {
+      "minimum_quantity": 20000,
+      "maximum_quantity": 49999,
+      "unit_price": 0.0082
+    },
+    {
+      "minimum_quantity": 50000,
+      "maximum_quantity": -1,
+      "unit_price": 0.0077
+    }
+  ],
+  "stock": {
+    "isBuyComponent": "1",
+    "allowPostFlag": true,
+    "miniNumLimit": "$undefined",
+    "preMinPurchaseNum": 728,
+    "encapsulationNumber": 10000,
+    "canPresaleNumber": 19373,
+    "overseasStockCount": 19736,
+    "initialPrice": 0.0155,
+    "lossNumber": 10,
+    "largeUsageLossRatio": 0.004,
+    "leastPatchNumber": 20,
+    "noBuyReason": null
+  }
+}

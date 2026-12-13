@@ -1,0 +1,67 @@
+{
+  "code": "C14663",
+  "url": "https://jlcpcb.com/partdetail/C14663",
+  "retrieved_utc": "2026-12-11T02:05:30.111516+00:00",
+  "html_sha256": "aa1aea08b33b99ed22f8d7123d5a6eaaef40fe1602e9e53fef4f39b0ee036f5e",
+  "mpn": "CC0603KRX7R9BB104",
+  "manufacturer": "YAGEO",
+  "description": "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+  "package": "0603",
+  "library_type": "base",
+  "preferred_flag": "$undefined",
+  "assembly_flag": false,
+  "assembly_mode": "smtWeld",
+  "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf",
+  "attributes": {
+    "Voltage Rating": "50V",
+    "Tolerance": "±10%",
+    "Capacitance": "100nF",
+    "Temperature Coefficient": "X7R"
+  },
+  "price_tiers_usd": [
+    {
+      "minimum_quantity": 1,
+      "maximum_quantity": 999,
+      "unit_price": 0.0051
+    },
+    {
+      "minimum_quantity": 1000,
+      "maximum_quantity": 3999,
+      "unit_price": 0.0039
+    },
+    {
+      "minimum_quantity": 4000,
+      "maximum_quantity": 7999,
+      "unit_price": 0.0033
+    },
+    {
+      "minimum_quantity": 8000,
+      "maximum_quantity": 47999,
+      "unit_price": 0.0028
+    },
+    {
+      "minimum_quantity": 48000,
+      "maximum_quantity": 99999,
+      "unit_price": 0.0025
+    },
+    {
+      "minimum_quantity": 100000,
+      "maximum_quantity": -1,
+      "unit_price": 0.0023
+    }
+  ],
+  "stock": {
+    "isBuyComponent": "1",
+    "allowPostFlag": true,
+    "miniNumLimit": "$undefined",
+    "preMinPurchaseNum": 2314,
+    "encapsulationNumber": 4000,
+    "canPresaleNumber": 19961609,
+    "overseasStockCount": 37900314,
+    "initialPrice": 0.0051,
+    "lossNumber": 15,
+    "largeUsageLossRatio": 0.005,
+    "leastPatchNumber": 20,
+    "noBuyReason": null
+  }
+}

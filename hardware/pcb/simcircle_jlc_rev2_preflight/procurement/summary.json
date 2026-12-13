@@ -1,0 +1,144 @@
+{
+  "status": "Pre-route review only. No PCB/CPL release. Unreserved inventory.",
+  "snapshot_utc": [
+    "2026-12-13T03:13:05.172565+00:00",
+    "2026-12-13T03:14:02.028175+00:00"
+  ],
+  "prices": "USD. Single-side calculator quantity or higher ordinary MOQ where given. Excludes factory fees, shipping and tax.",
+  "changed": [
+    {
+      "ref": "J2",
+      "old": "C5143397",
+      "new": "C42400246"
+    },
+    {
+      "ref": "R14",
+      "old": "C22994",
+      "new": "C23162"
+    },
+    {
+      "ref": "U2",
+      "old": "C3288646",
+      "new": "C2879807"
+    },
+    {
+      "ref": "U3",
+      "old": "C54313",
+      "new": "C528622"
+    }
+  ],
+  "services": {
+    "Basic": 18,
+    "Extended": 22
+  },
+  "batches": [
+    {
+      "batch": 10,
+      "scenario": "Current",
+      "codes": 41,
+      "fitted": 720,
+      "purchased_model": 1032,
+      "fitted_usd": 110.972,
+      "model_usd": 115.2068,
+      "purchased_usd_board": 11.52068,
+      "shortages": [],
+      "least_cover": "C183096",
+      "coverage": 24.5,
+      "xray": [
+        "C3288646"
+      ],
+      "standard_only": [
+        "C3288646"
+      ]
+    },
+    {
+      "batch": 10,
+      "scenario": "Candidate",
+      "codes": 40,
+      "fitted": 720,
+      "purchased_model": 1022,
+      "fitted_usd": 87.434,
+      "model_usd": 91.6528,
+      "purchased_usd_board": 9.16528,
+      "shortages": [],
+      "least_cover": "C183096",
+      "coverage": 24.5,
+      "xray": [],
+      "standard_only": [
+        "C2879807"
+      ]
+    },
+    {
+      "batch": 25,
+      "scenario": "Current",
+      "codes": 41,
+      "fitted": 1800,
+      "purchased_model": 2107,
+      "fitted_usd": 272.995,
+      "model_usd": 277.001,
+      "purchased_usd_board": 11.08004,
+      "shortages": [],
+      "least_cover": "C183096",
+      "coverage": 9.8,
+      "xray": [
+        "C3288646"
+      ],
+      "standard_only": [
+        "C3288646"
+      ]
+    },
+    {
+      "batch": 25,
+      "scenario": "Candidate",
+      "codes": 40,
+      "fitted": 1800,
+      "purchased_model": 2097,
+      "fitted_usd": 214.15,
+      "model_usd": 218.14,
+      "purchased_usd_board": 8.7256,
+      "shortages": [],
+      "least_cover": "C183096",
+      "coverage": 9.8,
+      "xray": [],
+      "standard_only": [
+        "C2879807"
+      ]
+    },
+    {
+      "batch": 50,
+      "scenario": "Current",
+      "codes": 41,
+      "fitted": 3600,
+      "purchased_model": 3907,
+      "fitted_usd": 494.545,
+      "model_usd": 498.2218,
+      "purchased_usd_board": 9.96444,
+      "shortages": [],
+      "least_cover": "C183096",
+      "coverage": 4.9,
+      "xray": [
+        "C3288646"
+      ],
+      "standard_only": [
+        "C3288646"
+      ]
+    },
+    {
+      "batch": 50,
+      "scenario": "Candidate",
+      "codes": 40,
+      "fitted": 3600,
+      "purchased_model": 3897,
+      "fitted_usd": 390.825,
+      "model_usd": 394.4858,
+      "purchased_usd_board": 7.88972,
+      "shortages": [],
+      "least_cover": "C183096",
+      "coverage": 4.9,
+      "xray": [],
+      "standard_only": [
+        "C2879807"
+      ]
+    }
+  ]
+}

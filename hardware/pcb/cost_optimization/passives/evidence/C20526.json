@@ -1,0 +1,75 @@
+{
+  "code": "C20526",
+  "url": "https://jlcpcb.com/partdetail/C20526",
+  "retrieved_utc": "2026-12-11T02:05:28.591376+00:00",
+  "html_sha256": "11b08a13e185cfd122c0c5c56a0e5e86f57b02c60a5a02aefc17769bfc221590",
+  "mpn": "MMBT3904(RANGE:100-300)",
+  "manufacturer": "Jiangsu Changjing Electronics Technology Co., Ltd.",
+  "description": "-55℃~+150℃ 1 NPN 100 100nA 200mA 200mW 300MHz 300mV 40V 6V NPN SOT-23 Bipolar (BJT) ROHS",
+  "package": "SOT-23",
+  "library_type": "base",
+  "preferred_flag": "$undefined",
+  "assembly_flag": false,
+  "assembly_mode": "smtWeld",
+  "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2207041900_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--MMBT3904-RANGE-100-300_C20526.pdf",
+  "attributes": {
+    "Operating Temperature": "-55℃~+150℃",
+    "Transition frequency(fT)": "300MHz",
+    "Collector - Emitter Voltage VCEO": "40V",
+    "Configuration": "Standalone",
+    "Number": "1 NPN",
+    "DC Current Gain": "100",
+    "Current - Collector(Ic)": "200mA",
+    "Vce Saturation(VCE(sat))": "300mV",
+    "Emitter-Base Voltage(Vebo)": "6V",
+    "Pd - Power Dissipation": "200mW",
+    "type": "NPN",
+    "Current - Collector Cutoff": "100nA"
+  },
+  "price_tiers_usd": [
+    {
+      "minimum_quantity": 1,
+      "maximum_quantity": 499,
+      "unit_price": 0.0103
+    },
+    {
+      "minimum_quantity": 500,
+      "maximum_quantity": 2999,
+      "unit_price": 0.0079
+    },
+    {
+      "minimum_quantity": 3000,
+      "maximum_quantity": 5999,
+      "unit_price": 0.0069
+    },
+    {
+      "minimum_quantity": 6000,
+      "maximum_quantity": 23999,
+      "unit_price": 0.0061
+    },
+    {
+      "minimum_quantity": 24000,
+      "maximum_quantity": 50999,
+      "unit_price": 0.0058
+    },
+    {
+      "minimum_quantity": 51000,
+      "maximum_quantity": -1,
+      "unit_price": 0.0055
+    }
+  ],
+  "stock": {
+    "isBuyComponent": "1",
+    "allowPostFlag": true,
+    "miniNumLimit": "$undefined",
+    "preMinPurchaseNum": 1143,
+    "encapsulationNumber": 3000,
+    "canPresaleNumber": 3437501,
+    "overseasStockCount": 3564447,
+    "initialPrice": 0.0103,
+    "lossNumber": 5,
+    "largeUsageLossRatio": 0.004,
+    "leastPatchNumber": 10,
+    "noBuyReason": null
+  }
+}

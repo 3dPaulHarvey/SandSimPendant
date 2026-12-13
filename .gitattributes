@@ -9,3 +9,7 @@
 *.FCStd binary
 *.SLDPRT binary
 *.STL binary
+
+# Keep the original bytes used by the PCB manifests and preflight checks.
+hardware/pcb/simcircle_jlc_rev1/** -text
+hardware/pcb/simcircle_jlc_rev2_preflight/** -text

@@ -1,0 +1,68 @@
+{
+  "code": "C25905",
+  "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C25905",
+  "part_page": "https://jlcpcb.com/partdetail/C25905",
+  "fetched_at_utc": "2026-12-11T06:41:16.329089+00:00",
+  "server_http_date": "Fri, 11 Dec 2026 06:41:16 GMT",
+  "response_sha256": "b506f373caa621fee1d0e76ecc79a580241dc0cabe060e7ca227fc474e0a6da1",
+  "info": {
+    "componentModelEn": "0402WGF5101TCE",
+    "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "base",
+    "assemblyMode": "smtWeld",
+    "preMinPurchaseNum": 10000,
+    "minPurchaseNum": 1,
+    "miniNumLimit": null,
+    "stockCount": 5661179,
+    "overseasStockCount": 5661179,
+    "canPresaleNumber": 4835804,
+    "initialPrice": 0.0008,
+    "xrayFlag": false,
+    "fixtureFlag": false,
+    "dataManualOfficialLink": "",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF5101TCE_C25905.pdf",
+    "lossNumber": 15,
+    "largeUsageLossRatio": 0.004,
+    "leastPatchNumber": 20
+  },
+  "price_tiers": [
+    {
+      "min_qty": 1,
+      "max_qty": 999,
+      "unit_usd": 0.0008
+    },
+    {
+      "min_qty": 1000,
+      "max_qty": 2999,
+      "unit_usd": 0.0006
+    },
+    {
+      "min_qty": 3000,
+      "max_qty": 9999,
+      "unit_usd": 0.0005
+    },
+    {
+      "min_qty": 10000,
+      "max_qty": 49999,
+      "unit_usd": 0.0005
+    },
+    {
+      "min_qty": 50000,
+      "max_qty": 50199,
+      "unit_usd": 0.0004
+    },
+    {
+      "min_qty": 50200,
+      "max_qty": -1,
+      "unit_usd": 0.0004
+    }
+  ],
+  "prices_at_quantity": {
+    "5": 0.0008,
+    "10": 0.0008,
+    "25": 0.0008,
+    "50": 0.0008
+  },
+  "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+}

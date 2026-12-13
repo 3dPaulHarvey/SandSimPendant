@@ -1,0 +1,68 @@
+{
+  "code": "C54313",
+  "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C54313",
+  "part_page": "https://jlcpcb.com/partdetail/C54313",
+  "fetched_at_utc": "2026-12-11T02:07:15.819967+00:00",
+  "server_http_date": "Fri, 11 Dec 2026 02:07:17 GMT",
+  "response_sha256": "bc5dd7231b26dd683661762cc0a770f4c5126db48b39f4865e3b8622d4d2fa4e",
+  "info": {
+    "componentModelEn": "BQ24074RGTR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "QFN-16-EP(3x3)",
+    "componentLibraryType": "expand",
+    "assemblyMode": "smtWeld",
+    "preMinPurchaseNum": 5,
+    "minPurchaseNum": 1,
+    "miniNumLimit": null,
+    "stockCount": 6336,
+    "overseasStockCount": 6336,
+    "canPresaleNumber": 6117,
+    "initialPrice": 2.1642,
+    "xrayFlag": false,
+    "fixtureFlag": false,
+    "dataManualOfficialLink": "https://www.ti.com/cn/lit/ds/symlink/bq24074.pdf",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1809192125_Texas-Instruments-BQ24074RGTR_C54313.pdf",
+    "lossNumber": 0,
+    "largeUsageLossRatio": 0.002,
+    "leastPatchNumber": 0
+  },
+  "price_tiers": [
+    {
+      "min_qty": 1,
+      "max_qty": 9,
+      "unit_usd": 2.1642
+    },
+    {
+      "min_qty": 10,
+      "max_qty": 29,
+      "unit_usd": 1.8863
+    },
+    {
+      "min_qty": 30,
+      "max_qty": 99,
+      "unit_usd": 1.7131
+    },
+    {
+      "min_qty": 100,
+      "max_qty": 499,
+      "unit_usd": 1.5333
+    },
+    {
+      "min_qty": 500,
+      "max_qty": 999,
+      "unit_usd": 1.3208
+    },
+    {
+      "min_qty": 1000,
+      "max_qty": -1,
+      "unit_usd": 1.2848
+    }
+  ],
+  "prices_at_quantity": {
+    "5": 2.1642,
+    "10": 1.8863,
+    "25": 1.8863,
+    "50": 1.7131
+  },
+  "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+}

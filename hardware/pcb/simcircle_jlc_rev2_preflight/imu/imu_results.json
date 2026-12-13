@@ -1,0 +1,412 @@
+{
+  "scope": "Routed JLC-01 U2 and simulated ICM-42607-C profile. No hardware test.",
+  "inputs_sha256": {
+    "hardware/pcb/simcircle_jlc_rev1/simcircle_jlc_rev1.kicad_pcb": "11023303943d5fde38ba463a6ef055ecb54f5f6834578beebf9ce03849100948",
+    "shared/BoardConfig.h": "c8631792ec45a446d59ef1524e2af67e0d6b5a368c3aad9c956158bf6cd6153e",
+    "shared/BoardMotion.h": "fa59fcff2aa7869c41e8b3c19cb584487be83cf0e9f123699b2ec4e14c60f037",
+    "shared/ButtonInput.h": "ed94b1a936160fcbd41c4a257f8d333132017027f86b19a04ee8f3a011dfdd47",
+    "shared/ICM42670Motion.h": "9330c6307ebc99e1630ed3869edebbd74ad10da8674d9f38a2a027cdfa887cf9",
+    "shared/LatchController.h": "fd4a3148d287c0e38ea7be2ecb309850880eda48bd84255a2bc7b2895e2577e2",
+    "shared/MotionCalibration.h": "852304b633ae063ea14347bc0cbf51d51eef5b68acdf020c2353ea689ffe92f8",
+    "shared/MotionHealth.h": "3844d344c35462fb485908dbba245a1f9d1de3aa22654603a6884c0494a43b52",
+    "shared/MotionPipeline.h": "d28180a16e243243d87387bcc9177ccc18b4bb537dcc848d0cc9a3c849e522d3",
+    "shared/MPU6050Motion.h": "8dc8bdcfda779478b863c53b10bc02392b5609be35505eaba0824737a1918585",
+    "shared/PendantButtons.h": "bb83bc6e66c0c2d45f1541569f06ca2ab247b115a13a34cec21aa978a391c2da",
+    "shared/PowerHoldStartup.h": "ee0e20630fafa30c73bd9ff5bb3f728bb6e96a327f12a57d55058ef1f276a252",
+    "shared/PowerHoldStartupImpl.h": "ab3c75443a09320ef2759f5947dd6dca7100a54fc1405208e569391290c88f4a",
+    "shared/RestDetector.h": "cebb4828d05a75433971b07845e5a615c426225f6a2d3ff7ff7020fd96b241ff",
+    "shared/RevBPower.h": "9e0626b49337e7aeca552931a28b2c2b38ff8b93b5c7e7cd247fd150c7f919f9",
+    "shared/ShakeInput.h": "fe27f858179ceb1ba44c1c0e0944fe7a998593f5a9c9b799ce49e912b93004df",
+    "shared/TiltColorWheel.h": "827e4937a34e09d3de65f4ba2b0dfb267149d4f4579765001e8a828cc6ded245",
+    "shared/TiltRgbLed.h": "050435b4b0324999bd6f2e2cea5bee498526df89c8932713e7e10770963e0ae9",
+    "tests/icm42670_driver_test.cpp": "b812af68c7442404c8779ff60cc30bb01c17ebb1a1b2ea81ae638cf549da9b41",
+    "tests/icm_mocks/Preferences.h": "d72f50152a13b559ce5e1600484f70b8cb07ea2d0a98865f5c0a13d7a4a561f2",
+    "tests/icm_mocks/Wire.h": "4c8940d9fdc68e2dfd15fa2641034b3cd7e90b653bc51fbe99251d38952ab7e6",
+    "tests/lcd_mate_profile_test.cpp": "931c00294db8cb3d9dcea6cd7792116f7fecabd9f03a71257170e453b813d5b3",
+    "tests/mocks/Arduino.h": "ed5fca69a2ef492e378433f84ee1dd61d241d0c4e211e8343c905350a9240594",
+    "tests/mocks/driver/gpio.h": "18a38bc091e51e74c2ffad201ed405600810ca99fa207c45a0097feb9ed261d0",
+    "tests/mocks/HWCDC.h": "8c4e8b903af92ab95fc0e0fa6e63a80864c5bc8b7e254fba59639d7f2ad34e1c",
+    "tests/mocks/Preferences.h": "0c6c242287008ca814712636053d048b051a300ef0c18568f85e031d74b682c6",
+    "tests/mocks/Wire.h": "68c307ddba10c323d1eb6db520abace589e7eb6a0d109fdf9f9ccbb37eb3fd63"
+  },
+  "board": {
+    "U2_pin_map": {
+      "1": "GND",
+      "2": null,
+      "3": null,
+      "4": null,
+      "5": "3V3",
+      "6": "GND",
+      "7": "GND",
+      "8": "3V3",
+      "9": null,
+      "10": null,
+      "11": null,
+      "12": "3V3",
+      "13": "IMU_SCL",
+      "14": "IMU_SDA"
+    },
+    "passives_value_code_return": {
+      "C13": [
+        "10nF",
+        "C15195",
+        "GND"
+      ],
+      "C14": [
+        "100nF",
+        "C1525",
+        "GND"
+      ],
+      "C15": [
+        "2.2uF",
+        "C100082",
+        "GND"
+      ],
+      "R11": [
+        "4.7k",
+        "C23162",
+        "IMU_SCL"
+      ],
+      "R12": [
+        "4.7k",
+        "C23162",
+        "IMU_SDA"
+      ]
+    },
+    "land_centres_mm_local_bottom": [
+      [
+        -1.1625,
+        0.75
+      ],
+      [
+        -1.1625,
+        0.25
+      ],
+      [
+        -1.1625,
+        -0.25
+      ],
+      [
+        -1.1625,
+        -0.75
+      ],
+      [
+        -0.5,
+        -0.9125
+      ],
+      [
+        0,
+        -0.9125
+      ],
+      [
+        0.5,
+        -0.9125
+      ],
+      [
+        1.1625,
+        -0.75
+      ],
+      [
+        1.1625,
+        -0.25
+      ],
+      [
+        1.1625,
+        0.25
+      ],
+      [
+        1.1625,
+        0.75
+      ],
+      [
+        0.5,
+        0.9125
+      ],
+      [
+        0,
+        0.9125
+      ],
+      [
+        -0.5,
+        0.9125
+      ]
+    ],
+    "position_mm_KiCad": [
+      91.41,
+      93.115
+    ]
+  },
+  "datasheets": {
+    "DS-000451_sha256": "537d7c50d3189edc1a6bb26291bba715b2bb88e6bf622f0aadb99ae025001010",
+    "DS-000398_sha256": "19169c6e0d0f10a2056cea734d543ab14f3b4e872698c323b0b24d5a7dba1e4a",
+    "candidate_source": "https://atta.szlcsc.com/upload/public/pdf/source/20210820/C2879807_61BF821874ACAC6762CAFA3579D953BD.pdf",
+    "registers": [
+      {
+        "address": "0x2",
+        "name": "SIGNAL_PATH_RESET",
+        "access": "R/W",
+        "old_reset": "0x00",
+        "candidate_reset": "0x00",
+        "old_page": 46,
+        "candidate_page": 44
+      },
+      {
+        "address": "0x9",
+        "name": "TEMP_DATA1",
+        "access": "R",
+        "old_reset": "0x80",
+        "candidate_reset": "0x80",
+        "old_page": 50,
+        "candidate_page": 48
+      },
+      {
+        "address": "0xa",
+        "name": "TEMP_DATA0",
+        "access": "R",
+        "old_reset": "0x00",
+        "candidate_reset": "0x00",
+        "old_page": 51,
+        "candidate_page": 49
+      },
+      {
+        "address": "0xb",
+        "name": "ACCEL_DATA_X1",
+        "access": "R",
+        "old_reset": "0x80",
+        "candidate_reset": "0x80",
+        "old_page": 51,
+        "candidate_page": 49
+      },
+      {
+        "address": "0xc",
+        "name": "ACCEL_DATA_X0",
+        "access": "R",
+        "old_reset": "0x00",
+        "candidate_reset": "0x00",
+        "old_page": 51,
+        "candidate_page": 49
+      },
+      {
+        "address": "0xd",
+        "name": "ACCEL_DATA_Y1",
+        "access": "R",
+        "old_reset": "0x80",
+        "candidate_reset": "0x80",
+        "old_page": 51,
+        "candidate_page": 49
+      },
+      {
+        "address": "0xe",
+        "name": "ACCEL_DATA_Y0",
+        "access": "R",
+        "old_reset": "0x00",
+        "candidate_reset": "0x00",
+        "old_page": 52,
+        "candidate_page": 50
+      },
+      {
+        "address": "0xf",
+        "name": "ACCEL_DATA_Z1",
+        "access": "R",
+        "old_reset": "0x80",
+        "candidate_reset": "0x80",
+        "old_page": 52,
+        "candidate_page": 50
+      },
+      {
+        "address": "0x10",
+        "name": "ACCEL_DATA_Z0",
+        "access": "R",
+        "old_reset": "0x00",
+        "candidate_reset": "0x00",
+        "old_page": 52,
+        "candidate_page": 50
+      },
+      {
+        "address": "0x11",
+        "name": "GYRO_DATA_X1",
+        "access": "R",
+        "old_reset": "0x80",
+        "candidate_reset": "0x80",
+        "old_page": 52,
+        "candidate_page": 50
+      },
+      {
+        "address": "0x12",
+        "name": "GYRO_DATA_X0",
+        "access": "R",
+        "old_reset": "0x00",
+        "candidate_reset": "0x00",
+        "old_page": 52,
+        "candidate_page": 50
+      },
+      {
+        "address": "0x13",
+        "name": "GYRO_DATA_Y1",
+        "access": "R",
+        "old_reset": "0x80",
+        "candidate_reset": "0x80",
+        "old_page": 53,
+        "candidate_page": 51
+      },
+      {
+        "address": "0x14",
+        "name": "GYRO_DATA_Y0",
+        "access": "R",
+        "old_reset": "0x00",
+        "candidate_reset": "0x00",
+        "old_page": 53,
+        "candidate_page": 51
+      },
+      {
+        "address": "0x15",
+        "name": "GYRO_DATA_Z1",
+        "access": "R",
+        "old_reset": "0x80",
+        "candidate_reset": "0x80",
+        "old_page": 53,
+        "candidate_page": 51
+      },
+      {
+        "address": "0x16",
+        "name": "GYRO_DATA_Z0",
+        "access": "R",
+        "old_reset": "0x00",
+        "candidate_reset": "0x00",
+        "old_page": 53,
+        "candidate_page": 51
+      },
+      {
+        "address": "0x1f",
+        "name": "PWR_MGMT0",
+        "access": "R/W",
+        "old_reset": "0x00",
+        "candidate_reset": "0x00",
+        "old_page": 55,
+        "candidate_page": 53
+      },
+      {
+        "address": "0x20",
+        "name": "GYRO_CONFIG0",
+        "access": "R/W",
+        "old_reset": "0x06",
+        "candidate_reset": "0x06",
+        "old_page": 56,
+        "candidate_page": 54
+      },
+      {
+        "address": "0x21",
+        "name": "ACCEL_CONFIG0",
+        "access": "R/W",
+        "old_reset": "0x06",
+        "candidate_reset": "0x06",
+        "old_page": 57,
+        "candidate_page": 55
+      },
+      {
+        "address": "0x23",
+        "name": "GYRO_CONFIG1",
+        "access": "R/W",
+        "old_reset": "0x31",
+        "candidate_reset": "0x31",
+        "old_page": 58,
+        "candidate_page": 56
+      },
+      {
+        "address": "0x24",
+        "name": "ACCEL_CONFIG1",
+        "access": "R/W",
+        "old_reset": "0x41",
+        "candidate_reset": "0x41",
+        "old_page": 59,
+        "candidate_page": 57
+      },
+      {
+        "address": "0x35",
+        "name": "INTF_CONFIG0",
+        "access": "R/W",
+        "old_reset": "0x30",
+        "candidate_reset": "0x30",
+        "old_page": 66,
+        "candidate_page": 64
+      },
+      {
+        "address": "0x36",
+        "name": "INTF_CONFIG1",
+        "access": "R/W",
+        "old_reset": "0x4D",
+        "candidate_reset": "0x4D",
+        "old_page": 67,
+        "candidate_page": 65
+      },
+      {
+        "address": "0x39",
+        "name": "INT_STATUS_DRDY",
+        "access": "R/C",
+        "old_reset": "0x00",
+        "candidate_reset": "0x00",
+        "old_page": 67,
+        "candidate_page": 65
+      },
+      {
+        "address": "0x3a",
+        "name": "INT_STATUS",
+        "access": "R/C",
+        "old_reset": "0x10",
+        "candidate_reset": "0x10",
+        "old_page": 68,
+        "candidate_page": 66
+      },
+      {
+        "address": "0x75",
+        "name": "WHO_AM_I",
+        "access": "R",
+        "old_reset": "0x67",
+        "candidate_reset": "0x61",
+        "old_page": 69,
+        "candidate_page": 67
+      }
+    ]
+  },
+  "host": {
+    "compiler": "g++.exe (Rev11, Built by MSYS2 project) 15.2.0",
+    "flags": [
+      "-std=c++11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DSIMCIRCLE_REV_B=1",
+      "-DSIMCIRCLE_LCD_MATE=1",
+      "-Itests/icm_mocks",
+      "-Itests/mocks"
+    ],
+    "runs": [
+      {
+        "profile": "baseline",
+        "suite": "icm42670_driver_test",
+        "status": "pass",
+        "log": "ICM: identity, reset/readback, reserved-bit preservation, startup timing, rates/ranges,\nbig-endian scaled data, freshness/racing conversions, corrupt data, stale reconnect,\nmedian warmup, Rev B selection and calibration isolation passed."
+      },
+      {
+        "profile": "baseline",
+        "suite": "lcd_mate_profile_test",
+        "status": "pass",
+        "log": "PASS LCD_MATE: routed LCD/I2C/charger pins, unchanged power/button pins, four-direction tilt, raw axes, calibration and isolated NVS."
+      },
+      {
+        "profile": "candidate",
+        "suite": "icm42670_driver_test",
+        "status": "pass",
+        "log": "ICM: identity, reset/readback, reserved-bit preservation, startup timing, rates/ranges,\nbig-endian scaled data, freshness/racing conversions, corrupt data, stale reconnect,\nmedian warmup, Rev B selection and calibration isolation passed."
+      },
+      {
+        "profile": "candidate",
+        "suite": "lcd_mate_profile_test",
+        "status": "pass",
+        "log": "PASS LCD_MATE: routed LCD/I2C/charger pins, unchanged power/button pins, four-direction tilt, raw axes, calibration and isolated NVS."
+      }
+    ]
+  },
+  "inputs_unchanged": true
+}

@@ -1,0 +1,1347 @@
+{
+  "board": "C:\\Dropbox\\_PROJECTZ_\\SimCircle\\_CODE\\hardware\\pcb\\simcircle_jlc_rev1\\simcircle_jlc_rev1.kicad_pcb",
+  "sha256": "11023303943d5fde38ba463a6ef055ecb54f5f6834578beebf9ce03849100948",
+  "components": {
+    "C16": {
+      "value": "1uF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "xy": [
+        113.45,
+        89.65
+      ],
+      "orientation": 90.0,
+      "flipped_to_rear": true,
+      "pads": [
+        {
+          "number": "1",
+          "net": "VBUS",
+          "xy": [
+            113.45,
+            90.425
+          ],
+          "size": [
+            0.9,
+            0.95
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "xy": [
+            113.45,
+            88.875
+          ],
+          "size": [
+            0.9,
+            0.95
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    "C18": {
+      "value": "10uF 10V X7R",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "xy": [
+        107.8,
+        86.7
+      ],
+      "orientation": 90.0,
+      "flipped_to_rear": true,
+      "pads": [
+        {
+          "number": "1",
+          "net": "SYS_RAW",
+          "xy": [
+            107.8,
+            87.65
+          ],
+          "size": [
+            1.0,
+            1.45
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "xy": [
+            107.8,
+            85.75
+          ],
+          "size": [
+            1.0,
+            1.45
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    "R17": {
+      "value": "100k",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "xy": [
+        107.9,
+        84.475
+      ],
+      "orientation": 0.0,
+      "flipped_to_rear": true,
+      "pads": [
+        {
+          "number": "1",
+          "net": "USB_EN2",
+          "xy": [
+            107.39,
+            84.475
+          ],
+          "size": [
+            0.54,
+            0.64
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "xy": [
+            108.41,
+            84.475
+          ],
+          "size": [
+            0.54,
+            0.64
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    "R15": {
+      "value": "71.5k 0.1%",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "xy": [
+        111.65,
+        88.8
+      ],
+      "orientation": 90.0,
+      "flipped_to_rear": true,
+      "pads": [
+        {
+          "number": "1",
+          "net": "TMR",
+          "xy": [
+            111.65,
+            89.31
+          ],
+          "size": [
+            0.54,
+            0.64
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "xy": [
+            111.65,
+            88.29
+          ],
+          "size": [
+            0.54,
+            0.64
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    "R13": {
+      "value": "8.66k 1%",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "xy": [
+        111.9,
+        91.25
+      ],
+      "orientation": 90.0,
+      "flipped_to_rear": true,
+      "pads": [
+        {
+          "number": "1",
+          "net": "ISET",
+          "xy": [
+            111.9,
+            92.075
+          ],
+          "size": [
+            0.8,
+            0.95
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "xy": [
+            111.9,
+            90.425
+          ],
+          "size": [
+            0.8,
+            0.95
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    "C17": {
+      "value": "10uF 10V X7R",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "xy": [
+        114.0,
+        93.0
+      ],
+      "orientation": 90.0,
+      "flipped_to_rear": true,
+      "pads": [
+        {
+          "number": "1",
+          "net": "BAT_POS",
+          "xy": [
+            114.0,
+            93.95
+          ],
+          "size": [
+            1.0,
+            1.45
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "xy": [
+            114.0,
+            92.05
+          ],
+          "size": [
+            1.0,
+            1.45
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    "R16": {
+      "value": "100k",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "xy": [
+        104.25,
+        91.75
+      ],
+      "orientation": -90.0,
+      "flipped_to_rear": true,
+      "pads": [
+        {
+          "number": "1",
+          "net": "USB_EN1",
+          "xy": [
+            104.25,
+            91.24
+          ],
+          "size": [
+            0.54,
+            0.64
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "xy": [
+            104.25,
+            92.26
+          ],
+          "size": [
+            0.54,
+            0.64
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    "U3": {
+      "value": "BQ24074RGTR",
+      "footprint": "SimCircle_JLC:BQ24074_RGT16_TentedThermal",
+      "xy": [
+        108.9,
+        90.55
+      ],
+      "orientation": 90.0,
+      "flipped_to_rear": true,
+      "pads": [
+        {
+          "number": "",
+          "net": "",
+          "xy": [
+            108.2,
+            91.25
+          ],
+          "size": [
+            0.2,
+            0.2
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": []
+        },
+        {
+          "number": "",
+          "net": "",
+          "xy": [
+            108.5,
+            91.25
+          ],
+          "size": [
+            0.2,
+            0.4
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": []
+        },
+        {
+          "number": "",
+          "net": "",
+          "xy": [
+            108.9,
+            91.25
+          ],
+          "size": [
+            0.2,
+            0.4
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": []
+        },
+        {
+          "number": "",
+          "net": "",
+          "xy": [
+            109.3,
+            91.25
+          ],
+          "size": [
+            0.2,
+            0.4
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": []
+        },
+        {
+          "number": "",
+          "net": "",
+          "xy": [
+            109.6,
+            91.25
+          ],
+          "size": [
+            0.2,
+            0.2
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": []
+        },
+        {
+          "number": "",
+          "net": "",
+          "xy": [
+            108.2,
+            90.95
+          ],
+          "size": [
+            0.4,
+            0.2
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": []
+        },
+        {
+          "number": "",
+          "net": "",
+          "xy": [
+            108.9,
+            90.95
+          ],
+          "size": [
+            0.4,
+            0.4
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": []
+        },
+        {
+          "number": "",
+          "net": "",
+          "xy": [
+            109.6,
+            90.95
+          ],
+          "size": [
+            0.4,
+            0.2
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": []
+        },
+        {
+          "number": "",
+          "net": "",
+          "xy": [
+            108.2,
+            90.55
+          ],
+          "size": [
+            0.4,
+            0.2
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": []
+        },
+        {
+          "number": "",
+          "net": "",
+          "xy": [
+            108.2,
+            90.55
+          ],
+          "size": [
+            1.5,
+            0.18
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": []
+        },
+        {
+          "number": "",
+          "net": "",
+          "xy": [
+            108.5,
+            90.55
+          ],
+          "size": [
+            0.36,
+            0.4
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": []
+        },
+        {
+          "number": "",
+          "net": "",
+          "xy": [
+            108.5,
+            90.55
+          ],
+          "size": [
+            0.4,
+            0.4
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": []
+        },
+        {
+          "number": "",
+          "net": "",
+          "xy": [
+            108.9,
+            90.55
+          ],
+          "size": [
+            0.4,
+            0.4
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": []
+        },
+        {
+          "number": "",
+          "net": "",
+          "xy": [
+            108.9,
+            90.55
+          ],
+          "size": [
+            1.5,
+            0.36
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": []
+        },
+        {
+          "number": "",
+          "net": "",
+          "xy": [
+            109.3,
+            90.55
+          ],
+          "size": [
+            0.36,
+            0.4
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": []
+        },
+        {
+          "number": "",
+          "net": "",
+          "xy": [
+            109.3,
+            90.55
+          ],
+          "size": [
+            0.4,
+            0.4
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": []
+        },
+        {
+          "number": "",
+          "net": "",
+          "xy": [
+            109.6,
+            90.55
+          ],
+          "size": [
+            0.4,
+            0.2
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": []
+        },
+        {
+          "number": "",
+          "net": "",
+          "xy": [
+            109.6,
+            90.55
+          ],
+          "size": [
+            1.5,
+            0.18
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": []
+        },
+        {
+          "number": "",
+          "net": "",
+          "xy": [
+            108.2,
+            90.15
+          ],
+          "size": [
+            0.4,
+            0.2
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": []
+        },
+        {
+          "number": "",
+          "net": "",
+          "xy": [
+            108.9,
+            90.15
+          ],
+          "size": [
+            0.4,
+            0.4
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": []
+        },
+        {
+          "number": "",
+          "net": "",
+          "xy": [
+            109.6,
+            90.15
+          ],
+          "size": [
+            0.4,
+            0.2
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": []
+        },
+        {
+          "number": "",
+          "net": "",
+          "xy": [
+            108.2,
+            89.85
+          ],
+          "size": [
+            0.2,
+            0.2
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": []
+        },
+        {
+          "number": "",
+          "net": "",
+          "xy": [
+            108.5,
+            89.85
+          ],
+          "size": [
+            0.2,
+            0.4
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": []
+        },
+        {
+          "number": "",
+          "net": "",
+          "xy": [
+            108.9,
+            89.85
+          ],
+          "size": [
+            0.2,
+            0.4
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": []
+        },
+        {
+          "number": "",
+          "net": "",
+          "xy": [
+            109.3,
+            89.85
+          ],
+          "size": [
+            0.2,
+            0.4
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": []
+        },
+        {
+          "number": "",
+          "net": "",
+          "xy": [
+            109.6,
+            89.85
+          ],
+          "size": [
+            0.2,
+            0.2
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": []
+        },
+        {
+          "number": "1",
+          "net": "BAT_TS",
+          "xy": [
+            109.65,
+            91.9875
+          ],
+          "size": [
+            0.875,
+            0.25
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "BAT_POS",
+          "xy": [
+            109.15,
+            91.9875
+          ],
+          "size": [
+            0.875,
+            0.25
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "3",
+          "net": "BAT_POS",
+          "xy": [
+            108.65,
+            91.9875
+          ],
+          "size": [
+            0.875,
+            0.25
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "4",
+          "net": "GND",
+          "xy": [
+            108.15,
+            91.9875
+          ],
+          "size": [
+            0.875,
+            0.25
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "5",
+          "net": "USB_EN2",
+          "xy": [
+            107.4625,
+            91.3
+          ],
+          "size": [
+            0.25,
+            0.875
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "6",
+          "net": "USB_EN1",
+          "xy": [
+            107.4625,
+            90.8
+          ],
+          "size": [
+            0.25,
+            0.875
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "7",
+          "net": "unconnected-(U3-PGOOD_N-Pad7)",
+          "xy": [
+            107.4625,
+            90.3
+          ],
+          "size": [
+            0.25,
+            0.875
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "8",
+          "net": "GND",
+          "xy": [
+            107.4625,
+            89.8
+          ],
+          "size": [
+            0.25,
+            0.875
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "9",
+          "net": "unconnected-(U3-CHG_N-Pad9)",
+          "xy": [
+            108.15,
+            89.1125
+          ],
+          "size": [
+            0.875,
+            0.25
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "10",
+          "net": "SYS_RAW",
+          "xy": [
+            108.65,
+            89.1125
+          ],
+          "size": [
+            0.875,
+            0.25
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "11",
+          "net": "SYS_RAW",
+          "xy": [
+            109.15,
+            89.1125
+          ],
+          "size": [
+            0.875,
+            0.25
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "12",
+          "net": "ILIM",
+          "xy": [
+            109.65,
+            89.1125
+          ],
+          "size": [
+            0.875,
+            0.25
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "13",
+          "net": "VBUS",
+          "xy": [
+            110.3375,
+            89.8
+          ],
+          "size": [
+            0.25,
+            0.875
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "14",
+          "net": "TMR",
+          "xy": [
+            110.3375,
+            90.3
+          ],
+          "size": [
+            0.25,
+            0.875
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "15",
+          "net": "unconnected-(U3-ITERM-Pad15)",
+          "xy": [
+            110.3375,
+            90.8
+          ],
+          "size": [
+            0.25,
+            0.875
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "16",
+          "net": "ISET",
+          "xy": [
+            110.3375,
+            91.3
+          ],
+          "size": [
+            0.25,
+            0.875
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "xy": [
+            108.5,
+            90.95
+          ],
+          "size": [
+            0.6,
+            0.6
+          ],
+          "drill": [
+            0.3,
+            0.3
+          ],
+          "plated_through": true,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "xy": [
+            109.3,
+            90.95
+          ],
+          "size": [
+            0.6,
+            0.6
+          ],
+          "drill": [
+            0.3,
+            0.3
+          ],
+          "plated_through": true,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "xy": [
+            108.9,
+            90.55
+          ],
+          "size": [
+            1.6,
+            1.6
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "xy": [
+            108.5,
+            90.15
+          ],
+          "size": [
+            0.6,
+            0.6
+          ],
+          "drill": [
+            0.3,
+            0.3
+          ],
+          "plated_through": true,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "xy": [
+            109.3,
+            90.15
+          ],
+          "size": [
+            0.6,
+            0.6
+          ],
+          "drill": [
+            0.3,
+            0.3
+          ],
+          "plated_through": true,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    "R14": {
+      "value": "3.24k 1%",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "xy": [
+        110.6,
+        87.0
+      ],
+      "orientation": 0.0,
+      "flipped_to_rear": true,
+      "pads": [
+        {
+          "number": "1",
+          "net": "ILIM",
+          "xy": [
+            109.775,
+            87.0
+          ],
+          "size": [
+            0.8,
+            0.95
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "xy": [
+            111.425,
+            87.0
+          ],
+          "size": [
+            0.8,
+            0.95
+          ],
+          "drill": [
+            0.0,
+            0.0
+          ],
+          "plated_through": false,
+          "layers": [
+            "B.Cu"
+          ]
+        }
+      ]
+    }
+  },
+  "thermal_guard": [
+    {
+      "box": [
+        107.8,
+        89.45,
+        110.0,
+        91.65
+      ],
+      "front_layer": true,
+      "rear_layer": false,
+      "tracks_disallowed": true,
+      "rule_area": true
+    }
+  ],
+  "checks": {
+    "all_charger_components_rear": true,
+    "four_ground_thermal_holes": true,
+    "exposed_pad_ground": true,
+    "peripheral_ground_pins": true,
+    "thermal_guard_covers_pad": true
+  }
+}

@@ -106,7 +106,7 @@ def remove_native_fab_text(text):
     return text, removed, retained
 
 
-def annotate_copy(board, footprints, p):
+def annotate_copy(board, footprints, p, label_bounds=(97, 98, 168, 153), search_steps=22, allow_body_labels=False):
     """Place all references legibly on F.Fab; annotate only the loaded snapshot."""
     def vec(x, y):
         return p.VECTOR2I(p.FromMM(x), p.FromMM(y))
@@ -181,13 +181,19 @@ def annotate_copy(board, footprints, p):
         candidates = []
         # A half-millimeter lattice is fine enough for labels, while remaining
         # independent of the copper grid and the footprint placement precision.
-        for ix in range(-22, 23):
-            for iy in range(-22, 23):
+        for ix in range(-search_steps, search_steps + 1):
+            for iy in range(-search_steps, search_steps + 1):
                 x, y = center[0] + ix * 0.5, center[1] + iy * 0.5
                 rect = (x - half_w, y - half_h, x + half_w, y + half_h)
-                if not (97 <= rect[0] and rect[2] <= 168 and 98 <= rect[1] and rect[3] <= 153):
+                if not (label_bounds[0] <= rect[0] and rect[2] <= label_bounds[2]
+                        and label_bounds[1] <= rect[1] and rect[3] <= label_bounds[3]):
                     continue
-                if any(rect_overlap(rect, box, 0.12) for box in bodies.values()):
+                if any(rect_overlap(rect, box, 0.12) and not (
+                        allow_body_labels and other == ref
+                        and (ref.startswith('U') or ref in ['Q4','Q5','L1','R25','R26','Y1','J2'])
+                        and rect[0] >= box[0] + 0.15 and rect[1] >= box[1] + 0.15
+                        and rect[2] <= box[2] - 0.15 and rect[3] <= box[3] - 0.15)
+                        for other, box in bodies.items()):
                     continue
                 if any(rect_overlap(rect, box, 0.22) for box in label_rects):
                     continue
@@ -210,7 +216,8 @@ def annotate_copy(board, footprints, p):
         label_center = (x, y)
         start = ray_edge(center, label_center, body)
         end = ray_edge(label_center, center, rect)
-        if math.dist(start, end) > 0.3:
+        inside_body = body[0] <= x <= body[2] and body[1] <= y <= body[3]
+        if not inside_body and math.dist(start, end) > 0.3:
             line(start, end)
         placements.append({"reference": ref, "label_xy_mm_absolute": [x, y],
                            "label_box_mm_absolute": list(rect), "leader_from_mm": list(start),

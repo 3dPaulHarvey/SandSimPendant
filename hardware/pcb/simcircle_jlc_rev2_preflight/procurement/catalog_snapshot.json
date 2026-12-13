@@ -1,0 +1,4622 @@
+{
+  "source_bom_sha256": "0561c1e21d8b80a1eea92dfda36744b7864e731c690ff8f6ba2c6b26c28da974",
+  "catalog": {
+    "C25744": {
+      "utc": "2026-12-13T03:13:05.172565+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:05 GMT",
+      "response_sha256": "3968e60b59e6b3334719e1a271b8588604cc21bc94eb4be2e570993239006f76",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C25744",
+      "componentModelEn": "0402WGF1002TCE",
+      "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+      "componentSpecificationEn": "0402",
+      "componentLibraryType": "base",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 10000,
+      "leastPatchNumber": 20,
+      "lossNumber": 15,
+      "encapsulationNumber": 10000,
+      "largeUsageLossRatio": 0.005,
+      "stockCount": 34414126,
+      "canPresaleNumber": 28494647,
+      "overseasStockCount": 34414126,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          999,
+          0.0009
+        ],
+        [
+          1000,
+          2999,
+          0.0007
+        ],
+        [
+          3000,
+          9999,
+          0.0006
+        ],
+        [
+          10000,
+          49999,
+          0.0005
+        ],
+        [
+          50000,
+          50199,
+          0.0005
+        ],
+        [
+          50200,
+          -1,
+          0.0005
+        ]
+      ]
+    },
+    "C25741": {
+      "utc": "2026-12-13T03:13:08.204296+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:08 GMT",
+      "response_sha256": "01fa1519319c07a7f086e8f893e20c59f485baa97ff4dc9910e038f758599c54",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C25741",
+      "componentModelEn": "0402WGF1003TCE",
+      "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+      "componentSpecificationEn": "0402",
+      "componentLibraryType": "base",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 10000,
+      "leastPatchNumber": 20,
+      "lossNumber": 12,
+      "encapsulationNumber": 10000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 14332552,
+      "canPresaleNumber": 12259809,
+      "overseasStockCount": 14332552,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          999,
+          0.0009
+        ],
+        [
+          1000,
+          2999,
+          0.0007
+        ],
+        [
+          3000,
+          9999,
+          0.0006
+        ],
+        [
+          10000,
+          49999,
+          0.0006
+        ],
+        [
+          50000,
+          50199,
+          0.0005
+        ],
+        [
+          50200,
+          -1,
+          0.0005
+        ]
+      ]
+    },
+    "C25900": {
+      "utc": "2026-12-13T03:13:11.311067+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:11 GMT",
+      "response_sha256": "adceecff7f2ae53697a462303d2154426ac3720b0df805979011d12b5fde9dca",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C25900",
+      "componentModelEn": "0402WGF4701TCE",
+      "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+      "componentSpecificationEn": "0402",
+      "componentLibraryType": "base",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 10000,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "encapsulationNumber": 10000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 11857906,
+      "canPresaleNumber": 9707468,
+      "overseasStockCount": 11857906,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          999,
+          0.0012
+        ],
+        [
+          1000,
+          2999,
+          0.0009
+        ],
+        [
+          3000,
+          9999,
+          0.0008
+        ],
+        [
+          10000,
+          49999,
+          0.0007
+        ],
+        [
+          50000,
+          50199,
+          0.0006
+        ],
+        [
+          50200,
+          -1,
+          0.0006
+        ]
+      ]
+    },
+    "C25905": {
+      "utc": "2026-12-13T03:13:12.543167+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:12 GMT",
+      "response_sha256": "a695029315d3443737f844492dc31bbdacae44ce8d80a3685bbef2057fc35573",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C25905",
+      "componentModelEn": "0402WGF5101TCE",
+      "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+      "componentSpecificationEn": "0402",
+      "componentLibraryType": "base",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 10000,
+      "leastPatchNumber": 20,
+      "lossNumber": 15,
+      "encapsulationNumber": 10000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 9960689,
+      "canPresaleNumber": 9116042,
+      "overseasStockCount": 9960689,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          999,
+          0.0008
+        ],
+        [
+          1000,
+          2999,
+          0.0006
+        ],
+        [
+          3000,
+          9999,
+          0.0005
+        ],
+        [
+          10000,
+          49999,
+          0.0005
+        ],
+        [
+          50000,
+          50199,
+          0.0004
+        ],
+        [
+          50200,
+          -1,
+          0.0004
+        ]
+      ]
+    },
+    "C21189": {
+      "utc": "2026-12-13T03:13:17.075866+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:17 GMT",
+      "response_sha256": "f9cf90df1177ed2ffe9c4ece0e05fc3455dddcc140fec8118bd5c1a1e04b83f0",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C21189",
+      "componentModelEn": "0603WAF0000T5E",
+      "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+      "componentSpecificationEn": "0603",
+      "componentLibraryType": "base",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 5000,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "encapsulationNumber": 5000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 13258546,
+      "canPresaleNumber": 10950060,
+      "overseasStockCount": 13258546,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          999,
+          0.002
+        ],
+        [
+          1000,
+          4999,
+          0.0015
+        ],
+        [
+          5000,
+          9999,
+          0.0013
+        ],
+        [
+          10000,
+          49999,
+          0.0011
+        ],
+        [
+          50000,
+          50199,
+          0.001
+        ],
+        [
+          50200,
+          -1,
+          0.001
+        ]
+      ]
+    },
+    "C21190": {
+      "utc": "2026-12-13T03:13:18.871352+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:19 GMT",
+      "response_sha256": "605b8648ef0307839f89e8d23efe4758083c78d23396ebe3ff2b575918f1e6b8",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C21190",
+      "componentModelEn": "0603WAF1001T5E",
+      "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+      "componentSpecificationEn": "0603",
+      "componentLibraryType": "base",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 5000,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "encapsulationNumber": 5000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 35059918,
+      "canPresaleNumber": 28583631,
+      "overseasStockCount": 35059918,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          999,
+          0.0015
+        ],
+        [
+          1000,
+          4999,
+          0.0012
+        ],
+        [
+          5000,
+          9999,
+          0.001
+        ],
+        [
+          10000,
+          49999,
+          0.0008
+        ],
+        [
+          50000,
+          50199,
+          0.0007
+        ],
+        [
+          50200,
+          -1,
+          0.0007
+        ]
+      ]
+    },
+    "C25804": {
+      "utc": "2026-12-13T03:13:20.353761+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:20 GMT",
+      "response_sha256": "56039cba2b4254bd18114bfa76d81963cdd14531cd05d60ad428eb11214124c9",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C25804",
+      "componentModelEn": "0603WAF1002T5E",
+      "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+      "componentSpecificationEn": "0603",
+      "componentLibraryType": "base",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 5000,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "encapsulationNumber": 5000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 45764287,
+      "canPresaleNumber": 35456345,
+      "overseasStockCount": 45764287,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          999,
+          0.0017
+        ],
+        [
+          1000,
+          4999,
+          0.0013
+        ],
+        [
+          5000,
+          9999,
+          0.0012
+        ],
+        [
+          10000,
+          49999,
+          0.0011
+        ],
+        [
+          50000,
+          50199,
+          0.001
+        ],
+        [
+          50200,
+          -1,
+          0.001
+        ]
+      ]
+    },
+    "C4190": {
+      "utc": "2026-12-13T03:13:21.453631+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:21 GMT",
+      "response_sha256": "54c687077da013f9151fbac03883ce41c69e301cbac78158a79e1932ae5cad60",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C4190",
+      "componentModelEn": "0603WAF2201T5E",
+      "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+      "componentSpecificationEn": "0603",
+      "componentLibraryType": "base",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 5000,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "encapsulationNumber": 5000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 4688797,
+      "canPresaleNumber": 4026101,
+      "overseasStockCount": 4688797,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          999,
+          0.0015
+        ],
+        [
+          1000,
+          4999,
+          0.0012
+        ],
+        [
+          5000,
+          9999,
+          0.001
+        ],
+        [
+          10000,
+          49999,
+          0.0009
+        ],
+        [
+          50000,
+          50199,
+          0.0008
+        ],
+        [
+          50200,
+          -1,
+          0.0008
+        ]
+      ]
+    },
+    "C31850": {
+      "utc": "2026-12-13T03:13:22.497299+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:22 GMT",
+      "response_sha256": "5c4db9903b8603511817dcddd64e7b5631f8eaacf46b13cec9d456422e451806",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C31850",
+      "componentModelEn": "0603WAF2202T5E",
+      "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+      "componentSpecificationEn": "0603",
+      "componentLibraryType": "base",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 5000,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "encapsulationNumber": 5000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 2364031,
+      "canPresaleNumber": 2027348,
+      "overseasStockCount": 2364031,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          999,
+          0.0023
+        ],
+        [
+          1000,
+          4999,
+          0.0018
+        ],
+        [
+          5000,
+          9999,
+          0.0015
+        ],
+        [
+          10000,
+          49999,
+          0.0013
+        ],
+        [
+          50000,
+          50199,
+          0.0011
+        ],
+        [
+          50200,
+          -1,
+          0.0011
+        ]
+      ]
+    },
+    "C23345": {
+      "utc": "2026-12-13T03:13:23.655158+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:23 GMT",
+      "response_sha256": "3091349bdffa30d2c6f7614b02a64c07f6a28d4f270c3070a446abac6d193ad8",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C23345",
+      "componentModelEn": "0603WAF220JT5E",
+      "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+      "componentSpecificationEn": "0603",
+      "componentLibraryType": "base",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 5000,
+      "leastPatchNumber": 20,
+      "lossNumber": 15,
+      "encapsulationNumber": 5000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 5880290,
+      "canPresaleNumber": 4958687,
+      "overseasStockCount": 5880290,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          999,
+          0.0014
+        ],
+        [
+          1000,
+          4999,
+          0.0011
+        ],
+        [
+          5000,
+          9999,
+          0.0009
+        ],
+        [
+          10000,
+          49999,
+          0.0008
+        ],
+        [
+          50000,
+          50199,
+          0.0007
+        ],
+        [
+          50200,
+          -1,
+          0.0007
+        ]
+      ]
+    },
+    "C22994": {
+      "utc": "2026-12-13T03:13:24.896251+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:25 GMT",
+      "response_sha256": "b1641f11965c219bf12ec74d3b52b5541f1ce8b70b2224619282de946571ccd7",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C22994",
+      "componentModelEn": "0603WAF3241T5E",
+      "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+      "componentSpecificationEn": "0603",
+      "componentLibraryType": "expand",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 5000,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "encapsulationNumber": 5000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 522140,
+      "canPresaleNumber": 484777,
+      "overseasStockCount": 522140,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          999,
+          0.0016
+        ],
+        [
+          1000,
+          4999,
+          0.0013
+        ],
+        [
+          5000,
+          9999,
+          0.0011
+        ],
+        [
+          10000,
+          49999,
+          0.001
+        ],
+        [
+          50000,
+          50199,
+          0.0009
+        ],
+        [
+          50200,
+          -1,
+          0.0009
+        ]
+      ]
+    },
+    "C23138": {
+      "utc": "2026-12-13T03:13:25.991565+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:26 GMT",
+      "response_sha256": "5ba9389b95062f0b3c703ede84e85fdcfd14e1c5119b1f643e02135b5c6ec051",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C23138",
+      "componentModelEn": "0603WAF3300T5E",
+      "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+      "componentSpecificationEn": "0603",
+      "componentLibraryType": "base",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 5000,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "encapsulationNumber": 5000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 2188554,
+      "canPresaleNumber": 1576306,
+      "overseasStockCount": 2188554,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          999,
+          0.0014
+        ],
+        [
+          1000,
+          4999,
+          0.0011
+        ],
+        [
+          5000,
+          9999,
+          0.0009
+        ],
+        [
+          10000,
+          49999,
+          0.0008
+        ],
+        [
+          50000,
+          50199,
+          0.0007
+        ],
+        [
+          50200,
+          -1,
+          0.0007
+        ]
+      ]
+    },
+    "C23179": {
+      "utc": "2026-12-13T03:13:27.049203+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:27 GMT",
+      "response_sha256": "19bc0c6b633ef1416bb072433a852b496001e91f65ce3729242aa99a36b3619f",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C23179",
+      "componentModelEn": "0603WAF4700T5E",
+      "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+      "componentSpecificationEn": "0603",
+      "componentLibraryType": "base",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 5000,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "encapsulationNumber": 5000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 4527393,
+      "canPresaleNumber": 3847329,
+      "overseasStockCount": 4527393,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          999,
+          0.002
+        ],
+        [
+          1000,
+          4999,
+          0.0016
+        ],
+        [
+          5000,
+          9999,
+          0.0013
+        ],
+        [
+          10000,
+          49999,
+          0.0011
+        ],
+        [
+          50000,
+          50199,
+          0.0009
+        ],
+        [
+          50200,
+          -1,
+          0.0009
+        ]
+      ]
+    },
+    "C23162": {
+      "utc": "2026-12-13T03:13:28.083741+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:28 GMT",
+      "response_sha256": "51073b6a863a20189646f895f9144a03c6f546d7aef5ef4000aa8c32ee9319db",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C23162",
+      "componentModelEn": "0603WAF4701T5E",
+      "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+      "componentSpecificationEn": "0603",
+      "componentLibraryType": "base",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 5000,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "encapsulationNumber": 5000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 18623742,
+      "canPresaleNumber": 15304160,
+      "overseasStockCount": 18623742,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          999,
+          0.0016
+        ],
+        [
+          1000,
+          4999,
+          0.0013
+        ],
+        [
+          5000,
+          9999,
+          0.0011
+        ],
+        [
+          10000,
+          49999,
+          0.0009
+        ],
+        [
+          50000,
+          50199,
+          0.0009
+        ],
+        [
+          50200,
+          -1,
+          0.0009
+        ]
+      ]
+    },
+    "C13320": {
+      "utc": "2026-12-13T03:13:29.162576+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:29 GMT",
+      "response_sha256": "d8007fe706c2ad445a29f2fcb27ff4ce3ab754cd35fec408cb2223ad53504170",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C13320",
+      "componentModelEn": "0603WAF5104T5E",
+      "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+      "componentSpecificationEn": "0603",
+      "componentLibraryType": "expand",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 5000,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "encapsulationNumber": 5000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 841612,
+      "canPresaleNumber": 806230,
+      "overseasStockCount": 841612,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          999,
+          0.0017
+        ],
+        [
+          1000,
+          4999,
+          0.0013
+        ],
+        [
+          5000,
+          9999,
+          0.0011
+        ],
+        [
+          10000,
+          49999,
+          0.001
+        ],
+        [
+          50000,
+          50199,
+          0.0009
+        ],
+        [
+          50200,
+          -1,
+          0.0009
+        ]
+      ]
+    },
+    "C23206": {
+      "utc": "2026-12-13T03:13:30.286275+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:30 GMT",
+      "response_sha256": "826f20d91cc1917f12f24c1ff9d0a2fc58ccb0e29e3dd5d22425f7576ff9c088",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C23206",
+      "componentModelEn": "0603WAF5602T5E",
+      "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+      "componentSpecificationEn": "0603",
+      "componentLibraryType": "base",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 5000,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "encapsulationNumber": 5000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 541264,
+      "canPresaleNumber": 452071,
+      "overseasStockCount": 541264,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          999,
+          0.0016
+        ],
+        [
+          1000,
+          4999,
+          0.0013
+        ],
+        [
+          5000,
+          9999,
+          0.0011
+        ],
+        [
+          10000,
+          49999,
+          0.0009
+        ],
+        [
+          50000,
+          50199,
+          0.0008
+        ],
+        [
+          50200,
+          -1,
+          0.0008
+        ]
+      ]
+    },
+    "C648973": {
+      "utc": "2026-12-13T03:13:31.411655+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:31 GMT",
+      "response_sha256": "9dcaf5617997bb66d3cf0bd93eec720f875f3fa9af38dbbdb391157d61d15ac0",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C648973",
+      "componentModelEn": "7D040000I01",
+      "componentBrandEn": "HD",
+      "componentSpecificationEn": "SMD2016-4P",
+      "componentLibraryType": "expand",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 92,
+      "leastPatchNumber": 5,
+      "lossNumber": 2,
+      "encapsulationNumber": 3000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 6900,
+      "canPresaleNumber": 6669,
+      "overseasStockCount": 6900,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          49,
+          0.1249
+        ],
+        [
+          50,
+          149,
+          0.099
+        ],
+        [
+          150,
+          499,
+          0.086
+        ],
+        [
+          500,
+          2999,
+          0.0763
+        ],
+        [
+          3000,
+          5999,
+          0.0677
+        ],
+        [
+          6000,
+          -1,
+          0.0639
+        ]
+      ]
+    },
+    "C7502705": {
+      "utc": "2026-12-13T03:13:32.465784+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:32 GMT",
+      "response_sha256": "4bf200dea2855ae634d4af1f235cd3637880ae489fa5fa5ed3edd44e2a2eb9d9",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C7502705",
+      "componentModelEn": "BAT54W",
+      "componentBrandEn": "hongjiacheng",
+      "componentSpecificationEn": "SOD-123",
+      "componentLibraryType": "expand",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 1220,
+      "leastPatchNumber": 15,
+      "lossNumber": 4,
+      "encapsulationNumber": 3000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 98206,
+      "canPresaleNumber": 95947,
+      "overseasStockCount": 98206,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          499,
+          0.0082
+        ],
+        [
+          500,
+          2999,
+          0.0074
+        ],
+        [
+          3000,
+          5999,
+          0.0066
+        ],
+        [
+          6000,
+          23999,
+          0.0064
+        ],
+        [
+          24000,
+          50999,
+          0.0061
+        ],
+        [
+          51000,
+          -1,
+          0.006
+        ]
+      ]
+    },
+    "C54313": {
+      "utc": "2026-12-13T03:13:33.575412+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:33 GMT",
+      "response_sha256": "35b12b6b4915a5c26fdce51d41a44ad693d93e066a3a1e56643c5fdb05e9a5ee",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C54313",
+      "componentModelEn": "BQ24074RGTR",
+      "componentBrandEn": "Texas Instruments",
+      "componentSpecificationEn": "QFN-16-EP(3x3)",
+      "componentLibraryType": "expand",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 5,
+      "leastPatchNumber": 0,
+      "lossNumber": 0,
+      "encapsulationNumber": 3000,
+      "largeUsageLossRatio": 0.002,
+      "stockCount": 6178,
+      "canPresaleNumber": 5971,
+      "overseasStockCount": 6178,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          9,
+          2.163
+        ],
+        [
+          10,
+          29,
+          1.8852
+        ],
+        [
+          30,
+          99,
+          1.7121
+        ],
+        [
+          100,
+          499,
+          1.5324
+        ],
+        [
+          500,
+          999,
+          1.32
+        ],
+        [
+          1000,
+          -1,
+          1.2841
+        ]
+      ]
+    },
+    "C183096": {
+      "utc": "2026-12-13T03:13:34.799322+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:35 GMT",
+      "response_sha256": "40190f67cb29200d91bb75a41af7c39bf94a39e708b5b64dcf7c43bf5768d364",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C183096",
+      "componentModelEn": "BQ29700DSER",
+      "componentBrandEn": "Texas Instruments",
+      "componentSpecificationEn": "WSON-6(1.5x1.5)",
+      "componentLibraryType": "expand",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 21,
+      "leastPatchNumber": 5,
+      "lossNumber": 0,
+      "encapsulationNumber": 3000,
+      "largeUsageLossRatio": 0.002,
+      "stockCount": 415,
+      "canPresaleNumber": 245,
+      "overseasStockCount": 415,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          9,
+          0.5424
+        ],
+        [
+          10,
+          29,
+          0.4346
+        ],
+        [
+          30,
+          99,
+          0.3889
+        ],
+        [
+          100,
+          499,
+          0.3317
+        ],
+        [
+          500,
+          999,
+          0.3055
+        ],
+        [
+          1000,
+          -1,
+          0.2908
+        ]
+      ]
+    },
+    "C15195": {
+      "utc": "2026-12-13T03:13:35.882261+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:36 GMT",
+      "response_sha256": "1dfc791e7e4c1f26418a432da17e2ec94dd9948a6a6bf61944f48c3d5ec4d944",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C15195",
+      "componentModelEn": "CL05B103KB5NNNC",
+      "componentBrandEn": "Samsung Electro-Mechanics",
+      "componentSpecificationEn": "0402",
+      "componentLibraryType": "base",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 5013,
+      "leastPatchNumber": 20,
+      "lossNumber": 15,
+      "encapsulationNumber": 10000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 5217487,
+      "canPresaleNumber": 3946286,
+      "overseasStockCount": 5217487,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          999,
+          0.0028
+        ],
+        [
+          1000,
+          2999,
+          0.0021
+        ],
+        [
+          3000,
+          9999,
+          0.0018
+        ],
+        [
+          10000,
+          49999,
+          0.0016
+        ],
+        [
+          50000,
+          50199,
+          0.0015
+        ],
+        [
+          50200,
+          -1,
+          0.0015
+        ]
+      ]
+    },
+    "C1525": {
+      "utc": "2026-12-13T03:13:37.031036+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:37 GMT",
+      "response_sha256": "976b8c8c2b97619f538d2264d594cf7e881c5567fdfcb29e796ea3a9162a1818",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C1525",
+      "componentModelEn": "CL05B104KO5NNNC",
+      "componentBrandEn": "Samsung Electro-Mechanics",
+      "componentSpecificationEn": "0402",
+      "componentLibraryType": "base",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 6941,
+      "leastPatchNumber": 20,
+      "lossNumber": 15,
+      "encapsulationNumber": 10000,
+      "largeUsageLossRatio": 0.005,
+      "stockCount": 35907490,
+      "canPresaleNumber": 27664879,
+      "overseasStockCount": 35907490,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          999,
+          0.0021
+        ],
+        [
+          1000,
+          2999,
+          0.0016
+        ],
+        [
+          3000,
+          9999,
+          0.0013
+        ],
+        [
+          10000,
+          49999,
+          0.0012
+        ],
+        [
+          50000,
+          50199,
+          0.0011
+        ],
+        [
+          50200,
+          -1,
+          0.0011
+        ]
+      ]
+    },
+    "C59782": {
+      "utc": "2026-12-13T03:13:38.110388+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:38 GMT",
+      "response_sha256": "20ee054061c395f86ed17b5daf7b7b33a9810c52f7606a08e9e534c9389a0386",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C59782",
+      "componentModelEn": "CL10B105KO8NNNC",
+      "componentBrandEn": "Samsung Electro-Mechanics",
+      "componentSpecificationEn": "0603",
+      "componentLibraryType": "expand",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 2314,
+      "leastPatchNumber": 20,
+      "lossNumber": 14,
+      "encapsulationNumber": 4000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 1070249,
+      "canPresaleNumber": 1033174,
+      "overseasStockCount": 1070249,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          99,
+          0.0068
+        ],
+        [
+          100,
+          299,
+          0.0052
+        ],
+        [
+          300,
+          999,
+          0.0044
+        ],
+        [
+          1000,
+          3999,
+          0.0039
+        ],
+        [
+          4000,
+          7999,
+          0.0036
+        ],
+        [
+          8000,
+          -1,
+          0.0035
+        ]
+      ]
+    },
+    "C100082": {
+      "utc": "2026-12-13T03:13:39.072524+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:39 GMT",
+      "response_sha256": "050b35842d94d981719e31954497d5a17bafa4a1c212c159329e74d74aaea082",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C100082",
+      "componentModelEn": "CL10B225KP8NNNC",
+      "componentBrandEn": "Samsung Electro-Mechanics",
+      "componentSpecificationEn": "0603",
+      "componentLibraryType": "expand",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 778,
+      "leastPatchNumber": 20,
+      "lossNumber": 8,
+      "encapsulationNumber": 4000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 154782,
+      "canPresaleNumber": 140979,
+      "overseasStockCount": 154782,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          499,
+          0.0147
+        ],
+        [
+          500,
+          1499,
+          0.0116
+        ],
+        [
+          1500,
+          3999,
+          0.0099
+        ],
+        [
+          4000,
+          23999,
+          0.0089
+        ],
+        [
+          24000,
+          47999,
+          0.008
+        ],
+        [
+          48000,
+          -1,
+          0.0075
+        ]
+      ]
+    },
+    "C12891": {
+      "utc": "2026-12-13T03:13:40.189920+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:40 GMT",
+      "response_sha256": "fb74c5d6b8f9010f829ef1483968870fc5920bff3d45cd33fcd0f417e2f413e9",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C12891",
+      "componentModelEn": "CL31A226KAHNNNE",
+      "componentBrandEn": "Samsung Electro-Mechanics",
+      "componentSpecificationEn": "1206",
+      "componentLibraryType": "base",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 123,
+      "leastPatchNumber": 5,
+      "lossNumber": 4,
+      "encapsulationNumber": 2000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 2631973,
+      "canPresaleNumber": 2228041,
+      "overseasStockCount": 2631973,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          199,
+          0.0737
+        ],
+        [
+          200,
+          599,
+          0.0587
+        ],
+        [
+          600,
+          1999,
+          0.051
+        ],
+        [
+          2000,
+          9999,
+          0.0446
+        ],
+        [
+          10000,
+          19999,
+          0.0425
+        ],
+        [
+          20000,
+          -1,
+          0.0409
+        ]
+      ]
+    },
+    "C187839": {
+      "utc": "2026-12-13T03:13:41.347481+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:41 GMT",
+      "response_sha256": "0d364d2b9ae6ebd7be638f9071d23c25ba6a4010fc828f6b270b866bed7d56ad",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C187839",
+      "componentModelEn": "CSD13202Q2",
+      "componentBrandEn": "Texas Instruments",
+      "componentSpecificationEn": "SON-8(2x2)",
+      "componentLibraryType": "expand",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 41,
+      "leastPatchNumber": 0,
+      "lossNumber": 0,
+      "encapsulationNumber": 3000,
+      "largeUsageLossRatio": 0.002,
+      "stockCount": 977,
+      "canPresaleNumber": 973,
+      "overseasStockCount": 977,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          49,
+          0.2214
+        ],
+        [
+          50,
+          149,
+          0.1742
+        ],
+        [
+          150,
+          499,
+          0.1463
+        ],
+        [
+          500,
+          2999,
+          0.1211
+        ],
+        [
+          3000,
+          5999,
+          0.1098
+        ],
+        [
+          6000,
+          -1,
+          0.1031
+        ]
+      ]
+    },
+    "C668312": {
+      "utc": "2026-12-13T03:13:42.870551+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:43 GMT",
+      "response_sha256": "f6550fb13fe9ee133cac5c40f821a801aff6357b171067464b3b452969862106",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C668312",
+      "componentModelEn": "DFE201612E-R47M=P2",
+      "componentBrandEn": "Murata Electronics",
+      "componentSpecificationEn": "0806",
+      "componentLibraryType": "expand",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 59,
+      "leastPatchNumber": 5,
+      "lossNumber": 2,
+      "encapsulationNumber": 3000,
+      "largeUsageLossRatio": 0.002,
+      "stockCount": 20222,
+      "canPresaleNumber": 20155,
+      "overseasStockCount": 20222,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          49,
+          0.1809
+        ],
+        [
+          50,
+          149,
+          0.1548
+        ],
+        [
+          150,
+          499,
+          0.1415
+        ],
+        [
+          500,
+          2999,
+          0.1317
+        ],
+        [
+          3000,
+          5999,
+          0.1239
+        ],
+        [
+          6000,
+          -1,
+          0.12
+        ]
+      ]
+    },
+    "C110499": {
+      "utc": "2026-12-13T03:13:43.919948+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:44 GMT",
+      "response_sha256": "ddb1379fa2ce1afc1537c0f6005f689f16ffdb9d616c43edcecb0974519d8b93",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C110499",
+      "componentModelEn": "DMP2035U-7",
+      "componentBrandEn": "Diodes Incorporated",
+      "componentSpecificationEn": "SOT-23",
+      "componentLibraryType": "expand",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 86,
+      "leastPatchNumber": 5,
+      "lossNumber": 4,
+      "encapsulationNumber": 3000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 192429,
+      "canPresaleNumber": 191957,
+      "overseasStockCount": 192429,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          49,
+          0.1311
+        ],
+        [
+          50,
+          149,
+          0.1053
+        ],
+        [
+          150,
+          499,
+          0.0923
+        ],
+        [
+          500,
+          2999,
+          0.0825
+        ],
+        [
+          3000,
+          5999,
+          0.0654
+        ],
+        [
+          6000,
+          -1,
+          0.0615
+        ]
+      ]
+    },
+    "C3013940": {
+      "utc": "2026-12-13T03:13:44.966439+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:45 GMT",
+      "response_sha256": "aa5542655056643bebdab1e0a323b4ae478f02fe33bfa4bfcaf904b46b761665",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C3013940",
+      "componentModelEn": "ESP32-S3FH4R2",
+      "componentBrandEn": "Espressif Systems",
+      "componentSpecificationEn": "QFN-56(7x7)",
+      "componentLibraryType": "expand",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 3,
+      "leastPatchNumber": 0,
+      "lossNumber": 0,
+      "encapsulationNumber": 2000,
+      "largeUsageLossRatio": 0.002,
+      "stockCount": 5501,
+      "canPresaleNumber": 4921,
+      "overseasStockCount": 5501,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          9,
+          3.4715
+        ],
+        [
+          10,
+          29,
+          3.0353
+        ],
+        [
+          30,
+          99,
+          2.8148
+        ],
+        [
+          100,
+          499,
+          2.5175
+        ],
+        [
+          500,
+          999,
+          2.4113
+        ],
+        [
+          1000,
+          -1,
+          2.3655
+        ]
+      ]
+    },
+    "C85936": {
+      "utc": "2026-12-13T03:13:46.176980+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:46 GMT",
+      "response_sha256": "bad308724ab4ad3a2a3559946b7a8687f9ab3a97d2eefa4ac0ab19d84d823d4a",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C85936",
+      "componentModelEn": "GRM1555C1H160JA01D",
+      "componentBrandEn": "Murata Electronics",
+      "componentSpecificationEn": "0402",
+      "componentLibraryType": "expand",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 728,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "encapsulationNumber": 10000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 19666,
+      "canPresaleNumber": 19304,
+      "overseasStockCount": 19666,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          499,
+          0.0155
+        ],
+        [
+          500,
+          1499,
+          0.0124
+        ],
+        [
+          1500,
+          9999,
+          0.0106
+        ],
+        [
+          10000,
+          19999,
+          0.0091
+        ],
+        [
+          20000,
+          49999,
+          0.0082
+        ],
+        [
+          50000,
+          -1,
+          0.0077
+        ]
+      ]
+    },
+    "C86038": {
+      "utc": "2026-12-13T03:13:47.210670+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:47 GMT",
+      "response_sha256": "69845c9907c0e26eaf3f8bda469fe008a799fde8212f0cb3e635a782c4f8ebd0",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C86038",
+      "componentModelEn": "GRM21BR71A106KE51L",
+      "componentBrandEn": "Murata Electronics",
+      "componentSpecificationEn": "0805",
+      "componentLibraryType": "expand",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 124,
+      "leastPatchNumber": 20,
+      "lossNumber": 8,
+      "encapsulationNumber": 3000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 16919,
+      "canPresaleNumber": 11550,
+      "overseasStockCount": 16919,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          99,
+          0.0879
+        ],
+        [
+          100,
+          299,
+          0.0729
+        ],
+        [
+          300,
+          2999,
+          0.0656
+        ],
+        [
+          3000,
+          5999,
+          0.06
+        ],
+        [
+          6000,
+          8999,
+          0.0554
+        ],
+        [
+          9000,
+          -1,
+          0.0533
+        ]
+      ]
+    },
+    "C2985715": {
+      "utc": "2026-12-13T03:13:48.312005+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:48 GMT",
+      "response_sha256": "f67da1fcdea4caf44e2afc9dc11add9b660e09b1ff6f0f945c02ff83e41c7c10",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2985715",
+      "componentModelEn": "HoLLR2512-3W-15mR-1%",
+      "componentBrandEn": "Milliohm",
+      "componentSpecificationEn": "2512",
+      "componentLibraryType": "expand",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 148,
+      "leastPatchNumber": 5,
+      "lossNumber": 4,
+      "encapsulationNumber": 4000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 56611,
+      "canPresaleNumber": 55879,
+      "overseasStockCount": 56611,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          99,
+          0.0737
+        ],
+        [
+          100,
+          299,
+          0.0611
+        ],
+        [
+          300,
+          999,
+          0.0549
+        ],
+        [
+          1000,
+          3999,
+          0.0502
+        ],
+        [
+          4000,
+          7999,
+          0.0381
+        ],
+        [
+          8000,
+          -1,
+          0.0363
+        ]
+      ]
+    },
+    "C3288646": {
+      "utc": "2026-12-13T03:13:49.517985+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:49 GMT",
+      "response_sha256": "debca471527ed2e5abad172c9fd56d4db60e64583714ad453647257febe422c6",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C3288646",
+      "componentModelEn": "ICM-42670-P",
+      "componentBrandEn": "TDK InvenSense",
+      "componentSpecificationEn": "LGA-14(2.5x3)",
+      "componentLibraryType": "expand",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 2,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 5,
+      "leastPatchNumber": 0,
+      "lossNumber": 0,
+      "encapsulationNumber": 5000,
+      "largeUsageLossRatio": 0.002,
+      "stockCount": 6636,
+      "canPresaleNumber": 6195,
+      "overseasStockCount": 6636,
+      "xrayFlag": true,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          9,
+          1.8885
+        ],
+        [
+          10,
+          29,
+          1.6549
+        ],
+        [
+          30,
+          99,
+          1.4899
+        ],
+        [
+          100,
+          499,
+          1.3396
+        ],
+        [
+          500,
+          999,
+          1.271
+        ],
+        [
+          1000,
+          -1,
+          1.2416
+        ]
+      ]
+    },
+    "C18216": {
+      "utc": "2026-12-13T03:13:50.610999+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:50 GMT",
+      "response_sha256": "3193c398a5a7ca1a3f3bbce52dcb3ec79e2bc14f9346b896ce7a23dddf1b2853",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C18216",
+      "componentModelEn": "LQG15HS2N0S02D",
+      "componentBrandEn": "Murata Electronics",
+      "componentSpecificationEn": "0402",
+      "componentLibraryType": "expand",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 414,
+      "leastPatchNumber": 20,
+      "lossNumber": 12,
+      "encapsulationNumber": 10000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 82424,
+      "canPresaleNumber": 80226,
+      "overseasStockCount": 82424,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          499,
+          0.0218
+        ],
+        [
+          500,
+          1499,
+          0.0177
+        ],
+        [
+          1500,
+          9999,
+          0.0155
+        ],
+        [
+          10000,
+          19999,
+          0.0142
+        ],
+        [
+          20000,
+          49999,
+          0.013
+        ],
+        [
+          50000,
+          -1,
+          0.0124
+        ]
+      ]
+    },
+    "C20526": {
+      "utc": "2026-12-13T03:13:51.694104+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:51 GMT",
+      "response_sha256": "d933ad32c563e2a299f3433fe133cf81547c10b95b0188d93b4e75046252718e",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C20526",
+      "componentModelEn": "MMBT3904(RANGE:100-300)",
+      "componentBrandEn": "Jiangsu Changjing Electronics Technology Co., Ltd.",
+      "componentSpecificationEn": "SOT-23",
+      "componentLibraryType": "base",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 1143,
+      "leastPatchNumber": 10,
+      "lossNumber": 5,
+      "encapsulationNumber": 3000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 3499910,
+      "canPresaleNumber": 3374827,
+      "overseasStockCount": 3499910,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          499,
+          0.0103
+        ],
+        [
+          500,
+          2999,
+          0.0079
+        ],
+        [
+          3000,
+          5999,
+          0.0069
+        ],
+        [
+          6000,
+          23999,
+          0.0061
+        ],
+        [
+          24000,
+          50999,
+          0.0058
+        ],
+        [
+          51000,
+          -1,
+          0.0055
+        ]
+      ]
+    },
+    "C141682": {
+      "utc": "2026-12-13T03:13:52.784554+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:53 GMT",
+      "response_sha256": "f21044d978748994e3c262949b73e04dfa87b815e2e3e77932099fa13b0bb369",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C141682",
+      "componentModelEn": "RC0603FR-078K66L",
+      "componentBrandEn": "YAGEO",
+      "componentSpecificationEn": "0603",
+      "componentLibraryType": "expand",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 5000,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "encapsulationNumber": 5000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 28678,
+      "canPresaleNumber": 28664,
+      "overseasStockCount": 28678,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          999,
+          0.0018
+        ],
+        [
+          1000,
+          4999,
+          0.0014
+        ],
+        [
+          5000,
+          9999,
+          0.0012
+        ],
+        [
+          10000,
+          49999,
+          0.0011
+        ],
+        [
+          50000,
+          50199,
+          0.0009
+        ],
+        [
+          50200,
+          -1,
+          0.0009
+        ]
+      ]
+    },
+    "C852906": {
+      "utc": "2026-12-13T03:13:53.927526+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:54 GMT",
+      "response_sha256": "47cbe145e7be2bbdbcfa3f828faa9c4e773c483a87aed359ba79c87b239c411e",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C852906",
+      "componentModelEn": "RT0402BRD0771K5L",
+      "componentBrandEn": "YAGEO",
+      "componentSpecificationEn": "0402",
+      "componentLibraryType": "expand",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 370,
+      "leastPatchNumber": 20,
+      "lossNumber": 8,
+      "encapsulationNumber": 10000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 1306,
+      "canPresaleNumber": 1116,
+      "overseasStockCount": 1306,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          499,
+          0.0244
+        ],
+        [
+          500,
+          1499,
+          0.0203
+        ],
+        [
+          1500,
+          9999,
+          0.0182
+        ],
+        [
+          10000,
+          19999,
+          0.0169
+        ],
+        [
+          20000,
+          49999,
+          0.0157
+        ],
+        [
+          50000,
+          -1,
+          0.015
+        ]
+      ]
+    },
+    "C330863": {
+      "utc": "2026-12-13T03:13:55.016011+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:55 GMT",
+      "response_sha256": "92ea7f8ba041083d786ebb2d148f8a102b10b470898c4884f6e8564960c6e052",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C330863",
+      "componentModelEn": "SCW1005C24NJST",
+      "componentBrandEn": "Sunltech Tech",
+      "componentSpecificationEn": "0402",
+      "componentLibraryType": "expand",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 251,
+      "leastPatchNumber": 5,
+      "lossNumber": 4,
+      "encapsulationNumber": 10000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 6674,
+      "canPresaleNumber": 6542,
+      "overseasStockCount": 6674,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          99,
+          0.045
+        ],
+        [
+          100,
+          299,
+          0.036
+        ],
+        [
+          300,
+          999,
+          0.0314
+        ],
+        [
+          1000,
+          4999,
+          0.028
+        ],
+        [
+          5000,
+          9999,
+          0.0254
+        ],
+        [
+          10000,
+          -1,
+          0.0239
+        ]
+      ]
+    },
+    "C2845237": {
+      "utc": "2026-12-13T03:13:56.025609+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:56 GMT",
+      "response_sha256": "08bfa64c9f39e1f283c600d23ef7b907122b3e96c6650ffca187b23d70906198",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2845237",
+      "componentModelEn": "TPS63802DLAR",
+      "componentBrandEn": "Texas Instruments",
+      "componentSpecificationEn": "VSON-10(2x3)",
+      "componentLibraryType": "expand",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 12,
+      "leastPatchNumber": 0,
+      "lossNumber": 0,
+      "encapsulationNumber": 3000,
+      "largeUsageLossRatio": 0.002,
+      "stockCount": 28238,
+      "canPresaleNumber": 27796,
+      "overseasStockCount": 28238,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          9,
+          0.9574
+        ],
+        [
+          10,
+          29,
+          0.8087
+        ],
+        [
+          30,
+          99,
+          0.7025
+        ],
+        [
+          100,
+          499,
+          0.6159
+        ],
+        [
+          500,
+          999,
+          0.5882
+        ],
+        [
+          1000,
+          -1,
+          0.5718
+        ]
+      ]
+    },
+    "C5143397": {
+      "utc": "2026-12-13T03:13:57.170280+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:57 GMT",
+      "response_sha256": "bfcc24708d75aeb573fcbbb0c18d0b7601bcc8c487cc473eb8e55199b15bbebe",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C5143397",
+      "componentModelEn": "USB4110-GF-A",
+      "componentBrandEn": "Global Connector Technology",
+      "componentSpecificationEn": "SMD",
+      "componentLibraryType": "expand",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 7,
+      "leastPatchNumber": 0,
+      "lossNumber": 0,
+      "encapsulationNumber": 1200,
+      "largeUsageLossRatio": 0.002,
+      "stockCount": 14434,
+      "canPresaleNumber": 12954,
+      "overseasStockCount": 14434,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          9,
+          1.3854
+        ],
+        [
+          10,
+          29,
+          1.124
+        ],
+        [
+          30,
+          99,
+          0.9802
+        ],
+        [
+          100,
+          499,
+          0.8169
+        ],
+        [
+          500,
+          1199,
+          0.8169
+        ],
+        [
+          1200,
+          -1,
+          0.8169
+        ]
+      ]
+    },
+    "C15999": {
+      "utc": "2026-12-13T03:13:58.286402+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:58 GMT",
+      "response_sha256": "728d9c00fbd01b120930edae2e88b845107595349ccbc0637c468b5c9bb22956",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C15999",
+      "componentModelEn": "USBLC6-2P6",
+      "componentBrandEn": "STMicroelectronics",
+      "componentSpecificationEn": "SOT-666-6",
+      "componentLibraryType": "expand",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 33,
+      "leastPatchNumber": 5,
+      "lossNumber": 1,
+      "encapsulationNumber": 3000,
+      "largeUsageLossRatio": 0.002,
+      "stockCount": 45873,
+      "canPresaleNumber": 44906,
+      "overseasStockCount": 45873,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          49,
+          0.2809
+        ],
+        [
+          50,
+          149,
+          0.2093
+        ],
+        [
+          150,
+          499,
+          0.1744
+        ],
+        [
+          500,
+          2999,
+          0.1432
+        ],
+        [
+          3000,
+          5999,
+          0.1278
+        ],
+        [
+          6000,
+          -1,
+          0.1226
+        ]
+      ]
+    },
+    "C528622": {
+      "utc": "2026-12-13T03:13:59.440071+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:13:59 GMT",
+      "response_sha256": "8356c3290cfe39f3cf7d6a8dd9e44dfc00cbf5f862de9de3659da63265f8ec8d",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C528622",
+      "componentModelEn": "BQ24232RGTR",
+      "componentBrandEn": "Texas Instruments",
+      "componentSpecificationEn": "VQFN-16-EP(3x3)",
+      "componentLibraryType": "expand",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 8,
+      "leastPatchNumber": 2,
+      "lossNumber": 0,
+      "encapsulationNumber": 3000,
+      "largeUsageLossRatio": 0.002,
+      "stockCount": 587,
+      "canPresaleNumber": 583,
+      "overseasStockCount": 587,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          9,
+          1.1599
+        ],
+        [
+          10,
+          29,
+          0.9704
+        ],
+        [
+          30,
+          99,
+          0.8675
+        ],
+        [
+          100,
+          499,
+          0.7499
+        ],
+        [
+          500,
+          999,
+          0.6976
+        ],
+        [
+          1000,
+          -1,
+          0.6747
+        ]
+      ]
+    },
+    "C2879807": {
+      "utc": "2026-12-13T03:14:00.496197+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:14:00 GMT",
+      "response_sha256": "7ef794a0e68ed2f345d2f7dd9e2949d55746f767436bfeb69aa6eb7d14743240",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2879807",
+      "componentModelEn": "ICM-42607-C",
+      "componentBrandEn": "TDK InvenSense",
+      "componentSpecificationEn": "LGA-14",
+      "componentLibraryType": "expand",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 2,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 7,
+      "leastPatchNumber": 0,
+      "lossNumber": 0,
+      "encapsulationNumber": 5000,
+      "largeUsageLossRatio": 0.002,
+      "stockCount": 23987,
+      "canPresaleNumber": 23894,
+      "overseasStockCount": 23987,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          9,
+          1.3265
+        ],
+        [
+          10,
+          29,
+          1.2106
+        ],
+        [
+          30,
+          99,
+          1.137
+        ],
+        [
+          100,
+          499,
+          1.0619
+        ],
+        [
+          500,
+          999,
+          1.0276
+        ],
+        [
+          1000,
+          -1,
+          1.0129
+        ]
+      ]
+    },
+    "C42400246": {
+      "utc": "2026-12-13T03:14:02.028175+00:00",
+      "server_date": "Sun, 13 Dec 2026 03:14:02 GMT",
+      "response_sha256": "9ada879d1d320224fbb545a71a6594a25918e70b11338f654fb544c6b9ea19f6",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C42400246",
+      "componentModelEn": "HYCW445-USBC16-730B",
+      "componentBrandEn": "HOAUC",
+      "componentSpecificationEn": "SMD",
+      "componentLibraryType": "expand",
+      "assemblyMode": "smtWeld",
+      "componentProductType": 0,
+      "minPurchaseNum": 1,
+      "preMinPurchaseNum": 88,
+      "leastPatchNumber": 2,
+      "lossNumber": 0,
+      "encapsulationNumber": 1000,
+      "largeUsageLossRatio": 0.004,
+      "stockCount": 2114,
+      "canPresaleNumber": 2020,
+      "overseasStockCount": 2114,
+      "xrayFlag": false,
+      "fixtureFlag": false,
+      "tiers": [
+        [
+          1,
+          49,
+          0.1293
+        ],
+        [
+          50,
+          149,
+          0.1033
+        ],
+        [
+          150,
+          999,
+          0.0904
+        ],
+        [
+          1000,
+          1999,
+          0.078
+        ],
+        [
+          2000,
+          4999,
+          0.0703
+        ],
+        [
+          5000,
+          -1,
+          0.0664
+        ]
+      ]
+    }
+  },
+  "calculator": {
+    "utc": "2026-12-13T03:14:03.430801+00:00",
+    "server_date": "Sun, 13 Dec 2026 03:14:03 GMT",
+    "response_sha256": "f006c69c13310cd87f278e9cc782f27b77a92d9377a16295545985e36d7ba63e",
+    "url": "https://jlcpcb.com/api/overseas-core-platform/shoppingCart/smtGood/calculateComponentOrderQty",
+    "input": [
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 4,
+        "lossNumber": 15,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 3,
+        "lossNumber": 12,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 2,
+        "lossNumber": 15,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 2,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 2,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 2,
+        "lossNumber": 15,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 2,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 2,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 2,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 4,
+        "leastPatchNumber": 15,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 0,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 2,
+        "lossNumber": 15,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 7,
+        "lossNumber": 15,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 5,
+        "lossNumber": 14,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 4000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 8,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 4000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 2,
+        "lossNumber": 4,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 2000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 2,
+        "lossNumber": 0,
+        "leastPatchNumber": 0,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 2,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 4,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 0,
+        "encapsulationNumber": 2000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 2,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 5,
+        "lossNumber": 8,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 2,
+        "lossNumber": 4,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 4000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 0,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 12,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 2,
+        "lossNumber": 5,
+        "leastPatchNumber": 10,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 8,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 4,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 0,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 0,
+        "encapsulationNumber": 1200
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 1,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 4,
+        "lossNumber": 15,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 3,
+        "lossNumber": 12,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 2,
+        "lossNumber": 15,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 2,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 2,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 2,
+        "lossNumber": 15,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 3,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 2,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 2,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 4,
+        "leastPatchNumber": 15,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 2,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 2,
+        "lossNumber": 15,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 7,
+        "lossNumber": 15,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 5,
+        "lossNumber": 14,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 4000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 8,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 4000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 2,
+        "lossNumber": 4,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 2000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 2,
+        "lossNumber": 0,
+        "leastPatchNumber": 0,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 2,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 4,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 0,
+        "encapsulationNumber": 2000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 2,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 5,
+        "lossNumber": 8,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 2,
+        "lossNumber": 4,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 4000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 0,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 12,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 2,
+        "lossNumber": 5,
+        "leastPatchNumber": 10,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 8,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 4,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 0,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 2,
+        "encapsulationNumber": 1000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 10,
+        "componentDesignator": 1,
+        "lossNumber": 1,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 4,
+        "lossNumber": 15,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 3,
+        "lossNumber": 12,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 2,
+        "lossNumber": 15,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 2,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 2,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 2,
+        "lossNumber": 15,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 2,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 2,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 2,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 4,
+        "leastPatchNumber": 15,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 0,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 2,
+        "lossNumber": 15,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 7,
+        "lossNumber": 15,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 5,
+        "lossNumber": 14,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 4000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 8,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 4000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 2,
+        "lossNumber": 4,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 2000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 2,
+        "lossNumber": 0,
+        "leastPatchNumber": 0,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 2,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 4,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 0,
+        "encapsulationNumber": 2000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 2,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 5,
+        "lossNumber": 8,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 2,
+        "lossNumber": 4,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 4000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 0,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 12,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 2,
+        "lossNumber": 5,
+        "leastPatchNumber": 10,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 8,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 4,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 0,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 0,
+        "encapsulationNumber": 1200
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 1,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 4,
+        "lossNumber": 15,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 3,
+        "lossNumber": 12,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 2,
+        "lossNumber": 15,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 2,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 2,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 2,
+        "lossNumber": 15,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 3,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 2,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 2,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 4,
+        "leastPatchNumber": 15,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 2,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 2,
+        "lossNumber": 15,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 7,
+        "lossNumber": 15,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 5,
+        "lossNumber": 14,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 4000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 8,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 4000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 2,
+        "lossNumber": 4,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 2000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 2,
+        "lossNumber": 0,
+        "leastPatchNumber": 0,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 2,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 4,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 0,
+        "encapsulationNumber": 2000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 2,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 5,
+        "lossNumber": 8,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 2,
+        "lossNumber": 4,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 4000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 0,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 12,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 2,
+        "lossNumber": 5,
+        "leastPatchNumber": 10,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 8,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 4,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 0,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 2,
+        "encapsulationNumber": 1000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 25,
+        "componentDesignator": 1,
+        "lossNumber": 1,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 4,
+        "lossNumber": 15,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 3,
+        "lossNumber": 12,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 2,
+        "lossNumber": 15,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 2,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 2,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 2,
+        "lossNumber": 15,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 2,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 2,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 2,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 4,
+        "leastPatchNumber": 15,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 0,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 2,
+        "lossNumber": 15,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 7,
+        "lossNumber": 15,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 5,
+        "lossNumber": 14,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 4000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 8,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 4000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 2,
+        "lossNumber": 4,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 2000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 2,
+        "lossNumber": 0,
+        "leastPatchNumber": 0,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 2,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 4,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 0,
+        "encapsulationNumber": 2000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 2,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 5,
+        "lossNumber": 8,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 2,
+        "lossNumber": 4,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 4000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 0,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 12,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 2,
+        "lossNumber": 5,
+        "leastPatchNumber": 10,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 8,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 4,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 0,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 0,
+        "encapsulationNumber": 1200
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 1,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 4,
+        "lossNumber": 15,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 3,
+        "lossNumber": 12,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 2,
+        "lossNumber": 15,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 2,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 2,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 2,
+        "lossNumber": 15,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 3,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 2,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 2,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 4,
+        "leastPatchNumber": 15,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 2,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 2,
+        "lossNumber": 15,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 7,
+        "lossNumber": 15,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 5,
+        "lossNumber": 14,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 4000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 8,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 4000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 2,
+        "lossNumber": 4,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 2000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 2,
+        "lossNumber": 0,
+        "leastPatchNumber": 0,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 2,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 4,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 0,
+        "encapsulationNumber": 2000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 2,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 5,
+        "lossNumber": 8,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 2,
+        "lossNumber": 4,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 4000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 0,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 12,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 2,
+        "lossNumber": 5,
+        "leastPatchNumber": 10,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 10,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 5000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 8,
+        "leastPatchNumber": 20,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 4,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 10000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 0,
+        "encapsulationNumber": 3000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 0,
+        "leastPatchNumber": 2,
+        "encapsulationNumber": 1000
+      },
+      {
+        "assemblySide": "single",
+        "pasteNumber": 50,
+        "componentDesignator": 1,
+        "lossNumber": 1,
+        "leastPatchNumber": 5,
+        "encapsulationNumber": 3000
+      }
+    ],
+    "output": [
+      55,
+      42,
+      20,
+      35,
+      30,
+      20,
+      30,
+      20,
+      20,
+      35,
+      20,
+      20,
+      20,
+      30,
+      30,
+      20,
+      12,
+      15,
+      10,
+      10,
+      35,
+      85,
+      64,
+      20,
+      24,
+      20,
+      12,
+      14,
+      10,
+      30,
+      58,
+      24,
+      10,
+      22,
+      25,
+      20,
+      20,
+      14,
+      10,
+      10,
+      11,
+      55,
+      42,
+      20,
+      35,
+      30,
+      20,
+      30,
+      20,
+      20,
+      35,
+      20,
+      20,
+      40,
+      30,
+      20,
+      12,
+      15,
+      10,
+      10,
+      35,
+      85,
+      64,
+      20,
+      24,
+      20,
+      12,
+      14,
+      10,
+      30,
+      58,
+      24,
+      10,
+      22,
+      25,
+      20,
+      20,
+      14,
+      10,
+      10,
+      11,
+      115,
+      87,
+      35,
+      65,
+      60,
+      35,
+      60,
+      35,
+      35,
+      65,
+      35,
+      35,
+      35,
+      60,
+      60,
+      35,
+      27,
+      29,
+      25,
+      25,
+      65,
+      190,
+      139,
+      33,
+      54,
+      50,
+      27,
+      29,
+      25,
+      60,
+      133,
+      54,
+      25,
+      37,
+      55,
+      35,
+      33,
+      29,
+      25,
+      25,
+      26,
+      115,
+      87,
+      35,
+      65,
+      60,
+      35,
+      60,
+      35,
+      35,
+      65,
+      35,
+      35,
+      85,
+      60,
+      35,
+      27,
+      29,
+      25,
+      25,
+      65,
+      190,
+      139,
+      33,
+      54,
+      50,
+      27,
+      29,
+      25,
+      60,
+      133,
+      54,
+      25,
+      37,
+      55,
+      35,
+      33,
+      29,
+      25,
+      25,
+      26,
+      215,
+      162,
+      60,
+      115,
+      110,
+      60,
+      110,
+      60,
+      60,
+      115,
+      60,
+      60,
+      60,
+      110,
+      110,
+      60,
+      52,
+      54,
+      50,
+      50,
+      115,
+      365,
+      264,
+      58,
+      104,
+      100,
+      52,
+      54,
+      50,
+      110,
+      258,
+      104,
+      50,
+      62,
+      105,
+      60,
+      58,
+      54,
+      50,
+      50,
+      51,
+      215,
+      162,
+      60,
+      115,
+      110,
+      60,
+      110,
+      60,
+      60,
+      115,
+      60,
+      60,
+      160,
+      110,
+      60,
+      52,
+      54,
+      50,
+      50,
+      115,
+      365,
+      264,
+      58,
+      104,
+      100,
+      52,
+      54,
+      50,
+      110,
+      258,
+      104,
+      50,
+      62,
+      105,
+      60,
+      58,
+      54,
+      50,
+      50,
+      51
+    ]
+  }
+}

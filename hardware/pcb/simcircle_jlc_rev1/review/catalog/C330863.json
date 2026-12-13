@@ -1,0 +1,68 @@
+{
+  "code": "C330863",
+  "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C330863",
+  "part_page": "https://jlcpcb.com/partdetail/C330863",
+  "fetched_at_utc": "2026-12-11T05:55:38.346660+00:00",
+  "server_http_date": "Fri, 11 Dec 2026 05:55:38 GMT",
+  "response_sha256": "6fed6e90775156c46be2153c902379ec27d59c34f78924d34bac4ef2d1f0c920",
+  "info": {
+    "componentModelEn": "SCW1005C24NJST",
+    "componentBrandEn": "Sunltech Tech",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "assemblyMode": "smtWeld",
+    "preMinPurchaseNum": 251,
+    "minPurchaseNum": 1,
+    "miniNumLimit": null,
+    "stockCount": 6694,
+    "overseasStockCount": 6694,
+    "canPresaleNumber": 6556,
+    "initialPrice": 0.045,
+    "xrayFlag": false,
+    "fixtureFlag": false,
+    "dataManualOfficialLink": "",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Sunltech-Tech-SCW1005C24NJST_C330863.pdf",
+    "lossNumber": 4,
+    "largeUsageLossRatio": 0.004,
+    "leastPatchNumber": 5
+  },
+  "price_tiers": [
+    {
+      "min_qty": 1,
+      "max_qty": 99,
+      "unit_usd": 0.045
+    },
+    {
+      "min_qty": 100,
+      "max_qty": 299,
+      "unit_usd": 0.036
+    },
+    {
+      "min_qty": 300,
+      "max_qty": 999,
+      "unit_usd": 0.0314
+    },
+    {
+      "min_qty": 1000,
+      "max_qty": 4999,
+      "unit_usd": 0.028
+    },
+    {
+      "min_qty": 5000,
+      "max_qty": 9999,
+      "unit_usd": 0.0254
+    },
+    {
+      "min_qty": 10000,
+      "max_qty": -1,
+      "unit_usd": 0.0239
+    }
+  ],
+  "prices_at_quantity": {
+    "5": 0.045,
+    "10": 0.045,
+    "25": 0.045,
+    "50": 0.045
+  },
+  "stock_status": "Public JLC API reported stock; unreserved snapshot. preMinPurchaseNum is pre-purchase minimum, distinct from minPurchaseNum and leastPatchNumber."
+}
